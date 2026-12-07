@@ -951,7 +951,7 @@ Zona produksi dan zona pemulihan dihubungkan melalui jalur terenkripsi. NAS dan 
 
 **Catatan verifikasi:**
 
-Pertahankan struktur Tabel 4.4, termasuk seluruh analisis Hot/Warm/Cold dan karakteristik RTO/RPO. Redline sel di atas hanya mengganti tiga sel pada baris Cloud DR. Gunakan `MPD/REVISI MPD/arsitektur_hybrid_drp_itk.png` (sumber edit `.drawio` dengan nama sama); beri label “Rancangan” pada arsitektur dan zona PDN/Cloud DR agar gambar tidak menyiratkan kesiapan produksi. Perbedaan angka desain pembanding BCP dan MPD Tabel 5.2 tidak mengganti target bisnis.
+Pertahankan struktur Tabel 4.4, termasuk seluruh analisis Hot/Warm/Cold dan karakteristik RTO/RPO. Redline sel di atas hanya mengganti tiga sel pada baris Cloud DR. Sisipkan [PNG Gambar 4.1](GAMBAR/gambar_4_1_topologi_dc_drc.png); [sumber draw.io](GAMBAR/gambar_4_1_topologi_dc_drc.drawio) dapat diedit. Gunakan caption Word di luar diagram. Zona PDN/Cloud DR diberi label “Rancangan”; Starlink hanya terhubung ke posko komunikasi. Perbedaan angka desain pembanding BCP dan MPD Tabel 5.2 tidak mengganti target bisnis.
 
 ### RV-033 — Bab IV · hlm. 120–121, b. 5835–5876 · §4.3.3 seluruh kebijakan backup
 
@@ -1015,7 +1015,7 @@ Rancangan mencakup tiga salinan pada dua jenis media, satu salinan luar lokasi d
 
 **Catatan verifikasi:**
 
-Gunakan `MPD/REVISI MPD/aturan_pencadangan_321_itk.png` (sumber edit `.drawio`). Ilustrasi sudah mencakup immutable dan nol galat; selaraskan judul internal menjadi 3-2-1-1-0. Lokasi PDN/DRC adalah opsi rancangan.
+Sisipkan [PNG Gambar 4.2](GAMBAR/gambar_4_2_backup_32110.png); [sumber draw.io](GAMBAR/gambar_4_2_backup_32110.drawio) dapat diedit. Gunakan caption di luar diagram. Salinan luar kampus adalah rancangan dan “0 galat” adalah kriteria lulus uji, bukan hasil uji.
 
 ### RV-035 — Bab IV · hlm. 121–124, b. 5877–6217 · ganti §4.3.4 dan Tabel 4.5 utuh
 
