@@ -1,0 +1,142 @@
+================================================================================
+TEKS SIAP COPY-PASTE KE TEMPLATE CANVA (BAGIAN ARIEL ITSBAT NURHAQ)
+MATA KULIAH: PERENCANAAN KEBERLANGSUNGAN BISNIS (BCP)
+================================================================================
+
+--------------------------------------------------------------------------------
+SLIDE 1: COVER PRESENTASI
+--------------------------------------------------------------------------------
+
+[Kotak Kategori / Badge Atas]:
+LAPORAN PROGRES EVALUASI TENGAH SEMESTER (ETS) — SUB-CPMK 1 & 2
+
+[Kotak Judul Utama]:
+PERENCANAAN KEBERLANGSUNGAN BISNIS DAN INTEGRASI IT DISASTER RECOVERY PLAN PADA PUSAT DATA UPA TIK INSTITUT TEKNOLOGI KALIMANTAN BERBASIS ISO 22301:2019
+
+[Kotak Sub-Judul]:
+Studi Kasus: Ruang Server Gedung A101B UPA TIK ITK
+
+[Kotak Identitas Tim Penyusun (Kelompok 2)]:
+1. Ariel Itsbat Nurhaq (10231018) — [Project Leader & Speaker]
+2. Dzakwan Fatih Fadhilah (10231034)
+3. Muhammad Ariel Rayhan (10231058)
+4. Raditya Yudianto (10231076)
+5. Risky Nur Fatimah Bahar (10231084)
+
+[Kotak Dosen Fasilitator]:
+1. Ir. I Putu Deny Arthawan Sugih Prabowo, S.Kom., M.Eng.
+2. Dian Ari Setia, ST., MBA. (Praktisi)
+
+[Kotak Footer / Institusi]:
+Program Studi Sistem Informasi — Institut Teknologi Kalimantan
+Balikpapan | 2026
+
+
+--------------------------------------------------------------------------------
+SLIDE 2: AGENDA & OUTLINE PRESENTASI (DAFTAR ISI PROGRES ETS)
+--------------------------------------------------------------------------------
+
+[Kotak Judul Utama]:
+Agenda Pembahasan Progres BCP
+
+[Kotak Sub-Judul]:
+Sistematika Dokumen Rencana Keberlangsungan Bisnis (Bab I s.d. Bab III)
+
+[KOTAK / CARD 1 — BAB I: LATAR BELAKANG & KONTEKS]:
+Judul Card : 01. Konteks & Inisiasi BCP
+Poin Teks  :
+• Profil UPA TIK ITK: 13 Server Fisik, ~7.400 Pengguna (7.000 Mhs + 400 Dosen/Staf)
+• Ruang Lingkup Layanan Kritis Akademik & Batasan BCP
+• Sasaran Strategis Terukur & Estimasi Alokasi Anggaran (CapEx vs OpEx)
+• Timeline Proyek BCP (Gantt Chart Minggu 1–16)
+
+[KOTAK / CARD 2 — BAB II: TATA KELOLA & STRUKTUR TIM]:
+Judul Card : 02. Tata Kelola & Tim Krisis
+Poin Teks  :
+• Struktur Komando Tanggap Krisis: CMT (Rektorat/Kepala UPA), Incident Commander, IT DR
+• Matriks Akuntabilitas Peran RACI (Responsible, Accountable, Consulted, Informed)
+• Alur Komunikasi Darurat: Emergency Call Tree
+• Prosedur Keamanan: Protokol Call-Back Verification
+
+[KOTAK / CARD 3 — BAB III: ANALISIS RISIKO & PARAMETER BIA]:
+Judul Card : 03. Risiko & Parameter Pemulihan
+Poin Teks  :
+• Mini Risk Register: Bahaya PLN Padam, Putus FO Labter, Deface Judi Online
+• Identifikasi Vital Business Functions (VBF) & 4 Kategori CBP
+• Analisis Dampak Bisnis Kualitatif & Kuantitatif (Ambang Batas Kritis 4-8 Jam)
+• Matriks Parameter Pemulihan Kritis (MTD, RTO, RPO, WRT, MTTR)
+
+
+--------------------------------------------------------------------------------
+SLIDE 3: MATRIKS PARAMETER PEMULIHAN KRITIS (SUB-BAB 3.4)
+--------------------------------------------------------------------------------
+
+[Kotak Judul Utama]:
+Matriks Parameter Pemulihan Kritis Layanan TIK
+
+[Kotak Sub-Judul]:
+Klausul 8.2.2 ISO 22301:2019 & Triangulasi Batasan Empiris Wawancara UPA TIK
+
+[TABEL DATA 9 LAYANAN]:
+(Salin data baris per baris ke elemen Tabel Canva Anda)
+
+Layanan TIK          | Kategori CBP     | MTD    | RTO    | RPO    | WRT    | MTTR
+---------------------+------------------+--------+--------+--------+--------+--------
+Core Network         | Mission-Critical | 2 Jam  | 1 Jam  | 0 Jam  | 0.5 Jam| <=0.5 J
+Gerbang ITK (SSO)    | Mission-Critical | 4 Jam  | 2 Jam  | 1 Jam  | 1.0 Jam| <=1.0 J
+LMS ITK (Kuliah/Uji) | Mission-Critical | 4 Jam  | 2 Jam  | 2 Jam  | 1.0 Jam| <=1.0 J
+SIMKUR (Penilaian)   | Essential        | 8 Jam  | 4 Jam  | 2 Jam  | 2.0 Jam| <=2.0 J
+Webmail Resmi ITK    | Essential        | 8 Jam  | 4 Jam  | 4 Jam  | 2.0 Jam| <=2.0 J
+E-Office Persuratan  | Necessary        | 24 Jam | 8 Jam  | 6 Jam  | 4.0 Jam| <=4.0 J
+SIM IAT              | Necessary        | 24 Jam | 8 Jam  | 12 Jam | 4.0 Jam| <=4.0 J
+Web Profil Prodi     | Non-Essential    | 48 Jam | 24 Jam | 24 Jam | 4.0 Jam| <=20 J
+Helpdesk Tiket       | Non-Essential    | 48 Jam | 24 Jam | 24 Jam | 4.0 Jam| <=20 J
+
+[KOTAK SAMPING 1 — VALIDASI FORMULA MATEMATIS]:
+Judul Kotak: Formula Validasi Kontinjensi
+Poin Teks:
+• RPO <= RTO < MTD
+  Contoh Gerbang ITK: 1 Jam <= 2 Jam < 4 Jam  [TERVALIDASI AMAN]
+• Downtime Total = MTTR + WRT <= RTO
+  Contoh Gerbang ITK: 1.0 Jam (MTTR) + 1.0 Jam (WRT) = 2.0 Jam <= 2.0 Jam  [VALID]
+
+[KOTAK SAMPING 2 — JUSTIFIKASI DATA LAPANGAN]:
+Judul Kotak: Fakta Wawancara Kepala UPA TIK (Pak Riska)
+Poin Teks:
+• Kapasitas pemulihan tim teknis (13 staf, 6 programmer) diselaraskan dengan realitas penanganan insiden di kampus: rata-rata 6–12 jam hingga batas toleransi maksimal 24 jam.
+
+
+--------------------------------------------------------------------------------
+SLIDE 4: KESIMPULAN CAPAIAN ETS & ROADMAP BAB IV-V
+--------------------------------------------------------------------------------
+
+[Kotak Judul Utama]:
+Kesimpulan Progres ETS & Roadmap Menuju UAS
+
+[Kotak Sub-Judul]:
+Transisi Metodologis dari Analisis Kebutuhan Bisnis Menuju Integrasi Teknis IT DRP
+
+[KOLOM KIRI — CAPAIAN PROGRES ETS (BAB I s.d. BAB III)]:
+Judul Kolom: Capaian Progres ETS (Minggu 1–7)
+Poin Teks:
+✓ Fondasi Tata Kelola Terstruktur (Bab I & II)
+  Profil UPA TIK tervalidasi (13 server, ~7.400 pengguna), komando darurat (CMT & Incident Commander) terbentuk, dan SOP verifikasi call-back ditetapkan.
+✓ Penilaian Risiko Berbasis Fakta Riil (Bab 3.1)
+  Mini risk register memetakan ancaman nyata: blackout PLN, kabel FO putus Labter, dan serangan judi online.
+✓ Parameter Pemulihan Terkunci Matematis (Bab 3.2 - 3.4)
+  Klasifikasi 4 level CBP serta nilai MTD, RTO, dan RPO tervalidasi memenuhi kaidah ISO 22301:2019.
+
+[KOLOM KANAN — ROADMAP MENUJU UAS (BAB IV & BAB V)]:
+Judul Kolom: Rencana Kerja Menuju UAS (Minggu 8–16)
+Poin Teks:
+➔ Bab IV: Strategi Keberlangsungan Bisnis & Integrasi IT DRP
+  - Penyelarasan RTO/RPO dengan arsitektur pusat data Ruang Server A101B.
+  - Skenario Cloud DR & rencana pemanfaatan Pusat Data Nasional (PDN).
+  - Kebijakan data backup bertingkat dengan prinsip 3-2-1-1-0.
+➔ Bab V: Crisis Communication, Testing, Audit, & Maintenance
+  - Perancangan simulasi tanggap darurat (Tabletop Exercise & Walkthrough).
+  - Penetapan jadwal audit kepatuhan dan siklus pemeliharaan dokumen berkala.
+
+[Kotak Footer / Penutup]:
+Kelompok 2 BCP — Siap Melanjutkan ke Sesi Ujian Lisan & Tanya Jawab
+================================================================================

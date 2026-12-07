@@ -1,0 +1,53 @@
+--- PAGE 1 ---
+KOLABORASI DOSEN SI ITK & PRAKTISI
+Pertemuan 1
+SEPTEMBER 2026
+
+
+--- PAGE 2 ---
+Is It A Disaster?
+
+
+--- PAGE 3 ---
+Types of Disasters to Consider
+Natural hazards.
+Human-caused hazards.
+Accidents and technological hazards.
+
+
+--- PAGE 4 ---
+
+
+--- PAGE 5 ---
+
+
+--- PAGE 6 ---
+Incident is…
+• IT service/system performance degradation, or
+• IT service/system outage (downtime).
+
+
+--- PAGE 7 ---
+Business Continuity Plan is …
+A methodology used to create and validate a plan for maintaining
+continuous business operations before, during, and after disasters and
+disruptive events.
+
+
+--- PAGE 8 ---
+Business Continuity and Disaster Planning Steps
+
+
+--- PAGE 9 ---
+Tugas Diskusi 1
+• Silahkan cari 1 contoh organisasi dengan sektor berbeda untuk
+masing-masing kelompok.
+• Jika sudah menentukan 1 contoh organisasi yang akan dijadikan kasus
+untuk tugas ini, cari 1 contoh kasus yang berkaitan dengan disaster
+pada organisasi anda tersebut. Apakah ada incident terkait disaster
+dimaksud?
+• Jelaskan pula, apa dampak disaster tersebut bagi organisasi tersebut !
+• Jelaskan secara ringkas bagaimana organisasi tersebut memitigasi
+disaster tersebut.
+
+

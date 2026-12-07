@@ -1,0 +1,245 @@
+--- PAGE 1 ---
+PANDUAN FINAL PROJECT 
+MATA KULIAH PERENCANAAN KEBERLANGSUNGAN BISNIS 
+(BCP - SI2514034) 
+PROGRAM STUDI SISTEM INFORMASI 
+SEMESTER GASAL 2026/2027 
+Tim Fasilitator: 1. Ir. I Putu Deny Arthawan Sugih Prabowo, M.Eng. 
+2. Dian Ari Setia, ST., MBA. (Praktisi). 
+ 
+A. TARGET KOMPETENSI DAN CAKUPAN FINAL PROJECT 
+ 
+ 
+ 
+ 
+ 
+
+
+--- PAGE 2 ---
+Catatan khusus: Kemampuan mahasiswa dalam mengaitkan dan menyelaraskan strategi BCP dengan 
+komponen teknis IT Disaster Recovery Plan (IT DRP, termasuk/terutama DRP Data Center pada Mata 
+Kuliah Manajemen Data Center), dalam hal ini pada Bab IV pada Final Project mata kuliah ini, menjadi 
+suatu indikator utama yang memengaruhi secara langsung penilaian kualitas Final Project Mata Kuliah 
+Perencanaan Keberlangsungan Bisnis (BCP). 
+ 
+B. ATURAN PEMILIHAN ORGANISASI STUDI KASUS 
+Setiap kelompok wajib memilih salah satu organisasi riil dari daftar sektor/domain berikut: 
+1. Pemerintah Pusat (Kementerian/Lembaga/Badan Pemerintah Pusat). 
+2. Pemerintah Daerah (Tingkat Provinsi atau Kabupaten/Kota) → WAJIB DISKOMINFO PEMDA 
+terkait. 
+3. Perguruan Tinggi (Perguruan Tinggi Negeri atau Swasta). 
+4. Usaha Mikro, Kecil, dan Menengah (UMKM). 
+5. Rumah Sakit. 
+6. Sektor Pertambangan dan Penyewaan Alat Berat 
+7. Penyedia Jasa Logistik/Pengelola Pelabuhan/Pengelola Bandar Udara. 
+8. Digital Start-Up/E-Commerce. 
+9. Perbankan. 
+10. Telekomunikasi dan IT (termasuk Cloud Provider). 
+11. Hotel (DILARANG KERAS Hotel Esek-Esek, termasuk OYO atau REDDOORZ). 
+Aturan Pembatasan Kasus: 
+● Maksimal 2 kelompok dari setiap kelas (BCP-A dan BCP-B) yang diperbolehkan memilih 
+sektor/domain organisasi yang sama. 
+● Tidak diperbolehkan ada dua kelompok dalam satu mata kuliah yang memilih nama entitas organisasi 
+yang persis sama (CONTOH: jika suatu kelompok di Kelas BCP-A sudah memilih BRI sebagai lokus 
+final project ini, maka BRI tidak boleh dipilih lagi oleh suatu kelompok di Kelas BCP-B tetapi harus 
+bank selain BRI). 
+ 
+C. SISTEMATIKA DOKUMEN BCP 
+Setiap kelompok wajib menyusun Laporan Final Project Mata Kuliah Perencanaan Keberlangsungan Bisnis 
+(BCP) dengan sistematika penulisan sebagai berikut: 
+COVER LAPORAN DAN LEMBAR PENGESAHAN 
+● Judul Dokumen BCP dan Nama Organisasi (menjadi Lokus Final Project ini). 
+● Identitas Anggota Kelompok. 
+● Lembar Pengesahan → WAJIB ditandatangani oleh seluruh Fasilitator Mata Kuliah Ini, sebelum final 
+submission. 
+DAFTAR ISI, DAFTAR TABEL, DAN DAFTAR GAMBAR 
+BAB I: LATAR BELAKANG 
+1.1 Latar Belakang, termasuk Profil Organisasi dan Lingkup Layanan/Proses Bisnis Organisasi (terutama 
+
+
+--- PAGE 3 ---
+yang termasuk kategori “CRITICAL”). 
+1.2 Tujuan BCP. 
+1.3 Sasaran Strategis BCP. 
+1.4 Alokasi Anggaran BCP. 
+1.5 Timeline Pelaksanaan. 
+BAB II: TATA KELOLA BCP 
+2.1 Struktur Tim BCP. 
+2.2 Peran, Tanggung Jawab, dan Stakeholders BCP  
+BAB III: PENILAIAN RISIKO DAN ANALISIS DAMPAK BISNIS (BIA) 
+3.1 Penilaian Risiko → target luaran berupa “mini risk register”. 
+3.2 Identifikasi Vital Business Functions (VBF). 
+3.3 Analisis Dampak Bisnis Kualitatif dan Kuantitatif. 
+3.4 Matriks Parameter Pemulihan Kritis → berdasarkan masing-masing parameter: RTO, RPO, dan MTD. 
+BAB IV: STRATEGI KEBERLANGSUNGAN BISNIS DAN INTEGRASI IT DRP 
+4.1 Strategi Proaktif → pencegahan krisis, redundansi operasional, dan mitigasi risiko. 
+4.2 Strategi Reaktif → strategi yang bertujuan untuk pemulihan operasional/proses bisnis organisasi. 
+4.3 Komponen Integrasi dengan IT Disaster Recovery Plan (IT DRP) → termasuk/terutama DRP Data 
+Center: 
+ Penyelarasan RTO/RPO Bisnis dengan Strategi Pemulihan IT (IT DRP). 
+ Strategi Alternate Recovery Site (Hot Site, Warm Site, Cold Site, atau Cloud DR). 
+ Kebijakan Data Backup, Synchronisation, dan Replikasi Data. 
+ Skenario Failover dan Failback Layanan IT yang “Kritis”. 
+BAB V: KOMUNIKASI KRISIS, TESTING, AUDIT, DAN MAINTENANCE 
+5.1 Protokol Komunikasi Krisis dan Emergency Response Procedures. 
+5.2 Program Pelatihan dan Awareness Karyawan/Pegawai/Staff. 
+5.3 Perancangan Skenario Pengujian BCP (Walkthrough, Tabletop, dan Simulation). 
+5.4 Strategi Audit Kepatuhan dan BC/DR Plan Maintenance Cycle. 
+LAMPIRAN PENDUKUNG → misalnya: 
+ Form/Tabel Kalkulasi Detail BIA. 
+ Dapat menyertakan lampiran-lampiran terkait IT DRP atau DRP Data Center (luaran Mata Kuliah 
+Manajemen Data Center). 
+ Logbook Bimbingan Asistensi Resmi dengan Asisten Mata Kuliah. 
+ dan sebagainya (disesuaikan dengan kebutuhan/kondisi dalam kasus final project pada setiap kelompok). 
+ 
+ 
+
+
+--- PAGE 4 ---
+D. MAPPING FINAL PROJECT BCP DAN KETERCAPAIAN SUB-CPMK 
+Bab Final 
+Project 
+Sub-CPMK Terkait 
+Referensi Terkait 
+Bab I. 
+Sub-CPMK 1 
+Semua referensi 
+Bab II. 
+Sub-CPMK 1 
+U2 
+Bab III. 
+Sub-CPMK 2 
+Semua referensi 
+Bab IV. 
+Sub-CPMK 2 dan Sub-CPMK 3 
+Semua referensi 
+Bab V. 
+Sub-CPMK 4 
+U2 
+ 
+Daftar Referensi Mata Kuliah: 
+Referensi Utama (U) 
+U1. ISO. 
+2019. 
+ISO 
+22301:2019 
+(Business 
+Continuity 
+Management 
+Systems). 
+https://www.iso.org/standard/75106.html 
+U2. S. Snedaker. 2014. Business Continuity and Disaster Recovery Planning for IT Professionals 
+(2nd Edition). Syngress. 
+U3. Brenda D. Phillips & Mark Landahl. 2020. Business Continuity Planning: Increasing 
+Workplace Resilience to Disasters. Elsevier Science 
+U4. P. Gregory. 2008. IT Disaster Recovery Planning for Dummies. Wiley Publishing. 
+U5. I Putu Deny Arthawan Sugih Prabowo, I Nengah Suweden, Adiek A. C. Sudarni, Muchammad 
+Chandra Cahyo Utomo, Ridho Mufrih Jazil, Yesi Destri Seppang, & Ahmad Rusdianto 
+Andarina Syakbani. 2025. Technical Justification for the Development of Bank of XYZ 
+Province's Data Center. DOI: 10.5220/0013224500004605. 
+ 
+ 
+E. ATURAN KUALIFIKASI KHUSUS PENILAIAN LAPORAN FINAL PROJECT 
+Kontrol mutu nilai pada Mata Kuliah BCP dilakukan melalui penerapan Aturan Kualifikasi Prestasi 
+Khusus sebagai berikut: 
+Nilai Final Project 
+Syarat & Kriteria Kelayakan Utama 
+> 84 (maksimal 100) 
+Syarat Utama: dokumen BCP yang disusun memenuhi standar kualitas 
+tertinggi dan wajib: 
+• Telah dipresentasikan 
+pada suatu 
+seminar/conference 
+internasional 
+bereputasi (misalnya: IEEE, SCOPUS, dsb.), dan memiliki letter of 
+acceptance (LOA) terkait, 
+• Diterima untuk dipublikasikan pada suatu jurnal bereputasi, minimal 
+Jurnal SINTA 3 (dibuktikan dengan LOA terkait), dan/atau 
+• Masuk secara resmi pada finalis ajang bergengsi seperti GEMASTIK atau 
+sebagainya. 
+
+
+--- PAGE 5 ---
+Nilai Final Project 
+Syarat & Kriteria Kelayakan Utama 
+77 - 84 
+NILAI MAKSIMAL diberikan bagi kelompok yang menyusun dokumen 
+BCP dengan sangat presisi (memenuhi seluruh komposisi penilaian final 
+project), lengkap, dan sukses defense di presentasi progres final pada Minggu 
+ke-14 dan Minggu ke-15, tetapi TIDAK MEMILIKI bukti prestasi 
+khusus/luaran eksternal (untuk memenuhi nilai > 84). 
+70 – 76,99 
+• Hasil Cek Plagiasi Harus > 10%, tetapi masih di bawah 25%, atau 
+• Dokumen BCP disusun dengan baik tetapi terdapat kekurangan minor pada 
+kalkulasi BIA (RTO atau RPO), analisis strategi proaktif/reaktif, atau 
+integrasi komponen IT DRP. 
+60 – 69,99 
+• Hasil Cek Plagiasi Harus > 10%, tetapi masih di bawah 25%, serta 
+• Kekurangan major pada kualitas/kelengkapan final project (sesuai Panduan 
+Final Project) dan ketepatan metodologi yang digunakan dalam final 
+project (termasuk analisis risiko yang kurang mendalam). 
+50 – 59,99 
+• Hasil Cek Plagiasi Harus ≥ 25%, serta 
+• Dokumen BCP tidak lengkap, tidak memenuhi format dasar, serta 
+kemampuan defense buruk saat presentasi progres final pada Minggu ke-14 
+dan Minggu ke-15. 
+< 50 
+Tidak mengumpulkan laporan akhir (dokumen BCP), terindikasi plagiarism 
+(lebih dari 50%), dan mangkir dari sesi presentasi progres final pada Minggu 
+ke-14 dan Minggu ke-15. 
+ 
+ 
+F. KOMPOSISI PENILAIAN ASISTENSI, SESI PRAKTISI, DAN PRESENTASI PROGRES FINAL 
+PROJECT 
+Penilaian Final Project Mata Kuliah Perencanaan Keberlangsungan Bisnis (BCP) dibagi menjadi tiga 
+komponen utama yang terpisah: 
+Komponen Penilaian 
+Keterangan/Indikator Penilaian 
+Bobot 
+Penilaian 
+Kualitas Final Project (BCP) saat Final 
+Submission (Minggu ke-16). 
+Sesuai kaidah (Panduan Final Project) 
+yang sebagaimana mestinya, termasuk 
+sesuai rubrik penilaian terkait. 
+20,5% 
+Presentasi Progres Akhir (Minggu ke-14 
+dan Minggu ke-15). 
+Kesiapan draft utuh final project 
+(BCP), kualitas argumen, kedalaman 
+integrasi IT DRP dan BCP, serta 
+kemampuan 
+menjawab 
+pertanyaan 
+Dosen Pengampu dan/atau Praktisi. 
+11% 
+Konsistensi Asistensi (ditunjukkan melalui • Frekuensi dan kualitas asistensi rutin 
+15% 
+
+
+--- PAGE 6 ---
+Komponen Penilaian 
+Keterangan/Indikator Penilaian 
+Bobot 
+Penilaian 
+Logbook 
+Asistensi) 
+dan 
+Kejelasan 
+Kontribusi/Peran Aktif Mahasiswa pada 
+Pengerjaan Final Project. 
+final project (logbook asistensi). 
+• Setiap kelompok final project telah 
+membagi peran/tugas para anggota/ 
+personil kelompok terkait “secara 
+merata” (TIDAK overlapping) → 
+jika ada kelompok yang ketahuan 
+tidak jelas pembagian tugas/peran 
+masing-masing personil kelompok, 
+maka kondisi ini menjadi nilai 
+minus pada penilaian ini. 
+TOTAL (KOMPONEN KHUSUS FINAL PROJECT) 
+46,5% 
+ 
+
+

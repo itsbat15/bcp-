@@ -1,0 +1,291 @@
+SILABUS
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Kurikulum 2025
+
+No. Dok.
+
+Tgl. Terbit
+
+No. Revisi
+
+Hal.
+
+:
+
+:
+
+:
+
+:
+
+01
+
+23/08/2026
+
+01
+
+1/4
+
+MATA KULIAH
+
+KODE MATA KULIAH
+
+Manajemen Pusat Data
+
+SI2514032
+
+SKS
+
+3
+
+SEMESTER
+
+7
+
+IDENTITAS MATA KULIAH
+
+CAPAIAN PEMBELAJARAN LULUSAN (CPL) YANG DITITIPKAN PADA MATA KULIAH
+
+CPL-6
+Mampu menghasilkan rekomendasi manajemen dan SI/TI dengan mempertimbangkan keselarasan bisnis dan SI/TI serta mengevaluasi dampak dan
+penggunaannya untuk mencapai tujuan organisasi
+
+CAPAIAN
+PEMBELAJARAN
+LULUSAN
+
+CPL-9
+Mampu merancang infrastruktur TI, arsitektur jaringan, layanan fisik dan cloud, serta menganalisa konsep identifikasi, otentikasi, otorisasi akses dalam konteks
+perlindungan data dan informasi
+
+CAPAIAN PEMBELAJARAN MATAKULIAH (CPMK)
+
+CPMK-1
+Mahasiswa mampu menyusun disaster recovery plan (DRP) data center pada suatu organisasi (C6, A4, P4).
+
+DESKRIPSI MATA
+KULIAH
+
+Mata kuliah Manajemen Pusat Data membekali mahasiswa dengan kompetensi utama yakni menganalisis, merancang, dan menyusun dokumen Disaster Recovery
+Plan (DRP) Pusat Data/Data Center di suatu organisasi yang menjadi lokus tugas akhir (final project) mata kuliah ini secara komprehensif, berdasarkan kasus nyata
+organisasi terkait. Perkuliahan ini menekankan penguasaan infrastruktur MEP/MEPIT, seperti sistem elektrikal, pendingin presisi (PAC), dan komunikasi data/IT yang
+redundan, serta proteksi kebakaran memadai sesuai standar data center yang semestinya, sebagai fondasi fisik vital keberlanjutan operasional serta penentu utama
+keberhasilan skenario pemulihan bencana. Pembahasan dalam mata kuliah ini juga diselaraskan dengan standar/acuan teknis utama yakni ANSI/TIA-942 dan SNI
+8799, serta standar/acuan teknis lain yang terkait dengan desain dan manajemen data center, serta didukung materi/bahan kajian tentang capacity planning,
+taksonomi arsitektur pusat data (On-Premise, Cloud, Edge Data Center), manajemen risiko dan K3, keamanan cyber/IT, serta SOP operasional dalam manajemen
+data center.
+
+MATA KULIAH
+PRASYARAT
+
+Manajemen Risiko TI
+
+SILABUS
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Kurikulum 2025
+
+No. Dok.
+
+Tgl. Terbit
+
+No. Revisi
+
+Hal.
+
+:
+
+:
+
+:
+
+:
+
+01
+
+23/08/2026
+
+01
+
+2/4
+
+1. Fungsi/Peran Vital Data Center Bagi Suatu Organisasi.
+
+2. Perhitungan Tingkat Availability/Redundansi Infrastruktur Data Center (Berdasarkan Tingkatan/Tier Data Center yang Mengacu pada ANSI/TIA-942 dan SNI 8799).
+
+3. Komponen-Komponen Vital MEP/MEPIT dalam Manajemen Data Center.
+
+4. Kesesuaian Desain Data Center (Mengacu pada ANSI/TIA-942, SNI 8799, serta Referensi/Standar Teknis Terkait Lainnya).
+
+5. Manajemen Risiko dan Keamanan pada Data Center Organisasi (termasuk SOP/prosedur terkait).
+
+6. Manajemen Aset Data Center
+
+MATERI
+PEMBELAJARAN
+
+7. Disaster Recovery Management (DRM) pada Data Center
+
+8. Ragam Teknologi Storage (Storage Requirements) pada Data Center.
+
+9. Capacity Planning, Fault Tolerance, & Load Balancing.
+
+10. Perbedaan Masing-Masing Tipe Data Center: Colocation, On-Premise, Cloud, dan Edge Data Center.
+
+11. Ragam Acuan/Referensi/Standar Teknis berkaitan dengan Desain dan Manajemen Data Center.
+
+12. Konsep Tier (Tingkatan/Level) pada Data Center.
+
+13. Kuliah Tamu/Sharing Session Bersama Praktisi Berpengalaman di Bidang Terkait
+
+PUSTAKA
+
+Referensi PPM Pengampu
+
+1. I Putu Deny Arthawan Sugih Prabowo, I Nengah Suweden, Adiek A. C. Sudarni, Muchammad Chandra Cahyo Utomo, Ridho Mufrih Jazil, Yesi Destri Seppang,
+Ahmad Rusdianto Andarina Syakbani(2025).Technical Justification for the Development of Bank of XYZ Province's Data Center.10.5220/0013224500004605
+
+2. I Putu Deny Arthawan Sugih Prabowo, Riska Kurniyanto Abdullah, Yesi Destri Seppang(2026).Rencana Pemulihan Bencana (Disaster Recovery Plan) dan
+Justifikasi Teknis UPA TIK Institut Teknologi Kalimantan.EC002026017708
+
+Utama
+
+1. I Putu Deny Arthawan Sugih Prabowo & I Nengah Suweden(2026).Justifikasi Teknis untuk Desain dan Pengembangan Data Center (Kasus: Sektor
+Perbankan).ITK Press
+
+SILABUS
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Kurikulum 2025
+
+No. Dok.
+
+Tgl. Terbit
+
+No. Revisi
+
+Hal.
+
+:
+
+:
+
+:
+
+:
+
+01
+
+23/08/2026
+
+01
+
+3/4
+
+2. K. Jayaswal(2026).Administering Data Center: Servers, Storage, and Voice Over IP.Wiley Publishing
+
+3. H. Taylor(2023).The Edge Data Center: Building the Connected Future..BEP Press
+
+4. S. D. Lowe, J. Green, & D. Davis.(2016).Building a Modern Data Center: Principles and Strategies of Design. 1st Edition.Bluffton: ActualTech Media.
+
+5. Badan Standardisasi Nasional Republik Indonesia.(2023).SNI 8799.Badan Standardisasi Nasional Republik Indonesia
+
+6. Telecommunication Industry Association.(2005).ANSI/TIA-942.Telecommunication Industry Association.
+
+7. P. Gregory.(2008).IT Disaster Recovery Planning for Dummies.Wiley Publishing.
+
+Pendukung
+
+1. ISO/IEC(2022).ISO 27001:2022..ISO/IEC
+
+2. ISO/IEC(2018).ISO 31000:2018..ISO/IEC
+
+3. Joseph B. Wujek & Frank R. Dagostino.(2010).Mechanical and Electrical Systems in Architecture, Engineering, and Construction. 5th Edition..Upper Saddle
+River (New Jersey, USA): Pearson
+
+4. ASHRAE(2021).ASHRAE Handbook: Fundamentals..ASHRAE
+
+5. Tim Manajemen Konstruksi Proyek Gedung/Tower Bank Pembangunan Daerah Provinsi XYZ Tahap 2(2023).Dokumen Justifikasi Teknis – Pekerjaan Jaringan
+Data/IT dan Rencana Data Center Gedung Baru Kantor Pusat Bank Pembangunan Daerah Provinsi XYZ (Terbatas untuk Pendidikan/Tidak Dipublikasikan untuk
+Umum).Tim Manajemen Konstruksi Proyek Gedung/Tower Bank Pembangunan Daerah Provinsi XYZ Tahap 2
+
+6. Otoritas Jasa Keuangan Republik Indonesia.(2020).Peraturan Otoritas Jasa Keuangan no. 13/POJK.03/2020 tentang Penerapan Manajemen Risiko Dalam
+Penggunaan Teknologi Informasi oleh Bank Umum..Otoritas Jasa Keuangan Republik Indonesia.
+
+7. Otoritas Jasa Keuangan Republik Indonesia.(2021).Peraturan Otoritas Jasa Keuangan no. 4/POJK.05/2021 tentang Penerapan Manajemen Risiko dalam
+Penggunaan Teknologi Informasi oleh Lembaga Jasa Keuangan Non-Bank..Otoritas Jasa Keuangan Republik Indonesia.
+
+BENTUK
+PENILAIAN
+
+BEBAN BELAJAR
+
+Performa, Proyek, Presentasi, Portofolio, Ujian Tulis, atau bentuk penilaian lain.
+
+No
+
+1
+
+Jenis Kegiatan
+
+Bentuk Kegiatan
+
+Tatap Muka
+
+Kegiatan Belajar Terbimbing
+
+Durasi
+
+40.00 Jam
+
+SILABUS
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Kurikulum 2025
+
+No. Dok.
+
+Tgl. Terbit
+
+No. Revisi
+
+Hal.
+
+No
+
+2
+
+3
+
+Jenis Kegiatan
+
+Bentuk Kegiatan
+
+Tugas
+
+Kegiatan Belajar Terbimbing
+
+Belajar Mandiri
+
+Kegiatan Belajar Terbimbing
+
+:
+
+:
+
+:
+
+:
+
+01
+
+23/08/2026
+
+01
+
+4/4
+
+Durasi
+
+48.00 Jam
+
+47.00 Jam
+
+

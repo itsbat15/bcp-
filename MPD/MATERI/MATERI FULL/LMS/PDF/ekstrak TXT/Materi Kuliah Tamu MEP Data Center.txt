@@ -1,0 +1,256 @@
+=== EKSTRAK TEKS: Materi Kuliah Tamu MEP Data Center.pdf ===
+Total Halaman: 22
+
+--- HALAMAN 1 ---
+KULIAH UMUM
+MANAJEMEN DATA CENTER
+INSTITUT TEKNOLOGI KALIMANTAN
+BALIKPAPAN
+Oleh:
+Ir. I Nengah Suweden, M.T.
+PT. SARI MERTHA LUWIH
+
+--- HALAMAN 2 ---
+Ir. I NENGAH SUWEDEN, MT, CPSp
+PT. SARI MERTHA LUWIH
+KBLI: 2203240421524
+
+--- HALAMAN 3 ---
+CURICULUM VITAE (CV)
+Nama
+: Ir. I Nengah Suweden, M.T.
+Kelahiran
+: Tabanan, 15 Agustus 1963
+Kebangsaan
+: Indonesia
+Pendidikan
+: - S1 Teknik Elektro, Fakultas Teknik
+Universitas Brawijaya.
+- S2 Teknik Elektro, ITS Surabaya.
+Training lainnya
+: - Pengadaan Barang dan Jasa,
+- PBG/SLF,
+- dsb.
+PT. SARI MERTHA LUWIH
+(KONSULTAN)
+
+--- HALAMAN 4 ---
+CV (LANJUTAN)
+Akademisi/Pendidikan: Purna Tugas Dosen Teknik Elektro.
+(1990-2025).
+Praktisi
+: Konsultan/Supervisi
+(Konsultan Perencana, Manajemen
+Konstruksi/MK, Kajian Teknis).
+PT. SARI MERTHA LUWIH
+(KONSULTAN)
+
+--- HALAMAN 5 ---
+CV (LANJUTAN)
+SKK dimiliki:
+1. SKK MK Level 9 (Utama).
+2. SKK Elektrikal Bangunan Gedung Level 9 (Utama).
+3. SKK Pengadaan Barang dan Jasa (CPSp).
+PT. SARI MERTHA LUWIH
+(KONSULTAN)
+
+--- HALAMAN 6 ---
+
+--- HALAMAN 7 ---
+Data center ialah “fasilitas fisik”
+(“lalu lintas” atau “penyimpanan”
+DATA DIGITAL).
+• Bangunan Sipil.
+• Infrastruktur
+MEP,
+termasuk
+infrastruktur TIK (server, switch,
+dan sebagainya).
+DATA CENTER
+PT. SARI MERTHA LUWIH
+(KONSULTAN)
+
+--- HALAMAN 8 ---
+1.
+Uptime Institute Guidelines Tier-1, Tier-2, Tier-3, dan Tier-4.
+2.
+ANSI/TIA-942.
+3.
+Standar Nasional Indonesia (SNI) 8799.
+4.
+Pedoman Teknis dari American Society of Heating, Refrigerating, and Air-Conditioning
+Engineers (ASHRAE) acuan/standar teknis untuk temperatur dan kelembaban di data
+center.
+5.
+National Fire Protection Association (NFPA), masing-masing NFPA 72, NFPA 75, dan
+NFPA 76 tentang sistem proteksi kebakaran di data center.
+6.
+dan sebagainya.
+ACUAN/STANDAR TEKNIS
+DATA CENTER
+PT. SARI MERTHA LUWIH
+(KONSULTAN)
+
+--- HALAMAN 9 ---
+Bangunan/gedung
+yang
+difungsikan
+untuk
+DATA
+CENTER
+wajib
+memenuhi
+persyaratan:
+• Lokasi aman dari bencana (disaster), misalnya: banjir, gempa bumi, dan sebagainya.
+• Struktur bangunan/gedung yang kuat/tahan getaran atau gempa bumi.
+• Akses
+jaringan
+utama
+listrik
+dan
+telekomunikasi
+yang
+dekat
+dari
+lokasi
+gedung/bangunan.
+PERSYARATAN LINGKUNGAN/AREA
+UNTUK BANGUNAN/GEDUNG
+PT. SARI MERTHA LUWIH
+(KONSULTAN)
+
+--- HALAMAN 10 ---
+Selain itu, bangunan/gedung yang difungsikan untuk DATA CENTER wajib memenuhi
+persyaratan:
+• Lantai kuat untuk menahan beban dan tahan gempa.
+• Mempunyai "dua lantai" (Raised Floor).
+• Material tahan api agar peralatan/infrastruktur di dalam area data center lebih
+terlindungi dari bahaya kebakaran.
+PERSYARATAN KONDISI FISIK
+DATA CENTER
+PT. SARI MERTHA LUWIH
+(KONSULTAN)
+
+--- HALAMAN 11 ---
+1. Mengacu pada “Pedoman Teknis ASHRAE” acuan teknis HVAC di data center.
+2. Tempratur kisaran 15 s/d 25 derajat Celcius, dengan kelembaban 55%.
+3. Precision Air Conditioning (PAC) wajib AC Presisi.
+4. Mempunyai catu daya listrik yang andal terdapat catu daya cadangan/genset
+dan UPS).
+KETENTUAN “STANDAR”
+DATA CENTER
+PT. SARI MERTHA LUWIH
+(KONSULTAN)
+
+--- HALAMAN 12 ---
+Supply daya listrik dari PLN dengan kapasitas yang memadai apakah termasuk
+pelanggan TR (Tegangan Rendah, maksimal 197 kVA) atau termasuk pelanggan
+Tegangan Menengah (TM, di atas 197 kVA).
+JARINGAN LISTRIK UTAMA
+PT. SARI MERTHA LUWIH
+(KONSULTAN)
+
+--- HALAMAN 13 ---
+1. Menggunakan GENSET yang memadai (BACKUP PENUH).
+2. Menggunakan UPS dengan kapasitas baterai yang memadai.
+JARINGAN LISTRIK CADANGAN
+PT. SARI MERTHA LUWIH
+(KONSULTAN)
+
+--- HALAMAN 14 ---
+A. Tolak Ukur.
+• Power Quality.
+• Tingkat Pemadaman.
+B. Implementasi.
+• PLN memberikan layanan 2 feeder incoming.
+• Tersedia minimal 2 genset dan UPS yang memadai.
+KEANDALAN (RELIABILITY)
+PT. SARI MERTHA LUWIH
+(KONSULTAN)
+
+--- HALAMAN 15 ---
+Misalnya:
+• Server,
+• Router,
+• Switch (Core Switch, Distribution Switch, & Access Switch),
+• Firewall,
+• Load Balancer,
+• Storage Device.
+INFRASTRUKTUR KOMPUTASI
+(HARDWARE)
+PT. SARI MERTHA LUWIH
+(KONSULTAN)
+
+--- HALAMAN 16 ---
+1. Jaringan Kabel FO.
+2. Nirkabel Satelit/VSAT (Very Small Aperture Terminal).
+MEDIA TRANSMISI
+PT. SARI MERTHA LUWIH
+(KONSULTAN)
+
+--- HALAMAN 17 ---
+•
+Data Center Infrastructure Management
+(DCIM) adalah perangkat lunak yang
+memberikan
+kemampuan
+kepada
+operator data center untuk menjalankan
+operasional data center yang efisien dan
+meningkatkan perencanaan serta desain
+infrastruktur data center.
+•
+Perangkat lunak ini biasanya digunakan
+untuk "menggantikan" Ms. Excel, Visio,
+dan basis data internal.
+DCIM
+PT. SARI MERTHA LUWIH
+(KONSULTAN)
+
+--- HALAMAN 18 ---
+1. Bahaya Kebakaran.
+2. Antisipasi Fire Alarm System, GuardALL Gas Suppression System (GFTO)
+FM200, CO2, & Novec 1230.
+3. Acuan/Standar NFPA (National Fire Protection Association).
+ANALISIS RISIKO
+PT. SARI MERTHA LUWIH
+(KONSULTAN)
+
+--- HALAMAN 19 ---
+1. Kuliah umum atau sharing session ini diharapkan agar anak didik mampu untuk
+memahami Konsep Fundamental Manajemen Data Center, baik dari sisi teori
+dan implementasi nyata di lapangan secara terpadu.
+2. Kegiatan hari ini diharapkan dapat berlanjut menjadi kolaborasi akademik (antara
+dunia kampus dengan praktisi lapangan) TRI DHARMA PERGURUAN
+TINGGI.
+PENUTUP
+PT. SARI MERTHA LUWIH
+(KONSULTAN)
+
+--- HALAMAN 20 ---
+DISKUSI
+• SITA Société Internationale de Télécommunications
+Aéronautiques.
+• Jika diterjemahkan ke dalam bahasa Inggris, artinya
+adalah
+International
+Society
+of
+Aeronautical
+Telecommunications.
+
+--- HALAMAN 21 ---
+LINGKUP UMUM
+1. Passenger Processing sistem kendali keberangkatan
+penumpang (Departure Control System), check-in, hingga
+proses boarding.
+2. Baggage Tracking pelacakan bagasi penumpang dari
+bandara asal hingga bandara tujuan.
+3. Flight Operations jaringan komunikasi data antara pilot di
+kokpit dengan petugas pengatur lalu lintas udara atau di
+darat.
+
+--- HALAMAN 22 ---
+TERIMA KASIH
+PT. SARI MERTHA LUWIH
+(KONSULTAN)

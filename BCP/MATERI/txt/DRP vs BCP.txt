@@ -1,0 +1,182 @@
+--- PAGE 1 ---
+PENGELOLAAN RISIKO 
+[Keberlanjutan dan Pemulihan Bencana ]
+
+
+--- PAGE 2 ---
+Sedia payung
+sebelum hujan
+
+
+--- PAGE 3 ---
+Tetap bisa beraktifitas
+biasa dan bepergian
+Tidak basah kehujanan
+Tidak terserang Flu 
+
+
+--- PAGE 4 ---
+Apakah “payung” 
+untuk instansi baik
+Pemda, BUMN atau
+Swasta
+
+
+--- PAGE 5 ---
+PERENCANAAN KONTINJENSI DAN 
+KETAHANAN
+Pemulihan
+Bencana
+Keberlanjutan
+Operasional
+Keberlanjutan
+Bisnis
+Model Komunikasi
+Saat Krisis
+Perlindungan
+Infrastruktur Kritis
+Lingkup
+Kedaruratan
+Kontinjensi
+Sistem Informasi 
+Tangkap Darurat
+Siber
+(Disaster Recovery )
+(Business Continuity )
+(Cyber Incident Response )
+8 Metodologi Perencanaan ( Planning )
+
+
+--- PAGE 6 ---
+BAGAIMANA CARA 
+MEMBUAT 
+PERENCANAAN ?
+
+
+--- PAGE 7 ---
+PROSES PEMBUATAN PERENCANAAN KONTINJENSI 
+Ruang Lingkup
+Perencanaan
+Analisa Risiko
+Business Impact 
+Analysis
+Strategi
+Pemulihan
+Pengembangan
+Perencanaan
+Implementasi
+Uji Coba
+Evaluasi dan
+Perbaikan
+
+
+--- PAGE 8 ---
+BUSINESS CONTINUITY PLAN 
+Didalamnya akan terdapat IT Disaster 
+Recovery Plan 
+URUTAN PERENCANAAN KONTINJENSI 
+8. Server, Storage dan Network
+7. Backup Data dan Replikasi 
+6. Alternatif Site ( DRC)  
+5. Proses Pemulihan IT ( Disaster Recovery Plan )
+4. Validasi dan Uji Coba
+3. Business Continuty Plan  
+2. Risk Management 
+1. Kebijakan dan Strategi Instansi  
+1
+2
+3
+4
+5
+6
+7
+8
+Business 
+Continuity 
+Plan 
+Disaster 
+Recovery  
+Plan 
+
+
+--- PAGE 9 ---
+• Disaster Recovery Planning ( 
+DRP ) adalah bagian dari
+proses BCP ( Business 
+Continuity Planning )
+• Disaster Recovery fokus pada
+proteksi aset IT seperti
+aplikasi, infrastruktur, SDM 
+
+
+--- PAGE 10 ---
+PENDEKATAN PEMBUATAN BCP 
+BCP 
+
+
+--- PAGE 11 ---
+RUANG LINGKUP BUSINESS CONTINUITY PLAN 
+BUSINESS CONTINUITY PLAN 
+1
+2
+3
+4
+RISK
+MANAGEMENT
+CRISIS
+MANAGEMENT
+BUSINESS 
+RECOVERY
+IT DISASTER
+RECOVERY
+Pengelola
+ketidakpastian yang 
+berkaitan dengan
+ancaman; termasuk: 
+penilaian risiko, 
+pengembangan strategi
+untuk mengelolanya
+dan mitigasi risiko
+Pengendalikan suatu
+bencana atau kejadian
+yang mempunyai
+dampak bisnis (baik
+finansial maupun
+hukum) yang sangat
+berbahaya, sehingga
+perusahaan dnyatakan
+dalam keadaaan Krisis
+Pengidentifikasian
+masalah, membangun
+team, mengembangkan
+solusi dan
+mengimplementasikan
+nya dengan mudah dan
+presisi
+Perencanaan untuk 
+pengelolaan secara
+rasional dan cost-
+effective bencana
+terhadap sistem
+informasi yang akan
+dan telah terjadi.
+PERENCANAAN KONTINJENSI 
+
+
+--- PAGE 12 ---
+PROSES PEMBUATAN BUSINESS CONTINUITY PLAN 
+Ruang Lingkup
+Perencanaan
+Analisa Risiko
+Business Impact 
+Analysis
+Strategi
+Pemulihan
+Pengembangan
+Perencanaan
+Implementasi
+Uji Coba
+Evaluasi dan
+Perbaikan
+
+

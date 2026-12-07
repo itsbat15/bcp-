@@ -1,0 +1,47 @@
+=== EKSTRAK TEKS KUIS 1 & KUIS 5 (1.jpeg & 5.jpeg) ===
+Topik: Pembahasan Resmi Papan Tulis Kelas - Sistem Gerbang ITK dan Downtime Tahunan
+
+[SOAL ASLI (SISI KIRI PAPAN TULIS)]
+GERBANG ITK:
+- Web Version : 95%
+- Mobile App Version : 90%
+- DB Gerbang : 95%
+- Primary Server : 95% } Infrastruktur
+- Backup Server  : 90% } Fisik
+
+Pertanyaan:
+Berapa lama waktu downtime semestinya dalam setahun?
+
+--------------------------------------------------------------------------------
+[SOLUSI RESMI PAPAN TULIS KELAS (FOTO 5.JPEG - KUNCI JAWABAN KELAS)]
+
+1. Infrastruktur Fisik Server (Primary 95% + Backup 90%):
+   Server = 95% + ((100% - 95%) x 90%)
+          = 95% + (5% x 90%)
+          = 95% + 4,5% = 99,5% (desimal: 0,995)
+
+2. Web Version:
+   web ver = 0,95 + (1 - 0,95) x 0,95
+           = 0,95 + 0,05 x 0,95
+           = 0,95 + 0,0475
+           = 0,9975 = 99,75% (desimal: 0,9975)
+
+3. Mobile App + Backup:
+   Mobile App = 90% + ((100% - 90%) x 90%)
+              = 0,9 + (0,1 x 0,9)
+              = 0,9 + 0,09 = 99% (desimal: 0,99)
+
+4. Database Gerbang (DB):
+   DB = 99,75% (desimal: 0,9975)
+
+5. Total Availability Sistem (Perkalian 4 Blok di Papan Tulis):
+   Total Availability = 99,75% x 99% x 99,75% x 99,5%
+                      = 0,9975 x 0,99 x 0,9975 x 0,995
+                      = 0,9801309... (dibulatkan di papan tulis menjadi 0,980131)
+                      = 98,0131%
+
+6. Perhitungan Downtime Tahunan Resmi Kelas (1 Tahun = 8.760 Jam):
+   Tingkat Kegagalan (U) = 100% - 98,0131% = 1,9869% (desimal: 0,019869)
+   - Downtime dalam Jam   = 0,019869 x 8.760 jam = 174,052 jam per tahun
+   - Downtime dalam Hari  = 174,052 / 24 = 7,252 hari per tahun (sekitar 7 hari 6 jam)
+   - Downtime dalam Menit = 174,052 x 60 = 10.443,15 menit per tahun

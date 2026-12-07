@@ -1,0 +1,160 @@
+--- PAGE 1 ---
+BUSINESS IMPACT ANALYSIS
+(BIA)
+Penyusun:
+•Ir. I Putu Deny Arthawan Sugih Prabowo, M.Eng.
+• Praktisi.
+LINKEDIN: www.linkedin.com/in/ir-i-putu-deny-a-951430177
+
+
+--- PAGE 2 ---
+Bukan “siap
+
+
+--- PAGE 3 ---
+BUSINESS IMPACT ANALYSIS
+Berapa lama bisnis bisa menahan napas?
+Layanan pulih →RTO
+RPO < Backup terakhir
+Insiden
+RTO
+Contoh: 
+RPO
+Contoh:
+Layanan AI
+Intinya
+
+
+--- PAGE 4 ---
+KETERKAITAN
+BIA, BCP, DRP, dan IR
+Satu ekosistem, satu tujuan: layanan tetap berjalan.
+PEOPLE 
+TECHNOLOGY 
+RESILIENCE
+FOR A STRONGER 
+TOMORROW
+BIA
+Business Impact Analysis
+BCP
+Business Continuity Plan
+Strategi dan prosedur
+untuk menjaga proses
+bisnis tetap berjalan
+DRP
+Disaster Recovery Plan
+IR
+Incident Response
+Menetapkan RTO, RPO, MTD
+berdasarkan dampak ke bisnis.
+Pemulihan infrastruktur 
+TI sesuai RTO/RPO.
+Langkah cepat saat insiden:
+deteksi, tahan,eskalasi (menit-
+jam).
+BCP •Payung bisnis
+Menjaga proses bisnis tetap berjalan 
+(cara keluarga tetap beraktivitas)
+Mencakup prosedur manual 
+Komunikasi krisis
+Lokasi kerja alternatif
+Insiden
+Gangguan terjadi
+Respons awal
+Aktivasi prosedur
+Pemulihan TI
+Sesuai RTO/RPO (DRP)
+Kembali normal
+Layanan berjalan
+
+
+--- PAGE 5 ---
+PEOPLE 
+TECHNOLOGY 
+RESILIENCE
+FOR A STRONGER
+TOMORROW
+Salinan data
+Media berbeda
+PRINSIP BACKUP
+3-2-1-1-0
+3
+2
+1
+Di luar lokasi
+1
+Offline / immutable
+0
+Error saat uji restore
+BACKUP TODAY
+A MORE RESILIENT 
+TOMORROW
+
+
+--- PAGE 6 ---
+KONTROL BARU DI ERA AI
+Verifikasi berlapis, bukan kepercayaan buta
+Di era AI, setiap keputusan kritis perlu verifikasi, persetujuan, dan pertimbangan dampak bisnis.
+PEOPLE 
+TECHNOLOGY 
+RESILIENCE
+FOR A STRONGER 
+TOMORROW
+01
+Verifikasi call-back
+Setiap instruksi darurat dikonfirmasi 
+lewat saluran kedua yang sudah 
+dikenal.
+Cegah tindakan betsiko 
+dan penyalahgunaan.
+02
+Persetujuan dua orang
+Perubahan kritis tidak bisa
+dijalankan satu orang, atau
+satu agen AI.
+Kurangi risiko kesalahan 
+manusia maupun AI.
+03
+AI masuk cakupan BIA
+Model dan data AI ikut dibackup 
+dan punya RTO/RPO sendiri.
+Pastikan layanan AI tetap 
+tersedia dan terukur 
+dampaknya ke bisnis.
+Tujuan utama
+Membangun kontrol yang lebih kuat untuk memastikan layanan tetap aman, andal, dan berkelanjutan di era AI.
+
+
+--- PAGE 7 ---
+LATIHAN • POLLING
+Senin pukul 08.00:
+layar server menampilkan pesan tebusan
+Pikirkan, tentukan, dan pilih jawaban terbaik.
+PEOPLE 
+TECHNOLOGY 
+RESILIENCE
+FOR A STRONGER 
+TOMORROW
+01
+Siapa yang Anda telepon pertama?
+Tim internal, vendor, regulator, atau lainnya?
+02
+03
+Siapa yang berhak memutuskan aktivasi DRP?
+Manajemen, tim teknis, atau sesuai prosedur tertentu?
+Bagaimana kita
+tahu rencana ini
+masih relevan?
+Apa yang disampaikan ke pelanggan dalam 1 jam pertama?
+Informasi apa yang penting dan bagaimana menyampaikannya?
+Latihan ini untuk menguji
+kesiapan dan pemahaman kita 
+terhadap prosedur yang ada.
+
+
+--- PAGE 8 ---
+THANK YOU
+GRACIAS
+Obrigado
+
+

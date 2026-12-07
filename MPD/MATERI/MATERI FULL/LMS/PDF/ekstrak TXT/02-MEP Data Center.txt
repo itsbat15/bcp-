@@ -1,0 +1,1062 @@
+=== EKSTRAK TEKS: 02-MEP Data Center.pdf ===
+Total Halaman: 30
+
+--- HALAMAN 1 ---
+
+--- HALAMAN 2 ---
+Enam langkah, empat pertanyaan
+Dari kesadaran hingga aksi, menuju data center yang lebih resilien.
+PEOPLE
+SKI LLS
+TECHNOLOGY
+FOR A BETTER
+TOMORROW
+Langkah 2 sampai 5 menjawab empat pertanyaan resiliensi:
+Apa yang
+bisa gagal?
+01
+Apa
+cadangannya?
+Bagaimana kita
+pulih?
+Bagaimana kita
+tahu dan belajar?
+04
+Sadar
+04
+Pulihkan
+Pelajari
+06
+PETA PERJALANAN
+01
+02
+Kenali
+03
+Siapkan
+05
+Bergerak
+02
+03
+ 
+ 
+  
+ 
+
+--- HALAMAN 3 ---
+J U N I  2 0 1 7  •  N O T P E T Y A
+Satu server di Ghana
+Sekitar 150 domain controller terhapus bersamaan,
+kecuali satu
+ 
+ 
+  
+ 
+1
+domain controller yang tersisa,
+dan menjadi fondasi
+pemulihan seluruh perusahaan
+NotPetya melumpuhkan Maersk,
+salah satu perusahaan pelayaran terbesar dunia
+Yang selamat ada di Ghana,
+karena kebetulan terputus akibat mati listrik
+Kerugian: US$250–300 juta
+
+--- HALAMAN 4 ---
+?
+ 
+ 
+ 
+ 
+ 
+K
+ 
+E
+ 
+B
+ 
+E
+ 
+R
+ 
+U
+ 
+N
+ 
+T
+ 
+U
+ 
+N
+ 
+G
+ 
+A
+ 
+N
+ 
+B
+ 
+U
+ 
+K
+ 
+A
+ 
+N
+ 
+S
+ 
+T
+ 
+R
+ 
+A
+ 
+T
+ 
+E
+ 
+G
+ 
+I
+Apakah organisasi Anda
+punya “server di Ghana”?
+Atau sedang berharap pada
+keberuntungan?
+Berapa lama organisasi Anda bisa bertahan jika seluruh sistem mati?
+Kurang
+dari 1 jam
+Tidak tahu
+ 
+ 
+  
+ 
+POLLING
+1 – 8 jam
+1 – 3 hari
+?
+
+--- HALAMAN 5 ---
+KONDISI GLOBAL 2026
+Outage makin jarang,
+tapi makin mahal
+Leb ih  jarang terjadi, dampakny a semak i n bes a r .
+PEOPLE
+TECHNOLOGY
+RESILIENCE
+FOR A STRONGER TOMORROW
+57%
+outage besar  merugikan
+lebih dari US$100 ribu
+01
+1 dari 5
+outage merugikan
+lebih dari US$1 juta
+#1
+penyebab utama tetap listrik:
+UPS, transfer switch, gensex
+Frekuensi outage menurun lima tahun berturut-turut, tetapi laju perbaikannya melambat.
+Sumber: Uptime Institute, Annual Outage Analysis 2026.
+ 
+ 
+  
+ 
+02
+03
+
+--- HALAMAN 6 ---
+BIAYA PER JAM
+Berapa harga satu jam
+downtime?
+PEOPLE
+TECHNOLOGY
+RESILIENCE
+FOR A STRONGER TOMORROW
+97%
+perusahaan besar: satu jam
+downtime merugikan lebih
+dari US$100 ribu
+41%
+menyebut satu jam downtime
+merugikan US$1 juta hingga
+lebih dari US$5 juta
+ 
+ 
+  
+ 
+01
+02
+Sumber: ITIC, Hourly Cost of Downtime Survey.
+
+--- HALAMAN 7 ---
+Outage 4 jam ≤ Rp 3,07 miliar
+Dampak downtime tidak hanya pada sistem, tetapi juga pada bisnis.
+4 JAM
+D O W N T I M E
+T O T A L  D A M P A K
+Setiap jam downtime
+memiliki biaya nyata bagi
+keberlangsungan bisnis.
+ 
+ 
+  
+ 
+PEOPLE’S SKILLS TECHNOLOGY
+FOR A BETTER TOMORROW
+SIMULASI - SKENARIO HIPOTETIS
+Kehilangan pendapatan
+Kehilangan produktivitas
+Pemulihan dan penalti
+Dampak reputasi (nasabah pindah)
+
+--- HALAMAN 8 ---
+MITOS ZERO DOWNTIME
+PEOPLE 
+SKILLS 
+TECHNOLOGY 
+FOR A BETTER
+TOMORROW
+Setiap angka sembilan
+memangkas downtime
+Reliabilitas makin tinggi, tetapi waktu downtime tetap mungkin terjadi.
+99,9%
+± 8,76 jam
+99,99%
+99,99%
+ 
+ 
+  
+ 
+(3 sembilan)
+(4 sembilan)
+(5 sembilan)
+per tahun
+Zero downtime bukan sistem yang tidak pernah gagal, 
+tetapi pelanggan yang tidak merasakan kegagalan.
+
+--- HALAMAN 9 ---
+KERANGKA WEBINAR
+Empat pertanyaan resiliensi
+Dari kesadaran hingga aksi, membangun organisasi yang lebih tangguh.
+PEOPLE 
+SKI LLS  
+TECHNOLOGY  
+FOR A BETTER
+TOMORROW
+01
+02
+Apa
+cadangannya?
+03
+Bagaimana
+kita pulih?
+04
+Bagaimana kita
+tahu dan belajar?
+Langkah pertama:
+tahu persis dari mana kegagalan bisa datang.
+ 
+ 
+  
+ 
+
+--- HALAMAN 10 ---
+BAGIAN 2 • KENAL I
+Apa yang
+bisa gagal?
+Memahami risiko adalah langkah awal
+menuju ketahanan yang lebih kuat.
+ 
+ 
+  
+ 
+
+--- HALAMAN 11 ---
+Wajah 5
+KENALI
+Lima wajah risiko data center
+Memahami risiko hari ini, membangun ketahanan untuk masa depan.
+RESILIENT
+PEOPLE
+STRONGER
+TOMORROW
+01
+Infrastruktur
+fisik
+02
+Lingkungan
+dan wilayah
+03
+Manusia
+dan proses
+04
+Pihak ketiga
+dan ketergantungan
+05
+Era AI
+ 
+ 
+  
+ 
+DARI RISIKO
+MENUJU KETANGGUHAN
+Wajah 1
+Wajah 2
+Wajah 3
+Wajah 4
+BARU
+
+--- HALAMAN 12 ---
+WAJAH 1 • INFRASTRUCTURE FISIK
+Listrik dan pendingin tetap titik rawan
+Kegagalan infrastruktur fisik masih menjadi penyebab utama outage
+di banyak data center.
+Listrik
+Kegagalan UPS, transfer switch, dan
+genset mendominasi penyebab
+outage berdampak.
+Gelombang panas 40°C
+Sistem pendingin data center Google
+Cloud dan Oracle gagal, sebagian layanan
+dimatikan untuk melindungi perangkat.
+Data center kita didesain untuk cuaca masa lalu.
+Ketahanan infrastruktur perlu disesuaikan dengan risiko masa depan.
+ 
+ 
+  
+ 
+PEOPLE SKILLS TECHNOLOGY
+FOR A BETTER TOMORROW
+S U M B E R  R I S I K O  U T A M A
+L O N D O N  •  1 9  J U L I  2 0 2 2
+40
+
+--- HALAMAN 13 ---
+WAJAH 2 • LINGKUNGAN DAN WILAYAH
+Ketika seluruh wilayah padam
+Risiko lingkungan dapat melumpuhkan infrastruktur kritikal dalam skala luas.
+RESILIENT
+INFRASTRUCTURE
+FOR A STRONGER
+TOMORROW
+S U M A T R A  •  2 2 – 2 6  M E I  2 0 2 6
+Blackout hampir satu pulau
+Hujan lebat mengganggu transmisi 275 KV di
+Jambi sehingga grid Sumatra terbelah dua.
+Sebagian wilayah baru pulih keesokan harinya.
+Hujan lebat
+ekstrem
+Gangguan
+transmisi 275 KV
+Sebagian wilayah
+baru pulih
+keesokan hari
+Genset Anda bertahan
+berapa lama jika pemasok
+BBM ikut padam?
+KETAHANAN HARI INI
+UNTUK MASA DEPAN
+ 
+ 
+  
+ 
+
+--- HALAMAN 14 ---
+Teknologi jarang gagal sendirian
+Sebagian besar outage dipicu oleh faktor manusia dan proses.
+#1
+Human Error
+Pemicu outage akibat prosedur
+yang sudah ada namun tidak diikuti.
+Disusul oleh
+Proses yang tidak konsisten
+atau tidak jelas, serta
+kesalahan instalasi.
+Prosedur
+tidak diikuti
+Koordinasi
+tidak efektif
+Konfigurasi
+tidak tepat
+Kesalahan
+instalasi
+Prosedur terbaik tidak berguna jika tidak dijalankan.
+Ketahanan data center dimulai dari disiplin pada proses.
+RESILIENT
+PEOPLE
+STRONGER
+TOMORROW
+KEANDALAN
+DIMULAI DARI MANUSIA
+ 
+ 
+  
+ 
+WAJAH 3 - MANUSIA DAN PROSES
+
+--- HALAMAN 15 ---
+WAJAH 4 • PIHAK KETIGA DAN KETERGANTUNGAN
+Ketergantungan yang tidak pernah dipetakan
+Layanan digital kita semakin kuat, tetapi juga semakin bergantung pada pihak ketiga.
+OKTOBER 2021
+Facebook terkunci dari
+rumahnya sendiri
+Satu perintah konfigurasi membuat
+Facebook, Instagram, dan WhatsApp
+hilang sekitar 6 jam. Alat internal ikut
+lumpuh, dan teknisi butuh waktu
+ekstra untuk masuk ke data center.
+2/3
+outage yang dilaporkan publik
+terjadi di penyedia pihak
+ketiga: cloud, telko, colocation.
+Cloud
+Telko
+Colocation
+Ketahanan data center membutukkan pemahaman penuh terhadap seluruh rantai ketergantungan.
+ 
+ 
+  
+ 
+PEOPLE - PROCESS - TECHNOLOGY
+FOR A MORE RESILIENT TOMORROW
+Anda bisa men-outsource layanan, tetapi tidak bisa men-outsource tanggung jawab.
+No Connection
+Something went wrong.
+Please try again.
+
+--- HALAMAN 16 ---
+AI lapar listrik, dan grid ikut terguncang
+Lonjakan kebutuhan daya dari AI menekan kestabilan jaringan listrik global.
+Konsumsi listrik
+data center
+global (TWh)
+485 TWh
+950 TWh
+2030
+Hampir
+2X lipat
+Data center mengguncang grid
+Gangguan transmisi membuat beban data center
+sekitar 1.500 MW lepas serentak dari grid dalam
+hitungan detik.
+1.500 MW
+beban lepas
+serentak
+Hitungan
+detik
+dampak
+langsung ke grid
+Dulu grid mengancam data center.
+Kini data center bisa mengguncang grid.
+Pertumbuhan AI menuntut perencanaan energi yang lebih tangguh dan terintegrasi.
+BIGGER
+DEMAND
+HIGHER RISK
+BRIGHTER
+TOMORROW
+ENERGY FOR
+A MORE RESILIENT TOMORROW
+GRID
+AT RISK
+WAJAH  5 • ER A AI ( 1 /5)
+ 
+ 
+  
+ 
+VIR GIN IA - JU L I 20 24
+2025
+
+--- HALAMAN 17 ---
+Panas yang berlipat di ruang server
+AI membutuhkan daya lebih besar, menghasilkan panas lebih tinggi,
+dan menuntut sistem pendingin yang lebih andal.
+DENSITAS RACK
+11 kW
+densitas rack paling umum 2026,
+naik dari 9 kW.
+RACK BERDAYA TINGGI
+24%
+operator punya rack
+₹30 kW.
+INSTALASI AI
+100+ kW
+per rack di sebagian
+instalasi AI.
+Analogi
+Rack biasa ibarat kompor rumah.
+Rack AI ibarat tungku industri.
+Risiko baru
+Liquid cooling membawa air masuk ke
+ruang server, dan waktu reaksi saat
+pendingin gagal tinggal hitungan ment.
+Lebih banyak daya, lebih banyak panas, lebih besar risiko.
+Ketahanan data center memerlukan desain daya dan pendinginan yang adaptif terhadap era AI.
+ 
+ 
+  
+ 
+DATA
+PEOPLE
+TECHNOLOGY
+FOR A MORE
+RESILIENT TOMORROW
+TURNING INSIGHT
+INTO A STRONGER
+DIGITAL INDONESIA
+WAJAH 5 • ERA AI (2/5)
+
+--- HALAMAN 18 ---
+WAJAH 5 • ERA AI (3/5)
+Hardware AI rapuh,
+antrean suku cadang panjang
+Permintaan AI yang tinggi membuat gangguan hardware
+dapat berdampak lama pada operasional data center.
+419
+gangguan tak terduga dalam 54 hari saat
+Meta melatih Llama 3 di 16.384 GPU
+ð3 jam
+rata-rata jarak antar-gangguan
+GPU, trafo, UPS, dan genset berebut di rantai pasok global.
+Jika trafo utama rusak hari ini, berapa lama menunggu penggantinya?
+BUILDING
+A MORE RESILIENT
+DIGITAL FUTURE
+Hari 1
+Hari 54
+ 
+ 
+  
+ 
+
+--- HALAMAN 19 ---
+WAJAH 5 - ERA AI (4/5)
+AI di tangan penyerang, dan di operasi kita
+AI membawa peluang besar, tetapi juga memperbesar risiko keamanan dan operasional.
+SAFE
+INFRASTRUCTURE
+STRONGER
+TOMORROW
+ARUP - 2024
+Rapat video yang
+semuanya palsu
+Sekitar US$25,6 juta ditransfer
+setelah rapat dengan “CFO”
+dan rekan kerja yang ternyata
+deepfake.
+US$25,6 juta
+ANTHROPIC - AKHIR 2025
+Serangan yang
+dijalankan AI
+Kampanye spionage siber yang
+80–90% tugasnya dijalankan
+agen AI secara otomom.
+80–90%
+tugas serangan
+dijalankan AI
+Data produksi
+terhapus
+meski ada instruksi
+code freeze
+AI bisa menjadi senjata bagi penyerang, dan juga sumber risiko baru dalam operasi kita.
+Ketahanan data center membutuhkan keamanan, tata kelola, dan kontrol AI yang kuat.
+ 
+ 
+  
+ 
+PEOPLE · PROCESS · TECHNOLOGY
+FOR A MORE RESILIENT TOMORROW
+kerugian akibat deepfake
+
+--- HALAMAN 20 ---
+PEOPLE
+TECHNOLOGY
+RESILIENCE
+FOR A STRONGER
+TOMORROW
+WAJAH 5 * ERA AI ( 5/ 5)
+SDM langka, dan shadow AI
+AI berkembang cepat, tetapi kesiapan SDM dan tata kelola belum mengejar.
+KESENJANGAN TALENTA
+SHADOW AI
+ASET KRETIS BARU
+Alat AI publik digunakan
+tanpa kontrol
+Model AI dan data
+pelatihannya
+53%
+Apakah sudah masuk BIA,
+dan ikul di-backup?
+operator kesulitan mencarj
+kandidat yang kompeten,
+naik dari 46%.
+Log, konfigurasi, dan data sensitif
+ditempel ke layanan AI publik untuk
+"minta bantuan troublesheotingJ\
+53%
+Log sistem
+*
+Konfigurasi
+m
+Model
+Training
+Data
+Konfigurasi
+Prompts Log
+ChatGPT
+•1
+Sebelumnya
+Sekarang
+Data sensitif
+1
+Here is the server log...
+Model AI, data pelatihan, dan prompt
+periu diperlakukan sebagai aset kritis
+yang dilindungi dan dibackup.
+Kebutuhan talenta AI
+tumbuh Lebih cepat
+dari ketersediaannya.
+0
+Cm you help troubleshoot?
+tf*
+A
+Risiko kebocoran
+data
+l
+AI membutuhkan lebih dari sekadar teknologi — kita membutuhkan talenta, tata kelola, dan kesadaran keamanan,
+Tanpa itu, inovasi hari ini bisa menjadi risiko besar di masa depan.
+BUILDING
+A MORE RESILIENT
+DIGITAL INDONESIA
+
+--- HALAMAN 21 ---
+MEMETAKAN RISIKO
+Heat map: likelihood × impact
+Memprioritaskan risiko untuk membangun data center yang lebih tangguh.
+RESILIENT
+INFRASTRUCTURE
+FOR A STRONGER
+TOMORROW
+ 
+ 
+  
+ 
+Gerset gagal start
+Kapasitas baterai UPS turun
+BBM habis saat padam panjang
+Beban AI melebihi kapasitas
+Kebocoran liquid cooling
+Instruksi deepfake
+Agen AI mengubah produksi
+Risk register bukan dokumen audit,
+tetapi alat menentukan prioritas anggaran.
+Fokus pada risiko dengan dampak tinggi
+dan likelihood yang sering.
+R-01
+R-02
+R-03
+R-04
+R-05
+R-06
+R-07
+
+--- HALAMAN 22 ---
+CONTOH RISK REGISTER
+Mitigasi menurunkan skor risiko
+Fokus pada tindak lanjut yang konkret untuk menurunkan skor risiko.
+Risiko
+Gerset gagal start
+R-04
+Beban AI melebihi kapasitas
+R-06
+Instruksi deepfake
+Skor awal
+Perlakuan / Mitigasi
+Skor sisa
+Load test bulanan, gerset N+1
+Kajian kapasitas sebelum proyek AI
+Verifikasi call-back, persetujuan dua orang
+↓ 67%
+↓ 50%
+↓ 67%
+R-01 sampai R-07 tersedia
+di handout.
+Menurunkan skor risiko
+dengan mitigasi yang terukur
+dan realistis.
+Dampak
+Risiko lebih terkendali,
+operasional data center
+lebih andal.
+ 
+ 
+  
+ 
+BUILDING
+A MORE RESILIENT
+DIGITAL INDONESIA
+PEOPLE
+TECHNOLOGY
+RESILIENCE
+FOR A STRONGER
+TOMORROW
+ID
+R-01
+15
+5
+16
+8
+12
+4
+Risk register lengkap
+Tujuan
+
+--- HALAMAN 23 ---
+B A G I A N
+3
+•
+S I A P K A N
+cadangannya?
+Langkah konkret untuk membangun data center
+yang lebih tangguh.
+
+--- HALAMAN 24 ---
+OKTOBER 2020 • BURSA EFEK TOKYO
+Cadangan ada, tapi tidak bekerja
+Insiden di Bursa Efek Tokyo menunjukkan bahwa ketersediaan cadangan
+tidak otomatis menjamin keberlanjutan layanan.
+Berhenti sehari penuh
+Memori pada satu perangkat
+penyimpanan rusak. Perangkat
+cadangan tersedia, tetapi perpindahan
+otomatis gagal karena kesalahan
+pengaturan. Seluruh perdagangan
+saham dihentikan sepanjang hari.
+1 hari
+penghentian penuh pertama
+sejak perdagangan elektronik
+dimulai 1999
+Kerusakan pada
+memori penyimpanan
+Perangkat cadangan
+tersedia
+Perpindahan otomatis
+gagal (kesalahan
+pengaturan)
+Seluruh perdagangan
+saham dihentikan
+sepanjang hari
+Redundansi yang tidak pernah diuji hanyalah asumsi yang mahal.
+Uji failover secara berkala untuk memastikan cadangan benar-benar berfungsi saat dibutuhkan.
+ 
+ 
+  
+ 
+LESSONS
+FOR A MORE
+RESILIENT
+TOMORROW
+PEOPLE - PROCESS - TECHNOLOGY
+FOR A STRONGER TOMORROW
+1,9820
+-930
+1,905 -87
+3,715 -210
+2,846 -129
+1,432 -68
+4,230 -310
+KRONOLOGI
+
+--- HALAMAN 25 ---
+TIER D ENGAN ANALOGI
+Tiga cara menghadapi ban bocor
+Prinsip ketahanan: hentikan, ganti, atau tetap berjalan dengan cadangan.
+PEOPLE
+TECHNOLOGY
+RESILIENCE
+FOR A STRONGER
+TOMORROW
+Tier I–II
+Berhenti dulu
+dan perbaiki
+Mobil dengan ban serep.
+Harus berhenti dulu untuk
+mengganti.
+Solusi sederhana,
+tapi ada downtime
+Tier III
+Ganti sambil
+tetap berjalan
+Ban bisa diganti sambil
+kendaraan tetap berjalan.
+Pemilharan tanpa
+berhenti.
+Solusi lebih canggih,
+minim gangguan layanan.
+Tier IV
+Mesin ganda,
+tetap terbang
+Pesawat bermesin ganda,
+Satu mesin mati
+mendadak, tetap terbang.
+Redundansi penuh,
+layanan tetap berjalan.
+Redundansi bukan kemewahan, tetapi kebutuhan.
+Semakin tinggi tier, semakin kecil risiko gangguan layanan.
+BUILDING
+A MORE RESILIENT
+DIGITAL INDONESIA
+ANALOGI
+ANALOGI
+ANALOGI
+IV
+I–II
+III
+Ganti dengan ban serep.
+Penggantian ban berjalan
+Pesawat bermesin ganda
+Layanan lebih andal
+Risiko gangguan lebih rendah
+Kesiapan menghadapi kejadian tak terduga
+ 
+ 
+  
+ 
+
+--- HALAMAN 26 ---
+UPTIME TIER • ANSI/TIA-942 RATED
+Klasifikasi dan target downtime
+Semakin tinggi tier, semakin andal dan semakin kecil risiko downtime.
+PEOPLE
+TECHNOLOGY
+RESILIENCE
+FOR A STRONGER
+TOMORROW
+Tier
+Basic capacity
+Infrastruktur dasar.
+Satu jalur, tanpa redundansi.
+ö28,8 jam
+Komponen redundand
+Ada beberapa komponen cadangan,
+namun masih satu jalur distribusi.
+ö22 jam
+Concurrently maintainable
+Dapat dilakukan pemeliharaan
+tanpa menghentikan layanan.
+Ideal
+ö1,6 jam
+Fault tolerant
+Tahan terhadap kegagalan
+(fault tolerant). Jumlah ganda aktif
+secara bersamaan.
+Mendekati zero downtime
+ö26 menit
+Investasi pada keandalan adalah investasi pada keberlanjutan layanan.
+Pilih tier yang sesuai dengan kebutuhan bisnis dan toleransi risiko.
+Risiko downtime lebih rendah
+Layan lebih stabil dan andal
+Mendukung pertumbuhan jangka panjang
+Tier
+1
+2
+Downtime/tahun*
+Downtime/tahun*
+Downtime/tahun*
+Downtime/tahun*
+Posisi
+Posisi
+Posisi
+Posisi
+ 
+ 
+  
+ 
+*Angka lazim dikutip industri, bukan jaminan resmi standar.
+
+--- HALAMAN 27 ---
+JALUR KELISTRIKAN
+Tier III vs Tier IV
+Dua pendekatan, satu tujuan: layanan tetap berjalan.
+Concurrently Maintainable
+Satu jalur dapat dipelihara tanpa menghentikan layanan.
+PLN
++ Genset N+1
+UPS N+1
+(Satu sistem
+bersama)
+Lebih ekonomis
+Cukup untuk sebagian besar beban kerja
+Satu jalur aktif, satu jalur siaga
+ 
+ 
+  
+ 
+High availability
+Dua jalur aktif dan terpisah
+Mendekati zero downtime
+Fault Tolerant
+Dua jalur aktif dan terpisah secara fisik (fully redundant).
+PLN + Gerset A
+UPS A
+(Terpisah)
+Jalur A
+(Aktif)
+RACK IT
+(Dual-corded)
+PLN + Gerset B
+UPS B
+(Terpisah)
+AUNWYSIAN
+FOR A BETTER
+TOMORROW
+Kesimpulan
+Pilih arsitektur yang sesuai dengan
+tingkat risiko, kebutuhan layanan,
+dan anggaran.
+BUILDING
+A MORE RESILIENT
+DIGITAL INDONESIA
+PEOPLE
+TECHNOLOGY
+RESILIENCE
+FOR A STRONGER
+TOMORROW
+Jalur B
+(Siaga)
+Jalur A
+(Aktif)
+Jalur B
+(Siaga)
+Jalur B
+(Aktif)
+TIER
+RATED 3
+TIER
+RATES 4
+1 jalur aktif + 1 jalur siaga
+2 jalur aktif, terpisah fisik (2N)
+Tier III
+Tier IV
+
+--- HALAMAN 28 ---
+MEMILIH TIER
+Tier berapa yang dibutuhkan
+bisnis kita?
+Bukan sekadar yang terbaik, tetapi yang paling
+sesuai untuk kebutuhan, risiko, dan anggaran.
+Biaya
+Selisih biaya Tier III ke Tier IV jauh lebih
+besar daripada selisih availability—nya.
+Investasi
+lebih rendah
+Investasi
+jauh lebih tinggi
+Jawabannya
+Ada di Business Impact Analysis (BIA):
+berapa lama bisnis boleh berhenti.
+Pahami proses
+bisnis kritis
+Tentukan toleransi
+downtime
+Pilih tier yang sesuai
+dengan risiko
+dan anggaran
+Tier yang tepat adalah yang menjaga keberlanjutan bisnis,
+bukan yang paling mahal.
+KEPUTUSAN HARI INI
+MENENTUKAN KETANGGUHAN ESOK HARI
+BUILDING
+A MORE RESILIENT
+DIGITAL INDONESIA
+PEOPLE
+TECHNOLOGY
+RESILIENCE
+FOR A STRONGER
+TOMORROW
+Tier III
+Tier IV
+ 
+ 
+  
+ 
+
+--- HALAMAN 29 ---
+STANDAR NASIONAL
+Indonesia punya standarnya:
+SNI 8799
+Standar nasional untuk perencanaan, pembangunan, dan
+pengoperasian pusat data yang andal, aman, dan berkelanjutan.
+STANDAR
+UNTUK INFRASTRUKTUR
+DIGITAL INDONESIA
+YANG LEBIH TANGGUH
+SNI 8799-1:2023
+Spesifikasi teknis pusat data, Strata 1–4
+Fokus:
+Desain & spesifikasi
+teknis
+SNI 8799-2:2023
+Sistem manajemen pusat data
+Fokus:
+Operasional &
+manajemen
+SNI 8799-3:2019/Amd 1:2020
+Panduan audit pusat data
+Fokus:
+Audit & evaluasi
+kepatuhan
+Kini dipakai regulator.
+Self-assessment SNI 8799 bagian 1 dan 2 menjadi instrumen dalam pertimbangan kelaikan
+pusat data oleh Komdirgi.
+TEKNOLOGI INFORMASI
+PUSAT DATA
+PEOPLE
+TECHNOLOGY
+RESILIENCE
+FOR A STRONGER TOMORROW
+BADAN STANDARDISASI NASIONAL
+Bagian 1
+Bagian 2
+Bagian 3
+ 
+ 
+  
+ 
+
+--- HALAMAN 30 ---
+PERINGATAN
+Tier III bisa turun kelas diam-diam
+Kepatuhan di atas kertas belum tentu sama dengan kondisi di lapangan.
+Penambahan beban AI tanpa kajian kapasitas
+dapat menurunkan margin keandalan.
+Risiko:
+Kapasitas tidak
+mencukupi
+Redundansi N+1 berubah
+Redundansi N+1 bisa berubah menjadi N
+tanpa ada yang tahu.
+Risiko:
+Satu komponen gagal
+dapat menghentikan
+layanan
+Sertifikat tetap Tier III
+Sertifikat di dinding tetap Tier III, tetapi
+kondisi lapangan sudah berbeda.
+Risiko:
+False sense of security
+ 
+ 
+  
+ 
+BUILDING
+A MORE RESILIENT
+DIGITAL INDONESIA
+Beban AI ditambahkan
+  
+  
+ 
+  
+ 
+Dan ketika cadangan pun ikut lumpuh,
+apa yang kita lakukan?

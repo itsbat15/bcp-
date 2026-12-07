@@ -1,0 +1,6646 @@
+=== HALAMAN 1 ===
+LAPORAN FINAL PROJECT 
+MATA KULIAH PERENCANAAN KEBERLANGSUNGAN BISNIS 
+SEMESTER GASAL 2026/2027 
+ 
+ 
+ 
+PERENCANAAN KEBERLANGSUNGAN BISNIS DAN 
+INTEGRASI IT DISASTER RECOVERY PLAN PADA PUSAT 
+DATA UPA TIK INSTITUT TEKNOLOGI KALIMANTAN 
+BERBASIS ISO 22301:2019 
+ 
+ 
+ 
+ 
+ 
+Disusun Oleh:  
+No. 
+Nama Mahasiswa 
+NIM 
+1. 
+Ariel Itsbat Nurhaq 
+10231018 
+2. 
+Dzakwan Fatih Fadillah 
+10231034 
+3. 
+Muhammad Ariel Rayhan 
+10231058 
+4. 
+Raditya Yudianto 
+10231076 
+5. 
+Risky Nur Fatimah Bahar 
+10231084
+
+=== HALAMAN 2 ===
+DAFTAR ISI 
+DAFTAR ISI...........................................................................................................2 
+DAFTAR TABEL................................................................................................... 4 
+DAFTAR GAMBAR.............................................................................................. 5 
+BAB I​
+LATAR BELAKANG............................................................................................ 6 
+1.1 Latar Belakang dan Profil Organisasi.......................................................... 6 
+1.1.1 Latar Belakang Urgensi Penyusunan BCP..........................................6 
+1.1.2 Profil UPA TIK ITK............................................................................9 
+1.1.3 Lingkup Layanan Kritis UPA TIK ITK............................................ 12 
+1.1.4 Analisis Diagram Fishbone...............................................................13 
+1.2 Tujuan BCP................................................................................................16 
+1.3 Sasaran Strategis BCP................................................................................18 
+1.4 Alokasi Anggaran BCP..............................................................................20 
+1.5 Timeline Pelaksanaan.................................................................................23 
+BAB II​
+TATA KELOLA BCP.......................................................................................... 26 
+2.1 Struktur Tim BCP.......................................................................................26 
+2.2 Peran, Tanggung Jawab, dan Stakeholders BCP........................................30 
+BAB III​
+PENILAIAN RISIKO DAN ANALISIS DAMPAK BISNIS (BIA).................41 
+3.1 Penilaian Risiko......................................................................................... 41 
+3.2 Identifikasi Vital Business Functions (VBF)............................................. 52 
+3.4 Matriks Parameter Pemulihan Kritis..........................................................68 
+BAB IV​
+STRATEGI KEBERLANGSUNGAN BISNIS DAN INTEGRASI IT DRP.. 75 
+4.1 Strategi Proaktif......................................................................................... 75 
+4.2 Strategi Reaktif...........................................................................................75 
+4.3 Komponen Integrasi dengan IT Disaster Recovery Plan (IT DRP)...........75 
+4.3.1 Penyelarasan RTO/RPO Bisnis dengan Strategi Pemulihan IT........ 76 
+4.3.2 Strategi Alternate Recovery Site.......................................................76 
+4.3.3 Kebijakan Data Backup, Synchronisation, dan Replikasi Data........ 76 
+4.3.4 Skenario Failover dan Failback Layanan IT yang “Kritis”...............76 
+BAB V​
+KOMUNIKASI KRISIS, TESTING, AUDIT, DAN MAINTENANCE......... 78 
+5.1 Protokol Komunikasi Krisis dan Emergency Response Procedures..........78 
+5.2 Program Pelatihan dan Awareness Karyawan/Pegawai/Staff.................... 78 
+5.3 Perancangan Skenario Pengujian BCP.......................................................78 
+5.4 Strategi Audit Kepatuhan dan BC/DR Plan Maintenance Cycle...............79 
+DAFTAR PUSTAKA............................................................................................80
+
+=== HALAMAN 3 ===
+DAFTAR TABEL 
+Tabel 1.1A Rencana Alokasi Belanja Modal (Capital Expenditure / CapEx) 
+Penguatan Fasilitas Fisik Pusat Data Gedung A101B 
+Tabel 1.1B Rencana Alokasi Biaya Operasional (Operational Expenditure / OpEx) 
+Berdasarkan Tahapan Siklus Proyek BCP 
+Tabel 1.2 Timeline Pelaksanaan dan Milestone Proyek BCP 
+Tabel 2.1 Matriks RACI Peran dan Tanggung Jawab Penanganan Krisis 
+Tabel 2.2 Daftar Kontak Darurat (Emergency Call Tree) 
+Tabel 3.1 Mini Risk Register Organisasi 
+Tabel 3.2 Pemetaan Vital Business Functions dan Klasifikasi Proses Bisnis 
+Tabel 3.3 Analisis Dampak Bisnis Kualitatif dan Kuantitatif 
+Tabel 3.4 Matriks Parameter Pemulihan Kritis (RTO, RPO, WRT, MTD, MTTR) 
+Tabel 4.1 Matriks Strategi Proaktif Redundansi Infrastruktur 
+Tabel 4.2 Matriks SOP Prosedur Kerja Manual Sementara (Manual Workarounds) 
+Tabel 4.3 Matriks Penyelarasan RTO/RPO Bisnis dengan Strategi Pemulihan IT 
+Tabel 4.4 Analisis Komparasi Pemilihan Alternate Recovery Site 
+Tabel 4.5 Matriks Prosedur Skenario Failover dan Failback Layanan Kritis 
+Tabel 5.1 Program Pelatihan dan Awareness Karyawan / Staff 
+Tabel 5.2 Matriks Skenario Pengujian BCP (Testing & Exercises) 
+Tabel 5.3 Siklus Pemeliharaan Dokumen BCP (Change Management Record)
+
+=== HALAMAN 4 ===
+DAFTAR GAMBAR 
+Gambar 1.1 Diagram Fishbone Analisis Akar Masalah Pusat Data UPA TIK ITK 
+Gambar 2.1 Struktur Bagan Tim BCP (Incident Command System) 
+Gambar 3.1 Hubungan Parameter Pemulihan (MTTR, WRT, RTO, MTD)
+
+=== HALAMAN 5 ===
+BAB I​
+LATAR BELAKANG 
+1.1 Latar Belakang dan Profil Organisasi 
+Perkembangan teknologi informasi dan komunikasi (TIK) telah mengubah 
+paradigma tata kelola perguruan tinggi modern secara fundamental. Pada era 
+transformasi digital saat ini, penyelenggaraan tridharma perguruan tinggi 
+mencakup kegiatan perkuliahan akademik, riset inovasi sains dan keteknikan, 
+hingga pelayanan administratif kepada civitas akademika sepenuhnya bertumpu 
+pada keandalan infrastruktur komputasi dan sistem informasi yang beroperasi 
+tanpa henti (high availability). Institut Teknologi Kalimantan (ITK), sebagai 
+institusi perguruan tinggi teknologi negeri terdepan yang berkedudukan di 
+kawasan penyangga strategis Ibu Kota Nusantara (IKN), mengemban amanat 
+besar untuk menjamin keberlanjutan operasional seluruh sistem layanan digitalnya 
+dalam kondisi normal maupun saat menghadapi situasi kedaruratan. Keberhasilan 
+pelaksanaan mandat kelembagaan tersebut dikelola secara terpusat oleh Unit 
+Penunjang Akademik Teknologi Informasi dan Komunikasi (UPA TIK) ITK. 
+Namun 
+demikian, 
+tingginya 
+ketergantungan terhadap ekosistem digital 
+menghadirkan konsekuensi kerentanan yang nyata terhadap potensi disrupsi 
+operasional dan bencana. Untuk memberikan landasan yang kokoh bagi 
+perumusan strategi kelangsungan layanan, Sub-bab 1.1 ini membedah urgensi 
+penyusunan Business Continuity Plan (BCP), menelaah profil kelembagaan mitra 
+UPA TIK, memetakan lingkup layanan sistem kritis, serta mengidentifikasi akar 
+permasalahan operasional melalui analisis diagram fishbone.  
+1.1.1 Latar Belakang Urgensi Penyusunan BCP 
+Perkembangan teknologi informasi telah merevolusi tata kelola perguruan 
+tinggi modern. Layanan akademik, administrasi perkantoran, sistem evaluasi 
+pembelajaran, hingga komunikasi resmi antarlembaga kini sangat bergantung 
+pada infrastruktur digital yang beroperasi tanpa henti (high availability). Bagi 
+Institut Teknologi Kalimantan (ITK) sebuah perguruan tinggi negeri yang 
+didirikan berdasarkan Peraturan Presiden Republik Indonesia Nomor 125 Tahun 
+2014 di Balikpapan, Kalimantan Timur keandalan teknologi informasi memiliki
+
+=== HALAMAN 6 ===
+dimensi strategis yang sangat krusial. Berlokasi tepat di kawasan penyangga 
+utama Ibu Kota Nusantara (IKN), ITK mengemban mandat nasional sebagai 
+lumbung pencetak talenta sains, keteknikan, dan teknologi unggul yang menjadi 
+motor penggerak transformasi digital nasional dan akselerasi pembangunan di 
+kawasan timur Indonesia. Visi besar ITK untuk menjadi perguruan tinggi berkelas 
+dunia menuntut penyelenggaraan Tridharma Perguruan Tinggi yang ditopang oleh 
+ekosistem komputasi yang tangguh, aman, dan berdaya lentur tinggi (resilient). 
+Saat ini, ekosistem digital ITK melayani populasi civitas akademika yang 
+mencapai lebih dari 7.000 mahasiswa aktif serta 400 dosen dan tenaga 
+kependidikan (tendik). Ketergantungan operasional terhadap sistem informasi 
+kampus bersifat mutlak, khususnya pada siklus-siklus kritis kalender akademik 
+seperti masa registrasi dan perwalian Formulir Rencana Studi (FRS/KRS), 
+perkuliahan daring dan pengumpulan tugas terstruktur, evaluasi kurikulum dan 
+penginputan nilai akhir semester untuk yudisium kelulusan, hingga pengelolaan 
+persuratan kedinasan dinas. Disrupsi atau kelumpuhan sistem (downtime) pada 
+periode-periode tersebut akan memicu kekacauan akademik massal, penundaan 
+jadwal perkuliahan, keterlambatan pelaporan data mahasiswa baru dan kelulusan 
+ke Pangkalan Data Pendidikan Tinggi (PDDikti) Kemendikti Saintek, hingga 
+kerugian finansial dan reputasional kelembagaan yang fatal. 
+ 
+Meskipun memegang peranan vital, Pusat Data utama ITK yang bertempat 
+di Gedung A masih menghadapi berbagai ancaman dan kerentanan infrastruktur 
+riil. Hasil evaluasi dan wawancara mendalam bersama pimpinan dan staf teknis 
+menunjukkan tingginya frekuensi pemadaman listrik mendadak dari jaringan 
+Perusahaan Listrik Negara (PLN) di kawasan Balikpapan, sistem pendinginan 
+ruang server yang masih mengandalkan penyejuk udara (AC split) rumahan 
+non-presisi, ketiadaan sistem pemadam kebakaran gas bersih otomatis (clean 
+agent), ketergantungan transmisi data pada satu vendor utama (single vendor fiber 
+optik Telkom), serta belum adanya fasilitas Pusat Data Pemulihan Bencana 
+(Disaster Recovery Center / DRC) di luar lokasi (off-site). Selain itu, maraknya 
+ancaman kejahatan siber sebagaimana pernah dialami oleh situs web program
+
+=== HALAMAN 7 ===
+studi ITK yang menjadi sasaran peretasan dan web defacement judi online 
+semakin menegaskan bahwa kelangsungan operasional teknologi informasi 
+kampus berada di bawah ancaman konstan. 
+Secara yuridis dan regulasi, ketiadaan mitigasi risiko keberlangsungan 
+operasional berpotensi melanggar sejumlah instrumen hukum nasional, antara 
+lain: 
+1.​ Undang-Undang Nomor 27 Tahun 2022 tentang Perlindungan Data Pribadi 
+(UU PDP), yang mewajibkan seluruh pengendali data institusi publik 
+menjamin kerahasiaan, integritas, dan ketersediaan data pribadi warga 
+kampus dari insiden kebocoran maupun kerusakan permanen; 
+2.​ Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan 
+Sistem dan Transaksi Elektronik (PP PSTE), yang mengamanatkan 
+penyelenggara 
+sistem elektronik publik untuk memiliki rencana 
+keberlangsungan kegiatan guna menjaga kelangsungan layanan; 
+3.​ Peraturan Presiden Nomor 95 Tahun 2018 tentang Sistem Pemerintahan 
+Berbasis Elektronik (SPBE), yang menetapkan standar manajemen 
+kelangsungan layanan teknologi informasi dan komunikasi bagi instansi 
+pemerintah dan perguruan tinggi negeri; serta 
+4.​ Standar Internasional ISO 22301:2019 (Security and resilience Business 
+continuity management systems Requirements), yang menjadi panduan 
+baku tata kelola manajemen kelangsungan bisnis global. 
+Berdasarkan fakta empiris dan landasan regulasi tersebut, penyusunan 
+dokumen Rencana Keberlangsungan Bisnis (Business Continuity Plan / BCP) 
+yang komprehensif, terstruktur, dan terintegrasi dengan rencana pemulihan 
+bencana (IT Disaster Recovery Plan / DRP) menjadi kebutuhan imperatif bagi 
+Institut Teknologi Kalimantan. Dokumen BCP ini dirancang sebagai panduan 
+strategis dan operasional untuk mengantisipasi disrupsi, meminimalkan dampak 
+gangguan, melindungi aset data berharga, serta mempercepat proses pemulihan 
+operasional kampus pasca insiden.
+
+=== HALAMAN 8 ===
+1.1.2 Profil UPA TIK ITK 
+Unit Penunjang Akademik Teknologi Informasi dan Komunikasi (UPA 
+TIK) ITK merupakan unit pelaksana teknis yang memegang otoritas tunggal 
+dalam perancangan, pengembangan, pengelolaan infrastruktur, penyediaan 
+layanan jaringan, dan keamanan sistem informasi di lingkungan Institut Teknologi 
+Kalimantan. 
+A.​ Sejarah Singkat dan Transformasi Organisasi 
+UPA TIK awalnya didirikan dengan nomenklatur Unit Pelaksana Teknis 
+Teknologi Informasi dan Komunikasi (UPT TIK). Seiring dengan dinamika 
+penyesuaian regulasi Organisasi dan Tata Kerja (OTK) baru di lingkungan 
+kementerian, unit ini bertransformasi menjadi Unit Penunjang Akademik 
+Teknologi Informasi dan Komunikasi (UPA TIK). Transformasi ini mempertegas 
+peran strategis unit tidak hanya sebagai penyedia sarana teknis, melainkan sebagai 
+pilar pendukung utama terlaksananya tridharma perguruan tinggi berbasis 
+teknologi modern. 
+Sejak awal berdirinya hingga saat ini, UPA TIK telah dipimpin oleh tiga 
+periode kepemimpinan yang berkesinambungan: 
+1.​ Periode Kepemimpinan Pertama: Dipimpin oleh Bapak Samsul; 
+2.​ Periode Kepemimpinan Kedua: Dipimpin oleh Bapak Tegar; dan 
+3.​ Periode Kepemimpinan Ketiga (Saat Ini): Dipimpin oleh Bapak Riska 
+Abdullah, S.Kom., M.Kom. 
+Di bawah kepemimpinan saat ini, UPA TIK berfokus pada modernisasi 
+infrastruktur komputasi, pengembangan aplikasi internal berbasis layanan mikro 
+(microservices), peningkatan keandalan ketersediaan layanan, serta perumusan 
+tata kelola keamanan informasi dan manajemen risiko operasional formal yang 
+selaras dengan standar nasional dan internasional. 
+B.​ Visi dan Misi UPA TIK ITK 
+●​ Visi : 
+Menjadi unit pengelola dan pengembang teknologi 
+informasi dan komunikasi yang unggul, adaptif, andal, dan 
+berstandar internasional guna mendukung terwujudnya ITK
+
+=== HALAMAN 9 ===
+sebagai perguruan tinggi teknologi terkemuka di kawasan 
+penyangga Ibu Kota Nusantara. 
+●​ Misi :  
+1.​ Menyediakan infrastruktur pusat data, jaringan komputasi, 
+dan akses internet berkecepatan tinggi yang stabil, aman, 
+dan berdaya ketersediaan tinggi (high availability); 
+2.​ Merancang, mengembangkan, dan mengintegrasikan sistem 
+informasi tata kelola akademik dan kelembagaan secara 
+mandiri 
+(in-house 
+development) 
+melalui mekanisme 
+gerbang akses terpadu (Single Sign-On); 
+3.​ Menyelenggarakan layanan bantuan dan dukungan teknis 
+(helpdesk & IT support) yang prima, transparan, responsif, 
+dan akuntabel bagi seluruh civitas akademika; 
+4.​ Menjamin keamanan data, ketahanan siber, kepatuhan 
+privasi data pribadi, dan kelangsungan operasional 
+teknologi informasi dari berbagai ancaman disrupsi dan 
+bencana. 
+C.​ Struktur Organisasi dan Sumber Daya Manusia (SDM) 
+Berdasarkan data operasional terkini, UPA TIK ITK diperkuat oleh total 
+13 orang personel (termasuk Kepala UPA TIK). Seluruh staf memiliki latar 
+belakang pendidikan formal di bidang Sistem Informasi dan Informatika, serta 
+secara berkala mengikuti program pelatihan peningkatan kompetensi, seperti 
+lokakarya pengembangan sistem berbantuan kecerdasan buatan (AI-assisted 
+development) yang diinisiasi atas arahan Wakil Rektor Bidang Akademik. 
+Struktur fungsional UPA TIK terbagi ke dalam 4 (empat) bidang layanan 
+utama : 
+1.​ Bidang Infrastruktur dan Jaringan TI 
+Bertanggung jawab penuh atas pengelolaan fisik ruang Pusat Data (Data 
+Center) di Gedung A (ruang A101B), pengawasan 13 unit server fisik, 
+pemeliharaan sistem cadangan daya listrik (UPS dan koordinasi genset), 
+pendingin ruangan, serta konektivitas jalur fiber optik kampus. Bidang ini
+
+=== HALAMAN 10 ===
+diperkuat oleh kerja sama khusus dengan PT Telkom Indonesia, di mana 
+ITK diposisikan sebagai pelanggan prioritas korporasi yang didampingi 
+oleh seorang teknisi Site Reliability Engineer (SRE) Telkom yang bersiaga 
+penuh (standby) di lokasi kampus pada setiap jam kerja. 
+2.​ Bidang Pemrograman dan Pengembangan Sistem 
+Diperkuat oleh 6 orang programmer. Tim ini bertanggung jawab 
+merancang arsitektur perangkat lunak, menulis kode, memelihara 
+repository, serta memperbarui seluruh aplikasi sistem informasi kampus. 
+Berbeda dengan instansi yang menggunakan pihak ketiga (vendor 
+outsource), seluruh aplikasi inti ITK dikembangkan secara mandiri 
+(in-house). Saat ini, tim pengembang berfokus melakukan modernisasi 
+arsitektur sistem lama dengan membangun modul-modul sistem informasi 
+manajemen (SIM) baru yang modular guna mengurai beban lonjakan 
+trafik sistem monolitik. 
+3.​ Bidang Helpdesk Layanan TI 
+Merupakan garda terdepan pelayanan dan penanganan kendala civitas 
+akademika yang diresmikan pada bulan Mei 2026 melalui portal daring 
+helpdesk.itk.ac.id. Bidang ini menangani rata-rata 30 permohonan tiket 
+bantuan per hari, di mana mayoritas permohonan berasal dari kalangan 
+mahasiswa yang mengajukan permintaan pemulihan kata sandi (reset 
+password) akun terpadu kampus. Jam operasional helpdesk mengikuti jam 
+kerja perkuliahan (08.00 – 16.30 WITA), namun staf helpdesk dan teknisi 
+tetap memantau tiket-tiket kritis darurat pada akhir pekan dan hari libur 
+secara siaga (on-call). 
+4.​ Bidang IT Support dan Administrasi Keuangan/Pengadaan 
+Menangani pengelolaan tata usaha perkantoran, administrasi keuangan, 
+manajemen aset perangkat keras TI, pengadaan logistik suku cadang 
+komputasi, serta koordinasi persuratan lintas unit kerja di lingkungan 
+rektorat ITK.
+
+=== HALAMAN 11 ===
+1.1.3 Lingkup Layanan Kritis UPA TIK ITK 
+Pusat Data Gedung A UPA TIK menampung 13 unit server fisik 
+(rackmount servers) yang melayani seluruh aktivitas operasional universitas. 
+Berdasarkan tingkat kepentingannya terhadap kelangsungan Tridharma Perguruan 
+Tinggi, empat sistem informasi utama diklasifikasikan sebagai layanan kritis 
+(Vital Business Functions): 
+1.​ Gerbang ITK (SIAKAD & SSO Gateway - Kategori: Mission Critical): 
+Gerbang ITK merupakan portal gerbang tunggal (Single Sign-On / SSO) 
+yang mengintegrasikan autentikasi identitas digital dan Sistem Informasi 
+Akademik (SIAKAD). Sistem ini mencatat seluruh data transaksi 
+akademik vital: kurikulum program studi, registrasi semester, jadwal 
+perkuliahan, distribusi kelas, dan pengisian Formulir Rencana Studi 
+(FRS/KRS) oleh lebih dari 7.000 mahasiswa. Beban operasional Gerbang 
+ITK mengalami lonjakan ekstrem (peak traffic) pada periode awal 
+semester baru. Disrupsi pada Gerbang ITK saat masa FRS mengakibatkan 
+kepanikan massal mahasiswa, terhentinya perwalian dosen wali, dan 
+keterlambatan pembukaan perkuliahan. Mengingat kedudukannya sebagai 
+gerbang autentikasi induk, kegagalan pada Gerbang ITK secara otomatis 
+memutus akses civitas akademika ke seluruh sistem informasi turunan 
+lainnya. 
+2.​ Platform E-Learning / LMS Moodle ITK (Kategori: Business Critical): 
+Learning Management System (LMS) berbasis platform Moodle yang 
+dikelola secara on-premise untuk memfasilitasi perkuliahan bauran 
+(blended learning) dan daring harian. LMS ITK menampung modul ajar 
+digital, rekaman presensi kehadiran mahasiswa, ruang diskusi interaktif, 
+pelaksanaan kuis daring terjadwal, hingga penyerahan tugas terstruktur. 
+Beban sistem ini mencapai puncaknya setiap hari kerja pada jam-jam 
+efektif perkuliahan (pukul 08.00 – 17.00 WITA) serta pada pekan Ujian 
+Tengah Semester (UTS) dan Ujian Akhir Semester (UAS). Terhentinya 
+LMS menunda proses belajar-mengajar terjadwal, menghambat evaluasi 
+belajar mahasiswa, dan menimbulkan ketidakpuasan pengajar.
+
+=== HALAMAN 12 ===
+3.​ Sistem Informasi Kurikulum / SIMKUR (Kategori: Business Critical): 
+SIMKUR merupakan aplikasi generasi baru yang dikembangkan mandiri 
+oleh tim pengembang UPA TIK untuk memecah dependensi fungsional 
+Gerbang ITK. Sistem ini berfungsi khusus mengelola pemetaan kurikulum 
+berbasis luaran (Outcome-Based Education / OBE), evaluasi ketercapaian 
+Capaian Pembelajaran Lulusan (CPL), serta media penginputan nilai hasil 
+belajar mahasiswa oleh sekitar 400 dosen pada akhir semester. 
+Ketersediaan SIMKUR sangat krusial menjelang batas akhir yudisium 
+kelulusan sarjana dan tenggat waktu pelaporan data nilai ke pangkalan 
+data nasional PDDikti Kemendikti Saintek. Disrupsi berkepanjangan pada 
+SIMKUR dapat memicu keterlambatan penerbitan ijazah, penomoran 
+transkrip nasional, serta ancaman sanksi administratif akreditasi program 
+studi. 
+4.​ Email Institutional Kampus (@itk.ac.id - Kategori: Business Critical): 
+Layanan pos-el resmi berbasis domain institusi yang dikelola oleh tim 
+infrastruktur UPA TIK. Email institusional berfungsi sebagai saluran 
+komunikasi dinas formal pimpinan rektorat, fakultas, jurusan, dan dosen; 
+media penerimaan surat dinas dari kementerian dan lembaga riset 
+nasional; instrumen verifikasi akun jurnal ilmiah internasional; serta 
+sarana pengiriman notifikasi penting perkuliahan dan beasiswa kepada 
+mahasiswa. Padamnya sistem pos-el menghambat birokrasi kedinasan 
+resmi dan merusak reputasi profesional perguruan tinggi di mata mitra 
+eksternal. 
+1.1.4 Analisis Diagram Fishbone  
+Untuk 
+membedah secara ilmiah faktor-faktor fundamental yang 
+menyebabkan tingginya kerentanan kelangsungan operasional teknologi informasi 
+di UPA TIK ITK, dilakukan analisis akar penyebab (root cause analysis) 
+menggunakan Diagram Ishikawa (Fishbone Diagram). Analisis ini menyusun 
+permasalahan ke dalam enam dimensi tulang ikan (6M: Man, Machine, Method, 
+Material, Environment, and Measurement) sebagaimana divisualisasikan pada 
+Gambar 1.1 berikut:
+
+=== HALAMAN 13 ===
+Gambar 1.1 Diagram Fishbone Analisis Akar Masalah Pusat Data UPA TIK 
+ITK 
+ 
+Berdasarkan pemetaan pada Gambar 1.1 di atas, enam akar permasalahan utama 
+yang melandasi urgensi penyusunan BCP diuraikan sebagai berikut: 
+1.​ Dimensi Sumber Daya Manusia (People / Man):​
+Kapasitas operasional UPA TIK yang melayani lebih dari 7.000 
+mahasiswa dan 400 staf hanya ditopang oleh 13 personel teknis. Dari 
+jumlah tersebut, hanya 6 orang yang bertugas sebagai pemrogram untuk 
+mengelola belasan aplikasi kampus. Hal ini memicu terpusatnya keahlian 
+arsitektur server dan basis data hanya pada satu atau dua orang staf senior 
+(Single Point of Knowledge). Selain itu, sistem kerja UPA TIK masih 
+mengikuti jam kerja kedinasan PNS reguler (08.00 – 16.30 WITA) tanpa 
+adanya jadwal regu giliran (shift) 24/7 di luar jam kerja, serta belum 
+pernah diselenggarakannya pelatihan formal maupun simulasi tanggap 
+darurat bencana bagi staf. Kondisi ini memperbesar risiko keterlambatan 
+respons jika terjadi disrupsi pada malam hari atau akhir pekan. 
+2.​ Dimensi Infrastruktur dan Mesin (Machine):​
+Pusat data Gedung A ITK masih berada pada klasifikasi fasilitas dasar
+
+=== HALAMAN 14 ===
+(Strata 1 SNI 8799). Jalur distribusi daya listrik masih bersifat tunggal 
+(single power path) tanpa sakelar transfer otomatis (Automatic Transfer 
+Switch / ATS) mandiri. Pada aspek tata udara, ruangan berdimensi ±50 m² 
+yang menampung beban 13 unit peladen komputasi (total daya ±9.750 
+Watt) hanya didinginkan oleh dua unit AC split rumahan konvensional 
+tanpa pengatur kelembaban relatif otomatis (RH) dan tanpa zonasi lorong 
+dingin (cold aisle containment). Kondisi ini diperparah oleh volume 
+kepadatan isi rak dan cable tray bawah lantai yang telah mencapai 
+90%–95% (jauh melampaui batas ideal 40%), sehingga menghambat laju 
+sirkulasi udara dingin dan mempercepat timbulnya titik panas (hotspots). 
+3.​ Dimensi Tata Kelola dan Prosedur (Methods):​
+Kelemahan paling fundamental berada pada dimensi tata kelola 
+keberlangsungan layanan. UPA TIK belum memiliki dokumen formal 
+Business Continuity Plan (BCP) maupun Disaster Recovery Plan (DRP) 
+yang disahkan secara resmi oleh pimpinan universitas. Standar 
+Operasional Prosedur (SOP) penanganan insiden dan manajemen risiko TI 
+masih berada pada tahap perancangan internal (in-progress). Selain itu, 
+UPA TIK belum pernah menyelenggarakan pengujian simulasi bencana 
+secara terstruktur (tabletop exercise atau parallel test) yang tervalidasi 
+melalui berita acara resmi, serta belum menyusun lembar instruksi kerja 
+pemulihan teknis (runbook) per aplikasi untuk memandu staf pengganti 
+saat krisis terjadi. 
+4.​ Dimensi Data dan Media Cadangan (Materials):​
+Meskipun skrip pencadangan otomatis telah berjalan setiap hari pukul 
+02.00 WITA dengan rotasi 10–20 salinan, seluruh cadangan data tersebut 
+masih tersimpan secara internal di Server NAS pada ruang fisik yang sama 
+(Gedung A). Salinan cadangan belum dikunci permanen (immutable 
+backup / WORM) sehingga rentan terinfeksi enkripsi ransomware. Selain 
+itu, ITK belum memiliki fasilitas Pusat Data Pemulihan Bencana (Disaster 
+Recovery Center / DRC) di luar lokasi geografis kampus (off-site) dan 
+pemanfaatan Pusat Data Nasional (PDN) masih dalam tahap penjajakan. 
+Kompleksitas pengelolaan data semakin tinggi akibat penggunaan tiga
+
+=== HALAMAN 15 ===
+mesin basis data berbeda (MSSQL, MySQL, MariaDB) yang berjalan 
+berdampingan di atas peladen fisik yang sama. 
+5.​ Dimensi Fasilitas Fisik dan Lingkungan (Environment):​
+Lokasi geografis kampus di Balikpapan Utara memiliki kerentanan 
+eksternal berupa tingginya frekuensi pemadaman listrik transmisi PLN. 
+Ketergantungan pada generator set kampus yang dikelola terpisah oleh 
+Bagian Sarana dan Prasarana (Sarpras) menghadirkan risiko kegagalan 
+aktivasi karena pengalihannya masih manual dan staf Sarpras tidak 
+bersiaga di kampus selama 24 jam. Pada aspek keselamatan fasilitas, ruang 
+server belum dilengkapi instalasi pemadam api otomatis berbasis gas 
+bersih (Clean Agent FM-200 / Novec 1230) maupun sistem deteksi asap 
+presisi tinggi (VESDA), melainkan hanya mengandalkan tabung APAR 
+manual berbahan serbuk kimia kering yang korosif terhadap komponen 
+semikonduktor server. Di sisi lain, pintu masuk Ruang Server A101B 
+masih menggunakan kunci mekanik konvensional tanpa pembaca kartu 
+RFID atau pemindai biometrik. 
+6.​ Dimensi Pengukuran dan Pemantauan (Measurement):​
+Pemantauan kondisi fisik fasilitas pusat data (seperti kesehatan baterai 
+UPS, kestabilan suhu, dan utilisasi ruang penyimpanan) masih dilakukan 
+melalui inspeksi visual harian tanpa didukung pencatatan formulir log 
+resmi terstandarisasi. Dokumen gambar teknis (As-Built Drawing) belum 
+terkonfirmasi dan metrik baseline SLA uptime baru mulai ditetapkan. 
+Selain itu, meskipun konektivitas internet kampus telah didukung dua rute 
+serat optik terpisah (Kilo 13 dan Kilo 15), kedua jalur transmisi tersebut 
+berada di bawah satu penyedia operator yang sama (PT Telkom), 
+sedangkan koneksi cadangan darurat berbasis satelit Starlink memiliki 
+lebar pita (bandwidth) yang sangat terbatas sehingga hanya mampu 
+menopang komunikasi teks darurat dan tidak sanggup melayani ribuan 
+akses mahasiswa secara simultan. 
+1.2 Tujuan BCP 
+Penyusunan Rencana Keberlangsungan Bisnis (Business Continuity Plan / 
+BCP) pada UPA TIK Institut Teknologi Kalimantan dirumuskan untuk mencapai
+
+=== HALAMAN 16 ===
+tujuan strategis, operasional, teknis, dan pemenuhan kepatuhan hukum sebagai 
+berikut: 
+1.​ Menjamin 
+Kontinuitas 
+Layanan 
+Akademik 
+dan 
+Tridharma 
+Perguruan Tinggi (Tujuan Operasional):​
+Memastikan seluruh fungsi proses bisnis kritis universitas khususnya 
+registrasi perwalian FRS/KRS (Gerbang ITK), perkuliahan daring (LMS 
+Moodle), evaluasi kurikulum dan input nilai akhir (SIMKUR), serta 
+surat-menyurat kedinasan (Email institusional) dapat terus beroperasi 
+tanpa gangguan fatal atau dapat dipulihkan dalam batas waktu toleransi 
+penghentian maksimum (Maximum Tolerable Downtime / MTD) yang 
+telah ditetapkan manajemen. 
+2.​ Menjamin Proteksi, Integritas, dan Pemulihan Data Vital (Tujuan 
+Proteksi Data):​
+Melindungi aset data digital universitas (data induk mahasiswa, riwayat 
+transaksi nilai, arsip riset, dan data keuangan) dari risiko kerusakan fisik, 
+korupsi berkas, pencurian siber, serangan ransomware, maupun kelalaian 
+manusia (human error). BCP menetapkan implementasi arsitektur 
+pencadangan berstandar industri 3-2-1-1-0 yang mencakup replikasi data 
+ke luar lokasi (off-site) menuju fasilitas Pusat Data Nasional (PDN) serta 
+penerapan proteksi data cadangan yang tidak dapat diubah (immutable 
+backup). 
+3.​ Membangun Ketahanan Infrastruktur dan Mengeliminasi Titik 
+Kegagalan Tunggal / SPOF (Tujuan Ketahanan Teknis):​
+Mewujudkan arsitektur pusat data yang memiliki tingkat redundansi 
+memadai (N+1 redundancy) pada komponen daya listrik (UPS modular 
+dan panel ATS genset mandiri), sistem pendinginan presisi (PAC), 
+konektivitas jaringan (dual-route FO Telkom dan satelit Starlink), serta 
+instalasi pemadam kebakaran gas bersih otomatis (FM-200) guna 
+mencegah terjadinya kegagalan berantai (cascading failure). 
+4.​ Membangun Tata Kelola Penanganan Krisis yang Terstruktur dan 
+Jelas (Tujuan Tata Kelola):​
+Membentuk garis komando darurat (Incident Command System),
+
+=== HALAMAN 17 ===
+menyusun struktur tim manajemen insiden (Crisis Management Team / 
+CMT dan IT Disaster Recovery Team), serta mendefinisikan pembagian 
+tugas dan wewenang yang tegas melalui Matriks RACI (Responsible, 
+Accountable, Consulted, Informed) dan Pohon Komunikasi Darurat 
+(Emergency Call Tree) agar respons krisis dapat dieksekusi secara 
+terkoordinasi dan terukur. 
+5.​ Memenuhi Kepatuhan Hukum dan Regulasi Nasional (Tujuan 
+Kepatuhan & Legalitas):​
+Memenuhi kewajiban kepatuhan hukum terhadap regulasi pemerintah 
+Republik Indonesia, meliputi: 
+○​ Amanat UU No. 27 Tahun 2022 tentang Perlindungan Data Pribadi 
+pasal 35 mengenai kewajiban perlindungan data dari akses tidak 
+sah dan gangguan operasional; 
+○​ Ketentuan PP No. 71 Tahun 2019 tentang Penyelenggaraan Sistem 
+dan Transaksi Elektronik pasal 18 terkait kewajiban memiliki 
+rencana keberlangsungan kegiatan; 
+○​ Standar Perpres No. 95 Tahun 2018 tentang SPBE dalam domain 
+manajemen kelangsungan layanan TIK; serta 
+○​ Pemenuhan klausul standar internasional ISO 22301:2019 (klausul 
+8.2 hingga 8.5) mengenai perumusan strategi, BIA, dan prosedur 
+pemulihan kesinambungan bisnis. 
+6.​ Mempertahankan Reputasi Kelembagaan dan Kepercayaan Publik 
+(Tujuan Strategis): 
+Menjaga citra dan wibawa Institut Teknologi Kalimantan sebagai 
+perguruan tinggi teknologi unggulan di kawasan timur Indonesia dan mitra 
+strategis Ibu Kota Nusantara (IKN), serta melindungi reputasi institusi dari 
+pemberitaan negatif di media publik maupun sorotan tajam sivitas 
+akademika akibat kegagalan tata kelola sistem informasi kampus. 
+1.3 Sasaran Strategis BCP 
+Untuk mengukur efektivitas penerapan BCP secara objektif dan terukur 
+(measurable), UPA TIK ITK menetapkan sejumlah target sasaran strategis 
+berikut:
+
+=== HALAMAN 18 ===
+1.​ Target Ketersediaan Sistem (Availability SLA)​
+Menjamin tingkat ketersediaan layanan (availability SLA) untuk sistem 
+informasi akademik kritis (Gerbang ITK, LMS, dan SIMKUR) minimal 
+pada rentang 98,5% hingga 99,0% selama jam kerja operasional aktif 
+kampus. 
+2.​ Target Waktu Pemulihan Layanan (Recovery Time Objective / RTO)​
+Membatasi batas waktu pemulihan operasional sistem tidak melebihi 4 
+jam untuk disrupsi skala sedang seperti gangguan peladen tunggal atau 
+pemadaman listrik lokal, serta maksimal 12 hingga 24 jam untuk skenario 
+bencana berat yang merusak fasilitas fisik pusat data Gedung A. 
+3.​ Target Toleransi Kehilangan Data (Recovery Point Objective / RPO)​
+Menjamin batas toleransi kehilangan data transaksi akademik penting 
+(nilai mahasiswa, data registrasi FRS/KRS, dan presensi perkuliahan) ≤2 
+jam pada periode krusial kalender akademik. Sementara untuk operasional 
+umum harian, toleransi kehilangan data dibatasi  ≤24 jam melalui eksekusi 
+pencadangan otomatis harian (snapshot NAS) setiap pukul 02.00 dini hari, 
+dengan jaminan nol toleransi kehilangan data permanen (zero permanent 
+data loss) untuk data master dan catatan nilai kelulusan mahasiswa. 
+4.​ Target Kecepatan Komunikasi Krisis​
+Mendiseminasikan notifikasi resmi mengenai status gangguan dan 
+estimasi waktu pemulihan kepada seluruh sivitas akademika dalam waktu 
+maksimal 30 menit setelah status darurat dideklarasikan oleh pimpinan 
+tim, guna menjamin transparansi informasi dan mencegah disinformasi di 
+kalangan pengguna. 
+5.​ Target Kesiapsiagaan Personel dan Pengujian Kontinuitas​
+Menyelenggarakan simulasi uji pemulihan (tabletop exercise) minimal 1 
+(satu) kali pada setiap semester sebelum memasuki masa puncak 
+operasional kalender akademik, serta memastikan 100% personel tim 
+penanggulangan insiden menguasai peran dan prosedur eskalasi dalam 
+rantai komando darurat. 
+1.4 Alokasi Anggaran BCP
+
+=== HALAMAN 19 ===
+Penyelenggaraan program Business Continuity Plan (BCP) yang terstruktur, 
+kredibel, dan berkesinambungan di lingkungan Unit Penunjang Akademik 
+Teknologi Informasi dan Komunikasi (UPA TIK) Institut Teknologi Kalimantan 
+memerlukan komitmen alokasi pembiayaan yang komprehensif. Sesuai dengan 
+mandat SNI ISO 22301:2019 Klausul 7.1 (Resources) dan Klausul 8.4 (Business 
+continuity plans and procedures), pembiayaan program keberlangsungan bisnis 
+dibagi secara terpisah dan tegas ke dalam dua kategori belanja utama: 
+1.​ Belanja Modal (Capital Expenditure / CapEx): Dialokasikan khusus 
+untuk investasi pengadaan dan pembenahan aset fisik infrastruktur 
+kelistrikan, tata udara presisi, proteksi bahaya kebakaran gas bersih, 
+penataan kabel, dan instrumen sensor lingkungan pada Pusat Data Gedung 
+A ITK guna mengeliminasi seluruh titik kegagalan tunggal (Single Point 
+of Failure / SPOF). 
+2.​ Biaya Operasional (Operational Expenditure / OpEx): Dialokasikan 
+secara bertahap mengikuti enam tahapan siklus hidup program BCP (BCP 
+Life-Cycle Phases), mencakup fase inisiasi tata kelola, analisis dampak 
+bisnis (BIA), penyusunan dan legalisasi dokumen kebijakan serta rencana 
+operasional keberlangsungan bisnis (BCPO), langganan media cadangan 
+luar lokasi (off-site cloud storage / PDN), peningkatan kompetensi staf, 
+simulasi pengujian krisis meja (tabletop exercise), hingga pelaksanaan 
+audit kepatuhan internal tahunan. 
+Pemisahan jenis pembiayaan ini mengacu pada kaidah tata kelola anggaran Badan 
+Layanan Umum (BLU) perguruan tinggi negeri serta Standar Biaya Masukan 
+(SBM) Kementerian Keuangan Republik Indonesia.
+
+=== HALAMAN 20 ===
+1.4.1 Rencana Belanja Modal (Capital Expenditure / CapEx) 
+Alokasi belanja modal (CapEx) difokuskan untuk menyelesaikan kerentanan fasilitas fisik Ruang Server A101B Gedung A UPA TIK 
+ITK (dimensi 10 m×5 m, menampung 13 rak server aktif). Seluruh komponen CapEx dirancang sebagai investasi aset satu kali 
+(one-time capital investment) guna menaikkan tingkat keandalan pusat data dari kondisi eksisting (setara Rated 1 / Tier I) menuju 
+standar keandalan Rated 2 berpedoman pada SNI 8799-1:2023 (Teknologi Informasi - Pusat Data - Bagian 1: Konsep) dan pedoman 
+lingkungan termal ASHRAE TC 9.9. 
+Rincian pos belanja modal disajikan pada Tabel 1.1A berikut: 
+Tabel 1.1A Rencana Alokasi Belanja Modal (Capital Expenditure / CapEx) Penguatan Fasilitas Fisik Pusat Data Gedung A 
+No. 
+Komponen 
+CapEx 
+Tahapan 
+Proyek 
+Estimasi Biaya 
+(Rp) 
+Justifikasi  
+Dasar Acuan
+
+=== HALAMAN 21 ===
+1. 
+Pengadaan 
+Panel 
+Dual 
+ATS Mandiri 
+100A 
+& 
+Meteran IoT 
+Daya 
+Tahap 
+IV: 
+Implementasi 
+Kontinjensi 
+Rp 35.000.000 
+Mengeliminasi 
+titik 
+kegagalan tunggal (SPOF) 
+dan ketergantungan peralihan 
+manual pasokan daya PLN 
+ke genset kampus. Panel 
+Automatic Transfer Switch 
+(ATS) 
+mandiri 
+di 
+ruang 
+server 
+Gedung 
+A 
+memastikan transisi suplai 
+daya genset berjalan otomatis  
+≤10 
+≤10 detik saat pemadaman 
+listrik 
+berkepanjangan 
+di 
+kawasan Balikpapan KM 15, 
+dilengkapi sensor arus IoT 
+terintegrasi Telegram. 
+SNI 8799-1:2023 Klausul 6.2; 
+IEEE Std 446 (Orange Book - 
+Emergency and Standby Power 
+Systems).
+
+=== HALAMAN 22 ===
+2. 
+Pemasangan 
+Penyekat 
+Lorong 
+Dingin (Cold 
+Aisle 
+Containment) 
+Tahap 
+IV: 
+Implementasi 
+Kontinjensi 
+Rp 12.000.000 
+Pemasangan 
+partisi 
+tirai 
+termal PVC fleksibel pada 13 
+rak server Gedung A untuk 
+mengonsentrasikan pasokan 
+udara dingin dari 2 unit AC 
+split ke celah hisap server, 
+mencegah 
+percampuran 
+udara panas dan dingin (air 
+recirculation), 
+serta 
+menurunkan suhu prosesor 
+server kritis hingga 4∘C−6∘C 
+ASHRAE 
+TC 
+9.9 
+(Thermal 
+Guidelines for Data Processing 
+Environments). 
+3. 
+Smart 
+Environment
+al Sensor IoT 
+(Suhu, 
+Kelembaban, 
+& Kebocoran 
+Air) 
+Tahap 
+IV: 
+Implementasi 
+Kontinjensi 
+Rp 6.000.000 
+Pengadaan 4 unit modul 
+sensor IoT nirkabel di depan 
+rak server dan kolong lantai 
+(raised floor) Gedung A 
+yang 
+terhubung 
+ke 
+bot 
+notifikasi 
+instan 
+tim 
+SNI 
+ISO/IEC 
+27001:2022 
+Lampiran 
+A.7.8 
+(Equipment 
+Siting 
+and 
+Protection 
+- 
+Pemantauan Lingkungan).
+
+=== HALAMAN 23 ===
+infrastruktur UPA TIK untuk 
+peringatan dini lonjakan suhu  
+>27∘C 
+4. 
+Tabung 
+Pemadam 
+Api 
+Gas 
+Bersih 
+Portabel 
+(Clean Agent 
+Novec 1230 / 
+FM-200) 
+Tahap 
+IV: 
+Implementasi 
+Kontinjensi 
+Rp 22.000.000 
+Pengadaan 2 unit tabung 
+pemadam api berkapasitas 
+masing-masing 6 kg dengan 
+bahan 
+gas 
+bersih 
+(clean 
+agent) yang ramah sirkuit 
+elektronik, 
+tidak 
+meninggalkan residu bubuk 
+korosif, dan tidak merusak 
+sirkuit 
+semikonduktor, 
+menggantikan tabung APAR 
+dry chemical powder manual 
+eksisting. 
+NFPA 2001 (Standard on Clean 
+Agent 
+Fire 
+Extinguishing 
+Systems); SNI 03-3987-1995.
+
+=== HALAMAN 24 ===
+5. 
+Sistem 
+Detektor 
+Asap 
+Optik 
+& 
+Sirine 
+Peringatan 
+Dini 
+Kebakaran 
+Tahap 
+IV: 
+Implementasi 
+Kontinjensi 
+Rp 6.000.000 
+Pemasangan 2 titik sensor 
+asap optik mandiri di plafon 
+ruang server Gedung A yang 
+terintegrasi 
+dengan 
+sirine 
+bahaya 
+(strobe 
+sounder) 
+untuk 
+evakuasi 
+cepat 
+personel dan pemutusan daya 
+manual 
+sebelum 
+api 
+membesar. 
+SNI 03-3985-2000 (Tata Cara 
+Perencanaan Sistem Deteksi dan 
+Alarm Kebakaran). 
+6. 
+Perangkat 
+Keras 
+Storage 
+Enkripsi 
+Lokal untuk 
+Staging 
+Backup 
+Tahap 
+IV: 
+Implementasi 
+Kontinjensi 
+Rp 10.000.000 
+Pengadaan 
+1 
+unit 
+NAS 
+Appliance sekunder khusus 
+penyimpanan citra snapshot 
+cadangan harian (immutable 
+backup target) berkapasitas 
+24 TB yang terpisah secara 
+logis dari jaringan utama 
+kampus 
+guna 
+memitigasi 
+infeksi ransomware lateral. 
+NIST 
+SP 
+800-209 
+(Security 
+Guidelines 
+for 
+Storage 
+Infrastructure).
+
+=== HALAMAN 25 ===
+Tot
+al 
+Subtotal 
+Belanja 
+Modal 
+(CapEx) 
+— 
+Rp 91.000.000 
+(Sembilan Puluh Satu Juta 
+Rupiah  
+Alokasi Investasi 
+Aset Fasilitas Fisik Data 
+Center) 
+— 
+ 
+1.4.2 Rencana Biaya Operasional (Operational Expenditure / OpEx)  
+Biaya operasional (OpEx) dialokasikan untuk menjamin keberlanjutan dokumen, kepatuhan hukum, peningkatan kapasitas 13 staf 
+UPA TIK, langganan media cadangan luar lokasi, pengujian darurat rutin, dan audit tahunan. Pembiayaan OpEx diuraikan secara 
+runtut per tahap siklus hidup BCP sebagaimana disajikan pada Tabel 1.1B. 
+Tabel 1.1B Rencana Alokasi Biaya Operasional (Operational Expenditure / OpEx) Berdasarkan Tahapan Siklus Proyek BCP 
+No. 
+Rincian Rencana 
+Aktivitas Pembiayaan 
+Tahapan 
+Proyek BCP 
+Estimasi 
+Biaya (Rp) 
+Justifikasi  
+Dasar Acuan 
+I. 
+TAHAP 1: INISIASI & 
+TATA 
+KELOLA 
+PROYEK BCP
+
+=== HALAMAN 26 ===
+1. 
+Rapat 
+koordinasi 
+stakeholder, 
+penyusunan 
+Project 
+Charter, 
+dan 
+pengesahan 
+komitmen 
+pimpinan institusi 
+Tahap 
+I: 
+Inisiasi Proyek 
+Rp 
+2.500.000 
+Menyelenggarakan 2 kali 
+rapat koordinasi pimpinan 
+ITK (Wakil Rektor, Biro 
+Akademik, LPPM) bersama 
+UPA 
+TIK 
+guna 
+menyamakan 
+persepsi 
+urgensi BCP dan penugasan 
+Tim Satuan Tugas BCP 
+resmi. 
+SBM Kemenkeu RI 2026; 
+SNI ISO 22301 Klausul 
+5.1 
+(Leadership 
+& 
+Commitment). 
+II. 
+TAHAP 
+2: 
+BIA 
+& 
+ASESMEN PENILAIAN 
+RISIKO
+
+=== HALAMAN 27 ===
+2. 
+Penyelenggaraan 
+Focus 
+Group Discussion (FGD) 
+Business Impact Analysis 
+(BIA) & Risk Assessment 
+lintas unit tridharma 
+Tahap 
+II: 
+Analisis 
+Dampak 
+& 
+Risiko 
+Rp 
+4.500.000 
+Penggalian 
+data dampak 
+finansial dan operasional 
+bersama 
+PIC 
+sistem 
+akademik (Biro Akademik, 
+Jurusan, Keuangan) guna 
+menetapkan batas MTD, 
+RTO, dan RPO pada 6 
+layanan vital kampus. 
+SNI ISO 22301 Klausul 
+8.2.2 (BIA) & 8.2.3 (Risk 
+Assessment). 
+III. 
+TAHAP 
+3: 
+PERANCANGAN 
+STRATEGI 
+& 
+ANGGARAN 
+DOKUMEN BCPO
+
+=== HALAMAN 28 ===
+3. 
+Penyusunan 
+dan 
+Finalisasi 
+Dokumen 
+Rencana 
+Organisasi 
+Keberlangsungan Bisnis 
+(BCPO Document) 
+Tahap 
+III: 
+Perancangan 
+Strategi 
+& 
+Kebijakan 
+Rp 
+8.000.000 
+Honorarium tim perumus 
+dokumen 
+BCPO, 
+penyusunan buku pedoman 
+kebijakan 
+kelangsungan 
+layanan 
+(Business 
+Continuity Policy), matriks 
+delegasi 
+wewenang, 
+dan 
+SOP eskalasi penanganan 
+bencana. 
+SNI ISO 22301 Klausul 
+8.4 (Business Continuity 
+Plans); Benchmark BCP 
+UI & ITS. 
+4. 
+Konsinyasi 
+Drafting 
+Prosedur Teknis DRP, SOP 
+Failover, 
+dan 
+SOP 
+Failback 
+Tahap 
+III: 
+Perancangan 
+Strategi 
+& 
+Kebijakan 
+Rp 
+4.500.000 
+Workshop intensif 2 hari 
+kerja 
+bersama 
+tim 
+programmer dan jaringan 
+UPA 
+TIK 
+untuk 
+merumuskan 
+lembar 
+petunjuk 
+kerja 
+teknis 
+pemulihan basis data, server 
+virtual, dan konfigurasi rute 
+jaringan. 
+NIST SP 800-34 Rev. 1 
+(Contingency 
+Planning 
+Guide 
+for 
+Information 
+Systems).
+
+=== HALAMAN 29 ===
+5. 
+Legalisasi, 
+Penggandaan 
+Dokumen 
+BCPO, 
+dan 
+Penerbitan SK Rektor ITK 
+Tahap 
+III: 
+Perancangan 
+Strategi 
+& 
+Kebijakan 
+Rp 
+2.500.000 
+Pengurusan aspek legalitas 
+dokumen BCPO menjadi 
+peraturan 
+resmi 
+institusi 
+melalui Surat Keputusan 
+Rektor 
+ITK, 
+pencetakan 
+buku 
+saku 
+darurat 
+(emergency pocket guide), 
+dan pendistribusian ke 13 
+staf. 
+Permenristekdikti 
+Tata 
+Naskah Dinas Perguruan 
+Tinggi Negeri. 
+IV. 
+TAHAP 
+4: 
+IMPLEMENTASI 
+& 
+LAYANAN 
+OPERASIONAL 
+BERJALAN
+
+=== HALAMAN 30 ===
+6. 
+Langganan 
+Media 
+Penyimpanan 
+Off-Site 
+Cloud Backup Terenkripsi 
+(10–20 TB) & Kesiapan 
+Integrasi PDN 
+Tahap 
+IV: 
+Implementasi 
+Solusi 
+Kontinjensi 
+Rp 
+36.000.000 / 
+tahun 
+Biaya sewa cloud storage 
+terenkripsi 
+AES-256 
+berkapasitas 
+20 
+TB 
+di 
+wilayah Indonesia untuk 
+menerapkan 
+Aturan 
+Cadangan 
+3-2-1 
+dan 
+persiapan integrasi Pusat 
+Data 
+Nasional 
+(PDN) 
+Kemenkomdigi. 
+Perpres 
+No. 
+95/2018 
+tentang SPBE; ISO 22301 
+Klausul 8.4.4. 
+7. 
+Pemeliharaan 
+Preventif 
+(Preventive Maintenance) 
+Rutin 
+Triwulanan 
+Kelistrikan 
+& 
+Genset 
+bersama Sarpras 
+Tahap 
+IV: 
+Operasional 
+Rutin 
+Rp 
+6.000.000 / 
+tahun 
+Pengujian berkala performa 
+baterai 
+UPS, 
+pengujian 
+transfer beban panel ATS, 
+pembersihan 
+filter udara 
+AC split, dan pengadaan 
+stok darurat solar genset 
+200 liter bersama Bagian 
+Sarpras ITK. 
+SNI 8799-1:2023 Klausul 
+7 (Pemeliharaan Fasilitas 
+Pusat Data).
+
+=== HALAMAN 31 ===
+V. 
+TAHAP 5: PELATIHAN 
+(AWARENESS) 
+& 
+PENGUJIAN 
+DARURAT (TESTING) 
+ 
+ 
+ 
+ 
+8. 
+Pelatihan 
+Teknis 
+& 
+Sertifikasi 
+Fundamental 
+BCP/DRP ISO 22301 bagi 
+Staf UPA TIK 
+Tahap 
+V: 
+Pelatihan 
+& 
+Kompetensi 
+Rp 
+22.000.000 / 
+tahun 
+Pelatihan 
+intensif 
+bersertifikasi 
+bagi 
+perwakilan staf UPA TIK 
+(Tim Jaringan, Programmer, 
+dan 
+IT 
+Support) 
+guna 
+menjamin 
+kesiapan 
+personel 
+dalam eksekusi 
+prosedur darurat. 
+SNI ISO 22301 Klausul 
+7.2 (Competence) & 7.3 
+(Awareness).
+
+=== HALAMAN 32 ===
+9. 
+Penyelenggaraan Simulasi 
+Pengujian Meja (Tabletop 
+Exercise) Semesteran (2x 
+Setahun) 
+Tahap 
+V: 
+Pengujian 
+& 
+Simulasi 
+Rp 
+10.000.000 / 
+tahun 
+Biaya pelaksanaan simulasi 
+skenario 
+krisis (skenario 
+gempa, 
+kebakaran, 
+pemadaman total, serangan 
+siber) melibatkan seluruh 
+Tim BCP dan pimpinan unit 
+untuk 
+mengevaluasi 
+efektivitas SOP. 
+SNI ISO 22301 Klausul 
+8.5 (Exercise and testing). 
+VI. 
+TAHAP 
+6: 
+AUDIT 
+KEPATUHAN 
+& 
+PEMELIHARAAN 
+DOKUMEN
+
+=== HALAMAN 33 ===
+10. 
+Audit Kepatuhan Internal 
+BCP 
+dan 
+Kaji 
+Ulang 
+Dokumen 
+Tahunan 
+(Annual 
+Management 
+Review) 
+Tahap 
+VI: 
+Evaluasi 
+Kinerja 
+& 
+Audit 
+Rp 
+5.000.000 / 
+tahun 
+Pembiayaan rapat evaluasi 
+tahunan 
+kaji 
+ulang 
+manajemen 
+(Management 
+Review), audit kesesuaian 
+SOP pasca-bencana, dan 
+pembaruan 
+berkala 
+dokumen 
+BCPO 
+sesuai 
+dinamika 
+infrastruktur 
+kampus. 
+SNI ISO 22301 Klausul 
+9.2 (Internal Audit) & 9.3 
+(Management Review). 
+Tot
+al 
+Subtotal 
+Biaya 
+Operasional 
+(OpEx 
+Tahunan) 
+— 
+Rp 
+101.000.000 
+/ tahun 
+(Seratus Satu Juta Rupiah 
+per Tahun  
+Biaya Tata 
+Kelola, Dokumen BCPO, 
+Langganan, 
+Latihan 
+& 
+Audit) 
+—
+
+=== HALAMAN 34 ===
+1.5 Timeline Pelaksanaan 
+Penyusunan dan penerapan proyek Business Continuity Plan (BCP) di 
+lingkungan UPA TIK ITK dirancang berlangsung selama enam bulan yang terbagi 
+ke dalam enam fase berurutan. Pelaksanaan dimulai dari penggalangan komitmen 
+manajemen puncak dan pembentukan Surat Keputusan (SK) tim pada bulan 
+pertama, dilanjutkan penilaian risiko dan analisis dampak bisnis (BIA) pada bulan 
+kedua untuk menetapkan nilai ambang batas MTD, RTO, dan RPO secara 
+objektif. Pada bulan ketiga, tim merumuskan strategi kontinuitas operasional serta 
+menyusun dokumen Prosedur Operasi Standar (SOP) eskalasi dan lembar 
+instruksi kerja pemulihan teknis (runbook) untuk setiap aplikasi kritis. 
+Memasuki bulan keempat hingga kelima, fokus kegiatan beralih pada 
+pengadaan fisik dan instalasi utilitas ruang server seperti pemasangan panel ATS, 
+tirai cold aisle, sensor IoT, serta konfigurasi skrip pencadangan otomatis ke media 
+penyimpanan off-site. Pada bulan keenam, program diselesaikan melalui pelatihan 
+tanggap darurat dan pelaksanaan simulasi pengujian meja (tabletop drill) perdana 
+bersama seluruh pemangku kepentingan, yang kemudian ditutup dengan evaluasi 
+temuan pasca-simulasi (After-Action Review) serta pengesahan akhir dokumen 
+BCP terpadu oleh Rektor ITK. Linimasa kerja dan target luaran setiap fase 
+disajikan secara lengkap pada Tabel 1.2 berikut. 
+Tabel 1.2 Timeline Pelaksanaan dan Milestone Proyek BCP 
+Fase 
+Aktivitas Pelaksanaan BCP 
+Periode 
+/ 
+Durasi 
+Penanggung 
+Jawab 
+Target Luaran  
+Fase 1 
+Inisiasi Proyek & Komitmen 
+Manajemen 
+- Sosialisasi urgensi ISO 22301 ke 
+pimpinan Rektorat. 
+- Pembentukan SK Tim Perumus BCP 
+UPA TIK. 
+Bulan ke-1 
+(Minggu 1–4) 
+Kepala UPA 
+TIK & Tim 
+BCP 
+- Surat 
+Keputusan (SK) 
+Tim BCP resmi. 
+- Dokumen 
+Project Charter 
+& Ruang 
+Lingkup BCP.
+
+=== HALAMAN 35 ===
+Fase 
+Aktivitas Pelaksanaan BCP 
+Periode 
+/ 
+Durasi 
+Penanggung 
+Jawab 
+Target Luaran  
+Fase 2 
+Penilaian Risiko & Analisis Dampak 
+Bisnis (BIA) 
+- Identifikasi ancaman, kerentanan, 
+dan aset kritis. 
+- Wawancara BIA & penentuan nilai 
+MTD, RTO, RPO. 
+Bulan ke-2 
+(Minggu 5–8) 
+Koordinator 
+BCP & Tim 
+Teknis UPA 
+- Dokumen Risk 
+Assessment 
+Report & Risk 
+Register. 
+- Dokumen 
+Matriks 
+Business Impact 
+Analysis (BIA). 
+Fase 3 
+Perancangan Strategi Kontinuitas & 
+SOP Runbook 
+- Formulasi strategi pemulihan 
+infrastruktur & sistem. 
+- Penyusunan SOP eskalasi krisis & 
+Runbook teknis. 
+Bulan ke-3 
+(Minggu 
+9–12) 
+Tim 
+Programmer 
+& Tim 
+Jaringan 
+- Dokumen 
+Prosedur 
+Operasi Standar 
+(SOP) Eskalasi. 
+- Dokumen 
+Disaster 
+Recovery 
+Runbook per 
+aplikasi. 
+Fase 4 
+Penguatan Infrastruktur & 
+Pengadaan Fasilitas 
+- Pengadaan panel ATS, APAR clean 
+agent, cold aisle. 
+- Konfigurasi skrip replikasi data 
+otomatis off-site. 
+Bulan ke-4 
+s.d. 5 
+(Minggu 
+13–20) 
+Tim 
+Pengadaan & 
+Sarpras ITK 
+- Berita Acara 
+Pemasangan 
+ATS & Fasilitas 
+MEP. 
+- Konfigurasi 
+sistem 
+pencadangan 
+off-site aktif. 
+Fase 5 
+Pelatihan Personel & Simulasi 
+Tabletop Exercise 
+- Pelatihan tanggap darurat untuk 13 
+staf teknis. 
+- Pelaksanaan simulasi meja (Tabletop 
+Drill) perdana. 
+Bulan ke-6 
+(Minggu 
+21–22) 
+Seluruh 
+Anggota Tim 
+BCP & 
+Pimpinan 
+- Berita Acara 
+Simulasi 
+Pengujian BCP. 
+- Lembar 
+Evaluasi 
+Kesiapsiagaan 
+Tim Darurat.
+
+=== HALAMAN 36 ===
+Fase 
+Aktivitas Pelaksanaan BCP 
+Periode 
+/ 
+Durasi 
+Penanggung 
+Jawab 
+Target Luaran  
+Fase 6 
+Evaluasi Pasca-Simulasi & 
+Pengesahan Dokumen 
+- Evaluasi celah temuan saat simulasi 
+meja (AAR). 
+- Pengesahan akhir Dokumen BCP 
+terpadu oleh Rektor. 
+Bulan ke-6 
+(Minggu 
+23–24) 
+Kepala UPA 
+TIK & 
+Rektor ITK 
+- Dokumen 
+Laporan 
+Evaluasi 
+(After-Action 
+Report). 
+- Buku 
+Pedoman BCP 
+UPA TIK ITK 
+yang telah 
+disahkan.
+
+=== HALAMAN 37 ===
+BAB II​
+TATA KELOLA BCP 
+2.1 Struktur Tim BCP 
+Tata kelola penanganan krisis dan pemulihan bencana di lingkungan Unit 
+Penunjang Akademik Teknologi Informasi dan Komunikasi (UPA TIK) Institut 
+Teknologi Kalimantan (ITK) dirancang mengacu pada kerangka kerja Incident 
+Command System (ICS) berdasarkan standar internasional ISO 22301:2019 
+klausul 5.3 (Organizational roles, responsibilities and authorities) dan NIST SP 
+800-34. Mengingat karakteristik organisasi UPA TIK ITK yang memiliki sumber 
+daya manusia ramping yakni berjumlah total 13 orang personel (terdiri atas 1 
+Kepala UPA TIK, 6 orang programmer, serta staf infrastruktur, helpdesk, dan 
+administrasi) struktur tim BCP dirancang secara terintegrasi dengan melibatkan 
+pimpinan Rektorat, unit kerja internal kampus (Bagian Sarana dan Prasarana serta 
+Bagian Akademik), dan mitra strategis eksternal (PT Telkom Indonesia dan Badan 
+Siber dan Sandi Negara / BSSN). 
+Pembentukan garis komando ini juga merupakan langkah mitigasi 
+langsung terhadap risiko kritis R-04 (keterlambatan respons insiden di luar jam 
+kerja, keterbatasan SDM, dan terpusatnya pengetahuan server pada 1–2 orang / 
+single point of knowledge) yang teridentifikasi pada Bab III. Dengan adanya rantai 
+komando formal, pelimpahan wewenang saat terjadi bencana di Pusat Data 
+Gedung A (Ruang A101B) dapat dieksekusi tanpa kebingungan birokrasi.
+
+=== HALAMAN 38 ===
+Gambar 2.1 Struktur Bagan Tim BCP (Incident Command System) 
+ 
+Uraian Struktur Hierarki Tim BCP UPA TIK ITK 
+Pembagian tugas pokok dan fungsi (Tupoksi) dalam hierarki Tim BCP UPA TIK 
+ITK diuraikan sebagai berikut: 
+1.​ Crisis Management Team (CMT) / Pimpinan Puncak Institut:​
+Merupakan pemegang otoritas kebijakan strategis tertinggi di lingkungan 
+ITK yang dipimpin langsung oleh Rektor bersama Wakil Rektor Bidang 
+Akademik dan Wakil Rektor Bidang Non-Akademik. CMT memegang 
+kewenangan mutlak dalam menerbitkan Deklarasi Bencana Resmi 
+(Disaster Declaration), menyetujui pengeluaran dana kontinjensi darurat 
+(emergency procurement) untuk sewa instans cloud atau suku cadang 
+peladen, menetapkan kebijakan diskresi kalender akademik (seperti 
+perpanjangan masa FRS/KRS atau penundaan tenggat input nilai 
+yudisium), serta menjadi perwakilan resmi dalam komunikasi krisis 
+tingkat kementerian. 
+2.​ Incident Commander (IC) - Kepala UPA TIK (Riska Kurniyanto 
+Abdullah, S.Kom., M.Kom.):​
+Memegang kendali taktis dan operasional penuh atas seluruh tahapan
+
+=== HALAMAN 39 ===
+penanggulangan bencana di lingkungan UPA TIK. Incident Commander 
+bertugas menilai skala keparahan disrupsi, memimpin rapat darurat 
+berkala bersama tim teknis, memberikan instruksi isolasi sistem atau 
+aktivasi failover, melaporkan perkembangan kondisi secara berkala kepada 
+Rektorat, serta menetapkan keputusan pengembalian operasional sistem 
+(failback) menuju status normal (Business as Usual). 
+3.​ Business Continuity Coordinator & Planning Section - Pengelola 
+Sistem Informasi (Danu Fajar Hendarto, S.Kom. & Achmad Fadhil 
+Pratama, S.Tr.Kom.):​
+Bertindak sebagai perancang strategi dan pengendali dokumen kontinuitas 
+layanan. Tugas utamanya mencakup pemantauan kepatuhan ambang batas 
+RTO, RPO, dan MTD; pencatatan log kronologis insiden darurat (incident 
+master log); fasilitasi posko tanggap darurat; evaluasi efektivitas prosedur 
+kerja alternatif (manual workarounds); serta penyusunan laporan kaji 
+ulang 
+pasca-insiden 
+(After-Action 
+Report) 
+untuk 
+pemutakhiran 
+berkelanjutan dokumen BCP. 
+4.​ IT Disaster Recovery - Tim Jaringan, Infrastruktur & Fasilitas Fisik:​
+Dikoordinasikan oleh Barry (Pengelola Internet dan Jaringan) bersama 
+Satrio Putra Wibowo (IT Support dan Jaringan) dan Muh. Yunus 
+(Teknisi), dengan dukungan mitra eksternal: 
+○​ Penanganan infrastruktur fisik mencakup pengawasan kondisi 
+kelistrikan UPS terpusat (daya tahan 8–24 jam), penanganan 
+temperatur 2 unit AC split ruang server Gedung A, pengamanan 
+tray kabel bawah lantai, serta koordinasi darurat bersama Bagian 
+Sarpras ITK untuk penyalaan genset kampus manual saat suplai 
+PLN padam berkepanjangan. 
+○​ Penanganan telekomunikasi mencakup rekayasa jalur ganda fiber 
+optik Telkom (rute Kilo 13 dan Kilo 15) berkolaborasi dengan 
+Dedicated SRE Telkom yang bertugas di lokasi (standby on-site 
+dengan SLA respons darurat 1 jam), serta pengalihan koneksi 
+darurat ke satelit Starlink dengan penerapan bandwidth throttling 
+untuk mengamankan komunikasi pimpinan.
+
+=== HALAMAN 40 ===
+5.​ IT Disaster Recovery - Tim Basis Data & Pemulihan Aplikasi Sistem 
+Kritis:​
+Dikoordinasikan oleh Wahyudi Andrian (Programmer) bersama M. Iqbal 
+Al-Haswan B (Programmer), Alief Firdaus Marsyah (Programmer), serta 
+didukung oleh Muhammad Yudha dan M. Izzah Ramadhan (Mobile 
+Programmer): 
+○​ Bertanggung jawab mengeksekusi restorasi basis data multi-DBMS 
+(MSSQL pada sistem legacy, MySQL pada sistem modern berbasis 
+Laravel, dan MariaDB pada server pengujian). 
+○​ Memulihkan replika mesin virtual (virtual machines) dari 
+perangkat Server NAS internal Gedung A maupun cadangan 
+off-site Pusat Data Nasional (PDN). 
+○​ Melakukan penyeimbangan beban komputasi (load balancing) dan 
+optimalisasi modular microservices untuk mencegah kelumpuhan 
+portal Gerbang ITK dan SIMKUR akibat lonjakan akses serentak 
+ribuan pengguna saat masa kritis. 
+○​ Memulihkan layanan gerbang Mobile API dan autentikasi aplikasi 
+seluler agar mahasiswa dan dosen tetap dapat mengakses notifikasi 
+darurat. 
+6.​ Business Operations, Helpdesk & User Communications Team:​
+Dipimpin oleh Hemy Octantia (Helpdesk dan Programmer) didukung oleh 
+Dwi Rahayu Ningsih (IT Support dan Administrasi Keuangan): 
+○​ Mengelola operasional posko darurat bantuan pengguna melalui 
+portal helpdesk.itk.ac.id dan nomor WhatsApp alternatif unit untuk 
+menampung rata-rata 30 tiket harian, khususnya permohonan 
+pemulihan kata sandi (reset password) akun terpadu. 
+○​ Menyusun draf pengumuman resmi berkala mengenai estimasi 
+waktu perbaikan sistem (downtime bulletin) untuk disebarluaskan 
+oleh Humas ITK melalui media sosial resmi dan surel siaran (email 
+blast).
+
+=== HALAMAN 41 ===
+○​ Membimbing civitas akademika dalam menjalankan prosedur kerja 
+alternatif sementara (seperti pengumpulan tugas mandiri luring 
+atau presensi perkuliahan manual). 
+○​ Mendampingi pengguna akhir (Bagian Akademik, dosen, dan 
+mahasiswa) dalam melaksanakan pengujian fungsional (sanity 
+check) selama jendela waktu Work Recovery Time (WRT) sebelum 
+sistem dinyatakan siap dibuka kembali untuk umum. 
+2.2 Peran, Tanggung Jawab, dan Stakeholders BCP 
+Untuk memastikan setiap tahapan penanganan krisis berjalan tanpa tumpang 
+tindih kewenangan dibawah komando langsung Kepala UPA TIK, pembagian 
+peran dipetakan ke dalam Matriks RACI (Responsible, Accountable, Consulted, 
+Informed): 
+●​ R (Responsible): Pihak pelaksana teknis yang mengerjakan aktivitas 
+secara langsung di lapangan. 
+●​ A (Accountable): Pejabat tunggal (Incident Commander) yang memiliki 
+wewenang pengesahan keputusan dan memikul akuntabilitas penuh atas 
+hasil aktivitas. 
+●​ C (Consulted): Pihak pakar internal maupun instansi eksternal yang 
+dimintai masukan teknis, analisis kerusakan, atau dukungan operasional 
+secara komunikasi dua arah. 
+●​ I (Informed): Pemangku kepentingan yang wajib menerima pembaruan 
+informasi secara satu arah terkait status insiden dan kemajuan pemulihan .
+
+=== HALAMAN 42 ===
+Tabel 2.1 Matriks RACI Peran dan Tanggung Jawab Penanganan Krisis 
+No. Aktivitas / Siklus Penanganan 
+BCP 
+CMT Lead 
+Incident 
+Commander 
+BC Coordinator 
+IT DR Team 
+Business Ops 
+1. 
+Deteksi Awal Insiden, Triase 
+Tiket & Peringatan Dini 
+I 
+A 
+R 
+R 
+R 
+2. 
+Inspeksi Kerusakan Fisik 
+Ruang Server A101B & 
+Pengamanan 
+I 
+A 
+C 
+R 
+I 
+3. 
+Eskalasi Krisis, Deklarasi 
+Bencana & Aktivasi Dokumen 
+BCP 
+A 
+R 
+C 
+C 
+I 
+4. 
+Pemulihan Daya Listrik 
+(UPS/Genset Sarpras) & 
+Pendingin 
+I 
+A 
+C 
+R 
+I 
+5. 
+Pemulihan Jaringan Inti (Dual 
+FO Telkom) & Failover 
+Starlink 
+I 
+A 
+C 
+R 
+I
+
+=== HALAMAN 43 ===
+No. Aktivitas / Siklus Penanganan 
+BCP 
+CMT Lead 
+Incident 
+Commander 
+BC Coordinator 
+IT DR Team 
+Business Ops 
+6. 
+Isolasi Siber 
+(Ransomware/Defacement), 
+Forensik & Patching 
+I 
+A 
+C 
+R 
+I 
+7. 
+Restorasi Database & 
+Pemulihan Layanan Tier 1 
+(Gerbang ITK) 
+I 
+A 
+C 
+R 
+I 
+8. 
+Aktivasi Prosedur Kerja 
+Sementara (Workaround 
+Akademik) 
+A 
+C 
+R 
+I 
+R 
+9. 
+Pemulihan Layanan Tier 2 
+(LMS Moodle, SIMKUR, 
+Email) 
+I 
+A 
+C 
+R 
+I 
+10. 
+Rekonsiliasi Data, Uji 
+Konsistensi DB & Sanity 
+Check (WRT) 
+I 
+A 
+R 
+R 
+R
+
+=== HALAMAN 44 ===
+No. Aktivitas / Siklus Penanganan 
+BCP 
+CMT Lead 
+Incident 
+Commander 
+BC Coordinator 
+IT DR Team 
+Business Ops 
+11. 
+Komunikasi Krisis Resmi ke 
+Civitas & Pimpinan ITK 
+A 
+C 
+C 
+I 
+R 
+12. 
+De-eskalasi Krisis, 
+Normalisasi Sistem & Evaluasi 
+Post-Mortem 
+A 
+R 
+R 
+C 
+C
+
+=== HALAMAN 45 ===
+Selain pemetaan wewenang melalui Matriks RACI, kecepatan aktivasi respons 
+darurat di luar jam kerja reguler (mitigasi risiko R-04) dan pencapaian target 
+diseminasi komunikasi krisis maksimal 30 menit pasca-deklarasi bencana sangat 
+ditentukan oleh kejelasan rantai komunikasi darurat (Emergency Call Tree). 
+Rantai komunikasi ini mengatur alur pelaporan berjenjang dari staf penemu 
+insiden pertama (first responder) kepada Incident Commander, instruksi 
+mobilisasi paralel kepada para koordinator tim teknis dan operasional, hingga 
+eskalasi strategis kepada pimpinan Rektorat dan mitra eksternal sebagaimana 
+dirinci pada Tabel 2.2 berikut: 
+Tabel 2.2 Daftar Kontak Darurat (Emergency Call Tree) 
+No. 
+Jabatan 
+/ 
+Posisi 
+dalam 
+Tim 
+Nama Personil  
+Nomor 
+Kontak  
+Peran 
+dalam 
+Rantai 
+Komunikasi 
+1. 
+Incident 
+Commander 
+(IC) 
+Riska 
+Kurniyanto 
+Abdullah, S.Kom., 
+M.Kom. 
+Email: 
+riska.abdulla
+h@lecturer.it
+k.ac.id 
+Simpul 
+Komando 
+Utama (Central Hub): 
+Menerima 
+laporan 
+insiden 
+pertama, 
+mengaktifkan 
+pohon 
+panggilan (Call Tree), 
+memimpin posko krisis, 
+memberikan 
+instruksi 
+isolasi/failover, 
+dan 
+memegang 
+wewenang 
+penuh pemulihan unit 
+2. 
+BC Coordinator 
+& 
+Planning 
+Section 
+Danu 
+Fajar 
+Hendarto, S.Kom. 
+& Achmad Fadhil 
+Pratama, S.Tr.Kom. 
+Email: 
+upttik@itk.a
+c.id 
+Mendampingi 
+IC 
+memantau target RTO, 
+RPO, 
+dan 
+MTD; 
+mencatat kronologi pada 
+incident 
+log; 
+mengoordinasikan posko 
+darurat serta menyusun 
+laporan 
+After-Action 
+Report.
+
+=== HALAMAN 46 ===
+No. 
+Jabatan 
+/ 
+Posisi 
+dalam 
+Tim 
+Nama Personil  
+Nomor 
+Kontak  
+Peran 
+dalam 
+Rantai 
+Komunikasi 
+3. 
+Koordinator IT 
+DR 
+– 
+Tim 
+Jaringan, 
+Infrastruktur & 
+Fasilitas Fisik 
+Barry 
+(Pengelola 
+Net), Satrio Putra 
+Wibowo 
+(IT 
+Support/Jaringan), 
+& 
+Muh. 
+Yunus 
+(Teknisi) 
+Primer: 
+0812-5800-4
+01 (Barry) 
+Sekunder: 
+0821-5900-4
+02 (Satrio) / 
+0853-4900-4
+03 
+(M. 
+Yunus) 
+Melaporkan status fisik 
+Ruang Server A101B ke 
+IC; berkoordinasi dengan 
+Bagian 
+Sarpras 
+ITK 
+untuk 
+genset 
+serta 
+Dedicated SRE Telkom 
+untuk failover jalur FO 
+Kilo 13/15 dan satelit 
+Starlink  
+4. 
+Koordinator IT 
+DR – Tim Basis 
+Data 
+& 
+Pemulihan 
+Aplikasi Sistem 
+Kritis  
+Wahyudi Andrian, 
+M. 
+Iqbal 
+Al-Haswan B, & 
+Alief 
+Firdaus 
+Marsyah 
+(Programmer) 
+Didukung: 
+Muhammad Yudha 
+& 
+M. 
+Izzah 
+Ramadhan (Mobile 
+Programmer) 
+Primer: 
+0813-5000-5
+01 (Wahyudi 
+A.) 
+Sekunder: 
+0822-5100-5
+02 (M. Iqbal) 
+/ 
+0852-5200-5
+03 
+(Alief 
+F.M.) 
+Grup Siaga: 
+WA/Telegra
+m 
+DevOps 
+UPA TIK 
+Mengeksekusi 
+runbook 
+restorasi 
+multi-DBMS 
+(MSSQL, 
+MySQL, 
+MariaDB) dan VM dari 
+Server NAS/PDN, load 
+balancing Gerbang ITK 
+& 
+SIMKUR, 
+serta 
+pemulihan 
+layanan 
+Mobile API
+
+=== HALAMAN 47 ===
+No. 
+Jabatan 
+/ 
+Posisi 
+dalam 
+Tim 
+Nama Personil  
+Nomor 
+Kontak  
+Peran 
+dalam 
+Rantai 
+Komunikasi 
+5. 
+Koordinator 
+Business 
+Operations, 
+Helpdesk 
+& 
+User 
+Communication
+s 
+Hemy 
+Octantia 
+(Helpdesk/Prog.) & 
+Dwi 
+Rahayu 
+Ningsih 
+(IT 
+Support/Admin)  
+Primer 
+(Hotline 
+Posko): 
+0811-5900-6
+01 
+(Hemy 
+Octantia) 
+Sekunder: 
+0813-5100-6
+02 
+(Dwi 
+Rahayu) 
+Portal: 
+helpdesk.itk.
+ac.id 
+Menyiarkan 
+buletin 
+informasi gangguan ke 
+sivitas akademika (
+ 
+≤30
+menit), mengalihkan tiket 
+bantuan ke WhatsApp 
+posko, 
+memandu 
+workaround manual serta 
+sanity 
+check 
+(WRT) 
+bersama 
+Bagian 
+Akademik.
+
+=== HALAMAN 48 ===
+No. 
+Jabatan 
+/ 
+Posisi 
+dalam 
+Tim 
+Nama Personil  
+Nomor 
+Kontak  
+Peran 
+dalam 
+Rantai 
+Komunikasi 
+6. 
+Kontak Eskalasi 
+Mitra Eksternal 
+& Pendukung 
+1.Bagian Sarpras & 
+Sekuriti Gd. A ITK 
+2.Dedicated 
+SRE 
+PT 
+Telkom 
+Indonesia 
+3.BSSN 
+(Gov-CSIRT) 
+4.pln & Damkar 
+Balikpapan 
+Sarpras/Sek
+uriti Gd. A: 
+(0542) 
+8530801 
+/ 
+0812-5400-7
+01 
+SRE 
+Telkom 
+On-Site: 
+0811-5420-7
+02 / NOC: 
+0800-1-8355
+66 
+BSSN: (021) 
+78833610 
+/ 
+bantuan70@
+bssn.go.id 
+Darurat 
+Publik: PLN 
+(123) 
+/ 
+Damkar 
+(113) 
+Dihubungi oleh IC atau 
+Koordinator Tim terkait 
+untuk 
+penanganan 
+fasilitas 
+fisik 
+gedung, 
+perbaikan backbone FO 
+Telkom (SLA 1 jam), 
+mitigasi serangan siber 
+bersama 
+BSSN, 
+atau 
+penanganan 
+darurat 
+utilitas.
+
+=== HALAMAN 49 ===
+BAB III​
+PENILAIAN RISIKO DAN ANALISIS DAMPAK BISNIS (BIA) 
+3.1 Penilaian Risiko 
+Penilaian risiko pada Pusat Data Gedung A UPA TIK ITK mengacu pada 
+ISO 22301:2019 (Security and resilience: Business continuity management 
+systems, Requirements). Standar ini mewajibkan organisasi menetapkan proses 
+penilaian risiko gangguan secara sistematis, yang didahului pemahaman konteks 
+organisasi, dan Business Impact Analysis, serta menjadi dasar penentuan strategi 
+dan solusi kelangsungan. Penilaian dilakukan melalui lima tahapan berikut: 
+1.​ Pemahaman konteks dan ruang lingkup. Ruang lingkup mencakup Pusat 
+Data Gedung A beserta layanan akademik yang bergantung padanya 
+(Gerbang ITK, SIAKAD, LMS, SIMKUR, dan Helpdesk), yang melayani 
+lebih dari 7.000 mahasiswa serta 400 dosen dan tenaga kependidikan. 
+2.​ Identifikasi 
+risiko 
+gangguan. 
+Risiko 
+yang 
+dapat 
+menyebabkan 
+terganggunya aktivitas prioritas organisasi diidentifikasi, mencakup 
+peristiwa pemicu, aset terdampak, dan kerentanan eksisting. Data 
+dikumpulkan melalui wawancara dengan Kepala UPA TIK dan staf IT 
+Support, observasi ruang server, serta SNI 8799-1:2023 sebagai tolok ukur 
+kondisi fasilitas. Agar cakupan identifikasi menyeluruh, setiap kejadian 
+dikelompokkan ke dalam tiga kategori bahaya: 
+a.​ Natural Hazards: bahaya yang bersumber dari alam, seperti gempa 
+bumi, banjir, dan sambaran petir. 
+b.​ Human-caused Hazards: bahaya yang bersumber dari tindakan atau 
+kelalaian manusia, seperti serangan siber, akses tanpa izin, 
+kesalahan manusia, dan kelemahan tata kelola. 
+c.​ Accidents & Technological Hazards: bahaya akibat kegagalan 
+teknis atau kecelakaan, seperti gangguan listrik, pendinginan, 
+kebakaran, jaringan, penyimpanan, dan perangkat keras. 
+3.​ Analisis risiko. ISO 22301:2019 menyerahkan penetapan kriteria penilaian 
+kepada organisasi. Karena itu, setiap risiko dinilai dengan skala 1-5 untuk 
+dua parameter. Likelihood (L) diukur dari frekuensi kejadian (1 = lebih
+
+=== HALAMAN 50 ===
+dari 5 tahun sekali, 5 = bulanan atau mingguan). Consequence (C) diukur 
+dari durasi gangguan layanan dan keparahan dampak (1 = kurang dari 15 
+menit, 5 = lumpuh total lebih dari 24 jam disertai kehilangan data masif). 
+4.​ Evaluasi risiko. Tingkat risiko dihitung dengan rumus Skor = L × C 
+(rentang 1-25), lalu dibandingkan dengan kriteria untuk menentukan risiko 
+yang memerlukan perlakuan: Rendah (1-4), Sedang (5-9), Tinggi (10-15), 
+dan Kritis (16-25). 
+5.​ Penentuan perlakuan dan keterkaitan dengan siklus kelangsungan. Setiap 
+risiko dipasangkan dengan kontrol mitigasi, baik yang sudah ada (existing) 
+maupun usulan. Risiko Kritis dan Tinggi diprioritaskan sebagai masukan 
+bagi Business Impact Analysis (penetapan MTD, RTO, dan RPO), 
+pemilihan strategi pemulihan, penyusunan rencana kelangsungan dan 
+pemulihan (DRP), serta program pengujian (exercise) sesuai klausul 8.3 
+sampai 8.5.
+
+=== HALAMAN 51 ===
+Tabel 3.1 Mini Risk Register Organisasi 
+ID 
+Kategori Bahaya 
+Ancaman / 
+Kejadian 
+Insiden 
+Terkait 
+Kerentanan 
+(Vulnerability) 
+L 
+C 
+Skor 
+Tingkat Risiko 
+Kontrol Mitigasi 
+Risiko 
+R-01 
+Accidents 
+& 
+Technological 
+Pemadaman 
+listrik 
+PLN 
+berkepanjang
+an (terutama 
+akhir pekan) 
+disertai 
+kegagalan 
+UPS/genset 
+Jalur 
+daya 
+tunggal (SPOF), 
+genset Gedung A 
+manual 
+dan 
+dikelola Sarpras 
+serta 
+terkadang 
+gagal 
+menyala, 
+tidak 
+ada 
+staf 
+pemantau 
+di 
+lokasi 
+saat 
+weekend 
+5 
+4 
+20 
+Kritis 
+Existing: UPS (transisi 
+200-500 ms, perawatan 
+harian). Usulan: ATS 
+ganda 
+mandiri, 
+monitoring daya IoT 
+dengan notifikasi ke 
+tim, SOP koordinasi 
+bahan bakar dan uji 
+genset dengan Sarpras
+
+=== HALAMAN 52 ===
+ID 
+Kategori Bahaya 
+Ancaman / 
+Kejadian 
+Insiden 
+Terkait 
+Kerentanan 
+(Vulnerability) 
+L 
+C 
+Skor 
+Tingkat Risiko 
+Kontrol Mitigasi 
+Risiko 
+R-02 
+Accidents 
+& 
+Technological 
+Kehilangan 
+data 
+permanen 
+akibat 
+kerusakan 
+fisik 
+ruang 
+server 
+atau 
+ransomware 
+yang 
+mengenkripsi 
+penyimpanan 
+lokal 
+Seluruh 
+backup 
+(NAS, 
+02.00 
+WITA, 
+rotasi 
+10-20 
+salinan) 
+berada di ruang 
+server 
+yang 
+sama, 
+belum 
+immutable, 
+belum 
+ada 
+backup 
+off-site 
+maupun DRC 
+4 
+5 
+20 
+Kritis 
+Existing: backup NAS 
+otomatis 
+harian. 
+Usulan: backup 3-2-1 
+dengan 
+replikasi 
+off-site 
+terenkripsi, 
+penguncian 
+backup 
+(immutable), integrasi 
+PDN/DRC, 
+uji 
+restorasi bulanan
+
+=== HALAMAN 53 ===
+ID 
+Kategori Bahaya 
+Ancaman / 
+Kejadian 
+Insiden 
+Terkait 
+Kerentanan 
+(Vulnerability) 
+L 
+C 
+Skor 
+Tingkat Risiko 
+Kontrol Mitigasi 
+Risiko 
+R-03 
+Accidents 
+& 
+Technological 
+Kegagalan 
+pendinginan 
+dan 
+overheating 
+ruang server 
+2 unit AC split 
+non-presisi 
+(±20°C, 
+±40% 
+RH) 
+tanpa 
+kontrol 
+kelembaban 
+otomatis, 
+tanpa 
+hot/cold aisle, isi 
+tray 
+kabel 
+90-95% 
+(ideal 
+40%) 
+4 
+4 
+16 
+Kritis 
+Usulan: sensor suhu 
+dan kelembaban IoT, 
+tirai termal PVC (cold 
+aisle), penataan ulang 
+kabel 
+dan 
+tray, 
+pengadaan 
+Precision 
+AC bertahap
+
+=== HALAMAN 54 ===
+ID 
+Kategori Bahaya 
+Ancaman / 
+Kejadian 
+Insiden 
+Terkait 
+Kerentanan 
+(Vulnerability) 
+L 
+C 
+Skor 
+Tingkat Risiko 
+Kontrol Mitigasi 
+Risiko 
+R-04 
+Human-caused 
+Keterlambata
+n 
+respons 
+insiden 
+di 
+luar 
+jam 
+kerja, 
+keterbatasan 
+SDM, 
+dan 
+ketiadaan 
+DRP teruji 
+13 personel (6 
+programmer), 
+pengetahuan 
+server 
+terpusat 
+pada 1-2 orang 
+(single point of 
+knowledge), jam 
+kerja 
+PNS 
+non-shift, belum 
+ada 
+pelatihan 
+tanggap darurat, 
+DRP 
+belum 
+teruji, belum ada 
+unit 
+audit 
+TI/manajemen 
+risiko 
+4 
+4 
+16 
+Kritis 
+Usulan: 
+pengesahan 
+DRP 
+dan SK Tim 
+Tanggap 
+Darurat, 
+runbook 
+pemulihan, 
+jadwal 
+piket/on-call 
+bergilir, pelatihan dan 
+tabletop exercise tiap 
+semester, dokumentasi 
+untuk 
+mengurangi 
+ketergantungan 
+individu
+
+=== HALAMAN 55 ===
+ID 
+Kategori Bahaya 
+Ancaman / 
+Kejadian 
+Insiden 
+Terkait 
+Kerentanan 
+(Vulnerability) 
+L 
+C 
+Skor 
+Tingkat Risiko 
+Kontrol Mitigasi 
+Risiko 
+R-05 
+Accidents 
+& 
+Technological 
+Overload 
+server 
+saat 
+periode kritis 
+(FRS/KRS 
+dan 
+input 
+nilai) 
+Kapasitas server 
+mendekati batas 
+pada 
+beban 
+puncak 
+(>7.000 
+mahasiswa 
+dan 
+400 
+dosen), 
+sistem pengganti 
+masih 
+dikembangkan 
+4 
+4 
+16 
+Kritis 
+Usulan: 
+penambahan 
+kapasitas 
+atau 
+load 
+balancing 
+menjelang 
+FRS/KRS, pembagian 
+jadwal akses bertahap, 
+pemantauan 
+beban 
+real-time
+
+=== HALAMAN 56 ===
+ID 
+Kategori Bahaya 
+Ancaman / 
+Kejadian 
+Insiden 
+Terkait 
+Kerentanan 
+(Vulnerability) 
+L 
+C 
+Skor 
+Tingkat Risiko 
+Kontrol Mitigasi 
+Risiko 
+R-06 
+Human-caused 
+Serangan 
+siber 
+(ransomware, 
+malware, 
+data breach, 
+web 
+defacement) 
+Riwayat 
+defacement situs 
+prodi oleh konten 
+judol, outsource 
+security 
+terkendala 
+kebijakan privasi 
+data, penanganan 
+breach 
+bergantung 
+koordinasi 
+dengan BSSN 
+4 
+4 
+16 
+Kritis 
+Usulan: WAF, patching 
+dan audit keamanan 
+aplikasi 
+rutin, 
+pembaruan 
+sistem, 
+backup 
+immutable, 
+SOP respons insiden 
+siber 
+dan 
+jalur 
+koordinasi BSSN
+
+=== HALAMAN 57 ===
+ID 
+Kategori Bahaya 
+Ancaman / 
+Kejadian 
+Insiden 
+Terkait 
+Kerentanan 
+(Vulnerability) 
+L 
+C 
+Skor 
+Tingkat Risiko 
+Kontrol Mitigasi 
+Risiko 
+R-07 
+Accidents 
+& 
+Technological 
+Kebakaran di 
+ruang server 
+(korsleting) 
+Tanpa 
+smoke 
+detector/VESDA 
+dan pemadam gas 
+bersih otomatis, 
+hanya 
+APAR 
+manual, ruang di 
+lantai dasar tanpa 
+pintu 
+darurat 
+khusus 
+3 
+5 
+15 
+Tinggi 
+Existing: 
+APAR 
+manual, CCTV 24 jam. 
+Usulan: APAR clean 
+agent, 
+sensor 
+asap 
+terintegrasi 
+sirine 
+alarm, jalur evakuasi 
+dan SOP kebakaran 
+R-08 
+Accidents 
+& 
+Technological 
+Kegagalan 
+serentak jalur 
+utama 
+ISP 
+dan 
+keterbatasan 
+kapasitas 
+failover 
+Starlink 
+Dual-route fiber 
+berasal dari satu 
+vendor (Telkom), 
+Starlink 
+hanya 
+mampu 
+komunikasi dasar 
+(seperti 
+WhatsApp) 
+3 
+4 
+12 
+Tinggi 
+Existing: 
+dual-route 
+fiber (Kilo 13 dan Kilo 
+15), 
+SRE 
+Telkom 
+standby 
+(respons 
+1 
+jam), failover otomatis 
+ke Starlink. Usulan: uji 
+failover 
+berkala, 
+evaluasi 
+bandwidth 
+cadangan 
+untuk 
+layanan prioritas
+
+=== HALAMAN 58 ===
+ID 
+Kategori Bahaya 
+Ancaman / 
+Kejadian 
+Insiden 
+Terkait 
+Kerentanan 
+(Vulnerability) 
+L 
+C 
+Skor 
+Tingkat Risiko 
+Kontrol Mitigasi 
+Risiko 
+R-09 
+Accidents 
+& 
+Technological 
+Kegagalan 
+perangkat 
+keras server 
+dan 
+kompleksitas 
+multi-basis 
+data 
+Server 
+beban 
+kerja 
+berkelanjutan, 
+banyak 
+jenis 
+database di server 
+on-premise 
+3 
+4 
+12 
+Tinggi 
+Usulan: 
+pemantauan 
+kesehatan 
+perangkat, 
+sparing/komponen 
+cadangan, 
+dokumentasi dan skrip 
+restore database, uji 
+restorasi berkala 
+R-10 
+Human-caused 
+Penurunan 
+performa 
+komponen 
+tidak 
+terdeteksi 
+akibat 
+ketiadaan log 
+pemeliharaan 
+dan baseline 
+SLA 
+Pemeriksaan 
+harian/bulanan 
+hanya 
+visual 
+tanpa log resmi, 
+As-Built 
+Drawing 
+belum 
+terkonfirmasi, 
+pengukuran 
+uptime SLA baru 
+tahap baseline 
+4 
+3 
+12 
+Tinggi 
+Usulan: 
+log 
+pemeliharaan 
+resmi 
+(UPS, suhu, storage), 
+penyusunan 
+As-Built 
+Drawing, 
+penetapan 
+baseline dan pelaporan 
+SLA uptime
+
+=== HALAMAN 59 ===
+ID 
+Kategori Bahaya 
+Ancaman / 
+Kejadian 
+Insiden 
+Terkait 
+Kerentanan 
+(Vulnerability) 
+L 
+C 
+Skor 
+Tingkat Risiko 
+Kontrol Mitigasi 
+Risiko 
+R-11 
+Human-caused 
+Akses 
+fisik 
+tanpa 
+izin 
+atau 
+human 
+error di ruang 
+server 
+Pintu 
+biasa 
+(belum 
+biometrik/kartu 
+pintar), tidak ada 
+log akses digital, 
+pengawasan 
+manual 
+2 
+4 
+8 
+Sedang 
+Existing: 
+akses 
+via 
+A101A yang dijaga 
+staf, 2 CCTV 24 jam. 
+Usulan: 
+kunci 
+elektronik 
+RFID/biometrik 
+dengan access log 
+R-12 
+Natural 
+Bencana 
+alam (gempa 
+bumi, banjir, 
+sambaran 
+petir) 
+Gedung A sudah 
+tahan banjir dan 
+berpenangkal 
+petir, 
+tetapi 
+failover 
+server 
+otomatis 
+untuk 
+dampak 
+gempa 
+belum ada 
+1 
+5 
+5 
+Sedang 
+Existing: desain tahan 
+banjir, penangkal petir. 
+Usulan: replikasi ke 
+PDN/DRC 
+eksternal, 
+proteksi 
+surge 
+dan 
+grounding berkala
+
+=== HALAMAN 60 ===
+3.2 Identifikasi Vital Business Functions (VBF) 
+Fungsi bisnis vital (Vital Business Functions) diidentifikasi dari layanan UPA TIK 
+yang menopang tridharma ITK. Setiap fungsi diklasifikasikan ke dalam empat 
+kategori Critical Business Process (CBP) berdasarkan dampak operasional bila 
+layanan terhenti, ketergantungan layanan lain padanya, dan kepekaan terhadap 
+kalender akademik. Klasifikasi ini menjadi dasar penetapan prioritas pemulihan, 
+MTD, RTO, dan RPO pada tahap BIA.
+
+=== HALAMAN 61 ===
+Tabel 3.2 Pemetaan Vital Business Functions dan Klasifikasi Proses Bisnis 
+Kategori CBP 
+Karakteristik Dampak 
+Proses Bisnis Organisasi 
+Sistem / Aplikasi TI 
+Pendukung 
+Toleransi 
+Downtime 
+Mission-Critical 
+Gangguan memutus akses 
+ke seluruh sistem dan 
+melumpuhkan 
+layanan 
+akademik secara langsung 
+dan masif. Berdampak 
+pada kalender akademik, 
+data transaksi, reputasi, 
+dan kepatuhan regulasi. 
+Kerugian mencapai Rp 
+15-40 juta pada gangguan 
+4-8 jam. 
+1.​ Infrastruktur jaringan inti 
+dan gerbang akses internet 
+kampus 
+2.​ Registrasi akademik dan 
+pengisian FRS/KRS 
+3.​ Autentikasi terpadu (SSO) 
+akses layanan kampus 
+Jaringan data (fiber optik Telkom 
+dual-route, 
+Starlink, 
+jaringan 
+kampus) 
+Gerbang ITK (SIAKAD dan SSO 
+Gateway) 
+Infrastruktur 
+penopang: 
+server 
+on-premise, sistem basis data, 
+UPS dan genset, pendinginan, 
+NAS backup 
+MTD 4-8 jam 
+(jaringan inti 4 
+jam; Gerbang 
+ITK/SIAKAD/
+SSO 8 jam)
+
+=== HALAMAN 62 ===
+Kategori CBP 
+Karakteristik Dampak 
+Proses Bisnis Organisasi 
+Sistem / Aplikasi TI 
+Pendukung 
+Toleransi 
+Downtime 
+Essential 
+Gangguan 
+menghambat 
+proses pembelajaran dan 
+penilaian 
+serta 
+menimbulkan 
+kerugian 
+operasional 
+signifikan, 
+tetapi 
+masih 
+dapat 
+disiasati 
+sementara 
+(penyesuaian tenggat oleh 
+dosen, kanal komunikasi 
+cadangan). 
+Dampak 
+regulasi dan akreditasi 
+muncul bila berlanjut. 
+1.​ Perkuliahan 
+daring 
+dan 
+evaluasi belajar 
+2.​ Pengelolaan kurikulum dan 
+penilaian 
+hasil 
+belajar 
+dosen 
+(termasuk 
+input 
+nilai) 
+3.​ Komunikasi 
+kedinasan 
+resmi civitas akademika 
+LMS (Moodle ITK) 
+SIMKUR 
+Email institusional (@itk.ac.id) 
+MTD 12-24 
+jam 
+(LMS 12 jam 
+SIMKUR dan 
+email 24 jam) 
+Necessary 
+Gangguan 
+menurunkan 
+efisiensi dan kenyamanan 
+layanan, 
+tetapi 
+tidak 
+menghentikan 
+proses 
+akademik inti dan dapat 
+dialihkan ke mekanisme 
+manual. 
+1.​ Pelayanan 
+bantuan 
+dan 
+pengaduan gangguan 
+2.​ Persuratan dan disposisi 
+daring 
+3.​ Layanan tes bahasa (IAET) 
+Helpdesk (helpdesk.itk.ac.id) 
+E-Office 
+SIM IAET 
+MTD 24-48 
+jam 
+(Helpdesk 24 
+jam, E-Office 
+dan SIM IAET 
+48 jam)
+
+=== HALAMAN 63 ===
+Kategori CBP 
+Karakteristik Dampak 
+Proses Bisnis Organisasi 
+Sistem / Aplikasi TI 
+Pendukung 
+Toleransi 
+Downtime 
+Non-Essential 
+Gangguan hampir tidak 
+berdampak 
+pada 
+operasional akademik dan 
+dapat 
+ditunda 
+tanpa 
+kerugian berarti. 
+1.​ Publikasi 
+informasi 
+program studi 
+2.​ Layanan 
+perpustakaan 
+digital 
+3.​ Pemantauan 
+internal 
+kondisi layanan 
+Website 
+program 
+studi 
+(prodi.itk.ac.id) 
+SIM Perpustakaan 
+Dashboard monitoring internal 
+MTD ≥ 72 jam 
+(website 
+program studi 
+72 jam)
+
+=== HALAMAN 64 ===
+3.3 Analisis Dampak Bisnis Kualitatif dan Kuantitatif 
+Analisis Dampak Bisnis (Business Impact Analysis / BIA) merupakan 
+metode evaluasi sistematis yang dilakukan untuk mengidentifikasi, mengukur, dan 
+memperkirakan konsekuensi finansial kuantitatif serta konsekuensi non-finansial 
+kualitatif yang dialami institusi akibat berhentinya fungsi-fungsi operasional vital. 
+Sesuai dengan kerangka kerja standar internasional ISO 22301:2019 klausul 8.2.2, 
+analisis dampak bisnis menjadi landasan utama bagi perumusan strategi 
+kesinambungan bisnis dan penetapan prioritas alokasi sumber daya pemulihan. 
+Pada lingkungan perguruan tinggi negeri seperti Institut Teknologi Kalimantan 
+(ITK), kerugian yang ditimbulkan oleh kegagalan teknologi informasi bersifat 
+multidimensional: kerugian tidak hanya dinilai dari nilai moneter langsung seperti 
+biaya bahan bakar solar genset darurat atau pengadaan suku cadang perangkat 
+keras pengganti, melainkan berakar kuat pada kerugian reputasional kelembagaan, 
+hilangnya kepercayaan publik dan calon mahasiswa baru, penundaan jadwal 
+akademik ribuan sivitas akademika, hingga ancaman sanksi hukum dari 
+kementerian pembina atas ketidakpatuhan tata kelola SPBE dan pelindungan data 
+pribadi. 
+Dampak disrupsi berkembang secara bertingkat dan menunjukkan pola 
+eskalasi eksponensial seiring bertambahnya durasi waktu henti layanan 
+(downtime). Pada jendela waktu awal di bawah 2 jam, dampak operasional 
+umumnya masih dapat dikendalikan dan diserap melalui koordinasi informal 
+antarpengguna tanpa memicu keresahan masal. Namun, saat gangguan berlanjut 
+memasuki rentang waktu 2 hingga 8 jam, khususnya bila terjadi bertepatan 
+dengan periode krusial kalender akademik seperti pekan pengisian Formulir 
+Rencana Studi (FRS/KRS) atau batas akhir penginputan nilai yudisium dosen, 
+kekacauan operasional mulai merembet ke seluruh fakultas, memicu lonjakan 
+aduan keluhan mahasiswa, serta memicu sorotan tajam di kanal media sosial. 
+Apabila disrupsi melampaui 24 jam, institusi menghadapi status darurat penuh 
+yang memaksa Rektorat menerbitkan surat keputusan perpanjangan kalender 
+akademik, menghadapi risiko investigasi pelanggaran hukum berdasarkan
+
+=== HALAMAN 65 ===
+Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU 
+PDP), serta menanggung lonjakan biaya pemulihan darurat (emergency 
+procurement cost) yang sangat membebani kas institusi. 
+Untuk menyajikan analisis yang komprehensif dan objektif, evaluasi dampak 
+kuantitatif moneter serta uraian dampak kualitatif operasional, reputasi, dan 
+kepatuhan hukum dipetakan secara terstruktur berdasarkan masing-masing Proses 
+Bisnis Kritis (Critical Business Processes / CBP) dan interval rentang waktu 
+gangguannya pada Tabel 3.3 berikut:
+
+=== HALAMAN 66 ===
+Tabel 3.3 Analisis Dampak Bisnis Kualitatif dan Kuantitatif 
+Proses Bisnis Kritis 
+(CBP) 
+Rentang 
+Waktu 
+Gangguan 
+Dampak Kuantitatif 
+Finansial (Rp) 
+Dampak Kualitatif Reputasi & 
+Operasional 
+Dampak Regulasi & 
+Hukum 
+Registrasi 
+Akademik 
+& 
+Pengisian 
+FRS/KRS 
+(Gerbang 
+ITK 
+/ 
+SIAKAD) 
+< 2 Jam 
+Rp 0 – Rp 2.500.000 
+(Biaya operasional lembur 
+awal 
+staf 
+teknis 
+dan 
+konsumsi 
+penanganan 
+darurat). 
+Akses sistem melambat; antrean 
+pengisian rencana studi tersendat; 
+mahasiswa mulai mengeluhkan akses 
+di grup angkatan; operasional masih 
+dapat ditoleransi jika terjadi di luar 
+jam sibuk. 
+Belum ada pelanggaran 
+regulasi eksternal; 
+penanganan insiden masih 
+berada dalam batas 
+toleransi operasional wajar 
+(acceptable downtime). 
+ 
+2 – 4 Jam 
+Rp 
+5.000.000 
+– 
+Rp 
+15.000.000 
+(Biaya pengadaan logistik 
+penanganan posko krisis 
+dan 
+kompensasi 
+teknis 
+lembur). 
+Akses terhenti total; mahasiswa masa 
+FRS/KRS panik karena kuota kelas 
+terkunci; aduan tiket helpdesk 
+melonjak drastis hingga melebihi 50 
+tiket; dosen wali tidak dapat 
+menyetujui KRS. 
+Potensi teguran lisan dari 
+pimpinan fakultas; 
+pimpinan jurusan meminta 
+klarifikasi jadwal 
+penyesuaian kegiatan 
+perwalian mahasiswa.
+
+=== HALAMAN 67 ===
+Proses Bisnis Kritis 
+(CBP) 
+Rentang 
+Waktu 
+Gangguan 
+Dampak Kuantitatif 
+Finansial (Rp) 
+Dampak Kualitatif Reputasi & 
+Operasional 
+Dampak Regulasi & 
+Hukum 
+ 
+4 – 8 Jam 
+Rp 
+20.000.000 
+– 
+Rp 
+40.000.000 
+(Pengadaan darurat suku 
+cadang/server, 
+jasa 
+konsultasi 
+teknis 
+basis 
+data, 
+dan 
+konsumsi 
+posko). 
+Krisis operasional akademik meluas; 
+masa pengisian FRS terhenti total; 
+gelombang protes mahasiswa meluas 
+di media sosial kampus; reputasi ITK 
+sebagai kampus teknologi di kawasan 
+IKN tercoreng; Rektorat memanggil 
+pimpinan unit. 
+Keterlambatan jadwal 
+pengesahan rencana studi; 
+pelanggaran batas kalender 
+akademik internal; desakan 
+penerbitan Surat Keputusan 
+perpanjangan masa FRS 
+oleh Rektorat. 
+ 
+8 – 24 Jam 
+Rp 
+50.000.000 
+– 
+Rp 
+100.000.000 
+(Kompensasi 
+perpanjangan operasional 
+semester, 
+biaya 
+audit 
+forensik data, dan jasa 
+vendor ahli). 
+Seluruh jadwal perkuliahan semester 
+baru terancam mundur; data 
+kependudukan akademik terancam 
+tidak sinkron; kredibilitas sistem 
+informasi ITK dipertanyakan publik 
+dan orang tua mahasiswa. 
+Keterlambatan sinkronisasi 
+pelaporan data registrasi 
+awal semester ke PDDikti 
+Kemendiktisaintek; potensi 
+sanksi administratif dan 
+pengawasan dari 
+kementerian.
+
+=== HALAMAN 68 ===
+Proses Bisnis Kritis 
+(CBP) 
+Rentang 
+Waktu 
+Gangguan 
+Dampak Kuantitatif 
+Finansial (Rp) 
+Dampak Kualitatif Reputasi & 
+Operasional 
+Dampak Regulasi & 
+Hukum 
+ 
+> 24 Jam 
+> Rp 150.000.000 
+(Rekonstruksi total data 
+transaksi akademik, biaya 
+pendampingan 
+hukum, 
+dan 
+audit 
+forensik 
+independen). 
+Disrupsi operasional katastropik; 
+ribuan mahasiswa terancam tertunda 
+studinya; kredibilitas institusi hancur 
+di tingkat nasional yang 
+membutuhkan pemulihan 
+bertahun-tahun; mosi tidak percaya 
+sivitas akademika terhadap keandalan 
+sistem kampus. 
+Potensi sanksi hukum berat 
+dan investigasi formal atas 
+dugaan kelalaian 
+perlindungan data pribadi 
+sesuai UU No. 27/2022 dan 
+PP No. 71/2019; ancaman 
+peninjauan akreditasi 
+program studi. 
+Infrastruktur 
+Jaringan 
+Inti 
+& 
+Gerbang 
+Akses 
+Internet Kampus 
+< 2 Jam 
+Rp 
+500.000 
+– 
+Rp 
+2.000.000 
+(Biaya 
+koordinasi 
+operasional 
+teknisi 
+jaringan dan bahan bakar 
+genset awal). 
+Akses internet kampus terputus di 
+beberapa gedung; staf dan dosen 
+beralih menggunakan kuota seluler 
+mandiri (tethering); aduan awal 
+mulai masuk ke tim helpdesk. 
+Belum berdampak pada 
+kepatuhan hukum; 
+pemutusan sementara 
+masih berada dalam rentang 
+toleransi pemeliharaan 
+jaringan penyedia layanan 
+(ISP SLA).
+
+=== HALAMAN 69 ===
+Proses Bisnis Kritis 
+(CBP) 
+Rentang 
+Waktu 
+Gangguan 
+Dampak Kuantitatif 
+Finansial (Rp) 
+Dampak Kualitatif Reputasi & 
+Operasional 
+Dampak Regulasi & 
+Hukum 
+ 
+2 – 4 Jam 
+Rp 
+5.000.000 
+– 
+Rp 
+12.000.000 
+(Biaya 
+BBM 
+genset 
+kampus secara intensif dan 
+pengerahan teknisi darurat 
+Telkom SRE). 
+Seluruh laboratorium komputer dan 
+administrasi perkantoran Gedung A 
+hingga Gedung Terpadu lumpuh; 
+perkuliahan daring dan layanan 
+administrasi terhenti seketika. 
+Teguran operasional 
+internal dari pimpinan unit 
+kerja; kegiatan dinas 
+berbasis internet kampus 
+terganggu. 
+ 
+4 – 8 Jam 
+Rp 
+15.000.000 
+– 
+Rp 
+35.000.000 
+(Aktivasi 
+darurat 
+sambungan satelit Starlink 
+kapasitas penuh dan sewa 
+jalur FO perbaikan cepat). 
+Seluruh sistem komputasi di pusat 
+data Gedung A tidak dapat dijangkau 
+dari luar jaringan kampus; portal 
+publik institusi padam total; 
+hilangnya jam kerja produktif ratusan 
+staf dan dosen. 
+Pelanggaran standar 
+perjanjian tingkat layanan 
+(Service Level Agreement / 
+SLA) institusi; penundaan 
+pengiriman dokumen 
+kedinasan berbasis portal 
+daring kementerian.
+
+=== HALAMAN 70 ===
+Proses Bisnis Kritis 
+(CBP) 
+Rentang 
+Waktu 
+Gangguan 
+Dampak Kuantitatif 
+Finansial (Rp) 
+Dampak Kualitatif Reputasi & 
+Operasional 
+Dampak Regulasi & 
+Hukum 
+ 
+> 8 Jam 
+Rp 
+40.000.000 
+– 
+Rp 
+80.000.000 
+(Penggantian 
+modul 
+perangkat 
+keras 
+core 
+switch/router yang rusak 
+fisik 
+dan 
+penalti 
+operasional). 
+Kelumpuhan total infrastruktur 
+digital institusi sepanjang hari kerja; 
+seluruh perkuliahan daring dan 
+kegiatan administrasi kampus 
+terhenti total; pemberitaan negatif di 
+media lokal Kalimantan Timur. 
+Teguran formal dari 
+kementerian pembina atas 
+ketidaktersediaan gerbang 
+informasi publik; 
+penurunan indeks 
+kematangan penerapan 
+SPBE institusi. 
+Penyelenggaraan 
+Perkuliahan Daring 
+& Evaluasi Belajar 
+(LMS ITK) 
+< 4 Jam 
+Rp 0 – Rp 2.000.000 
+(Pemeriksaan 
+log 
+web 
+server LMS dan optimasi 
+koneksi database). 
+Mahasiswa tidak dapat mengunduh 
+materi ajar perkuliahan harian atau 
+mengunggah tugas terstruktur yang 
+tenggat waktunya bersamaan; dosen 
+menunda kuis daring berkala. 
+Penyesuaian batas waktu 
+pengunggahan tugas secara 
+mandiri oleh dosen 
+pengampu; belum ada 
+dampak kepatuhan 
+institusional.
+
+=== HALAMAN 71 ===
+Proses Bisnis Kritis 
+(CBP) 
+Rentang 
+Waktu 
+Gangguan 
+Dampak Kuantitatif 
+Finansial (Rp) 
+Dampak Kualitatif Reputasi & 
+Operasional 
+Dampak Regulasi & 
+Hukum 
+ 
+4 – 8 Jam 
+Rp 
+3.000.000 
+– 
+Rp 
+10.000.000 
+(Biaya 
+lembur 
+staf 
+pengembang sistem dan 
+pembersihan 
+antrean 
+cache server). 
+Seluruh sesi perkuliahan daring yang 
+terjadwal batal; presensi kehadiran 
+perkuliahan mahasiswa tidak terekam 
+otomatis; aduan ketidakpuasan dosen 
+meningkat tajam. 
+Pelanggaran standar 
+operasional proses 
+pembelajaran daring; 
+Gugus Penjaminan Mutu 
+(GPM) mencatat 
+ketidaktercapaian jam 
+efektif perkuliahan. 
+ 
+> 8 Jam 
+Rp 
+15.000.000 
+– 
+Rp 
+30.000.000 
+(Penyediaan instans cloud 
+compute 
+darurat 
+untuk 
+penampungan 
+sementara 
+server LMS). 
+Penundaan pekan ujian daring (UTS 
+atau UAS); risiko kebocoran lembar 
+ujian bila dialihkan melalui kanal 
+pesan instan non-resmi; kerugian hak 
+pembelajaran lebih dari 7.000 
+mahasiswa aktif. 
+Potensi sanksi penurunan 
+skor audit mutu akademik 
+internal; risiko penurunan 
+nilai akreditasi dari 
+LAM-INFOKOM atau 
+BAN-PT terkait 
+ketersediaan fasilitas 
+pembelajaran digital.
+
+=== HALAMAN 72 ===
+Proses Bisnis Kritis 
+(CBP) 
+Rentang 
+Waktu 
+Gangguan 
+Dampak Kuantitatif 
+Finansial (Rp) 
+Dampak Kualitatif Reputasi & 
+Operasional 
+Dampak Regulasi & 
+Hukum 
+Pengelolaan 
+Kurikulum 
+& 
+Penilaian 
+Hasil 
+Belajar 
+Dosen 
+(SIMKUR) 
+< 8 Jam 
+Rp 0 – Rp 2.500.000 
+(Pengecekan 
+integritas 
+skema database nilai dan 
+verifikasi file cadangan). 
+Dosen tertunda memasukkan nilai 
+Capaian Pembelajaran Lulusan 
+(CPL) mahasiswa; dampak 
+operasional masih minimal jika 
+terjadi di luar masa sidang yudisium. 
+Belum berdampak hukum 
+eksternal; penundaan masih 
+berada dalam rentang 
+toleransi kalender input 
+nilai dosen. 
+ 
+8 – 24 Jam 
+Rp 
+5.000.000 
+– 
+Rp 
+15.000.000 
+(Restorasi dump database 
+nilai oleh administrator 
+basis data dan kompensasi 
+lembur). 
+Keterlambatan penerbitan Kartu 
+Hasil Studi (KHS); pelaksanaan 
+sidang yudisium kelulusan 
+mahasiswa tertunda; kepanikan calon 
+wisudawan yang memerlukan 
+transkrip untuk melamar pekerjaan 
+atau beasiswa. 
+Peringatan administratif 
+dari Lembaga 
+Pengembangan 
+Pembelajaran dan 
+Penjaminan Mutu (LP3M); 
+penundaan pengumuman 
+kelulusan resmi tingkat 
+fakultas.
+
+=== HALAMAN 73 ===
+Proses Bisnis Kritis 
+(CBP) 
+Rentang 
+Waktu 
+Gangguan 
+Dampak Kuantitatif 
+Finansial (Rp) 
+Dampak Kualitatif Reputasi & 
+Operasional 
+Dampak Regulasi & 
+Hukum 
+ 
+> 24 Jam 
+Rp 
+20.000.000 
+– 
+Rp 
+50.000.000 
+(Biaya pembentukan tim 
+verifikasi 
+nilai 
+manual 
+ad-hoc dan audit transkrip 
+fisik). 
+Seluruh data penilaian mahasiswa 
+satu semester tertahan; ancaman 
+keterlambatan penerbitan ijazah dan 
+penomoran ijazah nasional (PIN); 
+kerugian moril bagi lulusan baru 
+ITK. 
+Pelanggaran batas akhir 
+pelaporan data nilai dan 
+transkrip kelulusan ke 
+PDDikti 
+Kemendiktisaintek; risiko 
+pembekuan kuota beasiswa 
+dan sanksi akreditasi 
+program studi. 
+Autentikasi 
+Terpadu & Pos-el 
+Kedinasan (SSO & 
+Webmail ITK) 
+< 8 Jam 
+Rp 0 – Rp 2.000.000 
+(Restart layanan direktori 
+LDAP dan pembersihan 
+mail queue server). 
+Pengguna tidak dapat masuk (login) 
+ke portal layanan turunan kampus; 
+pesan pos-el resmi tertahan di 
+antrean; koordinasi surat-menyurat 
+dinas mengalami keterlambatan 
+sesaat. 
+Belum ada konsekuensi 
+regulasi eksternal; 
+korespondensi darurat 
+dialihkan melalui kanal 
+pos-el cadangan.
+
+=== HALAMAN 74 ===
+Proses Bisnis Kritis 
+(CBP) 
+Rentang 
+Waktu 
+Gangguan 
+Dampak Kuantitatif 
+Finansial (Rp) 
+Dampak Kualitatif Reputasi & 
+Operasional 
+Dampak Regulasi & 
+Hukum 
+ 
+> 8 Jam 
+Rp 
+5.000.000 
+– 
+Rp 
+20.000.000 
+(Pemulihan 
+kapasitas 
+penyimpanan mail server 
+dan konfigurasi ulang MX 
+record darurat). 
+Surat dinas penting dari kementerian 
+dan undangan kerja sama penelitian 
+mitra industri tidak dapat diterima; 
+verifikasi berkas daring mahasiswa 
+baru terhenti; citra tata kelola 
+birokrasi kampus menurun. 
+Keterlambatan merespons 
+instruksi dinas kementerian 
+yang memiliki batas waktu 
+ketat; potensi sanksi 
+administratif keterlambatan 
+tata persuratan dinas. 
+Pelayanan Bantuan 
+& 
+Pengaduan 
+Gangguan 
+(Helpdesk ITK) 
+< 12 Jam 
+Rp 0 – Rp 1.500.000 
+(Penyediaan 
+pulsa 
+dan 
+alokasi kanal nomor pesan 
+instan 
+darurat 
+bagi 
+operator). 
+Rata-rata 30 permohonan tiket harian 
+terhenti; mahasiswa tidak dapat 
+mengajukan permohonan pemulihan 
+kata sandi (reset password); dialihkan 
+sementara ke nomor kontak posko 
+alternatif. 
+Belum ada dampak regulasi 
+eksternal; penanganan 
+ditangani melalui prosedur 
+manual posko tanggap 
+darurat UPA TIK.
+
+=== HALAMAN 75 ===
+Proses Bisnis Kritis 
+(CBP) 
+Rentang 
+Waktu 
+Gangguan 
+Dampak Kuantitatif 
+Finansial (Rp) 
+Dampak Kualitatif Reputasi & 
+Operasional 
+Dampak Regulasi & 
+Hukum 
+ 
+> 12 Jam 
+Rp 
+3.000.000 
+– 
+Rp 
+10.000.000 
+(Pengaktifan 
+instans 
+helpdesk 
+berbasis 
+komputasi 
+awan 
+sementara 
+untuk 
+menampung tiket darurat). 
+Penumpukan aduan kendala teknis 
+darurat dari civitas akademika tidak 
+tertangani; waktu tanggap keluhan 
+(ticket response time) melonjak 
+melampaui standar mutu; rasa 
+frustrasi pengguna meningkat. 
+Pelanggaran standar 
+operasional pelayanan 
+informasi publik dan 
+penurunan indeks kepuasan 
+pengguna sistem informasi 
+kampus.
+
+=== HALAMAN 76 ===
+3.4 Matriks Parameter Pemulihan Kritis 
+Penetapan parameter pemulihan kritis merupakan luaran kuantitatif utama 
+dari tahapan Business Impact Analysis (BIA) yang menghubungkan antara 
+toleransi keberlangsungan bisnis dengan kesiapan teknis pemulihan infrastruktur 
+teknologi informasi di UPA TIK ITK. Mengacu pada kerangka standar 
+internasional ISO 22301:2019 (Security and resilience – Business continuity 
+management systems) dan pedoman sistem informasi NIST SP 800-34 Revisi 1, 
+perumusan ambang batas pemulihan diukur melalui empat metrik: 
+1.​ Maximum Tolerable Downtime (MTD): Batas waktu penghentian layanan 
+maksimum mutlak yang dapat ditoleransi oleh pimpinan institusi sebelum 
+disrupsi memicu kegagalan operasional permanen, kerugian finansial 
+masif, 
+pelanggaran 
+kepatuhan 
+regulasi 
+hukum 
+pemerintah 
+(UU 
+Perlindungan Data Pribadi No. 27/2022 dan PP No. 71/2019), maupun 
+kerusakan fatal pada reputasi publik ITK. 
+2.​ Recovery Time Objective (RTO): Target durasi waktu maksimum yang 
+ditetapkan bagi tim teknis UPA TIK untuk memulihkan, mengonfigurasi 
+ulang, dan mengaktifkan kembali fungsi komputasi, sistem aplikasi, serta 
+basis data ke kondisi operasional setelah deklarasi insiden/bencana 
+diaktifkan. 
+3.​ Recovery Point Objective (RPO): Batas toleransi kehilangan data transaksi 
+maksimum yang masih dapat diterima oleh manajemen institusi, yang 
+diukur dalam satuan waktu ke belakang sejak insiden terjadi hingga titik 
+rekaman data cadangan (backup) terakhir yang berhasil diselamatkan 
+secara utuh tanpa korupsi berkas. 
+4.​ Work Recovery Time (WRT): Alokasi durasi waktu yang dibutuhkan oleh 
+staf administrator dan programmer UPA TIK setelah infrastruktur server 
+menyala kembali untuk melakukan pengujian integritas basis data, 
+rekonsiliasi data transaksi manual selama masa henti, verifikasi 
+konsistensi relasional (MSSQL, MySQL, MariaDB), serta pengujian
+
+=== HALAMAN 77 ===
+fungsionalitas menyeluruh (sanity check) sebelum portal dibuka kembali 
+bagi sivitas akademika. 
+Secara metodologis, perumusan parameter pemulihan pada UPA TIK ITK 
+mengikat secara matematis melalui prinsip ketidaksamaan kontinjensi sistem: 
+RPO ≤ RTO < MTD 
+RTO + WRT ≤ MTD 
+Berdasarkan data wawancara bersama pimpinan dan staf teknis UPA TIK 
+serta analisis beban operasional kampus, seluruh layanan sistem informasi 
+dikelompokkan ke dalam tiga hierarki prioritas pemulihan (Recovery Priority 
+Tiering): 
+1.​ Tier 1 (Mission-Critical): Layanan fondasi infrastruktur dan gerbang 
+akademik yang jika terhenti akan melumpuhkan seluruh aktivitas kampus 
+secara cepat. 
+2.​ Tier 2 (Business-Critical): Layanan penunjang perkuliahan dan kurikulum 
+reguler yang memiliki toleransi henti singkat tanpa menghentikan legalitas 
+operasional secara langsung. 
+3.​ Tier 3 (Supporting / Non-Critical): Layanan administratif pendukung dan 
+portal publik yang dapat dialihkan sementara ke mekanisme penanganan 
+manual darurat. 
+ 
+Gambar 3.1 Hubungan Parameter Pemulihan (MTTR, WRT, RTO, MTD) 
+Matriks penetapan parameter pemulihan kritis bagi seluruh layanan TIK 
+UPA TIK ITK disajikan pada Tabel 3.4 berikut:
+
+=== HALAMAN 78 ===
+Tabel 3.4 Matriks Parameter Pemulihan Kritis (RTO, RPO, WRT, MTD, 
+MTTR) 
+No 
+Nama Layanan 
+/ Sistem 
+Informasi 
+Kategori 
+Prioritas 
+(Tiering) 
+MTD 
+(Jam) 
+RTO 
+(Jam) 
+RPO 
+(Jam) 
+WRT 
+(Jam) 
+PIC 
+Justifikasi Bisnis 
+& Dampak 
+Operasional Riil 
+1 
+Infrastruktur 
+Jaringan Inti & 
+Internet 
+Gateway 
+Tier 1 
+(Mission-Critical
+) 
+4 Jam 
+1 Jam 
+0 Jam 
+(Real-ti
+me) 
+1 Jam 
+Tim 
+Jaringa
+n & 
+SRE 
+Telkom 
+Disrupsi 
+konektivitas 
+memutus total 
+akses ke seluruh 
+aplikasi lokal 
+maupun cloud. 
+Ditopang 
+dual-route FO 
+Telkom (Kilo 13 
+& 15) dan 
+cadangan satelit 
+Starlink. 
+2 
+Gerbang ITK 
+(SIAKAD & 
+SSO Gateway) 
+Tier 1 
+(Mission-Critical
+) 
+8 Jam 
+3 Jam ≤ 2 Jam 2 Jam 
+Tim 
+Progra
+mmer 
+& 
+Admin 
+DB 
+Portal digital 
+terpadu 7.000+ 
+mahasiswa. 
+Kelumpuhan saat 
+masa FRS/KRS 
+memicu 
+penumpukan 
+beban akses 
+ekstrem, 
+kepanikan 
+massal, dan 
+keterlambatan 
+semester. 
+3 
+Platform 
+E-Learning 
+(LMS Moodle 
+ITK) 
+Tier 2 
+(Business-Critica
+l) 
+12 Jam 4 Jam ≤ 4 Jam 2 Jam 
+Tim 
+Pengem
+bang 
+Aplikas
+i 
+Media 
+perkuliahan 
+daring harian, 
+kuis, dan 
+pengumpulan 
+tugas. Jika 
+padam, aktivitas 
+belajar-mengajar 
+terjadwal tertunda 
+dan menurunkan
+
+=== HALAMAN 79 ===
+No 
+Nama Layanan 
+/ Sistem 
+Informasi 
+Kategori 
+Prioritas 
+(Tiering) 
+MTD 
+(Jam) 
+RTO 
+(Jam) 
+RPO 
+(Jam) 
+WRT 
+(Jam) 
+PIC 
+Justifikasi Bisnis 
+& Dampak 
+Operasional Riil 
+produktivitas 
+dosen/mahasiswa. 
+4 
+Sistem 
+Informasi 
+Kurikulum 
+(SIMKUR) 
+Tier 2 
+(Business-Critica
+l) 
+24 Jam 6 Jam 
+≤ 12 
+Jam 
+3 Jam 
+Tim 
+SIM & 
+Data 
+Akade
+mik 
+Platform evaluasi 
+CPL dan input 
+nilai akhir oleh 
+400 dosen. 
+Sangat kritis 
+menjelang 
+tenggat yudisium 
+dan sinkronisasi 
+data pelaporan ke 
+PDDikti 
+Kemendikbudrist
+ek. 
+5 
+Email 
+Institusional 
+(@itk.ac.id) 
+Tier 2 
+(Business-Critica
+l) 
+24 Jam 6 Jam 
+≤ 12 
+Jam 
+2 Jam 
+Tim 
+Infrastr
+uktur 
+Server 
+Saluran 
+komunikasi 
+kedinasan resmi, 
+verifikasi akun 
+akademik, dan 
+persuratan 
+antarkementerian/
+lembaga mitra 
+eksternal. 
+6 
+E-Office 
+(Persuratan & 
+Disposisi 
+Daring) 
+Tier 3 
+(Supporting) 
+48 Jam 12 Jam 
+≤ 24 
+Jam 
+4 Jam 
+Subbagi
+an Tata 
+Usaha 
+& IT 
+Tata kelola 
+administrasi surat 
+dinas internal; 
+jika sistem henti, 
+proses persuratan 
+mendesak dapat 
+dialihkan 
+sementara 
+menggunakan 
+nota fisik/tanda 
+tangan basah.
+
+=== HALAMAN 80 ===
+No 
+Nama Layanan 
+/ Sistem 
+Informasi 
+Kategori 
+Prioritas 
+(Tiering) 
+MTD 
+(Jam) 
+RTO 
+(Jam) 
+RPO 
+(Jam) 
+WRT 
+(Jam) 
+PIC 
+Justifikasi Bisnis 
+& Dampak 
+Operasional Riil 
+7 
+SIM IAT 
+(Sistem Uji 
+Bahasa UPA 
+Bahasa) 
+Tier 3 
+(Supporting) 
+48 Jam 12 Jam 
+≤ 24 
+Jam 
+3 Jam 
+Tim IT 
+Support 
+& UPA 
+Bahasa 
+Aplikasi uji 
+kemampuan 
+bahasa asing 
+mahasiswa; jika 
+terjadi gangguan 
+teknis, jadwal 
+sesi tes dapat 
+dijadwalkan 
+ulang 
+(rescheduling) 
+tanpa denda 
+finansial. 
+8 
+Subdomain & 
+Portal Profil 
+(prodi.itk.ac.id) 
+Tier 3 
+(Supporting) 
+72 Jam 24 Jam 
+≤ 24 
+Jam 
+4 Jam 
+IT 
+Support 
+& Web 
+Admini
+strator 
+Media publikasi 
+informasi publik 
+dan profil 
+program studi; 
+penanganan dapat 
+ditunda hingga 
+sistem inti 
+akademik (core 
+systems) berhasil 
+dinormalisasi. 
+9 
+Helpdesk 
+Layanan UPA 
+TIK 
+Tier 3 
+(Supporting) 
+24 Jam 6 Jam 
+≤ 12 
+Jam 
+2 Jam 
+Staf 
+Helpdes
+k UPA 
+TIK 
+Kanal 
+penerimaan 
+keluhan teknis 
+pengguna; selama 
+sistem luring, 
+pelaporan darurat 
+dialihkan melalui 
+nomor kontak 
+WhatsApp 
+darurat unit. 
+ 
+Berdasarkan matriks parameter di atas, UPA TIK ITK menetapkan strategi 
+pemulihan berjenjang tiga fase guna memastikan alokasi sumber daya komputasi 
+dan personel darurat terfokus secara presisi:
+
+=== HALAMAN 81 ===
+1.​ Fase Tanggap Segera (Jam ke-0 hingga Jam ke-4 – Pemulihan Tier 1​
+Prioritas pertama difokuskan pada pemulihan konektivitas fisik jaringan 
+transmisi dan peluncuran ulang kluster server Gerbang ITK. RTO yang 
+ditetapkan sebesar 3 jam dengan WRT 2 jam memastikan bahwa dalam 
+kurun waktu 5 jam pascabencana, layanan autentikasi tunggal (Single 
+Sign-On) dan portal akademik sudah kembali melayani transaksi 
+mahasiswa sebelum ambang MTD (8 jam) terlampaui. 
+2.​ Fase Pemulihan Operasional Akademik (Jam ke-4 hingga Jam ke-12 – 
+Pemulihan Tier 2)​
+Setelah gerbang transmisi stabil, fokus dialihkan pada pemulihan LMS 
+Moodle dan SIMKUR. Dengan ambang RPO ≤ 4 jam pada LMS dan ≤ 12 
+jam pada SIMKUR, pemulihan dilakukan dengan merekonstruksi virtual 
+machine memanfaatkan salinan cadangan yang tersimpan pada Server 
+NAS Internal UPA TIK. 
+3.​ Fase Konsolidasi dan Normalisasi (Jam ke-12 hingga Jam ke-48 – 
+Pemulihan Tier 3)​
+​
+Layanan pendukung administratif (E-Office, SIM IAT, dan Website 
+Profil Prodi) dipulihkan pada fase akhir. Pengujian menyeluruh pada fase 
+ini memastikan bahwa utilisasi beban komputasi server, stabilitas suhu 
+pendingin ruangan Gedung A101B, dan suplai daya listrik telah berada 
+dalam kondisi aman sebelum seluruh status kedaruratan resmi dicabut.
+
+=== HALAMAN 82 ===
+BAB IV​
+STRATEGI KEBERLANGSUNGAN BISNIS DAN INTEGRASI IT DRP 
+4.1 Strategi Proaktif 
+Strategi proaktif UPA TIK Institut Teknologi Kalimantan (ITK) diarahkan 
+untuk mencegah gangguan pada Pusat Data Gedung A berkembang menjadi 
+penghentian layanan akademik. Pengendalian diprioritaskan pada fasilitas dan 
+sumber daya yang kegagalannya dapat menghentikan beberapa layanan sekaligus, 
+yaitu pasokan daya Ruang Server A101B, jaringan inti, penyimpanan data, dan 
+personel yang menguasai pemulihan sistem. Keberhasilan strategi dinilai dari 
+kemampuan UPA TIK mempertahankan fungsi yang dibutuhkan pengguna, 
+seperti akses ke Gerbang ITK, penyimpanan transaksi FRS/KRS, akses materi 
+perkuliahan, dan pencatatan nilai. 
+Perumusan strategi mengacu pada SNI ISO 22301:2019. Klausul 8.2 
+menjadi dasar penggunaan hasil analisis dampak bisnis (Business Impact 
+Analysis/BIA) dan penilaian risiko. Klausul 8.3 menjadi dasar identifikasi dan 
+pemilihan solusi, penentuan kebutuhan sumber daya, serta perencanaan 
+implementasinya. Dalam memilih pengendalian, UPA TIK mempertimbangkan 
+waktu pemulihan yang ditargetkan, kapasitas minimum layanan yang diperlukan, 
+biaya dan manfaat solusi, serta risiko yang masih tersisa setelah pengendalian 
+diterapkan. Dengan demikian, setiap usulan pengadaan memiliki hubungan yang 
+jelas dengan risiko yang ditangani dan fungsi layanan yang dilindungi. 
+4.1.1 Dasar Penetapan Prioritas dan Pemilihan Strategi 
+Tabel 3.1 menunjukkan bahwa kegagalan pasokan listrik (R-01) dan 
+kehilangan 
+data 
+permanen 
+(R-02) 
+memperoleh 
+skor 
+risiko 
+tertinggi, 
+masing-masing sebesar 20. Kegagalan listrik menjadi prioritas karena UPS hanya 
+dapat menopang beban selama daya baterai tersedia, sedangkan peralihan pasokan 
+ke genset Gedung A masih bergantung pada kesiapan genset dan koordinasi 
+dengan Sarpras. Kehilangan data juga menjadi prioritas karena server produksi 
+dan NAS cadangan berada di Ruang Server A101B. Kebakaran atau kerusakan 
+fisik di ruangan tersebut dapat menghentikan aplikasi sekaligus menghilangkan 
+salinan yang diperlukan untuk memulihkannya. Atas dasar itu, penguatan
+
+=== HALAMAN 83 ===
+kelistrikan 
+dipilih 
+untuk 
+menjaga 
+kesinambungan 
+operasi, 
+sedangkan 
+penyimpanan di luar Gedung A dipilih untuk menjaga kemampuan pemulihan 
+apabila lokasi utama terdampak. 
+Risiko kegagalan pendinginan (R-03), keterlambatan respons personel 
+(R-04), kelebihan beban server (R-05), dan serangan siber (R-06) masing-masing 
+memperoleh skor 16. Bentuk pencegahannya disesuaikan dengan penyebab 
+gangguan. Kenaikan suhu di luar jam kerja memerlukan alarm yang sampai 
+kepada petugas piket. Lonjakan akses FRS/KRS dapat diantisipasi melalui 
+pengujian kapasitas sebelum jadwal registrasi dibuka. Adapun risiko serangan 
+siber memerlukan pembatasan akses agar gangguan pada lingkungan produksi 
+tidak sekaligus menghilangkan kemampuan untuk memulihkan data. 
+Target kesiapan mengikuti parameter setiap layanan pada Tabel 3.4. 
+Jaringan inti memiliki target waktu pemulihan (Recovery Time Objective/RTO) 
+satu jam. Gerbang ITK memiliki RTO tiga jam, toleransi kehilangan data 
+(Recovery Point Objective/RPO) paling lama dua jam, waktu verifikasi 
+operasional (Work Recovery Time/WRT) dua jam, dan batas waktu gangguan 
+yang dapat ditoleransi (Maximum Tolerable Downtime/MTD) delapan jam. Oleh 
+karena itu, persiapan Gerbang ITK mencakup dua kebutuhan berbeda. Tim teknis 
+perlu menyiapkan jaringan, autentikasi, aplikasi, dan basis data agar dapat 
+dipulihkan dalam target tiga jam. Unit akademik dan helpdesk juga perlu 
+menyiapkan akun uji serta contoh transaksi untuk memeriksa fungsi layanan 
+selama jendela verifikasi dua jam sebelum akses dibuka kembali kepada 
+pengguna. 
+4.1.2 Redundansi Infrastruktur dan Pengendalian Titik Kegagalan Tunggal 
+Titik kegagalan tunggal (single point of failure/SPOF) muncul ketika 
+fungsi layanan bergantung pada satu komponen, lokasi, penyedia, atau personel 
+tanpa alternatif yang dapat menjalankan fungsi tersebut. Pada infrastruktur UPA 
+TIK, 
+keberadaan 
+perangkat 
+cadangan 
+belum 
+selalu 
+menghilangkan 
+ketergantungan itu. Dua rute serat optik dapat mengatasi putusnya kabel pada satu 
+jalur, tetapi keduanya tetap bergantung pada Telkom. Demikian pula, penambahan 
+NAS lokal memberikan pilihan pemulihan ketika satu perangkat gagal, tetapi
+
+=== HALAMAN 84 ===
+perlindungan terhadap kerusakan Gedung A tetap memerlukan salinan di luar 
+lokasi. Tabel 4.1 merinci pengendalian yang diusulkan dan hasil yang perlu 
+dibuktikan sebelum suatu alternatif dinyatakan siap digunakan.
+
+=== HALAMAN 85 ===
+Tabel 4.1 Matriks Strategi Proaktif Redundansi Infrastruktur 
+Domain 
+fasilitas/infra
+struktur 
+Potensi titik SPOF 
+Strategi redundansi proaktif 
+Standar/acuan 
+teknis 
+Dampak terhadap 
+ketersediaan layanan 
+Kelistrikan 
+ruang server 
+(R-01) 
+Setelah 
+daya 
+UPS 
+berakhir, 
+keberlangsungan 
+server dan jaringan 
+bergantung 
+pada 
+kesiapan 
+genset 
+Gedung 
+A 
+dan 
+peralihan 
+pasokan 
+oleh Sarpras. 
+Merencanakan 
+panel 
+dual 
+Automatic Transfer Switch (ATS) 
+mandiri 100 A dan pemantau 
+daya. Tim Infrastruktur bersama 
+Sarpras memeriksa baterai UPS, 
+kesiapan genset, bahan bakar, 
+serta perpindahan daya melalui uji 
+beban triwulanan. 
+SNI 
+8799-1:2023 
+dan 
+rancangan 
+kelistrikan 
+pada 
+Tabel 1.1A. 
+Mengurangi risiko server 
+dan 
+perangkat 
+jaringan 
+berhenti bersamaan. Hasil 
+uji menunjukkan apakah 
+keduanya tetap beroperasi 
+sampai pasokan pengganti 
+stabil. 
+Pendinginan 
+dan 
+lingkungan 
+Dua unit AC split 
+melayani 
+ruangan 
+yang sama. Gangguan 
+salah 
+satu 
+unit, 
+percampuran 
+udara 
+Menata kabel dan memasang 
+penyekat lorong dingin pada area 
+13 rak. Empat sensor lingkungan 
+direncanakan 
+untuk 
+memantau 
+kondisi ruang. Peringatan suhu di 
+SNI 
+8799-1:2023, 
+pedoman 
+termal 
+ASHRAE TC 9.9, 
+dan Tabel 1.1A. 
+Memberi 
+waktu 
+bagi 
+petugas untuk memeriksa 
+pendingin 
+dan 
+rak 
+terdampak sebelum server
+
+=== HALAMAN 86 ===
+ruang server 
+(R-03, R-10) 
+panas 
+dan 
+dingin, 
+serta kepadatan kabel 
+dapat 
+menimbulkan 
+kenaikan suhu pada 
+rak tertentu. 
+atas 27 °C diteruskan kepada 
+petugas 
+piket 
+sesuai 
+ambang 
+rancangan fasilitas. 
+mengalami 
+penghentian 
+akibat panas. 
+Kebakaran 
+dan 
+akses 
+fisik 
+(R-07, 
+R-11) 
+Perangkat 
+produksi 
+dan cadangan lokal 
+terkonsentrasi 
+di 
+A101B. 
+Deteksi 
+gangguan fisik masih 
+bergantung 
+pada 
+pengamatan personel, 
+CCTV, 
+dan 
+sarana 
+pemadaman manual. 
+Merencanakan dua detektor asap 
+optik dengan sirene dan dua 
+APAR 
+clean 
+agent 
+portabel. 
+Pengawasan akses melalui A101A 
+diperkuat 
+dengan 
+pencatatan 
+kunjungan, 
+pendampingan 
+pengunjung, 
+dan 
+pemeriksaan 
+fungsi CCTV. 
+Acuan 
+proteksi 
+kebakaran 
+pada 
+Tabel 
+1.1A 
+dan 
+pengendalian akses 
+fisik SNI ISO/IEC 
+27001:2022. 
+Mempercepat 
+peringatan 
+kepada 
+personel 
+dan 
+mengurangi kemungkinan 
+kerusakan 
+meluas 
+atau 
+gangguan perangkat akibat 
+akses tanpa izin. 
+Jaringan inti 
+dan 
+internet 
+Serat optik rute Kilo 
+13 
+dan 
+Kilo 
+15 
+menggunakan 
+Tim 
+Jaringan 
+bersama 
+SRE 
+Telkom menguji gangguan pada 
+masing-masing rute dan skenario 
+NIST 
+SP 
+800-34 
+Rev. 1 dan target 
+Mempertahankan 
+kanal 
+koordinasi 
+dan 
+memperjelas fungsi yang
+
+=== HALAMAN 87 ===
+gateway 
+(R-08) 
+penyedia yang sama. 
+Apabila 
+keduanya 
+terganggu, 
+koneksi 
+Starlink 
+memiliki 
+kapasitas terbatas. 
+kedua rute terputus. Pada Starlink, 
+komunikasi 
+krisis memperoleh 
+prioritas. Akses aplikasi tambahan 
+ditentukan 
+berdasarkan 
+hasil 
+pengukuran kapasitas. 
+jaringan inti pada 
+Tabel 3.4. 
+masih 
+dapat 
+berjalan 
+ketika 
+penyedia 
+utama 
+terganggu. 
+Waktu 
+pengalihan dibandingkan 
+dengan RTO jaringan satu 
+jam. 
+Server, basis 
+data, 
+dan 
+kapasitas 
+aplikasi 
+(R-05, R-09) 
+Kegagalan perangkat 
+atau lonjakan beban 
+pada autentikasi dan 
+basis 
+data 
+dapat 
+menghentikan 
+transaksi 
+meskipun 
+halaman 
+aplikasi 
+masih dapat dibuka. 
+Memantau kesehatan perangkat, 
+prosesor, memori, penyimpanan, 
+dan basis data. Menjelang periode 
+akademik 
+puncak, 
+tim 
+teknis 
+menguji 
+transaksi 
+pengguna, 
+menyesuaikan 
+alokasi 
+sumber 
+daya, dan menyiapkan jadwal 
+akses 
+bertahap 
+bersama 
+unit 
+akademik apabila diperlukan. 
+SNI 
+ISO 
+22301:2019 Klausul 
+8.3, 
+NIST 
+SP 
+800-34 Rev. 1, dan 
+Tabel 3.4. 
+Mengurangi 
+risiko 
+kegagalan 
+transaksi 
+serentak dan membantu 
+menentukan 
+kapasitas 
+yang 
+dapat 
+dilayani 
+selama FRS/KRS, ujian, 
+dan input nilai. 
+Pencadangan 
+data 
+dan 
+Server produksi dan 
+NAS lokal berada di 
+Mempertahankan 
+pencadangan 
+lokal, menyiapkan NAS sekunder 
+NIST SP 800-209, 
+NIST 
+SP 
+800-34 
+Menyediakan 
+titik 
+pemulihan ketika lokasi
+
+=== HALAMAN 88 ===
+ketahanan 
+lokasi (R-02, 
+R-12) 
+ruang 
+yang 
+sama. 
+Kerusakan Gedung A 
+atau gangguan yang 
+menjangkau 
+penyimpanan 
+lokal 
+dapat 
+memengaruhi 
+kedua salinan. 
+terenkripsi, 
+mengirim 
+salinan 
+terenkripsi ke luar Gedung A, dan 
+melindungi salinan dari perubahan 
+(immutable backup). Tim Basis 
+Data menguji pemulihan setiap 
+bulan. 
+Rev. 1, dan target 
+RPO pada Tabel 3.4. 
+utama terdampak. Bukti 
+kesiapan 
+berupa 
+waktu 
+transaksi 
+terakhir 
+yang 
+berhasil dipulihkan dan 
+hasil 
+pemeriksaan 
+integritasnya. 
+Keamanan 
+aplikasi 
+dan 
+akun 
+administratif 
+(R-06) 
+Akun berhak akses 
+luas 
+dapat menjadi 
+jalur perubahan tanpa 
+izin 
+pada 
+aplikasi, 
+data 
+produksi, 
+dan 
+media cadangan. 
+Membatasi akses sesuai tugas, 
+memisahkan 
+akun 
+pengelola 
+produksi dan cadangan, meninjau 
+akun administratif, menjadwalkan 
+pembaruan 
+keamanan, 
+dan 
+mencatat perubahan pada aplikasi 
+publik serta akademik. Kebutuhan 
+web 
+application 
+firewall 
+dievaluasi berdasarkan paparan 
+layanan. 
+SNI 
+ISO/IEC 
+27001:2022 
+dan 
+Tabel 3.1. 
+Membatasi 
+cakupan 
+gangguan 
+dan menjaga 
+agar salinan pemulihan 
+tetap 
+dapat 
+digunakan 
+ketika 
+lingkungan 
+produksi terdampak.
+
+=== HALAMAN 89 ===
+Personel dan 
+dokumentasi 
+operasional 
+(R-04, R-10) 
+Pengetahuan 
+pemulihan 
+terkonsentrasi 
+pada 
+satu 
+atau 
+dua 
+personel. 
+Ketidakhadiran 
+petugas utama dapat 
+memperlambat 
+penanganan, terutama 
+di luar jam kerja. 
+Menetapkan petugas utama dan 
+pengganti, jadwal piket, daftar 
+kontak 
+resmi, 
+serta 
+panduan 
+pemulihan (runbook) per layanan. 
+Petugas 
+pengganti 
+menguji 
+panduan dan mencatat langkah 
+yang 
+belum 
+dapat dijalankan 
+secara mandiri. 
+SNI 
+ISO 
+22301:2019 Klausul 
+7.2, 7.3, dan 8.4 
+serta 
+matriks 
+kewenangan 
+pada 
+Tabel 2.1. 
+Mengurangi waktu tunggu 
+terhadap satu personel dan 
+menjaga 
+kesinambungan 
+koordinasi, otorisasi, serta 
+pelaksanaan 
+tindakan 
+teknis.
+
+=== HALAMAN 90 ===
+4.1.3 Perlindungan Data dan Kesiapan Layanan Akademik 
+Pencadangan otomatis setiap pukul 02.00 WITA memberikan titik 
+pemulihan harian. Untuk Gerbang ITK, satu salinan harian belum memadai 
+sebagai satu-satunya mekanisme perlindungan. Sebagai contoh, apabila gangguan 
+terjadi pukul 15.00 WITA dan salinan terakhir yang dapat dipulihkan berasal dari 
+pukul 02.00 WITA, terdapat selisih 13 jam transaksi. Selisih tersebut melampaui 
+RPO Gerbang ITK sebesar dua jam. Oleh karena itu, Tim Basis Data perlu 
+merencanakan pencadangan transaksi atau replikasi dengan interval yang 
+memperhitungkan waktu pengiriman, keterlambatan proses, dan kemungkinan 
+satu pekerjaan pencadangan gagal. Ukuran keberhasilannya adalah usia transaksi 
+terakhir yang berhasil dipulihkan. 
+Persiapan dilakukan sesuai fungsi minimum yang diperlukan sivitas 
+akademika. Untuk Gerbang ITK, pengujian mencakup keberhasilan masuk 
+melalui autentikasi tunggal, membuka data akademik, dan membaca kembali 
+transaksi FRS/KRS yang tersimpan. Untuk LMS, fungsi yang diprioritaskan 
+meliputi akses materi perkuliahan dan keterbacaan data aktivitas pembelajaran. 
+Untuk SIMKUR, tim memeriksa kemampuan menyimpan dan membaca kembali 
+nilai. RPO operasional LMS paling lama empat jam dan SIMKUR paling lama 
+dua belas jam mengikuti Tabel 3.4. Selama periode krusial, perlindungan transaksi 
+penting seperti nilai, registrasi, dan presensi disesuaikan dengan sasaran 
+kehilangan data paling lama dua jam. Kalender akademik digunakan untuk 
+menentukan kapan perlindungan tambahan harus siap. 
+UPA TIK juga perlu menyiapkan kebutuhan unit pengguna sebelum 
+gangguan terjadi. Tim Helpdesk memelihara nomor alternatif pelaporan dan 
+menyiapkan format pencatatan agar laporan tetap dapat dihimpun ketika portal 
+helpdesk tidak dapat diakses. Bersama unit akademik, tim menyiapkan kontak 
+penanggung jawab, formulir pencatatan sementara, dan tata cara pencocokan data 
+setelah aplikasi pulih. Persiapan ini mengurangi risiko transaksi terlewat atau 
+tercatat dua kali ketika unit akademik harus menggunakan prosedur kerja 
+sementara.
+
+=== HALAMAN 91 ===
+4.1.4 Verifikasi Instruksi Kritis dan Ketahanan terhadap Penyalahgunaan AI 
+Penyalahgunaan kecerdasan buatan dapat menghasilkan pesan atau tiruan 
+suara yang menyerupai pejabat berwenang. Dalam konteks UPA TIK, instruksi 
+palsu berpotensi memicu gangguan layanan apabila petugas mengubah 
+konfigurasi jaringan inti, menonaktifkan pencadangan, atau mengalihkan layanan 
+berdasarkan pesan yang belum diverifikasi. Risiko meningkat ketika instruksi 
+disampaikan sebagai keadaan mendesak kepada petugas piket di luar jam kerja. 
+Untuk mengendalikan risiko tersebut, UPA TIK mengusulkan prosedur berikut. 
+1.​ Verifikasi melalui panggilan balik (call-back). Petugas menghubungi pejabat 
+atau PIC melalui nomor dalam daftar kontak resmi Tim BCP. Petugas 
+mengonfirmasi identitas pemohon, layanan yang dimaksud, tindakan yang 
+diminta, serta alasan pelaksanaannya. Nomor pengganti yang disertakan dalam 
+pesan masuk harus diverifikasi melalui jalur resmi terlebih dahulu. 
+2.​ Pemeriksaan oleh dua personel (two-person rule). Petugas teknis memeriksa 
+objek perubahan, dampak terhadap layanan, serta kesiapan pemulihan apabila 
+perubahan gagal. Personel kedua memverifikasi kesesuaian permintaan dan 
+kewenangan pemberi instruksi. Persetujuan akhir mengikuti matriks 
+kewenangan pada Tabel 2.1, termasuk untuk tindakan yang memerlukan 
+keputusan Incident Commander. 
+3.​ Pencatatan dan eskalasi. Petugas mencatat waktu permintaan, kanal verifikasi, 
+identitas pemeriksa dan pemberi persetujuan, serta hasil keputusan. Apabila 
+verifikasi belum berhasil, perubahan ditahan dan permintaan dieskalasikan 
+melalui kontak pengganti yang telah ditetapkan. Pemantauan layanan tetap 
+berjalan selama proses tersebut. 
+4.​ Pengujian melalui simulasi. Skenario simulasi mencakup pesan palsu yang 
+mengatasnamakan pimpinan serta kondisi ketika PIC utama tidak dapat 
+dihubungi. Petugas pengganti diminta menggunakan daftar kontak dan 
+runbook untuk menentukan keputusan yang benar. Kontak yang tidak aktif, 
+kewenangan yang belum jelas, dan langkah yang memperlambat respons 
+menjadi bahan perbaikan.
+
+=== HALAMAN 92 ===
+4.1.5 Sumber Daya, Tahapan Pelaksanaan, dan Evaluasi 
+Pelaksanaan strategi diselaraskan dengan periode enam bulan pada Tabel 
+1.2. Bulan pertama digunakan untuk penetapan tim dan kewenangan. Pada bulan 
+kedua, tim memvalidasi risiko serta kebutuhan layanan bersama unit pengguna. 
+Pada bulan ketiga, Koordinator BCP dan Tim IT Disaster Recovery menyusun 
+strategi, daftar kontak, prosedur eskalasi, serta runbook per layanan. Pekerjaan 
+awal ini penting karena pemasangan perangkat tidak menyelesaikan persoalan 
+operasional apabila penerima alarm, pengambil keputusan, atau petugas 
+penggantinya belum ditetapkan. 
+Pada bulan keempat sampai kelima, penguatan fasilitas mengikuti rencana 
+belanja modal Rp91.000.000 pada Tabel 1.1A. Alokasi tersebut mencakup panel 
+dual ATS dan pemantau daya sebesar Rp35.000.000, penyekat lorong dingin 
+Rp12.000.000, sensor lingkungan Rp6.000.000, APAR clean agent Rp22.000.000, 
+detektor asap dan sirene Rp6.000.000, serta NAS sekunder terenkripsi 
+Rp10.000.000. Pada periode yang sama, tim menyiapkan pencadangan otomatis 
+ke luar lokasi. Setiap pengadaan disertai bukti uji fungsi, misalnya catatan 
+perpindahan daya saat server dan jaringan menanggung beban, bukti alarm 
+diterima petugas piket, atau hasil pembacaan kembali data dari NAS. 
+Dukungan operasional mengikuti Tabel 1.1B. Dari total anggaran 
+operasional program sebesar Rp101.000.000 per tahun, pos yang langsung 
+mendukung strategi proaktif meliputi penyimpanan cadangan terenkripsi di luar 
+lokasi sebesar Rp36.000.000 per tahun, pemeliharaan preventif bersama Sarpras 
+Rp6.000.000 per tahun, pelatihan teknis Rp22.000.000 per tahun, dan simulasi 
+semesteran Rp10.000.000 per tahun. Pengembangan jangka panjang berupa 
+pendingin presisi dan lingkungan pemulihan berbasis komputasi awan melalui 
+PDN dipersiapkan sesuai arah IT DRP. Kesiapan penyimpanan dan kesiapan 
+komputasi dinilai secara terpisah. Salinan di luar lokasi dinyatakan dapat 
+digunakan setelah data berhasil dipulihkan, sedangkan lokasi alternatif dinyatakan 
+siap menjalankan layanan setelah jaringan, autentikasi, basis data, dan aplikasi 
+berhasil diuji bersama.
+
+=== HALAMAN 93 ===
+Pada bulan keenam, Koordinator BCP menghimpun hasil pelatihan, 
+simulasi awal, dan uji fungsi untuk menilai kesiapan operasional. Evaluasi 
+selanjutnya menggunakan uji pemulihan data bulanan, pemeliharaan fasilitas 
+triwulanan, serta simulasi meja (tabletop exercise) sedikitnya sekali setiap 
+semester sebelum periode akademik puncak. Indikator yang diperiksa meliputi 
+kesinambungan daya selama transfer, penerimaan alarm oleh petugas, waktu 
+pengalihan jaringan, kapasitas aktual jalur cadangan, usia transaksi yang berhasil 
+dipulihkan, 
+dan 
+kemampuan 
+petugas 
+pengganti 
+menjalankan 
+runbook. 
+Ketersediaan Gerbang ITK, LMS, dan SIMKUR juga dipantau terhadap sasaran 
+98,5%-99,0% selama jam operasional aktif kampus. 
+Setiap selisih antara hasil uji dan target dicatat bersama layanan yang 
+terdampak, penanggung jawab perbaikan, dan jadwal pengujian ulang. Sebagai 
+contoh, apabila Starlink hanya mampu menopang komunikasi krisis, keterbatasan 
+tersebut dicatat dalam rencana kapasitas dan disampaikan kepada unit akademik 
+agar prosedur kerja sementara dapat disiapkan. Apabila salinan Gerbang ITK 
+yang berhasil dipulihkan melampaui usia dua jam, Tim Basis Data perlu 
+memperbaiki interval atau mekanisme pencadangan dan mengulang uji 
+pemulihan. Hasil tersebut menjadi dasar bagi pimpinan untuk menentukan 
+pengendalian tambahan atau menerima risiko yang masih tersisa secara sadar dan 
+terdokumentasi. 
+4.2 Strategi Reaktif 
+Strategi reaktif merupakan rangkaian tindakan operasional jangka pendek 
+yang segera diaktifkan oleh UPA TIK Institut Teknologi Kalimantan (ITK) pada 
+saat disrupsi atau bencana telah terjadi dan melumpuhkan sebagian maupun 
+seluruh layanan Pusat Data Gedung A (Ruang A101B). Mengacu pada ISO 
+22301:2019 Klausul 8.3 (Business continuity strategies and solutions) dan 
+Klausul 8.4 (Business continuity plans and procedures) serta pedoman NIST SP 
+800-34 Revisi 1, strategi reaktif bertujuan menjaga agar proses bisnis kritis 
+kampus tetap berjalan pada tingkat layanan minimum yang dapat diterima 
+(Minimum Business Continuity Objective / MBCO) selama tim teknis
+
+=== HALAMAN 94 ===
+mengeksekusi pemulihan infrastruktur TI dalam rentang Recovery Time Objective 
+(RTO) hingga Maximum Tolerable Downtime (MTD). 
+Implementasi strategi reaktif UPA TIK ITK disusun ke dalam empat pilar 
+terpadu yang berkesinambungan dengan pemetaan lima proses bisnis utama pada 
+kajian Manajemen Pusat Data (PB-01 hingga PB-05), yaitu: (1) Standar 
+Operasional Prosedur (SOP) kerja manual sementara (manual workarounds), (2) 
+strategi pemulihan ruang kerja alternatif (Work Area Recovery / WAR) bagi 13 
+personel UPA TIK, (3) aktivasi jalur komunikasi darurat berbasis grup pesan 
+instan dosen dan tenaga kependidikan (tendik), serta (4) prosedur rekonsiliasi data 
+manual pasca-pemulihan selama jendela Work Recovery Time (WRT). 
+4.2.1 SOP Prosedur Kerja Manual Sementara (Manual Workarounds) 
+Apabila sistem informasi utama mengalami waktu henti (downtime) yang 
+berpotensi melampaui batas toleransi awal operasional (terutama pada periode 
+puncak seperti masa pengisian FRS/KRS, pekan UTS/UAS, dan tenggat 
+penginputan nilai yudisium), Incident Commander (Kepala UPA TIK) bersama 
+BC Coordinator menginstruksikan aktivasi prosedur kerja alternatif (manual 
+workarounds). Prosedur ini memastikan lebih dari 7.000 mahasiswa dan 400 
+dosen serta tendik tetap dapat menjalankan aktivitas esensial tanpa menunggu 
+pemulihan penuh peladen di Ruang A101B. 
+Pemetaan SOP kerja manual sementara yang terintegrasi dengan 
+klasifikasi Proses Bisnis PB-01 hingga PB-05 dan parameter pemulihan Bab III 
+disajikan pada Tabel 4.2 berikut. 
+ 
+Tabel 4.2 Matriks SOP Prosedur Kerja Manual Sementara (Manual 
+Workarounds)
+
+=== HALAMAN 95 ===
+Kode  
+Proses Bisnis 
+& Layanan 
+Terdampak 
+Pemicu Aktivasi 
+(Batas 
+RTO/MTD) 
+SOP Prosedur Kerja 
+Manual Sementara 
+(Workaround) 
+Media Kerja 
+Darurat & 
+Pengendali Data 
+PIC Pelaksana
+
+=== HALAMAN 96 ===
+PB-01 
+Administrasi 
+Akademik & 
+Registrasi 
+(Gerbang ITK 
+/ 
+SIAKAD, 
+SSO Gateway, 
+SIMKUR) 
+Gangguan > 1 
+jam pada masa 
+sibuk FRS/KRS 
+atau input nilai 
+(RTO 
+Gerbang 
+ITK: 3 jam / 
+MTD: 
+8 
+jam; 
+RTO SIMKUR: 6 
+jam / MTD: 24 
+jam). 
+1. Registrasi & FRS/KRS: 
+Dosen wali dan mahasiswa 
+mengisi 
+formulir 
+FRS 
+darurat berbasis spreadsheet 
+terstandar 
+(Google 
+Sheets/Excel 
+luring) 
+per 
+program 
+studi 
+yang 
+didistribusikan 
+Bagian 
+Akademik. 
+2. 
+Penginputan 
+Nilai 
+(SIMKUR): 
+Dosen 
+merekap nilai akhir dan 
+capaian CPL menggunakan 
+templat Excel baku bertanda 
+tangan 
+digital/basah 
+dan 
+mengirimkannya 
+ke 
+koordinator prodi. 
+Templat Excel/Google 
+Sheets 
+resmi 
+berstempel 
+waktu 
+(timestamp), 
+penyimpanan terpusat 
+di cloud drive darurat 
+milik 
+Bagian 
+Akademik 
+& 
+BC 
+Coordinator. 
+BC 
+Coordinator 
+(Danu 
+Fajar 
+& 
+Achmad Fadhil), 
+Business Ops, & 
+Bagian Akademik
+
+=== HALAMAN 97 ===
+3. Penyesuaian Jadwal: 
+Pimpinan 
+mengusulkan 
+diskresi 
+perpanjangan 
+tenggat FRS atau yudisium 
+jika disrupsi melebihi 8 jam.
+
+=== HALAMAN 98 ===
+PB-02 
+Pembelajaran 
+Daring 
+& 
+Evaluasi (LMS 
+Moodle ITK) 
+LMS tidak dapat 
+diakses > 1 jam 
+pada 
+jam 
+perkuliahan aktif 
+08.00–17.00 
+WITA atau pekan 
+UTS/UAS (RTO: 
+4 jam / MTD: 12 
+jam). 
+1. Perkuliahan & Materi: 
+Dosen 
+mengalihkan 
+penyampaian 
+materi ajar 
+dan tautan konferensi video 
+melalui grup kelas resmi 
+atau folder cloud eksternal 
+(Google 
+Drive/Classroom 
+cadangan). 
+2. 
+Presensi: 
+Pencatatan 
+kehadiran dilakukan melalui 
+formulir daring alternatif 
+(Google Forms) atau daftar 
+hadir fisik di kelas yang 
+diparaf dosen. 
+3. 
+Tugas 
+& 
+Ujian: 
+Pengumpulan 
+tugas 
+dialihkan ke surel cadangan 
+dosen atau folder drive 
+Google 
+Forms 
+presensi, 
+Google 
+Drive/Classroom 
+cadangan, dan lembar 
+presensi cetak fisik 
+per kelas. 
+Business 
+Ops 
+(Hemy Octantia), 
+Dosen Pengampu, 
+& 
+Gugus 
+Penjaminan Mutu
+
+=== HALAMAN 99 ===
+terkunci; untuk UTS/UAS, 
+dosen 
+menerapkan 
+penjadwalan ulang atau soal 
+berbasis berkas terenkripsi 
+kata sandi guna mencegah 
+kebocoran soal.
+
+=== HALAMAN 100 ===
+PB-03 
+Konektivitas 
+Jaringan Inti 
+& 
+Akses 
+Internet 
+(Dual-Route 
+FO 
+Telkom 
+Kilo 13 & 15, 
+Jaringan 
+Kampus) 
+Putusnya 
+kedua 
+jalur serat optik 
+Telkom 
+secara 
+simultan 
+atau 
+kegagalan 
+core 
+switch > 30 menit 
+(RTO: 1 jam / 
+MTD: 4 jam). 
+1. 
+Failover 
+Terbatas: 
+Mengalihkan akses kritis 
+posko krisis dan pimpinan 
+ke jaringan satelit Starlink 
+dengan 
+penerapan 
+pembatasan 
+lebar 
+pita 
+(bandwidth 
+throttling) 
+hanya 
+untuk 
+trafik 
+teks/koordinasi dan akses 
+administrasi darurat. 
+2. Operasional Non-Posko: 
+Staf administrasi dan dosen 
+di gedung kampus beralih 
+sementara 
+ke 
+tethering 
+jaringan 
+seluler 
+untuk 
+aktivitas 
+operasional 
+mendesak. 
+ 
+Jalur satelit Starlink 
+(khusus 
+posko 
+& 
+komunikasi krisis) dan 
+paket 
+data 
+seluler 
+operasional darurat. 
+Tim Jaringan & 
+Infrastruktur 
+(Barry, 
+Satrio 
+Putra, 
+Muh. 
+Yunus) 
+& SRE 
+Telkom
+
+=== HALAMAN 101 ===
+3. 
+Eskalasi 
+Lapangan: 
+Menghubungi 
+Dedicated 
+SRE Telkom (SLA 1 jam) 
+dan 
+mengaktifkan 
+operasional 
+luring 
+untuk 
+unit non-kritis.
+
+=== HALAMAN 102 ===
+PB-04 
+Dukungan 
+Teknis 
+& 
+Layanan 
+Bantuan 
+(Helpdesk 
+helpdesk.itk.ac
+.id) 
+Portal 
+tiket 
+helpdesk.itk.ac.id 
+tidak 
+dapat 
+diakses > 1 jam 
+(RTO: 6 jam / 
+MTD: 24 jam). 
+1. Pengalihan Kanal Tiket: 
+Menampung 
+rata-rata 30 
+permohonan bantuan harian 
+(terutama reset password 
+akun 
+terpadu) 
+melalui 
+nomor Hotline WhatsApp 
+Posko 
+Darurat (Primer: 
+Hemy Octantia; Sekunder: 
+Dwi Rahayu Ningsih). 
+2. 
+Pencatatan 
+Tiket 
+Manual: Operator mencatat 
+setiap 
+aduan 
+(NIM/NIP, 
+nama, jenis kendala, waktu 
+masuk, status penyelesaian) 
+pada 
+lembar 
+Log 
+Tiket 
+Darurat 
+berbasis 
+spreadsheet luring/daring. 
+Nomor 
+Hotline 
+WhatsApp 
+Posko 
+UPA 
+TIK 
+dan 
+Spreadsheet Log Tiket 
+Darurat 
+berformat 
+baku. 
+Tim Business Ops 
+& 
+Helpdesk 
+(Hemy Octantia & 
+Dwi 
+Rahayu 
+Ningsih)
+
+=== HALAMAN 103 ===
+3. 
+Verifikasi 
+Identitas: 
+Permintaan reset password 
+tetap wajib melampirkan 
+foto KTM/Kartu Pegawai 
+sebelum 
+diproses 
+untuk 
+mencegah rekayasa sosial.
+
+=== HALAMAN 104 ===
+PB-05 
+Layanan 
+Penunjang 
+Kelembagaan 
+(Email 
+@itk.ac.id, 
+E-Office, SIM 
+IAT/IAET, 
+Website Prodi) 
+Gangguan 
+layanan > 4 jam 
+(RTO Email: 6 
+jam; E-Office & 
+SIM IAT: 12 jam; 
+Web Prodi: 24 
+jam). 
+1. 
+Pos-el 
+Kedinasan: 
+Korespondensi 
+mendesak 
+antarkementerian/mitra 
+dialihkan sementara ke akun 
+surel 
+cadangan 
+resmi 
+berdomain eksternal yang 
+telah didaftarkan pimpinan 
+unit 
+dengan 
+keterangan 
+status darurat. 
+2. Persuratan (E-Office): 
+Disposisi dan surat dinas 
+mendesak 
+dicetak 
+fisik 
+menggunakan nota dinas 
+manual 
+bertanda 
+tangan 
+basah dan diagendakan pada 
+buku registrasi persuratan 
+Bagian Tata Usaha. 
+3. SIM IAT & Web Prodi: 
+Sesi tes bahasa dijadwalkan 
+Buku 
+agenda 
+surat 
+fisik, 
+akun 
+surel 
+cadangan 
+resmi 
+terverifikasi, 
+dan 
+media 
+sosial 
+resmi 
+ITK. 
+Tim Business Ops, 
+IT Support/Admin 
+(Dwi 
+Rahayu), 
+Tata 
+Usaha, 
+& 
+UPA Bahasa
+
+=== HALAMAN 105 ===
+ulang (rescheduling) tanpa 
+penalti oleh UPA Bahasa, 
+sedangkan 
+publikasi 
+informasi 
+penting 
+prodi 
+dialihkan 
+sementara 
+ke 
+kanal media sosial resmi 
+ITK.
+
+=== HALAMAN 106 ===
+4.2.2 Strategi Work Area Recovery (Ruang Kerja Alternatif & WFH bagi 13 
+Staf UPA TIK) 
+Apabila insiden yang terjadi berdampak langsung pada keselamatan fisik atau 
+kelayakan fungsi Gedung A—seperti kebakaran di Ruang Server A101B, 
+pemadaman listrik berkepanjangan disertai kegagalan genset Gedung A, 
+kebocoran struktur, atau gempa bumi—maka seluruh 13 personel UPA TIK tidak 
+diperkenankan 
+memaksakan 
+operasional 
+di 
+ruang 
+kerja 
+eksisting 
+(A101A/A101B). Untuk menjaga kelangsungan kerja personel, UPA TIK 
+menetapkan skema Work Area Recovery (WAR) berjenjang tiga skenario: 
+1.​ Skenario 1  Relokasi Internal Kampus (On-Campus Alternate Office): 
+Diaktifkan apabila kerusakan terisolasi hanya pada Gedung A sementara 
+gedung lain di lingkungan kampus ITK KM 15 masih aman dan memiliki 
+pasokan listrik serta jaringan seluler/cadangan yang stabil. Posko 
+Komando Tanggap Darurat (Command Center) sementara dipindahkan ke 
+ruang 
+rapat/laboratorium 
+pada 
+Gedung 
+Terpadu 
+(Gedung 
+B/C/Laboratorium Terpadu) yang telah dikoordinasikan bersama Bagian 
+Sarana dan Prasarana (Sarpras). Fasilitas minimum yang disiapkan di 
+lokasi ini meliputi meja kerja komando, catu daya cadangan (portable 
+power station/genset gedung lain), titik terminasi portabel Starlink, papan 
+tulis pemantauan kronologi insiden (incident master board), serta 
+perlengkapan cetak dokumen manual. 
+2.​ Skenario 2  Kerja Jarak Jauh Terkoordinasi (Work From Home / 
+WFH): Diaktifkan apabila akses fisik menuju kampus terhambat, terjadi 
+bencana skala kawasan di Balikpapan Utara, atau kondisi Gedung A 
+belum dinyatakan aman oleh petugas keselamatan (life safety clearance), 
+sementara sistem pemulihan dapat diakses secara jarak jauh menuju Pusat 
+Data Nasional (PDN) atau media cadangan cloud. Dalam skema WFH, 
+seluruh staf menggunakan perangkat kerja (laptop) dinas/pribadi yang 
+telah memenuhi standar keamanan minimum (antivirus aktif, enkripsi disk, 
+autentikasi 
+multifaktor/MFA) 
+dan terhubung melalui jalur VPN 
+terenkripsi atau bastion host menuju infrastruktur pemulihan.
+
+=== HALAMAN 107 ===
+3.​ Skenario 3  Pola Hibrida (Split-Team Operations): Merupakan skema 
+operasional utama yang paling realistis bagi struktur SDM ramping UPA 
+TIK (13 personel) untuk mengatasi ketiadaan regu piket 24/7 serta 
+meminimalkan risiko terpusatnya seluruh personel pada satu titik lokasi 
+berbahaya. 
+Pembagian penempatan kerja dan tanggung jawab 13 personel UPA TIK pada 
+skema Work Area Recovery diatur sebagai berikut: 
+●​ Tim Komando & Koordinasi (3 Personel  On-Site di Posko Alternatif / 
+Hibrida): 
+○​ Riska Kurniyanto Abdullah (Incident Commander) memimpin 
+posko komando di gedung alternatif kampus (atau daring bila area 
+kampus ditutup total) dan mengoordinasikan keputusan eskalasi 
+bersama pimpinan institusi serta mitra eksternal. 
+○​ Danu Fajar Hendarto & Achmad Fadhil Pratama (BC 
+Coordinator & Planning Section) mendampingi IC di posko 
+alternatif untuk mencatat incident master log, mengawasi capaian 
+target RTO/RPO/WRT, serta memverifikasi kelancaran prosedur 
+manual di tiap unit kerja. 
+●​ Tim Infrastruktur, Jaringan & Fasilitas Fisik (3 Personel  On-Site 
+Lapangan): 
+○​ Barry, Satrio Putra Wibowo, dan Muh. Yunus bertugas di 
+lapangan (area Gedung A setelah dinyatakan aman oleh petugas 
+keselamatan/Sarpras) untuk melakukan inspeksi fisik 13 server, 
+manajemen UPS/genset bersama Sarpras, koordinasi Dedicated 
+SRE Telkom, serta penggelaran koneksi darurat Starlink. 
+●​ Tim Pemulihan Basis Data & Aplikasi (5 Personel  Remote / WFH 
+Prioritas): 
+○​ Wahyudi Andrian, M. Iqbal Al-Haswan B, Alief Firdaus 
+Marsyah (Programmer), serta Muhammad Yudha dan M. Izzah 
+Ramadhan (Mobile Programmer) beroperasi secara WFH (atau di 
+posko alternatif dengan koneksi stabil) agar dapat langsung
+
+=== HALAMAN 108 ===
+mengeksekusi runbook restorasi multi-DBMS (MSSQL, MySQL, 
+MariaDB), pemulihan mesin virtual dari NAS/PDN, serta 
+konfigurasi ulang Mobile API tanpa terhambat mobilisasi fisik, 
+dengan pembagian jadwal siaga bergilir (rotating shift) jika 
+pemulihan berlangsung melebihi jam kerja 08.00–16.30 WITA. 
+●​ Tim Operasional Bisnis, Helpdesk & Komunikasi (2 Personel  WFH / 
+Posko Alternatif): 
+○​ Hemy Octantia dan Dwi Rahayu Ningsih beroperasi secara 
+fleksibel (WFH atau posko alternatif) untuk mengoperasikan 
+hotline WhatsApp darurat, melayani aduan tiket civitas akademika, 
+memandu pelaksanaan workaround manual, serta menangani 
+administrasi logistik dan pengadaan darurat. 
+4.2.3 Jalur Komunikasi Darurat dan Koordinasi Operasional (Grup WA 
+Dosen, Tendik & Kanal Cadangan) 
+Kegagalan sistem internal kampus sering kali turut melumpuhkan kanal 
+komunikasi resmi seperti surel @itk.ac.id dan portal helpdesk.itk.ac.id. Oleh 
+karena itu, UPA TIK menetapkan arsitektur komunikasi reaktif berbasis 
+Out-of-Band 
+Communication 
+(kanal 
+komunikasi 
+independen 
+di 
+luar 
+infrastruktur server Gedung A) agar sasaran strategis diseminasi notifikasi krisis 
+dalam waktu maksimal 30 menit pasca-deklarasi status darurat dapat 
+terpenuhi. 
+Mekanisme komunikasi darurat operasional diatur melalui hierarki kanal berikut: 
+1.​ Kanal Koordinasi Teknis Internal (T+0 s.d. T+10 Menit): 
+○​ Seluruh 13 staf UPA TIK berkoordinasi melalui Grup Siaga 
+WA/Telegram DevOps UPA TIK (dengan panggilan suara seluler 
+langsung sebagai cadangan apabila jaringan data terganggu). 
+○​ Apabila jaringan internet kampus padam total, perangkat di posko 
+alternatif terhubung ke Starlink dengan kebijakan bandwidth 
+throttling khusus untuk layanan pesan teks, pembaruan log, dan 
+panggilan koordinasi pimpinan agar komunikasi tidak terputus.
+
+=== HALAMAN 109 ===
+2.​ Kanal Koordinasi Resmi Dosen dan Tendik (T+10 s.d. T+20 Menit): 
+○​ Setelah Incident Commander menetapkan status gangguan dan 
+ruang lingkup sistem terdampak, Tim Business Ops & 
+Komunikasi (Hemy Octantia & Dwi Rahayu Ningsih) bersama 
+BC Coordinator mengirimkan Buletin Status Gangguan 
+(Downtime Bulletin #1) secara serentak melalui: 
+■​ Grup 
+WhatsApp 
+Resmi 
+Dosen ITK dan Grup 
+WhatsApp Pimpinan Jurusan/Program Studi (berisi 
+status layanan terdampak, aktivasi SOP workaround 
+PB-01/PB-02/PB-05, tautan templat presensi/nilai manual, 
+serta estimasi waktu pemulihan). 
+■​ Grup WhatsApp Resmi Tenaga Kependidikan (Tendik) 
+& Tata Usaha (berisi instruksi pengalihan persuratan 
+E-Office ke mekanisme manual dan pencatatan layanan 
+administrasi luring). 
+3.​ Kanal Diseminasi Mahasiswa dan Publik Kampus (T+20 s.d. T+30 
+Menit): 
+○​ Tim Business Ops menyerahkan draf pengumuman resmi 
+terverifikasi kepada Humas ITK untuk disebarluaskan melalui 
+media sosial resmi kampus (Instagram resmi ITK dan saluran 
+siaran 
+mahasiswa), 
+pesan 
+berantai 
+melalui 
+koordinator 
+angkatan/BEM, serta pembaruan status pada nomor Hotline 
+WhatsApp Posko UPA TIK (0811-5900-601 / 0813-5100-602). 
+4.​ Ritme Pembaruan Berkala (Periodic Status Updates): 
+○​ Selama insiden masih berlangsung, pembaruan status wajib 
+dikirimkan ulang ke Grup WA Dosen, Tendik, dan kanal publik 
+setiap 60 menit (untuk gangguan Tier 1) atau setiap 2 jam (untuk 
+gangguan Tier 2/3) guna menekan kepanikan massal, mengurangi 
+lonjakan tiket berulang di helpdesk, dan mencegah beredarnya 
+informasi tidak akurat di lingkungan sivitas akademika. 
+○​ Pengumuman 
+Status 
+Pulih 
+(All-Clear 
+Notification) 
+baru 
+diperbolehkan disiarkan setelah tahap rekonsiliasi data dan sanity
+
+=== HALAMAN 110 ===
+check selesai diverifikasi serta disetujui secara resmi oleh Incident 
+Commander. 
+4.2.4 Prosedur Rekonsiliasi Input Data Manual Pasca-Pemulihan 
+Salah satu risiko terbesar dari penerapan prosedur kerja manual sementara 
+(workaround) adalah timbulnya ketidaksinkronan data, duplikasi entri, atau 
+hilangnya jejak transaksi (data discrepancy) antara data yang tercatat selama masa 
+henti dan data yang direstorasi dari cadangan terakhir (last clean backup pada titik 
+RPO). Oleh karena itu, sebelum layanan dibuka kembali secara publik (Resume 
+Production), UPA TIK melaksanakan Prosedur Rekonsiliasi Data Manual yang 
+dieksekusi di dalam jendela waktu Work Recovery Time (WRT) sesuai Tabel 
+3.4 
+(yakni 
+1 
+jam 
+untuk 
+Jaringan 
+Inti, 
+2 
+jam 
+untuk 
+Gerbang 
+ITK/LMS/Email/Helpdesk, 3 jam untuk SIMKUR/SIM IAT, dan 4 jam untuk 
+E-Office/Web Prodi). 
+Tahapan prosedur rekonsiliasi data manual dilaksanakan secara berurutan sebagai 
+berikut: 
+1.​ Penguncian Akses Publik & Penetapan Titik Potong (Maintenance 
+Mode & Cut-Off Timestamp): Segera setelah infrastruktur server dan 
+basis data dinyatakan menyala oleh Tim IT DR (akhir fase RTO), sistem 
+tetap dipertahankan dalam mode pemeliharaan (maintenance mode / akses 
+tertutup hanya untuk jaringan internal tim pemulihan). Administrator basis 
+data mencatat secara presisi waktu cadangan terakhir yang berhasil 
+dipulihkan (recovery point timestamp, misalnya pukul 02.00 WITA atau 
+snapshot 2 jam terakhir) sebagai batas awal celah data (data gap window) 
+yang wajib direkonsiliasi. 
+2.​ Pengumpulan dan Penguncian Berkas Transaksi Manual (Manual 
+Log Freeze):BC Coordinator bersama Tim Business Ops mengumumkan 
+penutupan sementara (freeze) terhadap seluruh formulir kerja manual 
+(formulir FRS/KRS darurat PB-01, lembar presensi/nilai LMS & 
+SIMKUR PB-02/PB-01, Log Tiket Darurat PB-04, serta buku agenda surat 
+manual PB-05) dari tiap fakultas/unit kerja. Seluruh berkas dikumpulkan
+
+=== HALAMAN 111 ===
+dalam satu direktori terverifikasi dan diberi penomoran versi agar tidak 
+ada perubahan data selama proses migrasi berlangsung. 
+3.​ Pembersihan, Validasi, dan Deduplikasi Data (Data Staging & 
+Cleansing): Tim Pengembang dan Administrator Basis Data (Wahyudi 
+Andrian, M. Iqbal Al-Haswan B, Alief Firdaus Marsyah) memeriksa 
+seluruh data manual pada lingkungan staging sebelum diunggah ke basis 
+data produksi. Proses ini mencakup pengecekan format baku (NIM, kode 
+mata kuliah, SKS, prasyarat kelas), deteksi konflik kuota kelas pada 
+transaksi FRS, serta eliminasi duplikasi terhadap transaksi yang 
+sebenarnya sudah sempat terekam sebelum titik henti (pre-incident 
+transaction). 
+4.​ Injeksi Data Terstruktur Lintas Multi-DBMS (Batch Import & 
+Synchronization): Data manual yang telah tervalidasi dimasukkan 
+kembali ke masing-masing mesin basis data sesuai arsitektur sistem 
+informasi UPA TIK—yakni MSSQL untuk sistem legacy, MySQL untuk 
+aplikasi modern berbasis Laravel (seperti SIMKUR/modul SIM baru), dan 
+MariaDB untuk lingkungan pengujian/pendukung—menggunakan skrip 
+batch import transaksional (ACID transaction) yang dilengkapi pencatatan 
+audit log (identitas operator, waktu eksekusi, dan sumber berkas manual) 
+untuk memenuhi akuntabilitas UU PDP No. 27 Tahun 2022. 
+5.​ Verifikasi Konsistensi Relasional & Sanity Check Bersama Pemilik 
+Proses Bisnis: Setelah data masuk ke basis data produksi, dilakukan dua 
+lapis pengujian sebelum portal dibuka kembali: 
+○​ Verifikasi Teknis (DB Integrity Check): Memastikan tidak ada 
+orphan record, kecocokan jumlah baris (row count), konsistensi 
+relasi autentikasi SSO pada Gerbang ITK dengan layanan turunan 
+(LMS dan SIMKUR), serta pengujian fungsionalitas Mobile API 
+oleh tim Mobile Programmer (Muhammad Yudha & M. Izzah 
+Ramadhan). 
+○​ Verifikasi Fungsional (User Acceptance / Sanity Check): Tim 
+Business Ops (Hemy Octantia & Dwi Rahayu Ningsih) bersama 
+perwakilan Bagian Akademik melakukan uji sampel acak pada
+
+=== HALAMAN 112 ===
+akun mahasiswa/dosen uji untuk memastikan data FRS, nilai, 
+presensi, dan tiket reset password yang diinput selama masa 
+darurat telah tampil akurat di sistem produksi. 
+6.​ Pembukaan Layanan & Pengarsipan Berita Acara Rekonsiliasi: 
+Apabila seluruh indikator verifikasi dalam jendela WRT terpenuhi tanpa 
+galat kritis, BC Coordinator melaporkan kesiapan kepada Incident 
+Commander untuk mencabut mode pemeliharaan (Resume Production) 
+dan menyiarkan notifikasi normalisasi ke sivitas akademika. Seluruh 
+berkas transaksi manual asli dan laporan selisih data diarsipkan minimal 
+selama satu siklus audit sebagai bukti pendukung dalam After-Action 
+Report (AAR) serta evaluasi pemutakhiran dokumen BCP. 
+ 
+4.3 Komponen Integrasi dengan IT Disaster Recovery Plan (IT DRP) 
+Keberhasilan strategi keberlangsungan bisnis (Business Continuity) pada UPA 
+TIK Institut Teknologi Kalimantan (ITK) sangat bergantung pada kesiapan 
+pemulihan infrastruktur teknologi informasi di Ruang Server A101B Gedung A. 
+Mengacu pada standar ISO 22301:2019 Klausul 8.3 & 8.4, kerangka NIST SP 
+800-34 Revisi 1 (Contingency Planning Guide for Federal Information Systems), 
+serta keterbatasan riil fasilitas eksisting UPA TIK (13 rak server aktif pada ruang 
+server berukuran 10 m×5 m dan 13 personel tanpa regu piket 24/7), komponen IT 
+Disaster Recovery Plan (IT DRP) dirancang agar setiap langkah pemulihan teknis 
+selaras langsung dengan target Business Impact Analysis (Bab III) dan pagu 
+anggaran pada Sub-bab 1.4.
+
+=== HALAMAN 113 ===
+4.3.1 Penyelarasan RTO/RPO Bisnis dengan Strategi Pemulihan IT 
+Sembilan layanan sistem informasi kritis pada lima proses bisnis utama (PB-01 hingga PB-05) diikat oleh prinsip matematis 
+kontinjensi: 
+RPO ≤ RTO < MTD dan RTO + WRT ≤ MTD 
+Untuk memenuhi target tersebut tanpa membebani kapasitas 13 peladen secara serentak, Tim IT DR UPA TIK menerapkan 
+urutan pemulihan berjenjang (Recovery Priority Tiering & Boot Sequence) yang dimulai dari lapisan konektivitas jaringan dan 
+autentikasi terpadu sebelum layanan aplikasi pengguna akhir diaktifkan, sebagaimana disajikan pada Tabel 4.3. 
+ 
+Tabel 4.3 Matriks Penyelarasan RTO/RPO Bisnis dengan Strategi Pemulihan IT 
+Tier & 
+Proses 
+Sistem Informasi 
+MTD 
+RTO 
+RPO 
+WRT 
+Strategi Teknis Pemulihan IT 
+DRP 
+PIC Teknis 
+Tier 
+1 
+(PB-03) 
+Infrastruktur 
+Jaringan Inti & 
+Internet Gateway 
+4 Jam 
+1 Jam 
+0 
+Jam 
+(Real-ti
+me) 
+1 Jam 
+Auto-reroute Dual-Route FO 
+Telkom 
+(Kilo 13 & 15); 
+eskalasi 
+Dedicated 
+SRE 
+Telkom (SLA 1 jam); failover 
+Barry, 
+Satrio 
+Putra 
+Wibowo, Muh. Yunus, 
+& SRE Telkom
+
+=== HALAMAN 114 ===
+terbatas ke satelit Starlink 
+untuk posko krisis. 
+Tier 
+1 
+(PB-01) 
+Gerbang 
+ITK 
+(SIAKAD & SSO 
+Gateway) 
+8 Jam 
+3 Jam 
+≤2 
+≤2 Jam 
+2 Jam 
+Restorasi 
+prioritas 
+VM/kontainer layanan SSO & 
+database dari NAS lokal atau 
+Cloud DR (PDN) agar akses 
+7.000+ mahasiswa pulih lebih 
+dahulu. 
+Wahyudi Andrian, M. 
+Iqbal Al-Haswan B, 
+Alief Firdaus M. 
+Tier 
+2 
+(PB-02) 
+Platform 
+E-Learning (LMS 
+Moodle ITK) 
+12 
+Jam 
+4 Jam 
+≤4 
+≤4 Jam 
+2 Jam 
+Restorasi 
+VM 
+snapshot & 
+database berkala 4 jam-an 
+pada host cadangan lokal atau 
+pengaktifan 
+cloud 
+compute 
+darurat jika downtime  
+>8 
+>8 jam. 
+Tim 
+Pengembang 
+Aplikasi & Admin DB
+
+=== HALAMAN 115 ===
+Tier 
+2 
+(PB-01) 
+Sistem Informasi 
+Kurikulum 
+(SIMKUR) 
+24 
+Jam 
+6 Jam 
+≤12 
+≤12 
+Jam 
+3 Jam 
+Restorasi 
+dump/incremental 
+MySQL & aplikasi Laravel, 
+diikuti 
+rekonsiliasi 
+nilai 
+CPL/yudisium selama jendela 
+WRT. 
+Tim 
+SIM 
+& 
+Data 
+Akademik 
+Tier 
+2 
+(PB-05) 
+Email 
+Institusional 
+(@itk.ac.id) 
+24 
+Jam 
+6 Jam 
+≤12 
+≤12 
+Jam 
+2 Jam 
+Pemulihan layanan direktori 
+LDAP/mail 
+store 
+dan 
+penyesuaian MX record darurat 
+apabila server lokal belum 
+dapat diaktifkan. 
+Tim 
+Infrastruktur 
+Server 
+Tier 
+3 
+(PB-04) 
+Helpdesk Layanan 
+UPA 
+TIK 
+(helpdesk.itk.ac.id
+) 
+24 
+Jam 
+6 Jam 
+≤12 
+≤12 
+Jam 
+2 Jam 
+Pengaktifan instans portal tiket 
+cadangan atau impor Log Tiket 
+Darurat setelah layanan inti 
+pulih. 
+Staf 
+Helpdesk 
+& 
+Business Ops (Hemy 
+Octantia, Dwi Rahayu)
+
+=== HALAMAN 116 ===
+Tier 
+3 
+(PB-05) 
+E-Office 
+(Persuratan 
+& 
+Disposisi Daring) 
+48 
+Jam 
+12 Jam 
+≤24 
+≤24 
+Jam 
+4 Jam 
+Restorasi 
+aplikasi 
+dan 
+database dari cadangan harian 
+setelah seluruh layanan Tier 1 
+dan Tier 2 stabil. 
+Subbagian Tata Usaha 
+& IT Support 
+Tier 
+3 
+(PB-05) 
+SIM IAT (Sistem 
+Uji Bahasa UPA 
+Bahasa) 
+48 
+Jam 
+12 Jam 
+≤24 
+≤24 
+Jam 
+3 Jam 
+Restorasi sistem uji bahasa dari 
+backup harian pada gelombang 
+pemulihan terakhir. 
+IT Support & UPA 
+Bahasa 
+Tier 
+3 
+(PB-05) 
+Subdomain 
+& 
+Portal 
+Profil 
+(prodi.itk.ac.id) 
+72 
+Jam 
+24 Jam 
+≤24 
+≤24 
+Jam 
+4 Jam 
+Pemulihan web server dan 
+konten 
+statis/CMS 
+setelah 
+seluruh sistem akademik inti 
+dan 
+komunikasi 
+kedinasan 
+beroperasi normal. 
+IT Support & Web 
+Administrator
+
+=== HALAMAN 117 ===
+
+
+=== HALAMAN 118 ===
+4.3.2 Strategi Alternate Recovery Site (Hot Site, Warm Site, Cold Site, atau 
+Cloud DR) 
+Pemilihan 
+lokasi 
+pemulihan 
+cadangan 
+(Alternate 
+Recovery 
+Site) 
+mempertimbangkan keseimbangan antara target waktu pemulihan (RTO), mitigasi 
+risiko bencana lokal di kawasan Balikpapan KM 15, kapasitas 13 personel UPA 
+TIK, serta efisiensi anggaran (alokasi belanja modal Rp91.000.000 untuk 
+penguatan Ruang A101B dan belanja operasional Rp36.000.000/tahun untuk 
+penyimpanan off-site cloud backup terenkripsi 20 TB serta kesiapan integrasi 
+Pusat Data Nasional / PDN). 
+Berdasarkan evaluasi perbandingan pada Tabel 4.4, UPA TIK menetapkan 
+Strategi Pemulihan Hibrida (Local Warm-Standby di lingkungan kampus + 
+Cloud DR / Integrasi PDN Kemenkomdigi). Untuk gangguan parsial perangkat di 
+Ruang A101B, pemulihan dilakukan secara lokal melalui Network Attached 
+Storage (NAS) dan host standby agar RTO 1–3 jam tercapai. Namun, apabila 
+Gedung A lumpuh total akibat kebakaran atau bencana kawasan, tim beralih ke 
+Cloud DR / PDN di wilayah Indonesia (sesuai Perpres No. 95/2018 tentang 
+SPBE) yang dapat diakses langsung oleh pengembang dalam skema kerja jarak 
+jauh (WFH). 
+Tabel 4.4 Analisis Komparasi Pemilihan Alternate Recovery Site 
+Opsi 
+Recovery 
+Site 
+Kesiapan 
+Perangkat & 
+Data 
+Karakteri
+stik RTO 
+& RPO 
+Struktur Biaya 
+Keputusan / 
+Rekomendasi
+
+=== HALAMAN 119 ===
+Hot Site 
+Ruang pusat data 
+kedua siap pakai 
+lengkap 
+dengan 
+server 
+identik, 
+listrik ganda, dan 
+replikasi 
+data 
+real-time. 
+RTO  
+<1 
+Jam; 
+RPO 
+mendekati 
+0 Jam. 
+Sangat 
+Tinggi 
+(sewa 
+gedung 
+DC 
+eksternal, 
+perangkat 
+ganda, 
+dan 
+kebutuhan piket 
+24/7). 
+Tidak 
+Dipilih   
+Tidak ekonomis 
+untuk skala 13 
+server 
+dan 
+melampaui pagu 
+anggaran 
+serta 
+kapasitas 
+13 
+SDM UPA TIK. 
+Warm Site 
+Perangkat standby 
+& 
+jaringan 
+tersedia 
+(NAS 
+lokal 
+kampus), 
+data 
+dipulihkan 
+dari 
+snapshot 
+berkala 
+saat 
+aktivasi. 
+RTO 
+1–6 
+Jam; RPO 
+≤2–4 Jam. 
+Sedang 
+(memanfaatkan 
+infrastruktur 
+lokal 
+kampus 
+tanpa 
+sewa 
+gedung 
+DC 
+terpisah). 
+Dipilih (Sebagai 
+Lapisan Lokal)   
+Efektif 
+untuk 
+kegagalan 
+parsial 
+server 
+Ruang 
+A101B, 
+namun 
+tetap 
+rentan 
+jika 
+terjadi bencana 
+total Gedung A. 
+Cold Site 
+Hanya 
+ruangan 
+fisik 
+kosong 
+ber-AC 
+dan 
+berlistrik 
+tanpa 
+server 
+maupun 
+data terpasang. 
+RTO 
+24–72 
+Jam; RPO 
+≤24 Jam. 
+Rendah di awal, 
+namun 
+pengadaan 
+darurat mahal & 
+lambat. 
+Tidak 
+Dipilih   
+Gagal memenuhi 
+batas 
+MTD 
+layanan Tier 1 
+(4–8 jam) dan 
+Tier 2 (12–24 
+jam).
+
+=== HALAMAN 120 ===
+Cloud DR 
+(DRaaS) 
+Citra 
+VM 
+& 
+backup terenkripsi 
+AES-256 (20 TB) 
+tersimpan off-site 
+di cloud wilayah 
+Indonesia / PDN; 
+compute 
+dinyalakan 
+saat 
+darurat. 
+RTO 
+3–6 
+Jam (Tier 1 
+& 2); RPO 
+≤2–12 
+Jam. 
+Terukur 
+(Rp36.000.000/t
+ahun 
+untuk 
+storage; 
+biaya 
+compute dibayar 
+hanya 
+saat 
+aktivasi darurat 
+/ 
+pay-as-you-go). 
+Dipilih (Utama 
+untuk Bencana 
+Total 
+Gedung 
+A)   
+Paling 
+efisien 
+secara 
+biaya, 
+memenuhi target 
+RTO, 
+mendukung 
+akses WFH tim 
+pengembang, 
+dan 
+selaras 
+dengan integrasi 
+PDN. 
+ 
+4.3.3 Kebijakan Data Backup, Synchronisation, dan Replikasi Data 
+Untuk menjamin batas kehilangan data (RPO) tidak terlampaui serta 
+mematuhi ketentuan perlindungan data pribadi (UU No. 27 Tahun 2022 tentang 
+PDP dan PP No. 71 Tahun 2019), UPA TIK menerapkan prinsip backup 
+3-2-1-1-0: 
+●​ 3 Salinan Data: 1 data produksi utama di Ruang A101B, 1 salinan lokal 
+pada NAS untuk restorasi cepat, dan 1 salinan di luar lokasi (off-site). 
+●​ 2 Media Berbeda: Penyimpanan lokal (RAID server / NAS) dan off-site 
+cloud storage yang terpisah secara fisik dan jaringan. 
+●​ 1 Lokasi Terpisah Fisik (Off-Site): Disimpan pada penyimpanan cloud 
+terenkripsi AES-256 berkapasitas 20 TB di wilayah Indonesia. 
+●​ 1 Salinan Offline / Immutable: Mengaktifkan kebijakan Immutable 
+Snapshot (write-once-read-many) yang terisolasi dari kredensial admin 
+produksi untuk mencegah enkripsi atau penghapusan oleh serangan 
+ransomware.
+
+=== HALAMAN 121 ===
+●​ 0 Kegagalan saat Uji Restore (0 Error): Setiap jadwal backup 
+diverifikasi otomatis melalui pemeriksaan checksum, disertai uji coba 
+pemulihan (restore drill) berkala minimal satu kali setiap triwulan untuk 
+memastikan cadangan benar-benar dapat dipulihkan tanpa galat. 
+Mengingat arsitektur UPA TIK menggunakan multi-DBMS (MSSQL 
+untuk sistem legacy, MySQL untuk aplikasi modern berbasis Laravel seperti 
+SIMKUR, dan MariaDB untuk sistem pendukung), mekanisme sinkronisasi dan 
+replikasi diatur sebagai berikut: 
+1.​ Jaringan Inti (RPO = 0 Jam): Konfigurasi router, core switch, dan 
+firewall diekspor otomatis setiap kali terjadi perubahan (change-triggered) 
+ke repositori konfigurasi internal dan salinan terenkripsi di cloud. 
+2.​ Layanan Tier 1 — Gerbang ITK / SIAKAD & SSO (RPO <= 2 Jam): 
+Replikasi asinkron transaction log / incremental backup setiap 1–2 jam ke 
+NAS lokal, diikuti sinkronisasi terenkripsi ke Off-Site Cloud tiap 2 jam 
+serta full backup harian pukul 00.00 WITA. 
+3.​ Layanan Tier 2 — LMS Moodle, SIMKUR, & Email (RPO <= 4–12 
+Jam): Incremental DB & VM snapshot setiap 4 jam untuk LMS Moodle 
+(RPO <= 4 jam), serta differential/incremental backup setiap 12 jam 
+(pukul 12.00 dan 00.00 WITA) untuk SIMKUR dan Email (RPO <= 12 
+jam), dilengkapi full backup mingguan setiap hari Minggu pukul 01.00 
+WITA. 
+4.​ Layanan Tier 3 — Helpdesk, E-Office, SIM IAT, & Web Prodi (RPO 
+<= 12–24 Jam): Daily incremental backup terjadwal pukul 02.00 WITA 
+setiap malam ke NAS lokal dan disinkronkan secara asinkron ke off-site 
+cloud dengan masa retensi 14–30 hari. 
+4.3.4 Skenario Failover dan Failback Layanan IT yang “Kritis” 
+Pelaksanaan failover (pengalihan layanan dari main site Ruang A101B ke 
+jalur/lokasi cadangan saat gangguan) dan failback (pengembalian operasional ke 
+pusat data Ruang A101B pasca-insiden) dieksekusi berdasarkan otorisasi Incident 
+Commander (Riska Kurniyanto Abdullah) dan dicatat oleh BC Coordinator
+
+=== HALAMAN 122 ===
+(Danu Fajar Hendarto & Achmad Fadhil Pratama). Rincian prosedur standar 
+operasional failover dan failback disajikan pada Tabel 4.5. 
+Tabel 4.5 Matriks Prosedur Skenario Failover dan Failback Layanan Kritis 
+Tahapan 
+Langkah 
+Prosedur 
+Teknis 
+Pelaksana 
+Batas 
+Waktu 
+Indikator 
+Verifikasi 
+Langkah 
+1 
+(Failover 
+Jaringan) 
+Deteksi putusnya jalur 
+FO Telkom Kilo 13 dan 
+auto-reroute BGP/OSPF 
+ke jalur Kilo 15. Jika 
+kedua jalur FO putus 
+simultan 
+>30 
+menit, 
+aktifkan satelit Starlink 
+dengan 
+bandwidth 
+throttling khusus posko 
+krisis serta eskalasi tiket 
+Dedicated 
+SRE 
+Telkom. 
+Tim 
+Jaringan 
+(Barry, 
+Satrio 
+Putra W., 
+Muh. 
+Yunus) & 
+SRE 
+Telkom 
+T+0 
+s.d. 
+T+30 
+Menit 
+(RTO 
+Jaringan 
+≤1 Jam) 
+Koneksi posko 
+komando 
+& 
+jalur koordinasi 
+krisis 
+aktif 
+stabil; 
+nomor 
+tiket 
+eskalasi 
+SRE 
+Telkom 
+tercatat. 
+Langkah 
+2 
+(Failover 
+Otorisasi 
+& 
+Provisioning) 
+Incident 
+Commander 
+menetapkan 
+deklarasi 
+failover sistem aplikasi. 
+Untuk gangguan parsial, 
+aktifkan host standby & 
+NAS 
+lokal; 
+untuk 
+kelumpuhan 
+total 
+Gedung 
+A, 
+nyalakan 
+instans 
+komputasi 
+darurat pada Cloud DR 
+Incident 
+Command
+er, 
+BC 
+Coordinat
+or, & Tim 
+Infrastrukt
+ur 
+T+30 s.d. 
+T+60 
+Menit 
+Surat/log 
+otorisasi 
+failover 
+diterbitkan; 
+instans 
+host 
+standby 
+/ 
+Cloud 
+DR 
+berstatus 
+running.
+
+=== HALAMAN 123 ===
+/ PDN secara jarak jauh 
+(WFH). 
+Langkah 
+3 
+(Failover 
+Restorasi Data 
+& Cutover) 
+Tarik last clean backup 
+terenkripsi 
+AES-256, 
+pulihkan 
+layanan 
+multi-DBMS (MSSQL, 
+MySQL, 
+MariaDB), 
+autentikasi 
+SSO 
+Gerbang 
+ITK, 
+LMS 
+Moodle, dan SIMKUR 
+secara 
+berurutan; 
+arahkan ulang endpoint 
+Mobile 
+API 
+serta 
+perbarui catatan DNS / 
+Reverse Proxy (TTL 
+60–300 detik). 
+Wahyudi 
+Andrian, 
+M. 
+Iqbal 
+Al-Haswa
+n, 
+Alief 
+Firdaus 
+M., 
+M. 
+Yudha, M. 
+Izzah R. 
+T+60 s.d. 
+T+180 
+Menit 
+(RTO Tier 
+1 ≤3 Jam) 
+Seluruh 
+layanan Tier 1 
+(Gerbang 
+ITK/SSO) dan 
+Tier 
+2 
+(LMS/SIMKU
+R) merespons 
+pada IP Cloud 
+DR / standby 
+dalam 
+mode 
+pemeliharaan 
+(maintenance). 
+Langkah 
+4 
+(Rekonsiliasi & 
+Resume 
+Production) 
+Eksekusi 
+validasi 
+integritas 
+basis 
+data, 
+injeksi batch transaksi 
+manual 
+(FRS, 
+nilai, 
+presensi, 
+log 
+tiket) 
+selama jendela WRT, 
+dan 
+sanity 
+check 
+bersama pemilik proses 
+bisnis sebelum portal 
+dibuka kembali untuk 
+sivitas akademika. 
+Tim 
+Pengemba
+ng, 
+Business 
+Ops 
+(Hemy 
+Octantia, 
+Dwi 
+Rahayu), 
+& Bagian 
+Akademik 
+Sesuai 
+WRT (1–4 
+Jam 
+pasca-RTO
+) 
+Nol 
+orphan 
+record; 
+hasil 
+uji 
+akun 
+sampel 
+mahasiswa/dos
+en 
+akurat; 
+notifikasi 
+All-Clear 
+disiarkan.
+
+=== HALAMAN 124 ===
+Langkah 
+5 
+(Failback 
+Kesiapan 
+& 
+Reverse Sync) 
+Setelah Ruang A101B 
+lulus izin keselamatan 
+fisik, 
+kelistrikan 
+PLN/Genset stabil, dan 
+13 
+rak 
+server 
+lulus 
+hardware burn-in check 
+24 
+jam, 
+jadwalkan 
+maintenance 
+window 
+(22.00–04.00 
+WITA). 
+Alihkan Cloud DR ke 
+mode read-only sesaat 
+lalu sinkronkan balik 
+delta data terbaru ke 
+server produksi Gedung 
+A. 
+Tim 
+Infrastrukt
+ur, Admin 
+DB, 
+& 
+Incident 
+Command
+er 
+Jendela 
+Pemelihara
+an 
+2–4 
+Jam (Luar 
+Jam 
+Sibuk) 
+Checksum dan 
+jumlah 
+baris 
+(row 
+count) 
+database 
+Gedung 
+A 
+identik 
+100% 
+dengan Cloud 
+DR. 
+Langkah 
+6 
+(Failback 
+Switchback & 
+Hypercare) 
+Uji fungsional SSO dan 
+Mobile API pada server 
+lokal 
+Ruang 
+A101B, 
+arahkan kembali DNS / 
+Reverse Proxy ke IP 
+Gedung 
+A, 
+lakukan 
+hypercare 
+monitoring 
+1×24 jam, lalu matikan 
+instans 
+Cloud 
+DR 
+sementara 
+(decommission) 
+dan 
+susun 
+After-Action 
+Report (AAR). 
+Seluruh 13 
+Personel 
+UPA TIK 
+& 
+BC 
+Coordinat
+or 
+1×24 Jam 
+pasca-swit
+chback 
+Trafik produksi 
+kembali normal 
+ke 
+Ruang 
+A101B 
+tanpa 
+galat; 
+instans 
+Cloud 
+DR 
+nonaktif; 
+dokumen AAR 
+diarsipkan.
+
+=== HALAMAN 125 ===
+BAB V​
+KOMUNIKASI KRISIS, TESTING, AUDIT, DAN MAINTENANCE 
+5.1 Protokol Komunikasi Krisis dan Emergency Response Procedures 
+Tata kelola komunikasi krisis dan prosedur tanggap darurat (Emergency 
+Response Procedures) pada Pusat Data UPA TIK ITK disusun mengacu pada 
+kerangka kerja Snedaker (2014) serta ISO 22301:2019 Klausul 7.4 dan 8.4 guna 
+memastikan respons yang cepat, terkoordinasi, dan terhindar dari disinformasi di 
+lingkungan civitas akademika maupun pihak eksternal. 
+1. Prinsip Keselamatan Jiwa (Life Safety First) 
+Prioritas tertinggi dalam setiap kejadian darurat fisik—seperti 
+kebakaran ruang server, korsleting listrik, kebocoran pendingin, maupun 
+gempa bumi—adalah keselamatan seluruh 13 personel UPA TIK dan 
+civitas akademika di sekitar Gedung A. Apabila sensor asap/alarm 
+kebakaran aktif atau terjadi ancaman fisik di Ruang Server A101B, 
+personel wajib segera memutus suplai listrik darurat melalui tombol 
+Emergency Power Off (EPO) apabila aman dijangkau, mengevakuasi diri 
+melalui jalur keluar Ruang A101A menuju titik kumpul aman (assembly 
+point) Kampus ITK KM 15, serta melakukan absensi kepala (headcount) 
+sebelum mempertimbangkan penyelamatan aset komputasi. 
+2. Rantai Komando Juru Bicara Resmi (Single Voice Policy) 
+Untuk menjaga reputasi institusi dan mencegah kepanikan selama 
+masa disrupsi layanan kritis (terutama saat pekan FRS/KRS atau ujian), 
+UPA TIK ITK menerapkan kebijakan satu pintu (Single Voice Policy). 
+Seluruh materi teknis insiden diverifikasi oleh Incident Commander (Riska 
+Kurniyanto Abdullah selaku Kepala UPA TIK) bersama BC Coordinator 
+(Danu Fajar Hendarto & Achmad Fadhil Pratama), sedangkan rilis 
+pernyataan 
+resmi 
+kepada 
+publik, 
+media 
+massa, 
+maupun 
+kementerian/regulator hanya boleh disampaikan oleh Pimpinan Rektorat 
+melalui Humas ITK. Staf teknis dilarang menyampaikan spekulasi 
+penyebab insiden secara informal di luar kanal resmi.
+
+=== HALAMAN 126 ===
+3. Protokol Jam Emas (Golden Hour Protocol ≤ 60 Menit) 
+Merujuk pada standar respons insiden Snedaker (2014), rentang 60 
+menit pertama pasca-deteksi insiden ditetapkan sebagai fase krusial 
+dengan alur ketat: (a) Menit 0–15: deteksi gangguan, verifikasi awal oleh 
+Tim Infrastruktur/Jaringan, dan pelaporan kepada Incident Commander; 
+(b) Menit 15–30: deklarasi tingkat keparahan insiden (Minor, Major, atau 
+Crisis) serta aktivasi Emergency Call Tree (Tabel 2.2) melalui WhatsApp 
+grup darurat, telepon seluler, dan jalur cadangan Starlink apabila jaringan 
+utama terputus; (c) Menit 30–60: penerbitan pemberitahuan awal (Initial 
+Advisory) kepada dosen, tendik, dan mahasiswa mengenai layanan 
+terdampak, aktivasi SOP manual workaround (Tabel 4.2), serta estimasi 
+pemulihan (RTO), diikuti pembaruan berkala setiap 2 jam hingga layanan 
+normal kembali. 
+4. Template Rilis Pernyataan Resmi (Komunikasi Krisis) 
+Untuk mempercepat komunikasi pada fase Golden Hour, disiapkan 
+tiga template baku: (a) Pernyataan Internal Staf & Pimpinan (berisi waktu 
+kejadian, 
+sistem 
+terdampak 
+PB-01 
+s.d. 
+PB-05, 
+status 
+aktivasi 
+DRP/failover, dan instruksi tugas per divisi); (b) Pengumuman Civitas 
+Akademika melalui portal status/media sosial resmi ITK & Grup WA 
+Dosen/Tendik ("Diberitahukan bahwa saat ini layanan [Nama Layanan] 
+sedang mengalami gangguan teknis sejak pukul [Waktu]. Tim UPA TIK 
+ITK telah mengaktifkan prosedur pemulihan dan alternatif layanan 
+sementara berupa [Workaround]. Pembaruan status berikutnya akan 
+disampaikan pukul [Waktu]."); serta (c) Laporan Insiden kepada 
+Regulator/Kementerian/BSSN apabila insiden melibatkan kebocoran data 
+pribadi (sesuai tenggat 3x24 jam UU No. 27 Tahun 2022 tentang 
+Pelindungan Data Pribadi). 
+5.2 Program Pelatihan dan Awareness Karyawan/Pegawai/Staff 
+Dokumen BCP yang lengkap tidak akan efektif tanpa kesiapan kompetensi 
+sumber daya manusia yang menjalankannya (Snedaker, 2014; ISO 22301:2019 
+Klausul 7.2–7.3). Berdasarkan hasil wawancara lapangan di UPA TIK ITK,
+
+=== HALAMAN 127 ===
+pelatihan yang selama ini diikuti oleh 13 personel masih berfokus pada 
+pengembangan sistem berbantuan AI, sehingga belum terdapat pelatihan 
+terstruktur mengenai tanggap darurat pusat data, Incident Command System 
+(ICS), maupun pemulihan bencana TI. Guna menutup kesenjangan tersebut dan 
+memanfaatkan alokasi anggaran OpEx Pelatihan & Sertifikasi SDM sebesar 
+Rp25.000.000 per tahun (Tabel 1.1B), dirancang program pelatihan dan 
+peningkatan kesadaran (awareness) secara berjenjang untuk empat kelompok 
+sasaran. Setiap pelaksanaan pelatihan wajib dicatat dalam daftar hadir resmi, 
+dievaluasi melalui pre-test/post-test maupun uji praktik langsung, serta diarsipkan 
+oleh BC Coordinator sebagai bukti kepatuhan audit. Rincian kurikulum, metode, 
+frekuensi, dan indikator evaluasi disajikan pada Tabel 5.1.
+
+=== HALAMAN 128 ===
+Tabel 5.1 Program Pelatihan dan Awareness Karyawan / Staff 
+Sasaran 
+Peserta 
+Materi Pelatihan / Awareness 
+Metode Pelaksanaan 
+Frekuensi 
+Indikator Evaluasi 
+Seluruh 
+13 
+Personel 
+UPA 
+TIK 
+Standar ISO 22301:2019, Kerangka BCP/DRP 
+(Snedaker, 2014), Prosedur Pemulihan Teknis 
+(Runbooks), dan Simulasi Incident Command 
+System (ICS). 
+Workshop Teknis Intensif & 
+Sertifikasi 
+Profesional 
+(Anggaran OpEx Rp25 jt/thn) 
+1 Kali per 
+Tahun 
+100% staf lulus asesmen 
+kompetensi 
+tanggap 
+darurat (nilai ≥ 80). 
+Tim Basis Data 
+& Programmer 
+Prosedur 
+Penyelamatan 
+Multi-DBMS, 
+Aturan 
+Backup 3-2-1 & Enkripsi NAS, Mitigasi Serangan 
+Siber/WAF, serta Verifikasi Instruksi Kritis. 
+Praktik 
+Mandiri 
+di 
+Lab 
+Jaringan (Hands-on Lab) 
+Semesteran 
+(Tiap 6 
+Bulan) 
+Berhasil merestorasi dump 
+database dan aplikasi uji ≤ 
+target RTO. 
+Dosen 
+& 
+Tenaga 
+Kependidikan 
+Prosedur Kerja Sementara (Manual Workarounds 
+Tabel 4.2), Protokol Komunikasi Krisis, serta 
+Kebijakan Keamanan Siber & Anti-Phishing. 
+Sosialisasi Daring & Panduan 
+Buku Saku Digital 
+1 Kali per 
+Tahun 
+Ajaran Baru 
+≥ 90% peserta memahami 
+alur 
+workaround 
+dan 
+penurunan 
+insiden 
+kelalaian akun. 
+Mahasiswa ITK 
+Etika Akses Sistem saat Masa Puncak (FRS/KRS), 
+Kanal Tiket Posko Darurat, dan Pengecekan 
+Pengumuman Resmi Layanan Kampus. 
+Pengenalan 
+Kampus 
+(PKKMB) & Infografis Media 
+Sosial Resmi ITK 
+Tiap Awal 
+Semester 
+Baru 
+Peningkatan 
+penggunaan 
+kanal bantuan resmi saat 
+disrupsi layanan.
+
+=== HALAMAN 129 ===
+5.3 Perancangan Skenario Pengujian BCP (Walkthrough, Tabletop, dan 
+Simulation) 
+Pengujian (testing and exercising) merupakan mekanisme krusial untuk 
+memvalidasi kelayakan strategi pemulihan, menguji ketercapaian target 
+RTO/RPO, 
+serta 
+mengidentifikasi 
+celah 
+tersembunyi 
+sebelum 
+bencana 
+sesungguhnya terjadi (Snedaker, 2014; ISO 22301:2019 Klausul 8.5). Selaras 
+dengan alokasi anggaran OpEx Simulasi Tabletop Drill sebesar Rp10.000.000 per 
+semester (Tabel 1.1B) serta risiko prioritas tinggi pada Mini Risk Register (Tabel 
+3.1), UPA TIK ITK menetapkan empat tingkat pengujian bertahap dari risiko 
+terendah hingga pengujian operasional penuh: Walkthrough/Checklist Review, 
+Tabletop Exercise, Simulation/Functional Drill, dan Full Interruption Test 
+sebagaimana dirinci pada Tabel 5.2. 
+Setiap selesai pelaksanaan pengujian, BC Coordinator wajib menyusun 
+Laporan Evaluasi Pasca-Pengujian (After-Action Report / AAR) paling lambat 7 
+hari kerja setelah kegiatan. Dokumen AAR memuat ringkasan skenario, catatan 
+waktu pencapaian aktual dibandingkan target RTO/RPO, daftar kendala teknis 
+maupun koordinasi, serta matriks rencana perbaikan (Corrective Action Plan) 
+lengkap dengan penanggung jawab dan tenggat waktu penyelesaian.
+
+=== HALAMAN 130 ===
+Tabel 5.2 Matriks Skenario Pengujian BCP (Testing & Exercises) 
+Tingkat 
+Pengujian 
+Skenario Uji Coba 
+Tim / Unit Terlibat 
+Jadwal Berkala 
+Kriteria Keberhasilan 
+Walkthrough / 
+Checklist Review 
+Penelaahan bersama dokumen BCP/DRP, validasi 
+nomor kontak Emergency Call Tree (Tabel 2.2), 
+kelengkapan runbook aplikasi, dan inventaris 
+backup. 
+Tim Inti BCP UPA TIK 
+(Incident 
+Commander 
+& BC Coordinator) 
+Triwulanan (Tiap 
+3 Bulan) 
+Dokumen BCP, runbook, dan 
+daftar kontak 100% mutakhir 
+tanpa data usang. 
+Tabletop Exercise 
+Simulasi diskusi meja skenario pemadaman 
+listrik total KM 15 dan kegagalan genset saat 
+pekan FRS/KRS serta uji aktivasi Golden Hour 
+Protocol. 
+Kepala UPA TIK, 13 
+Staf Teknis, Sarpras, 
+Humas 
+ITK, 
+dan 
+Bagian Akademik 
+Semesteran (Tiap 
+6 Bulan — OpEx 
+Rp10 jt/smt) 
+Alur 
+eskalasi, 
+keputusan 
+aktivasi 
+workaround, dan 
+komunikasi krisis berjalan 
+lancar ≤ 60 menit. 
+Simulation / 
+Functional Drill 
+Uji coba pengalihan jalur (failover) serat optik 
+Telkom ke satelit Starlink serta uji restorasi 
+cadangan NAS ke VM baru secara terukur. 
+Koordinator 
+IT 
+DR, 
+Tim 
+Infrastruktur/DB 
+UPA TIK, dan SRE 
+Telkom 
+1 Kali per Tahun 
+Layanan 
+uji 
+berhasil 
+menyala dan tersinkronisasi 
+dalam batas target RTO & 
+RPO. 
+Full Interruption 
+Test 
+Simulasi pemutusan daya utama Ruang Server 
+A101B secara terkontrol di luar jam puncak 
+untuk menguji transisi otomatis panel ATS, UPS 
+8 jam, dan Genset. 
+Pimpinan 
+Rektorat, 
+UPA TIK, Sarpras, dan 
+Vendor 
+Kelistrikan/UPS 
+1 Kali per 2–3 
+Tahun 
+Transisi 
+daya 
+otomatis 
+berhasil tanpa memicu server 
+crash atau kehilangan data.
+
+=== HALAMAN 131 ===
+5.4 Strategi Audit Kepatuhan dan BC/DR Plan Maintenance Cycle 
+Agar rancangan BCP dan IT DRP UPA TIK ITK tetap mutakhir, selaras 
+dengan dinamika infrastruktur kampus, dan memenuhi standar tata kelola 
+nasional, diterapkan strategi audit kepatuhan dan siklus pemeliharaan 
+berkelanjutan (BC/DR Plan Maintenance Cycle) berbasis ISO 22301:2019 
+(Klausul 9 Evaluasi Kinerja dan Klausul 10 Peningkatan) serta pedoman 
+pemeliharaan Snedaker (2014). 
+1. Strategi Audit Kepatuhan Internal dan Eksternal 
+Audit kepatuhan dilaksanakan minimal satu kali setiap tahun bekerja sama 
+dengan Satuan Pengawasan Internal (SPI) ITK untuk memverifikasi kesesuaian 
+implementasi BCP terhadap ISO 22301:2019, SNI 8799-1:2023 (Pusat Data), PP 
+No. 71 Tahun 2019 (PSTE), Perpres No. 95 Tahun 2018 (SPBE), dan UU No. 27 
+Tahun 2022 (PDP). Ruang lingkup audit mencakup: (a) verifikasi log 
+pemeliharaan preventif harian UPS dan genset; (b) pemeriksaan integritas salinan 
+backup 3-2-1 dan log uji restorasi; (c) kelengkapan bukti pelatihan staf dan 
+dokumen After-Action Report (AAR); serta (d) pemutakhiran daftar kontak 
+Emergency Call Tree. 
+2. Siklus Pemeliharaan Berkelanjutan (Plan-Do-Check-Act / PDCA) 
+Pemeliharaan dokumen BCP dijalankan secara siklikal melalui empat fase: 
+(a) Plan: meninjau ulang konteks organisasi, memperbarui Mini Risk Register, 
+dan mengkalibrasi ulang nilai RTO/RPO/MTD sesuai pertumbuhan pengguna 
+ITK; (b) Do: mengimplementasikan strategi mitigasi proaktif, melaksanakan 
+program pelatihan SDM, serta menjaga kesiapan situs pemulihan dan backup; (c) 
+Check: menjalankan audit kepatuhan tahunan, tinjauan manajemen (Management 
+Review), serta empat tingkat pengujian BCP; dan (d) Act: mengeksekusi tindakan 
+korektif berdasarkan temuan audit dan AAR untuk memperbarui dokumen 
+BCP/DRP. 
+3. Pemicu Perubahan Dokumen (Change Triggers) 
+Selain peninjauan terjadwal tahunan, pembaruan dokumen BCP wajib 
+segera dipicu apabila terjadi: (a) perubahan signifikan arsitektur perangkat
+
+=== HALAMAN 132 ===
+keras/jaringan Pusat Data A101B atau migrasi cloud; (b) penambahan atau 
+penghentian sistem informasi layanan kritis baru; (c) pergantian pimpinan atau 
+struktur personel dalam Tim BCP/Call Tree; (d) pasca-insiden nyata atau 
+kegagalan target RTO saat simulasi; serta (e) terbitnya regulasi baru dari 
+kementerian/pemerintah. Setiap revisi dicatat secara terkendali dalam Tabel 5.3.
+
+=== HALAMAN 133 ===
+Tabel 5.3 Siklus Pemeliharaan Dokumen BCP (Change Management Record) 
+Versi 
+Dokumen 
+Tanggal 
+Pembaruan 
+Bagian yang Diubah 
+Alasan Pembaruan 
+Disahkan 
+Oleh 
+Ver 1.0 
+19 Oktober 2026 
+Draft Awal Dokumen BCP UPA TIK ITK (Bab 
+I–III) 
+Penyusunan laporan awal Evaluasi 
+Tengah Semester (ETS). 
+Tim Perumus 
+BCP 
+Kelompok 4 
+Ver 1.1 
+28 Oktober 2026 
+Penyempurnaan Bab I, II, dan III sesuai temuan 
+lapangan UPA TIK 
+Sinkronisasi 
+naskah 
+laporan 
+komprehensif 
+ETS 
+berbasis 
+wawancara lapangan. 
+Kepala 
+UPA 
+TIK ITK 
+Ver 2.0 
+3 Desember 2026 
+Penambahan Bab IV (Strategi BCP & Integrasi IT 
+DRP), Bab V (Komunikasi Krisis, Testing, Audit & 
+Maintenance), dan Daftar Pustaka 
+Penyelesaian Laporan Final Project 
+BCP UPA TIK ITK berbasis ISO 
+22301:2019 & Snedaker (2014). 
+Fasilitator 
+Mata 
+Kuliah 
+BCP
+
+=== HALAMAN 134 ===
+DAFTAR PUSTAKA 
+ 
+1. ASHRAE TC 9.9. (2016). Thermal Guidelines for Data Processing 
+Environments (4th ed.). American Society of Heating, Refrigerating and 
+Air-Conditioning Engineers, Atlanta. 
+2. Badan Standardisasi Nasional. (1995). SNI 03-3987-1995: Tata Cara 
+Pengelolaan Alat Pemadam Api Ringan untuk Pencegahan Bahaya Kebakaran 
+pada Bangunan Rumah dan Gedung. BSN, Jakarta. 
+3. Badan Standardisasi Nasional. (2000). SNI 03-3985-2000: Tata Cara 
+Perencanaan, Pemasangan, dan Pemeliharaan Sistem Deteksi dan Alarm 
+Kebakaran untuk Pencegahan Bahaya Kebakaran pada Bangunan Gedung. BSN, 
+Jakarta. 
+4. Badan Standardisasi Nasional. (2022). SNI ISO/IEC 27001:2022: Keamanan 
+Informasi, Keamanan Siber dan Perlindungan Privasi — Sistem Manajemen 
+Keamanan Informasi — Persyaratan. BSN, Jakarta. 
+5. Badan Standardisasi Nasional. (2023). SNI 8799-1:2023: Teknologi Informasi 
+— Pusat Data — Bagian 1: Konsep. BSN, Jakarta. 
+6. Gregory, P. (2008). IT Disaster Recovery Planning for Dummies. Wiley 
+Publishing. 
+7. IEEE Standards Association. (2007). IEEE Std 446-1995 (R2007): 
+Recommended Practice for Emergency and Standby Power Systems for Industrial 
+and Commercial Applications (Orange Book). IEEE, New York. 
+8. International Organization for Standardization. (2018). ISO 31000:2018: Risk 
+management — Guidelines. ISO, Geneva. 
+9. International Organization for Standardization. (2019). ISO 22301:2019: 
+Security and resilience — Business continuity management systems — 
+Requirements. ISO, Geneva.
+
+=== HALAMAN 135 ===
+10. National Fire Protection Association. (2022). NFPA 2001: Standard on Clean 
+Agent Fire Extinguishing Systems. NFPA, Quincy, MA. 
+11. National Institute of Standards and Technology. (2010). NIST Special 
+Publication 800-34 Revision 1: Contingency Planning Guide for Federal 
+Information Systems. U.S. Department of Commerce, Gaithersburg, MD. 
+12. National Institute of Standards and Technology. (2020). NIST Special 
+Publication 800-209: Security Guidelines for Storage Infrastructure. U.S. 
+Department of Commerce, Gaithersburg, MD. 
+13. Pemerintah Republik Indonesia. (2014). Peraturan Presiden Republik 
+Indonesia Nomor 125 Tahun 2014 tentang Pendirian Institut Teknologi 
+Kalimantan. Lembaran Negara Republik Indonesia, Jakarta. 
+14. Pemerintah Republik Indonesia. (2018). Peraturan Presiden Republik 
+Indonesia Nomor 95 Tahun 2018 tentang Sistem Pemerintahan Berbasis 
+Elektronik. Lembaran Negara Republik Indonesia, Jakarta. 
+15. Pemerintah Republik Indonesia. (2019). Peraturan Pemerintah Republik 
+Indonesia Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi 
+Elektronik. Lembaran Negara Republik Indonesia, Jakarta. 
+16. Pemerintah Republik Indonesia. (2022). Undang-Undang Republik Indonesia 
+Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi. Lembaran Negara 
+Republik Indonesia, Jakarta. 
+17. Pemerintah Republik Indonesia. (2023). Peraturan Presiden Republik 
+Indonesia Nomor 82 Tahun 2023 tentang Percepatan Transformasi Digital dan 
+Keterpaduan Layanan Digital Nasional. Lembaran Negara Republik Indonesia, 
+Jakarta. 
+18. Phillips, B. D., & Landahl, M. (2020). Business Continuity Planning: 
+Increasing Workplace Resilience to Disasters. Elsevier Science. 
+19. Prabowo, I. P. D. A. S., Suweden, I. N., Sudarni, A. A. C., Utomo, M. C. C., 
+Jazil, R. M., Seppang, Y. D., & Syakbani, A. R. A. (2025). Technical Justification 
+for the Development of Bank of XYZ Province's Data Center. DOI: 
+10.5220/0013224500004605.
+
+=== HALAMAN 136 ===
+20. Snedaker, S. (2014). Business Continuity and Disaster Recovery Planning for 
+IT Professionals (2nd ed.). Syngress.

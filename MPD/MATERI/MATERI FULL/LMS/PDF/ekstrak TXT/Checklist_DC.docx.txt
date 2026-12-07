@@ -1,0 +1,337 @@
+=== EKSTRAK TEKS: Checklist_DC.docx.pdf ===
+Total Halaman: 4
+
+--- HALAMAN 1 ---
+ 
+No. 
+Domain/ 
+Komponen Terkait 
+Keterangan 
+Ada 
+Tidak 
+Ada 
+Rekomendasi Anda 
+STRUKTUR RUANG/BANGUNAN & ARSITEKTUR SIPIL 
+1. 
+Raised Floor 
+- 
+ 
+ 
+ 
+2. 
+Suspended Ceiling 
+& Dinding Partisi 
+●​Plafon dan dinding kedap 
+debu 
+(non-shedding), 
+menggunakan material tahan 
+api 
+(fire-rated 
+partition) 
+minimal 2 jam. 
+●​Bebas dari jalur pipa utilitas 
+air eksternal yang melintas di 
+atas rak server. 
+ 
+ 
+ 
+3. 
+Zona Steril & Tata 
+Letak Ruangan 
+●​Ruang 
+server 
+steril 
+dari 
+tumpukan 
+barang 
+non-IT 
+(kertas, kardus, dan cairan 
+pembersih). 
+●​Tidak memiliki jendela kaca 
+langsung 
+menghadap luar 
+gedung (mencegah radiasi 
+panas & risiko intrusi). 
+ 
+ 
+ 
+HVAC (Tata Udara) 
+4. 
+Kondisi Termal & 
+Kelembaban 
+●​Suhu ruang server stabil 
+pada kisaran 18°C–27°C 
+(Rekomendasi ideal 
+ASHRAE: 20°C–25°C). 
+●​Kelembaban relatif (Relative 
+Humidity) terjaga di kisaran 
+40% – 60%. 
+ 
+ 
+ 
+5. 
+Ketersediaan AC 
+Presisi (PAC) & 
+Redundansi 
+●​Wajib 
+menggunakan 
+Precision Air Conditioning 
+(PAC). 
+●​Konfigurasi 
+redundansi 
+minimal N+1 (misal: 2 unit 
+aktif + 1 unit cadangan). 
+●​Penerapan sekat lorong panas 
+dan dingin (Hot Aisle/Cold 
+Aisle Containment). 
+ 
+ 
+ 
+SISTEM ELEKTRIKAL 
+
+--- HALAMAN 2 ---
+No. 
+Domain/ 
+Komponen Terkait 
+Keterangan 
+Ada 
+Tidak 
+Ada 
+Rekomendasi Anda 
+6. 
+Pasokan Daya 
+Utama & Cadangan 
+●​Tersedia 
+Dual 
+Incoming 
+Feeder (PLN) dari gardu 
+induk 
+terpisah 
+atau 
+kombinasi PLN dan Genset. 
+●​Panel 
+ATS 
+(Automatic 
+Transfer Switch) berfungsi 
+memindahkan daya otomatis 
+dengan waktu start-up < 15 
+detik. 
+ 
+ 
+ 
+7. 
+Ketersediaan 
+UPS 
+dengan 
+kapasitas 
+yang 
+memadai 
+(sesuai 
+standar 
+minimal Tier 3) 
+- 
+ 
+ 
+ 
+8. 
+Sistem grounding 
+pada data center 
+(mengacu pada SNI 
+8799) 
+ 
+ 
+ 
+ 
+SISTEM PROTEKSI KEBAKARAN & KESELAMATAN DARURAT 
+9. 
+Ketersediaan 
+Sprinkler di Ruang 
+Server. 
+- 
+ 
+ 
+ 
+10. 
+Ketersediaan APAR 
+Thermatic 
+- 
+ 
+ 
+ 
+11. 
+Ketersediaan APAR 
+Portable 
+Tersedia APAR portabel jenis 
+Clean Agent / CO2 (Kelas C 
+khusus elektrikal) di area luar 
+ruang server. 
+ 
+ 
+ 
+12. 
+Ketersediaan Smoke 
+Detector 
+Terpasang 
+smoke 
+detector 
+(VESDA 
+atau 
+Very Early 
+Smoke Detection Apparatus) 
+ 
+ 
+ 
+13. 
+Ketersediaan akses 
+tangga 
+darurat, 
+dengan pencahayaan 
+yang memadai 
+- 
+ 
+ 
+ 
+14. 
+Ketersediaan lampu 
+“penunjuk 
+arah” 
+atau “Exit Lamp” 
+- 
+ 
+ 
+ 
+
+--- HALAMAN 3 ---
+No. 
+Domain/ 
+Komponen Terkait 
+Keterangan 
+Ada 
+Tidak 
+Ada 
+Rekomendasi Anda 
+KEAMANAN FISIK & KONTROL AKSES 
+15. 
+Pembatasan Akses 
+Perimeter & Zona 
+●​Akses pintu menggunakan 
+sistem 
+biometrik 
+atau 
+minimal Smart Card RFID 
+berlapis 
+(bukan 
+kunci 
+konvensional bebas). 
+●​Implementasi 
+zona 
+steril/ 
+mantrap pada data center 
+berstandar tinggi. 
+ 
+ 
+ 
+16. 
+Ketersediaan Panic 
+Button 
+- 
+ 
+ 
+ 
+17. 
+Ketersediaan CCTV 
+Kamera CCTV yang aktif 
+“24x7”, terutama menjangkau 
+titik/area vital/berisiko tinggi 
+di sekitar data center/ruang 
+server, juga rekaman disimpan 
+di DVR minimal 30 hari. 
+ 
+ 
+ 
+INFRASTRUKTUR TIK & MANAJEMEN KABEL 
+18. 
+Pemisahan 
+Jalur 
+Tray Kabel 
+Pemisahan 
+antara 
+Power 
+Cable Tray (kabel daya) dan 
+Non-Power 
+Cable 
+Tray 
+(termasuk kabel UTP/FO). 
+ 
+ 
+ 
+19. 
+Kerapian Rak 
+●​Kepadatan isi tray kabel (fill 
+ratio) maksimal 40%. 
+●​Pemasangan Blanking Panel 
+pada ruang U-space rak yang 
+kosong 
+untuk 
+sirkulasi 
+termal. 
+ 
+ 
+ 
+20. 
+Redundansi Jaringan 
+TIK 
+Implementasi failover otomatis 
+untuk 
+koneksi 
+internet 
+(Multi-ISP) 
+dan 
+perangkat 
+core switch. 
+ 
+ 
+ 
+TATA KELOLA & DOKUMENTASI 
+21. 
+Pemeliharaan 
+Preventif & SOP 
+●​Keberadaan 
+jadwal 
+dan 
+catatan hasil pemeliharaan 
+rutin (harian, bulanan, dan 
+tahunan) untuk genset, UPS, 
+ 
+ 
+ 
+
+--- HALAMAN 4 ---
+No. 
+Domain/ 
+Komponen Terkait 
+Keterangan 
+Ada 
+Tidak 
+Ada 
+Rekomendasi Anda 
+dan PAC. 
+●​Ketersediaan 
+Dokumen 
+As-Built 
+Drawing 
+untuk 
+seluruh 
+komponen 
+MEP/MEPIT 
+(terutama 
+terkait: 
+sistem 
+elektrikal, 
+sistem proteksi kebakaran, 
+PAC, 
+dan 
+sistem 
+telekomunikasi/jaringan 
+TIK). 
+ 

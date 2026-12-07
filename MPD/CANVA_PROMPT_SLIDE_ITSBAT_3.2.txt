@@ -1,0 +1,113 @@
+================================================================================
+PROMPT DAN STRUKTUR TEKS SLIDE CANVA AI / MAGIC DESIGN
+Mata Kuliah : Manajemen Pusat Data (MPD)
+Topik       : Bab III.2 Identifikasi Ancaman dan Kerentanan Pusat Data UPA TIK ITK
+Pemapar     : Ariel Itsbat Nurhaq
+Kelompok    : Kelompok 4 (Kelas B)
+================================================================================
+
+[PANDUAN PROMPT UNTUK CANVA AI / MAGIC PRESENTATION]
+Gaya Visual: Professional Executive Technology Presentation, Clean Corporate IT, Modern Minimalist.
+Palet Warna: 
+- Dominan: Deep Slate Navy (#0F172A, #1E293B)
+- Aksen Risiko: Ember Red (#DC2626) & Warning Amber (#F59E0B)
+- Elemen Netral: Pure White (#FFFFFF) & Cool Light Grey (#F8FAFC)
+Tipografi: 
+- Judul: Montserrat / Inter Bold (Sans-serif tebal)
+- Isi Teks: Inter / Roboto Regular (Mudah dibaca)
+Tata Letak: Berbasis Cards / Grid System (Bukan teks berparagraf).
+
+--------------------------------------------------------------------------------
+SLIDE 1 (Slide 6 pada Outline Utama Kelompok 4)
+--------------------------------------------------------------------------------
+JUDUL SLIDE:
+Taksonomi 12 Ancaman Pusat Data UPA TIK ITK
+
+SUB-JUDUL:
+Klasifikasi 12 Skenario Ancaman Spesifik Berdasarkan NIST SP 800-30 Rev. 1
+
+BADGE METODOLOGI:
+Triangulasi Wawancara Kepala UPA TIK & Observasi Ruang Server A101B
+
+KONTEN CARD 1:
+Kategori: Kelistrikan & MEP (Mechanical, Electrical, Plumbing)
+- [T-01] Pemadaman Massal Listrik PLN & Kegagalan Suplai Genset Kampus
+- [T-03] Akumulasi Suhu Panas (Overheating) Akibat Malfungsi AC Split Rumahan
+Ikon: Lightning Bolt & Temperature High
+
+KONTEN CARD 2:
+Kategori: Proteksi Data & Media Penyimpanan
+- [T-02] Kehilangan Data Permanen (Pencadangan Hanya di NAS Lokal Tanpa DRC)
+- [T-09] Kerusakan Komponen Fisik Server 24/7 & Multi-Database (MSSQL/MySQL/MariaDB)
+Ikon: Server Storage & Database Warning
+
+KONTEN CARD 3:
+Kategori: Sumber Daya Manusia & Tata Kelola
+- [T-04] Keterlambatan Respon Darurat di Luar Jam Kerja & Ketiadaan DRP Teruji
+- [T-10] Ketiadaan Log Pencatatan Pemeliharaan Berkala & Baseline Uptime SLA
+Ikon: Users Clock & Clipboard List
+
+KONTEN CARD 4:
+Kategori: Beban Sistem & Keamanan Siber
+- [T-05] Lonjakan Trafik Ekstrem Periode FRS/KRS (Akses Ribuan Mahasiswa)
+- [T-06] Serangan Siber Injeksi Kode & Situs Judi Online pada Subdomain Web Prodi
+Ikon: Trending Up Alert & Cyber Shield
+
+KONTEN CARD 5:
+Kategori: Jaringan & Transmisi Data
+- [T-08] Terputusnya Kabel Serat Optik Telkom Kilo 13 & 15 (Proyek Jalan) Serta Bandwidth Starlink Terbatas
+Ikon: Network Wired Cut & Satellite Dish
+
+KONTEN CARD 6:
+Kategori: Fasilitas Fisik & Bencana Lingkungan
+- [T-07] Bahaya Kebakaran Korsleting Listrik Ruang Server
+- [T-11] Akses Fisik Ruangan Tanpa Log Biometrik/RFID
+- [T-12] Sambaran Petir Ekstrem & Bencana Alam Skala Makro
+Ikon: Fire Alert & Building Shield
+
+CALLOUT BAWAH (HIGHLIGHT):
+4 Ancaman Prioritas Kritis (Dampak Paling Fatal): T-01 (Listrik), T-02 (Backup Data), T-03 (Overheat), dan T-08 (Fiber Optic).
+
+--------------------------------------------------------------------------------
+SLIDE 2 (Slide 7 pada Outline Utama Kelompok 4)
+--------------------------------------------------------------------------------
+JUDUL SLIDE:
+Evaluasi Kerentanan Ruang Server A101B & Matriks Pemetaan
+
+SUB-JUDUL:
+Asesmen Kepatuhan Fasilitas Strata 1 (SNI 8799-1:2023) dan Korelasi Matriks Risiko
+
+KOLOM KIRI (CARD / HIGHLIGHT KONDISI EKSISTING):
+Header: Status Fasilitas: Strata 1 SNI 8799 (Tanpa Redundansi)
+1. Single-Fed Power Path:
+   Panel PLN menjadi Single Point of Failure (SPOF) utama; genset manual di bawah kendali Sarpras ITK.
+2. Pendingin Non-Presisi:
+   Hanya mengandalkan 2 unit AC split rumahan tanpa kontrol kelembaban otomatis ASHRAE TC 9.9.
+3. Backup Terpusat Lokal:
+   Seluruh file backup disimpan di NAS pada ruangan yang sama tanpa replikasi off-site atau DRC.
+4. Proteksi Kebakaran Berisiko:
+   Masih menggunakan tabung APAR serbuk kimia manual; belum ada sensor dini VESDA dan clean agent.
+5. Akses Fisik Konvensional:
+   Pintu ruang server menggunakan kunci mekanik biasa tanpa otentikasi biometrik atau kartu pintar.
+
+KOLOM KANAN (TABEL PEMETAAN ANCAMAN KE RISIKO / TABEL 3.1):
+Header: Matriks Keterlacakan Ancaman, Kerentanan, dan Aset
+
+| Kode Ancaman | Kerentanan Internal | Aset Kritis Terdampak | Kode Risiko (3.3) |
+| :---: | :--- | :--- | :---: |
+| T-01 | Single-fed power, genset manual | 13 Server Fisik & Switch Core | R01 (Ekstrem) |
+| T-02 | Backup lokal di NAS, tanpa DRC | Basis Data Akademik & VM | R02 (Ekstrem) |
+| T-03 | AC split rumahan, tray kabel padat | CPU Server & Media Storage | R03 (Kritis) |
+| T-04 | Tidak ada shift 24/7, tanpa DRP | Seluruh Layanan Civitas | R04 (Tinggi) |
+| T-05 | Tanpa load balancer elastis | Gerbang ITK & SIAKAD | R05 (Tinggi) |
+| T-06 | Web prodi tanpa WAF terpadu | Subdomain prodi.itk.ac.id | R06 (Sedang) |
+| T-07 | APAR kimia tanpa sensor VESDA | Fisik Ruang A101B & Rak | R07 (Sedang) |
+| T-08 | Kabel FO rawan proyek galian | Jaringan Internet Kampus | R08 (Ekstrem) |
+| T-09 | Beban non-stop multi-database | DBMS LMS, SIAKAD, SIMKUR | R09 (Sedang) |
+| T-10 | Tanpa log checklist pemeliharaan | Baterai UPS & Kompresor AC | R10 (Sedang) |
+| T-11 | Kunci manual tanpa log akses | Akses Fisik Server A101B | R11 (Rendah) |
+| T-12 | Ketiadaan DRC luar wilayah | Fasilitas Gedung A ITK | R12 (Rendah) |
+
+FOOTER TRANSISI (BRIDGING KE SLIDE BERIKUTNYA):
+12 Ancaman (T-01 s.d. T-12) dan Kerentanan ini menjadi masukan langsung bagi penilaian probabilitas dan tingkat dampak (R01 s.d. R12) oleh Muhammad Ariel Rayhan pada Sub-bab 3.3.
+================================================================================

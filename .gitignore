@@ -1,0 +1,12 @@
+# File >100 MB (melebihi batas mutlak GitHub; versi .txt sudah tersedia di repo)
+BCP/WAWANCARA/2026-10-17 11-53-21.mp4
+MPD/LAPORAN/WAWANCARA UPA ITK/wwc mpd dan bcp.mp3
+MPD/MATERI/MATERI FULL/REFERENSI/ASHRAE - 2021 ASHRAE Handbook_ Fundamentals-ASHRAE (2021).pdf
+
+# File temporary & sistem operasi
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

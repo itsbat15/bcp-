@@ -1,0 +1,80 @@
+--- PAGE 1 ---
+PANDUAN EVALUASI TENGAH SEMESTER (ETS) 
+MATA KULIAH PERENCANAAN KEBERLANGSUNGAN BISNIS 
+(BCP - SI2514034) 
+PROGRAM STUDI SISTEM INFORMASI 
+SEMESTER GASAL 2026/2027 
+Tim Fasilitator: 1. Ir. I Putu Deny Arthawan Sugih Prabowo, M.Eng. 
+2. Dian Ari Setia, ST., MBA. (Praktisi). 
+ 
+I. KETENTUAN ETS 
+1. Evaluasi Tengah Semester (ETS) Mata Kuliah Perencanaan Keberlangsungan Bisnis (BCP) 
+diselenggarakan pada Minggu ke-7, dengan mekanisme evaluasi yakni Ujian Lisan (Oral 
+Examination)/Presentasi Progres Tengah Semester (Midterm Final Project Progress), dengan Sub-
+CPMK yang diujikan ialah masing-masing Sub-CPMK 1 dan Sub-CPMK 2. Sesi ujian lisan ini 
+dilaksanakan terintegrasi secara langsung dalam Sesi Presentasi Progres Tengah Semester Final 
+Project. 
+ 
+2. Setiap kelompok final project WAJIB menunjuk 1 orang atau mahasiswa sebagai speaker (orang yang 
+mempresentasikan progress terkini final project hingga MAKSIMAL di Minggu ke-6 perkuliahan). 
+3. Speaker di masing-masing kelompok final project “otomatis terbebas” dari sesi tanya jawab saat ujian 
+lisan (jika ada speaker juga mampu “membantu” dalam menjawab pertanyaan saat sesi tanya jawab/ujian 
+lisan, maka speaker berhak mendapatkan nilai plus dalam ETS mata kuliah ini). 
+4. Jika setiap individu/personil “delay” (lamban dalam merespon pertanyaan) atau tidak mampu 
+menjawab pertanyaan, hal ini menjadi nilai minus dalam penilaian ETS pada individu/personil yang 
+bersangkutan. 
+
+
+--- PAGE 2 ---
+5. Ketentuan/sifat penilaian ETS ini juga BERLAKU bagi mahasiswa “Kelas Konversi/Kelas Z” (Konversi 
+Kegiatan MBKM Magang Mahasiswa). 
+6. Khusus mahasiswa konversi nilai lintas perguruan tinggi, mekanisme penilaian mengikuti prosedur 
+rekognisi kesetaraan CPMK yang berlaku di Program Studi Sistem Informasi (terutama mata kuliah ini). 
+7. File Presentasi (PPT) progress final project WAJIB dikumpulkan di LMS MAKSIMAL H-2 sebelum 
+jadwal sesi ETS pada setiap kelompok final project yang bersangkutan. 
+8. Durasi ujian/ETS setiap kelompok final project ialah 45-60 menit, sudah termasuk MAKSIMAL 10 
+menit presentasi progres dan sisanya ialah sesi tanya jawab/ujian lisan. 
+9. Penguji/dosen pengampu dapat memberikan pertanyaan secara acak kepada setiap individu/personil pada 
+masing-masing kelompok final project (kecuali speaker), untuk memvalidasi/menguji pemahaman 
+konseptual serta kekritisan analisis pada setiap individu/personil. 
+10. Khusus Mahasiswa Konversi Kegiatan MBKM Magang (MBKM), kasus final project diangkat 
+(termasuk materi ujian lisan) ialah didasarkan pada lokus organisasi tempat kegiatan magang mahasiswa 
+yang bersangkutan. 
+11. Namun khusus mahasiswa magang secara individu yang digabungkan pada satu kelompok dengan 
+mahasiswa magang secara individu yang lain (satu kelompok dengan multiple lokus/kasus magang), 
+KEMAMPUAN KRITIS/ANALISIS mahasiswa yang bersangkutan pada “lintas sektoral/lokus/kasus 
+organisasi” kegiatan magang mahasiswa, menjadi “FAKTOR PENENTU UTAMA” (nilai gugur) 
+dalam penilaian ETS pada kasus Kelas Konversi MBKM Magang Mahasiswa/Kelas Z. 
+ 
+II. PEDOMAN/RUBRIK PENILAIAN ETS 
+No. 
+Indikator/Aspek Penilaian 
+Bobot 
+Nilai 
+1. 
+Kualitas dan Kelengkapan Draft Progres Tengah Semester Final Project. → minimal 
+sudah (KETENTUAN PENILAIAN GUGUR): 
+ Sudah ada korespondensi/bersurat resmi dari kampus ke organisasi mitra 
+pengerjaan final project. 
+ Sudah ada tanggapan resmi dari pihak organisasi mitra pengerjaan final project. 
+ Memiliki progres pengerjaan yang signifikan minimal ≥ 20% (termasuk poin-poin 
+dimaksud yang telah dijelaskan di atas) serta mengikuti kaidah/panduan 
+pengerjaan final project mata kuliah ini. 
+6% 
+2. 
+Penguasaan Konseptual BCP (termasuk keterkaitan BCP dan IT DRP) saat sesi ujian 
+lisan → mencakup seluruh materi uji yang berkaitan dengan Sub-CPMK 1 dan Sub-
+CPMK 2. 
+6% 
+3. 
+Relevansi dengan Kebutuhan Organisasi Mitra (untuk kasus Kelas Reguler) 
+dan/atau relevansi dengan tugas/pekerjaan (jobdesk) magang mahasiswa (untuk 
+kasus Kelas Konversi Magang Mahasiswa) → relevansi yang dimaksud pada 
+ketentuan ini (khusus untuk Kelas Konversi Magang Mahasiswa) bersifat “penilaian 
+gugur/mutlak”. 
+8,5% 
+TOTAL (KOMPONEN PENILAIAN EVALUASI TENGAH SEMESTER/ETS) 
+20,5% 
+ 
+
+

@@ -1,0 +1,99 @@
+Notulensi Asistensi
+
+Agenda: Asistensi Penyusunan Laporan/Final Project
+Tanggal: 27 September 2026
+Waktu: 10.00 WITA
+Pembimbing/Asisten: Kak Yesi
+
+1. Pembahasan Bab I – Pendahuluan
+
+Bab I terdiri atas Latar Belakang, Rumusan Masalah, Tujuan Penelitian, dan Batasan Penelitian.
+
+a. Latar Belakang
+
+Latar belakang perlu menjelaskan kondisi dan konteks penelitian secara umum, khususnya:
+
+Mendeskripsikan lembaga/organisasi yang menjadi objek penelitian.
+Menjelaskan kondisi Disaster Recovery Plan (DRP) pada mitra.
+Menjelaskan bagaimana DRP diterapkan atau diuji pada mitra.
+Menguraikan permasalahan atau kebutuhan mitra yang menjadi dasar dilakukannya penyusunan DRP.
+
+Latar belakang diarahkan agar pembaca memahami kondisi mitra, kebutuhan terhadap DRP, serta alasan penelitian ini dilakukan.
+
+b. Rumusan Masalah
+
+Rumusan masalah disusun berdasarkan permasalahan yang ditemukan pada mitra dan diarahkan pada proses analisis hingga penyusunan serta pengujian DRP.
+
+c. Tujuan Penelitian
+
+Tujuan penelitian yang dibahas meliputi:
+
+Menganalisis sumber daya yang dimiliki oleh mitra.
+Menyusun rencana Disaster Recovery Plan (DRP) berdasarkan kondisi dan kebutuhan mitra.
+Melakukan pengujian serta menilai kelayakan dan efektivitas DRP yang telah disusun.
+d. Batasan Penelitian
+
+Batasan penelitian perlu memperjelas ruang lingkup penelitian, meliputi:
+
+Lokasi atau tempat penelitian dilakukan.
+Kerangka kerja/framework yang digunakan dalam penyusunan DRP.
+Tahapan penelitian yang dilakukan, yaitu penelitian dibatasi sampai pada tahap pengujian DRP.
+Ruang lingkup sumber daya, proses bisnis, dan aspek lain yang dianalisis pada mitra.
+
+Selain menghasilkan laporan penelitian, penelitian juga harus memiliki luaran (output) lain yang relevan dengan tujuan penelitian, khususnya dokumen DRP.
+
+2. Pembahasan Bab II – Tinjauan Pustaka
+
+Bab II tidak hanya berisi teori umum, tetapi juga perlu menghubungkan teori dengan kondisi mitra.
+
+Hal-hal yang perlu dimasukkan antara lain:
+
+a. Struktur Organisasi
+
+Struktur organisasi mitra dimasukkan ke dalam tinjauan pustaka/konteks objek penelitian. Perlu dijelaskan:
+
+Struktur organisasi mitra.
+Pembagian fungsi atau bagian dalam organisasi.
+Peran masing-masing bagian yang relevan dengan penelitian.
+b. Profil Mitra
+
+Memberikan gambaran singkat mengenai mitra, termasuk:
+
+Profil organisasi.
+Visi dan misi.
+Kondisi atau karakteristik organisasi yang berkaitan dengan penelitian.
+c. Disaster Recovery Plan (DRP)
+
+Menjelaskan konsep DRP dan bagaimana DRP diterapkan dalam konteks penelitian serta keterkaitannya dengan kebutuhan mitra.
+
+d. Struktur/Rencana DRP
+
+Menjelaskan komponen atau susunan DRP yang akan digunakan dalam penelitian sehingga terdapat dasar yang jelas dalam penyusunan dokumen DRP.
+
+e. Standar/Framework yang Digunakan
+
+Menjelaskan standar atau framework yang menjadi acuan dalam penelitian, termasuk:
+
+Pengertian standar/framework.
+Tujuan penggunaannya.
+Komponen atau tahapan yang relevan.
+Alasan penggunaannya dalam penyusunan DRP.
+f. Business Impact Analysis (BIA)
+
+Menjelaskan konsep Business Impact Analysis (BIA) serta bagaimana BIA dikaitkan dengan kondisi dan kebutuhan mitra.
+
+Pembahasan BIA perlu diarahkan pada identifikasi dampak gangguan terhadap proses bisnis mitra dan menjadi dasar dalam menentukan kebutuhan pemulihan.
+
+3. Target dan Timeline Penelitian
+Mulai minggu ke-6 akan memasuki tahapan pengujian.
+Sebelum pelaksanaan UTS, penelitian belum ditargetkan sampai Bab III.
+Proses penyusunan dokumen DRP perlu dilakukan secara bertahap agar dapat mencapai tahap pengujian.
+Ditargetkan pada minggu ke-14, dokumen DRP sudah selesai dan telah diuji kepada mitra.
+Setelah pengujian dilakukan, perlu diperoleh surat/bukti pengujian dari pihak mitra sebagai dokumentasi bahwa DRP telah diuji.
+Luaran penelitian tidak hanya berupa laporan, tetapi juga dokumen DRP dan bukti pengujian dari mitra.
+4. Catatan Utama
+
+Fokus penelitian tidak berhenti pada penyusunan dokumen DRP, tetapi harus sampai pada pengujian DRP kepada mitra. Oleh karena itu, sejak awal penelitian perlu mempertimbangkan kebutuhan mitra, standar/framework yang digunakan, tahapan penyusunan, metode pengujian, serta bentuk luaran yang akan dihasilkan.
+
+Target akhir:
+Analisis kondisi mitra → BIA → Penyusunan DRP → Pengujian DRP → Evaluasi kelayakan/efektivitas → Dokumentasi hasil pengujian dan surat dari mitra.

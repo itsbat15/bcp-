@@ -1,0 +1,174 @@
+--- PAGE 1 ---
+BUSINESS IMPACT ANALYSIS
+(BIA)
+Penyusun:
+•Ir. I Putu Deny Arthawan Sugih Prabowo, M.Eng.
+• Praktisi.
+LINKEDIN: www.linkedin.com/in/ir-i-putu-deny-a-951430177
+
+
+--- PAGE 2 ---
+
+
+--- PAGE 3 ---
+URGENSI BIA & IDENTIFIKASI CRITICAL BUSINESS PROCESS (CBP)
+• BIA (Business Impact Analysis) evaluasi sistematis pada
+dampak gangguan operasional terhadap keberlangsungan bisnis
+organisasi.
+• Fungsi Utama BIA mengidentifikasi dan memeringkatkan
+Critical Business Process (CBP).
+• Risiko tanpa BIA penentuan Disaster Recovery berbasis
+“asumsi
+teknis
+(IT
+guessing)”
+yang
+memicu
+pemborosan
+anggaran atau kegagalan pemulihan pada proses vital.
+
+
+--- PAGE 4 ---
+KATEGORI CBP
+• Mission-Critical Process dampak fatal seketika jika terhenti
+(contoh: Core Banking, Sistem Transaksi Utama).
+• Essential Process dampak signifikan dalam hitungan jam.
+• Necessary Process dampak
+sedang,
+dapat
+ditoleransi
+sementara.
+• Non-Essential Process dampak minimal, prioritas pemulihan
+terendah.
+
+
+--- PAGE 5 ---
+SPOF/AVAILABILITY LEVEL - 1
+Bahaya Single Point of Failure (SPOF) satu titik kegagalan pada
+jalur listrik, PAC, atau jaringan IT merusak seluruh “High
+Availability”.
+SPOF Risk:
+𝐴𝑇𝑜𝑡𝑎𝑙= ෑ
+𝑖=1
+𝑛
+𝐴𝑖= 𝐴1 × 𝐴2 × ⋯× 𝐴𝑛
+A = Availability
+
+
+--- PAGE 6 ---
+SPOF/AVAILABILITY LEVEL - 2
+Redundansi Komponen Paralel:
+𝐴𝑅𝑒𝑑𝑢𝑛𝑑𝑎𝑛𝑡= 𝐴1 + (1 −𝐴1) × 𝐴2
+A = Availability
+
+
+--- PAGE 7 ---
+Tabel Downtime (Berdasarkan “Uptime Institute”)
+Uptime SLA
+Downtime per Tahun
+Implikasi Arsitektur
+90,0%
+36 hari dan 12 jam.
+Non-redundant, pemeliharaan berbasis downtime terencana.
+99,0%
+87 jam dan 36 menit.
+Komponen dasar tanpa redundansi.
+99,9%
+8 jam, 45 menit, dan 36 detik.
+Redundansi komponen N + 1 pada titik kritis.
+99,99%
+52 menit dan 33 detik.
+Concurrently Maintainable.
+99,999%
+5 menit dan 15 detik.
+Fault Tolerant, eliminasi SPOF total.
+99,9999%
+32 detik.
+Multi-site terdistribusi aktif secara real-time.
+
+
+--- PAGE 8 ---
+LANDASAN ACUAN/STANDAR TEKNIS
+• ISO 31000.
+• ISO 22301.
+• ISO 27005.
+• SNI 8799.
+• ANSI/TIA-942.
+• Regulasi Sektoral Peraturan OJK (POJK).
+
+
+--- PAGE 9 ---
+MTTR
+MTTR (Mean Time To Repair/Restore) rata-rata durasi waktu
+yang dibutuhkan oleh tim operasi/teknis untuk mendeteksi,
+mendiagnosis,
+mengisolasi,
+memperbaiki,
+dan
+memulihkan
+layanan IT (termasuk komponen dari layanan IT) yang mengalami
+incident hingga dapat berfungsi kembali secara normal.
+
+
+--- PAGE 10 ---
+HUBUNGAN MTTR DENGAN RTO
+• RTO (Recovery Time Objective) target batas maksimal waktu pemulihan teknis
+yang ditentukan oleh kebutuhan bisnis (misalnya: "Aplikasi Core Banking” harus
+pulih dalam waktu maksimal 2 jam).
+• MTTR realisasi pencapaian waktu pemulihan riil di lapangan saat kegagalan
+terjadi.
+𝑀𝑇𝑇𝑅≤𝑅𝑇𝑂
+• Agar komitmen RTO yang dijanjikan kepada pemangku kepentingan bisnis
+terpenuhi, nilai MTTR rata-rata tim IT harus selalu lebih kecil atau sama dengan
+RTO.
+• Jika MTTR > RTO, maka Service Level Agreement (SLA) pemulihan krisis dinyatakan
+gagal.
+
+
+--- PAGE 11 ---
+HUBUNGAN MTTR DENGAN MTD
+MTD (Maximum Tolerable Downtime) batas waktu maksimal
+bisnis dapat menoleransi interupsi sebelum mengalami kerugian
+fatal/kerusakan reputasi permanen.
+𝐷𝑜𝑤𝑛𝑡𝑖𝑚𝑒𝑇𝑜𝑡𝑎𝑙= 𝑀𝑇𝑇𝑅+ 𝑊𝑅𝑇≤𝑅𝑇𝑂
+di mana WRT (Work Recovery Time/waktu verifikasi data & transaksi
+pasca pemulihan teknis).
+MTTR yang membengkak akan secara langsung menghabiskan jatah
+toleransi MTD bisnis, mendorong organisasi masuk ke dalam kurva
+eskalasi kerugian finansial yang eksponensial.
+
+
+--- PAGE 12 ---
+HUBUNGAN MTTR DENGAN AVAILABILITY
+Tingkat ketersediaan (Availability) suatu sistem atau layanan IT (misalnya,
+target
+“Five
+Nines”
+atau
+99,999%)
+dihitung
+menggunakan
+formulasi
+matematis dasar berikut:
+𝐴𝑣𝑎𝑖𝑙𝑎𝑏𝑖𝑙𝑖𝑡𝑦=
+𝑀𝑇𝐵𝐹
+𝑀𝑇𝐵𝐹+ 𝑀𝑇𝑇𝑅
+• MTBF (Mean Time Between Failures) rata-rata durasi atau waktu
+sistem/layanan
+IT
+berjalan
+lancar
+tanpa
+incident
+(mengukur
+keandalan/reliability).
+• MTTR (Mean Time To Repair) rata-rata durasi atau waktu pemulihan jika
+terjadi incident.
+
+
+--- PAGE 13 ---
+THANK YOU
+GRACIAS
+Obrigado
+
+

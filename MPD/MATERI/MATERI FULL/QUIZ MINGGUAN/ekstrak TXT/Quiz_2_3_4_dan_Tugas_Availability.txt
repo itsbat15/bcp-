@@ -1,0 +1,56 @@
+=== EKSTRAK TEKS KUIS 2, 3, 4 & TUGAS (2.jpeg, 3.jpeg, 4.jpeg, MPD-B 10231018.pdf) ===
+Topik: Perhitungan Total Availability Sistem Kompleks (Paralel Bertingkat + Komponen Tunggal)
+
+[SOAL KUIS / PR KELAS]
+Hitung total availability sistem yang meliputi:
+1. DB Server : 1 Primary Server + 4 Backup Server
+   - Primary DB Server (W1) = 85%
+   - Backup DB Server 1 (W2) = 90%
+   - Backup DB Server 2 (W3) = 95%
+   - Backup DB Server 3 (W4) = 85%
+   - Backup DB Server 4 (W5) = 90%
+2. LMS Server : 1 Primary Server + 1 Backup Server
+   - Primary LMS Server = 90%
+   - Backup LMS Server = 88%
+3. Switch Gedung F : Komponen Tunggal (Tanpa Backup)
+   - Avail Switch = 90%
+
+[METODE PERHITUNGAN PAK DENY (PAPAN TULIS)]
+Rumus Komponen Paralel (Redundansi):
+Avail_Gabungan = Avail_Utama + (100% - Avail_Utama) x Avail_Backup
+(Artinya: Sistem utama meng-cover availability awal, sisa kegagalan di-cover oleh backup).
+
+LANGKAH 1: Menghitung DB Server (1 Primary + 4 Backup) secara berantai:
+- Iterasi 1 (Primary 85% + Backup 1 90%):
+  = 85% + (100% - 85%) x 90%
+  = 85% + 15% x 90% = 85% + 13.5% = 98.5%
+- Iterasi 2 (Hasil 98.5% + Backup 2 95%):
+  = 98.5% + (100% - 98.5%) x 95%
+  = 98.5% + 1.5% x 95% = 98.5% + 1.425% = 99.925%
+- Iterasi 3 (Hasil 99.925% + Backup 3 85%):
+  = 99.925% + (100% - 99.925%) x 85%
+  = 99.925% + 0.075% x 85% = 99.925% + 0.06375% = 99.98875%
+- Iterasi 4 (Hasil 99.98875% + Backup 4 90%):
+  = 99.98875% + (100% - 99.98875%) x 90%
+  = 99.98875% + 0.01125% x 90% = 99.98875% + 0.010125% = 99.998875%
+Hasil Akhir DB Server = 99.998875% (0.99998875)
+
+LANGKAH 2: Menghitung LMS Server (1 Primary 90% + 1 Backup 88%):
+- Avail LMS Gabungan:
+  = 90% + (100% - 90%) x 88%
+  = 90% + 10% x 88% = 90% + 8.8% = 98.8% (0.988)
+
+LANGKAH 3: Switch Gedung F (Single Component, Tanpa Backup):
+- Avail Switch = 90% (0.90)
+
+LANGKAH 4: Menghitung Total Availability Sistem (Hubungan Seri Antar Subsistem):
+Karena seluruh subsistem (DB Server, LMS Server, Switch) harus aktif agar layanan dapat diakses mahasiswa, hubungannya adalah SERI:
+Total Availability = Avail_DB x Avail_LMS x Avail_Switch
+                   = 99.998875% x 98.8% x 90%
+                   = 0.99998875 x 0.988 x 0.90
+                   = 0.8891899965 x 100%
+                   = 88.91899965% (atau dibulatkan 88.92%)
+
+Downtime Sistem dalam Setahun (8.760 jam):
+Unavailability = 100% - 88.91899965% = 11.08100035%
+Downtime Tahunan = 0.1108100035 x 8.760 jam = 970.6956 jam/tahun (sekitar 40.44 hari/tahun).

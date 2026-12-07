@@ -1,0 +1,23 @@
+Notul WWC Online, 25 September 2026 dengan Bu Dwi Rahayu Ningsih - IT Support & Administrasi Keuangan :
+- kapan didirikan dan yg melatar belakangi, ibu nya baru 1 tahun bekerja disitu dan nnt diberikan dokumen sejarah nya. sudah ada 3x kepengurusan, pak samsul, pak tegar, pak riska. sebelumnya UPT TIK, untuk struktur organisasi bisa dibaca melalui website itk yg terkait dokumen (ppid itk/ict itk)
+- ruang lingkup layanan, ada 4 bidang. 1 menangani jaringan untuk infrastruktur it, 2 programmer dan pengembangan, 3 helpdesk kek di web nya, 4 it support untuk administrasi keuangan dan pengadaan di upa tik. layanan mahasiswa bisa di helpdesk untuk mengajukan layanan yg berkaitan
+- data center, semua aplikasi itk dibikin dan dikelola oleh upa tik. untuk lms dan gerbang server nya di itk, bagian jaringan dan infrastruktur yg kelola center nya?. server nya ada di gedung a, untuk tempat tidak terlalu besar seperti provider indosat tetapi fasilitas kurleb sama.
+- krisis downtime, jaringan paling kritis klo terjadi downtime dan karna sering mati listrik, plannya menggunakan baterai (baterai apa ini? segede apa cok? oh ups oke) untuk suplai cadangan. bagian server/infrastruktur ada bagiannya sendiri dan memungkinkan untuk diwwc dan ditanyakan terlebih dahulu ke pak riska
+- koordinasi dari aplikasi itk, sim ieat dan perpustakaan dikelola upa itk oleh tim pengembang. unit lain (gatau apa tpi) yg sistem nya dikelola upa tik melakukan koordinasi ke tim pengembang. persyaratan, pengajuan surat membutuhkan sistem apa tpi perlu ditindaklanjut oleh kepala upa, melihat dari proker programmer karna staf ahli nya terbatas.
+- jumlah pengguna aktif layanan, pengguna jaringan bisa terlihat di bagian infrastruktur, email dari awal dibuat oleh upa tik di bagian akademik. mahasiswa kurleb 7000, dosen dan tendik 400an
+- sistem helpdesk, baru dilaunching tahun ini bulan mei. layanan paling banyak digunakan oleh mahasiswa untuk lupa pw, jumlahnya kurleb 30an dan dalam 1 hari pasti ada permohonan.
+- jumlah sdm di upa itk, 13 termasuk kepala upa itk, programmer terdapat 6 orang.
+- kompetensi dan sertifikasi, sistem informasi/informatika untuk kompetensi. untuk pelatihan nya bisa ditanyakan oleh karyawan yg sudah lama bekerja disitu. pelatihan yg pernah diikuti ibu nya membuat sistem dengan bantuan AI dan arahan dari wakil rektor untuk pelatihan itu.
+- jam operasional, layanan umum seperti jam perkuliahan. untuk tiket dan bersifat urgent, jika hari libur tetap dikerjakan (dicek).
+- tingkat ketergantungan dari sistem layanan akademik, selain gerbang dan lms ada simkur (untuk penilaian dari dosen).
+- dokumen resmi prioritas layanan, ibu nya kurang tau (bisa ditanyakan ke karyawan lain)
+- bagaimana probis upa itk ketika terjadi gangguan, terkait krs dan frs tidak ada aduan terkait internet lambat karna sudah dibagi jadwal untuk pelayanannya.
+- (untuk database bisa ke karyawan yg berhubungan)
+- ancaman risiko ti yg paling berisiko, masih mati listrik yg paling menjadi ancaman. untuk kebakaran jarang terjadi. terkait gangguan jaringan ada teknisi dari telkom yg stay di upa itk setiap jam kerja. (apakah hanya 1 vendor aja yg digunakan? knp tidak lebih dari 1?)
+- serangan siber, website prodi pernah terkena serangan judol dan bisa ditangani oleh upa itk (itu brp lama penanganannya dan kenapa bisa terjadi?). penanganan bisa sehari dan bisa lebih dari sehari (pastinya blm tau)
+- (dokumen mrti/mlti, ibu nya blm tau)
+- dampak ketika mati listrik, (ga paham sama jawaban ibu nya, maap)
+- (kegagalan hardware ke karyawan yg berkaitan mas)
+- periode gangguan terhadap lms dan gerbang, gerbang waktu frs an meningkat beban nya klo lms rata2 nya di jam perkuliahan (pastinya? gatau)
+
+*Next hubungi pak riska untuk bertanya bisa wwc ke bagian infrastruktur it dan programmer*

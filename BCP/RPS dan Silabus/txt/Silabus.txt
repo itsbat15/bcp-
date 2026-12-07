@@ -1,0 +1,131 @@
+--- PAGE 1 ---
+IDENTITAS MATA KULIAH
+MATA KULIAH
+KODE MATA KULIAH
+SKS
+SEMESTER
+Perencanaan Keberlangsungan Bisnis
+SI2514034
+3
+7
+CAPAIAN
+PEMBELAJARAN
+LULUSAN
+CAPAIAN PEMBELAJARAN LULUSAN (CPL) YANG DITITIPKAN PADA MATA KULIAH
+CPL-6
+Mampu menghasilkan rekomendasi manajemen dan SI/TI dengan mempertimbangkan keselarasan bisnis dan SI/TI serta mengevaluasi dampak dan
+penggunaannya untuk mencapai tujuan organisasi
+CPL-9
+Mampu merancang infrastruktur TI, arsitektur jaringan, layanan fisik dan cloud, serta menganalisa konsep identifikasi, otentikasi, otorisasi akses dalam konteks
+perlindungan data dan informasi
+CAPAIAN PEMBELAJARAN MATAKULIAH (CPMK)
+CPMK-1
+Mampu menyusun business continuity planning (BCP) sesuai dengan kebutuhan organisasi (C6, A4, P4).
+DESKRIPSI MATA
+KULIAH
+Mata kuliah Perencanaan Keberlangsungan Bisnis (Business Continuity Plan/BCP) membekali mahasiswa dengan kompetensi utama dalam menyusun dokumen
+BCP yang utuh, terstruktur, dan kontekstual sesuai standar industri pada suatu organisasi. Pembelajaran diawali dengan penguasaan konsep dasar ketahanan
+organisasi, taksonomi bencana, pemisahan tegas peran BCP dan DRP, serta inisiasi proyek dan tata kelola BCP (Project Initiation & Governance). Mahasiswa
+kemudian menerapkan penilaian risiko berbasis "Mini Risk Register" dan Analisis Dampak Bisnis (Business Impact Analysis/BIA) untuk mengidentifikasi fungsi bisnis
+kritis (Vital Business Functions) serta mengalkulasi parameter pemulihan (RTO, RPO, dan MTD). Selanjutnya, mahasiswa menganalisis dan merumuskan strategi
+proaktif (pencegahan/mitigasi) serta strategi reaktif pemulihan operasional yang terintegrasi secara teknis dengan IT DRP (termasuk DRP Data Center). Rangkaian
+pembelajaran pada mata kuliah ini diakhiri dengan mengevaluasi kesiapan BCP melalui perancangan skenario pengujian (testing), program pelatihan (training),
+audit, dan mekanisme pemeliharaan dokumen berkelanjutan (maintenance plan).
+MATA KULIAH
+PRASYARAT
+Manajemen Risiko TI
+SILABUS
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Kurikulum 2025
+No. Dok.
+:
+01
+Tgl. Terbit
+:
+23/08/2026
+No. Revisi
+:
+01
+Hal.
+:
+1/3
+
+
+--- PAGE 2 ---
+MATERI
+PEMBELAJARAN
+1. Definisi Disaster, Ragam Kategori Disaster, serta Perbedaan Disaster dengan Incident
+2. Hubungan BCP dan DRP
+3. Project Initiation
+4. Risk Assessment
+5. Business Impact Analysis
+6. Mitigation Strategy (BC/DR Strategy Development)
+7. Crisis Communications
+8. Emergency Response & Recovery
+9. Training, Testing, & Auditing
+10. BC/DR Plan Maintenance
+11. Sharing Session Bersama Praktisi Berpengalaman di Bidang Terkait.
+PUSTAKA
+Utama
+1. Peter Gregory(2008).IT Disaster Recovery Planning for Dummies.Wiley
+2. S. Snedaker(2014).Business Continuity and Disaster Recovery Planning for IT Professionals (2nd Edition).Syngress
+3. Brenda D. Phillips & Mark Landahl(2020).Business Continuity Planning: Increasing Workplace Resilience to Disasters.Elsevier Science
+4. ISO(2019).ISO 22301:2019 (Business Continuity Management Systems).https://www.iso.org/standard/75106.html
+Referensi PPM Pengampu
+1. I Putu Deny Arthawan Sugih Prabowo, I Nengah Suweden, Adiek A. C. Sudarni, Muchammad Chandra Cahyo Utomo, Ridho Mufrih Jazil, Yesi Destri Seppang,
+& Ahmad Rusdianto Andarina Syakbani(2025).Technical Justification for the Development of Bank of XYZ Province's Data Center.10.5220/0013224500004605
+SILABUS
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Kurikulum 2025
+No. Dok.
+:
+01
+Tgl. Terbit
+:
+23/08/2026
+No. Revisi
+:
+01
+Hal.
+:
+2/3
+
+
+--- PAGE 3 ---
+BENTUK
+PENILAIAN
+Portofolio, Performa, Proyek, Ujian Lisan, Presentasi, atau bentuk penilaian lain.
+BEBAN BELAJAR
+No
+Jenis Kegiatan
+Bentuk Kegiatan
+Durasi
+1
+Tatap Muka
+Kegiatan Belajar Terbimbing
+40.00 Jam
+2
+Tugas
+Kegiatan Belajar Terbimbing
+48.00 Jam
+3
+Belajar Mandiri
+Kegiatan Belajar Terbimbing
+47.00 Jam
+SILABUS
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Kurikulum 2025
+No. Dok.
+:
+01
+Tgl. Terbit
+:
+23/08/2026
+No. Revisi
+:
+01
+Hal.
+:
+3/3
+
+

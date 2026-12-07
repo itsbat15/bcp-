@@ -1,0 +1,150 @@
+PEDOMAN/INSTRUMEN PENILAIAN EVALUASI TENGAH 
+SEMESTER (ETS/UTS) 
+
+Mata Kuliah: Manajemen Pusat Data (SI2514032) - Semester Gasal 2026/2027. 
+
+Waktu Pelaksanaan: Minggu ke-9 Perkuliahan. 
+
+I. KETENTUAN UMUM ETS 
+
+Evaluasi  Tengah  Semester  (ETS)  mata  kuliah  ini  menggunakan  model  “Semi  Ujian  Tulis“,  dengan  sifat 
+ujian tulis ialah “Open Book” (terbatas dengan maksimal 2 halaman dalam 1 lembar “cheating sheet” yang 
+wajib  dikumpulkan  dan  boleh  pakai  kalkulator  scientific  (tidak  boleh  kalkulator  dari  HP/smartphone  dan 
+laptop). 
+
+Sesi ETS mata kuliah ini terbagi menjadi dua komponen utama penilaian: 
+
+1.  Bagian 1: Penilaian Progres Final Project (Bobot: 30 dari total nilai 100 UTS). 
+
+• Pengumpulan file presentasi (PPT) progres pengerjaan DRP. 
+
+• Batas  waktu  pengumpulan  ialah  MAKSIMAL  H-2  sebelum  jadwal  ETS  (ujian  tulis),  yang  khusus 
+
+berlaku untuk Kelas Reguler dan Kelas Konversi. 
+
+2.  Bagian 2: Ujian Tulis/Evaluasi Konseptual (Bobot: 70 dari total nilai 100 UTS) 
+
+• Khusus  Kelas  Reguler/Non-Konversi:  menggunakan  model  "2  Paket  Soal"  untuk  menguji 
+
+pemahaman konseptual dan analitis mahasiswa. 
+
+• Mater/bahan  kajian  diujikan:  semua  materi/bahan  kajian  Sub-CPMK  1,  Sub-CPMK  2,  dan  Sub-
+
+CPMK 3. 
+
+3.  Skema Khusus Kelas Konversi/MBKM. 
+
+• Khusus peserta/mahasiswa di Kelas Konversi dari Kegiatan Magang (MBKM non-lintas perguruan 
+tinggi), tetap wajib mengikuti sesi UJIAN LISAN secara online dan personal yang dilaksanakan 
+di sela-sela sesi presentasi progres final project, untuk memvalidasi capaian kompetensi yang setara 
+dengan kelas reguler. 
+
+• Khusus mahasiswa yang mengajuan rekognisi dari perkuliahan di perguruan tinggi lain untuk 
+mata  kuliah  ini  (SI2514032  -  Prodi  Sistem  informasi  ITK):  dapat  direkognisi  dengan  ketentuan 
+bahwa mata kuliah terkait yang diambil di perguruan tinggi lain ialah setara dengan caqpaian akhir 
+mata  kuliah  (CPMK)  SI2514032,  atau  hanya  memiliki  minor  gap  (dengan  ketentuan,  ada  tugas 
+dan/atau ujian tambahan). 
+
+II. RUBRIK PENILAIAN BAGIAN 1: PROGRES FINAL PROJECT (Skor Maksimal: 30) 
+
+Menyesuaikan  dengan  Panduan  Final  Project,  terutama  pada  penjelasan  Bagian  Komposisi 
+Penilaian Asistensi dan Presentasi Final Project. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+III. RUBRIK DAN KISI-KISI PENILAIAN BAGIAN 2: UJIAN TULIS (Skor Maksimal: 70) 
+
+Sub-CPMK 
+Terkait 
+
+Sub-CPMK 1 
+
+Sub-CPMK 2 
+
+Sub-CPMK 3 
+
+Indikator Terkait 
+
+Bobot 
+(Skor Maksimal) 
+
+Ketepatan  uraian/  penjelasan  yang  berkaitan 
+dengan materi-materi pembelajaran dalam Konsep 
+Fundamental Data Center. 
+
+perhitungan 
+
+availability/ 
+Ketepatan 
+redundansi  infrastruktur  data  center  berdasarkan 
+tingkatan/tier pada data center yang mengacu pada 
+ANSI/TIA-942 dan SNI 8799. 
+
+tingkat 
+
+Analisis  yang  kritis  tentang  integrasi  komponen-
+komponen  vital  MEP/MEPIT  dalam  manajemen 
+data  center  dan  kesesuaian  teknis  dalam  desain 
+data  center,  mengacu  pada  ANSI/TIA-942,  SNI 
+8799,  serta  referensi/acuan/standar  teknis  terkait 
+yang lain. 
+
+35 
+
+35 
+
+30 
+
+IV. FORMAT INSTRUMEN PENILAIAN UJIAN LISAN (Khusus Kelas Konversi Kegiatan Magang) 
+
+Bagi mahasiswa/peserta Kelas Konversi Kegiatan MBKM (Magang), sesi presentasi progress/ujian lisan 
+untuk setiap kelompok ialah maksimal 1 jam, dengan masing-masing: 
+
+•  Presentasi Progres Awal Final Project 
+
+: maksimal 10 menit. 
+
+•  Sesi Diskusi/Tanya Jawab (termasuk Ujian Lisan)  : maksimal 50 menit, dengan pertanyaan bersifat 
+“random” untuk setiap personil dari masing-masing kelompok, tetapi masih mengacu ke setiap Sub-
+CPMK yang diujikan dalam Evaluasi Tengah Semester (ETS) mata kuliah ini. 
+
+Setiap  kelompok  WAJIB  menunjuk  1  orang  sebagai  “speaker”  atau  orang  yang  mempresentasikan 
+progres terkait. 
+
+Setiap  kelompok  ditentukan  berdasarkan  kasus/lokus  organisasi  kegiatan  magang. 
+Jika 
+peserta/mahasiswa  magang  ialah  sendirian,  maka  tetap  wajib  membentuk  kelompok  dengan  sesama 
+peserta/mahasiswa  magang  sendirian  (non-berkelompok)  dengan  mengangkat  kasus  final  project 
+“analisis/kajian lintas sektoral/organisasi”. 
+
+Aspek Penilaian Ujian Lisan 
+
+Sub-CPMK 1 dan Sub-CPMK 3. 
+
+Sub-CPMK 2. 
+
+Relevansi  Pengalaman  Kegiatan  Magang  dengan  Seluruh  Bahan 
+Kajian/Materi  Mata  Kuliah  Manajemen  Data  Center  (Minggu  ke-1 
+hingga Minggu ke-8). 
+
+Bobot 
+
+25% 
+
+25% 
+
+50% 
+
+ 
+ 
+ 
+ 
+ 
+

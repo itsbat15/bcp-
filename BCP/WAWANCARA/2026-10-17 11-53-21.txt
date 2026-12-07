@@ -1,0 +1,1054 @@
+================================================================================
+TRANSKRIP LENGKAP WAWANCARA LAPANGAN / MITRA
+MATA KULIAH: PERENCANAAN KEBERLANGSUNGAN BISNIS (BCP) & MANAJEMEN PUSAT DATA (MPD)
+PROGRAM STUDI S1 SISTEM INFORMASI - INSTITUT TEKNOLOGI KALIMANTAN
+================================================================================
+Nama Berkas Sumber : 2026-10-17 11-53-21.mp4 / 2026-10-17 11-53-21.mp3
+Durasi Rekaman     : 38:06 (2286.29 detik)
+Model Transkripsi  : Whisper Large-v3 (CTranslate2 int8)
+Bahasa             : Bahasa Indonesia (id)
+Total Segmen       : 868 Segmen Ucapan
+================================================================================
+
+--- BAGIAN 1: TRANSKRIP DETAIL DENGAN TIMESTAMP (PER SEGMEN WAKTU) ---
+
+[00:00 - 00:01]  ke bagian situ sih Pak
+[00:01 - 00:03]  atau mungkin pertama terkait
+[00:03 - 00:06]  bagian struktur ruangannya
+[00:06 - 00:07]  arsitekturnya, karena kita kan
+[00:07 - 00:09]  sebenarnya belum, kalau kemarin
+[00:09 - 00:12]  pernyataan dari Bapak kan belum bisa
+[00:12 - 00:14]  buat berkundungan, jadi mungkin saya izin
+[00:14 - 00:16]  buat bertanya aja, jadi terkait
+[00:16 - 00:18]  struktur bangunannya itu apakah sudah
+[00:18 - 00:20]  dilengkapin oleh
+[00:20 - 00:22]  dinding partisinya, terus
+[00:22 - 00:24]  resflurnya sama zona sterilnya itu
+[00:24 - 00:26]  apakah sudah ada di dalam
+[00:26 - 00:28]  struktur bangunan tersebut atau belum ada ya Pak?
+[00:28 - 00:31]  iya, sudah Pak
+[00:31 - 00:36]  oh baik, berarti untuk resflurnya
+[00:36 - 00:38]  sudah ada, terus untuk dinding
+[00:38 - 00:40]  partisinya itu sudah ada juga untuk
+[00:40 - 00:42]  berarti tata letak dan zona sterilnya itu
+[00:42 - 00:43]  sudah ada juga ya Pak
+[00:43 - 00:45]  yang terakhir apa?
+[00:46 - 00:48]  tentang zona sterilnya, jadi kayak misalnya
+[00:48 - 00:50]  ruang serval itu sudah steril dari
+[00:50 - 00:53]  tumpukan barang non-ITnya, kayak
+[00:53 - 00:55]  kertas, kardus, sama cairan pembersihnya
+[00:55 - 00:57]  itu apakah sudah tersedia atau
+[00:57 - 01:00]  belum? iya, sudah
+[01:00 - 01:01]  sudah Pak
+[01:01 - 01:04]  oke, terus mungkin selanjutnya terkait
+[01:04 - 01:05]  tata udaranya Pak
+[01:05 - 01:07]  untuk tata udaranya, disini kita ada
+[01:07 - 01:09]  dua hal, yaitu yang pertama ada kondisi
+[01:09 - 01:11]  termal dan kelembabannya itu
+[01:11 - 01:13]  di kisaran 18%
+[01:13 - 01:16]  18 derajat sampai 27 derajat
+[01:16 - 01:17]  dan sama kelembabannya itu
+[01:17 - 01:19]  relatif apakah sudah sesuai
+[01:19 - 01:21]  di ruang server tersebut
+[01:21 - 01:22]  atau belum Pak?
+[01:24 - 01:26]  kalau untuk kelembaban seharusnya
+[01:26 - 01:28]  di bawah itu ya, mungkin sekitar
+[01:28 - 01:30]  40-an persen
+[01:31 - 01:32]  cuman untuk
+[01:32 - 01:33]  untuk
+[01:33 - 01:34]  kontroling
+[01:34 - 01:37]  sampai turun lagi
+[01:37 - 01:40]  itu masih belum bisa sih
+[01:40 - 01:42]  di berapa Pak berarti?
+[01:42 - 01:43]  40 derajat ya?
+[01:44 - 01:45]  40%
+[01:45 - 01:50]  kayaknya di 20 derajat
+[01:50 - 01:52]  oh di 20 derajat
+[01:52 - 01:52]  oke Pak
+[01:52 - 01:55]  terus kalau soal
+[01:55 - 01:57]  kertas riaan AC-nya Pak
+[01:57 - 01:59]  apakah sudah menggunakan
+[01:59 - 02:01]  PAC atau precision air conditioning
+[02:01 - 02:03]  atau bagaimana Pak?
+[02:05 - 02:08]  masih AC biasa yang AC split
+[02:08 - 02:10]  oh masih AC yang split
+[02:10 - 02:11]  oke Pak
+[02:11 - 02:14]  terukin lanjut lagi terkait pasokan
+[02:14 - 02:15]  daya utama dan cadangannya
+[02:15 - 02:17]  itu apakah sudah tersedia
+[02:17 - 02:20]  jadi kayak semacam dual incoming feeder
+[02:20 - 02:22]  dari PLN itu semacam gardu
+[02:22 - 02:24]  induk yang terpisah dari
+[02:24 - 02:25]  PLN dan lain sebagainya itu apakah sudah
+[02:25 - 02:27]  tersedia di ruang servernya atau
+[02:27 - 02:29]  khusus untuk servernya atau belum?
+[02:35 - 02:37]  tenaga listrik backup
+[02:37 - 02:38]  ada baterai
+[02:38 - 02:40]  yang kita punya UPS
+[02:40 - 02:44]  mungkin UPS-nya itu bisa supply
+[02:44 - 02:46]  ada kayaknya
+[02:46 - 02:49]  24 sampai 48 jam
+[02:49 - 02:51]  ya UPS-nya
+[02:51 - 02:52]  untuk generator
+[02:52 - 02:55]  generator ada generator gedung
+[02:55 - 02:57]  nah generator ini
+[02:57 - 03:00]  kadang kalah bisa kadang kalah gak bisa
+[03:00 - 03:01]  yang mana itu di
+[03:01 - 03:03]  dikelola
+[03:03 - 03:06]  dari unit surplus bukan dari unit
+[03:06 - 03:08]  oh berarti fokusnya
+[03:08 - 03:10]  ke bagian surplusnya gitu ya Pak
+[03:10 - 03:12]  jadi ini beda antara
+[03:12 - 03:15]  bagian UPS-nya itu sama surplusnya gitu
+[03:15 - 03:15]  atau gimana?
+[03:16 - 03:19]  ya surplus ngurusin listrik
+[03:19 - 03:20]  oh bagian
+[03:20 - 03:23]  mungkin selanjutnya terkait
+[03:23 - 03:26]  sistem proteksi untuk kebakaran
+[03:26 - 03:27]  sama keselamatan daruratnya
+[03:27 - 03:29]  nah itu terkait
+[03:29 - 03:30]  ketersediaan APAR
+[03:30 - 03:33]  apakah sudah ada di dalam ruang server
+[03:33 - 03:34]  atau belum Pak?
+[03:35 - 03:36]  ya APAR ada
+[03:36 - 03:40]  ada sayangnya
+[03:40 - 03:44]  APAR itu
+[03:44 - 03:46]  apa ya?
+[03:46 - 03:50]  APAR yang
+[03:50 - 03:53]  yang tabung-tabung gitu
+[03:53 - 03:55]  belum APAR yang otomatis
+[03:55 - 03:57]  oh baik Pak berarti
+[03:57 - 03:59]  oh iya paham berarti
+[03:59 - 04:01]  kalau smoke detectornya ada gak Pak?
+[04:01 - 04:02]  enggak ada
+[04:02 - 04:03]  oh belum ada ya
+[04:03 - 04:07]  enggak ada
+[04:07 - 04:09]  mungkin selanjutnya ini Pak
+[04:09 - 04:11]  kan kalau setahu saya ruang server itu
+[04:11 - 04:13]  tergabung sama ruang-ruang
+[04:13 - 04:15]  apa yang lain mungkin ruang pembelajaran dan lain sebagainya
+[04:15 - 04:17]  tapi ada gak sih kayak
+[04:17 - 04:19]  akses tangga darurat dari
+[04:19 - 04:21]  bagian servernya itu?
+[04:21 - 04:24]  atau memang digabung di gedung A itu aja gitu?
+[04:24 - 04:29]  enggak ada tangga darurat karena di lantai dasar
+[04:29 - 04:31]  oh ya oke
+[04:31 - 04:34]  terus kalau terkait
+[04:34 - 04:36]  pembatasan akses
+[04:36 - 04:39]  kalau pembatasan akses berarti sudah ada kah
+[04:39 - 04:42]  kayak mungkin akses buat sistem biometrik siapa aja
+[04:42 - 04:43]  yang memang bisa masuk ke ruang server
+[04:43 - 04:45]  atau sebenarnya masih
+[04:45 - 04:48]  apa masih pintu biasa aja gitu?
+[04:48 - 04:50]  masih pintu biasa
+[04:50 - 04:52]  berarti cara pembatasi hak akses
+[04:52 - 04:56]  eh Pak akses ke dalam ruang servernya itu gimana Pak?
+[04:56 - 05:01]  pembatasan akses di ruang server ya
+[05:01 - 05:05]  dari ruang TIK itu sudah dibatasin orang-orang yang masuk
+[05:05 - 05:08]  enggak semua orang kan bisa masuk ke ruang TIK
+[05:08 - 05:10]  oh baik
+[05:10 - 05:12]  terus di depan ruangan itu biasanya ada
+[05:12 - 05:14]  pegawai juga
+[05:14 - 05:16]  jadi bisa ketahuan siapa yang
+[05:16 - 05:19]  masuk keluar sama ada CCTV juga
+[05:19 - 05:21]  oh oke baik Bapak
+[05:21 - 05:23]  terus kalau terkait CCTVnya
+[05:23 - 05:25]  apakah berarti ada di dalam ruangannya
+[05:25 - 05:28]  dan kira-kira ada berapa CCTV di dalamnya?
+[05:28 - 05:30]  CCTV itu ada di
+[05:30 - 05:33]  jadi
+[05:33 - 05:36]  server itu ada di A101B
+[05:36 - 05:41]  untuk masuk ke A101B harus lewat A101A
+[05:41 - 05:48]  CCTV itu ada di A101A sama A101B
+[05:48 - 05:49]  ada di dua tempat
+[05:49 - 05:51]  jadi bisa ngelihat siapa yang masuk
+[05:51 - 05:53]  dan siapa yang di dalam servernya
+[05:53 - 05:55]  oh
+[05:55 - 05:59]  dan itu tersedia 24 jam gitu Pak atau?
+[05:59 - 06:02]  iya seharusnya tersedia 24 jam
+[06:02 - 06:04]  oke baik Pak
+[06:04 - 06:06]  terus lagi mungkin terkait
+[06:06 - 06:09]  infrastruktur dan manajemen kabelnya Pak
+[06:09 - 06:12]  kalau terkait kabel-kabel yang memang ada di ruang server
+[06:12 - 06:15]  apakah sudah dipisah antara jalur-jalurnya
+[06:15 - 06:17]  kayak antara Pak jalur power cable
+[06:17 - 06:21]  terus power cable itu sudah dipisah atau belum?
+[06:21 - 06:23]  sorry suaranya mengecil
+[06:23 - 06:24]  oh
+[06:24 - 06:26]  Pak maaf saya ulang
+[06:26 - 06:29]  jadi kalau terkait ini pemisahan jalur
+[06:29 - 06:30]  antara kabel-kabel
+[06:30 - 06:33]  jadi apakah kabel power-kabel itu sudah dipisah
+[06:33 - 06:36]  sama kabel yang non-power
+[06:36 - 06:39]  kabel UTP sama FO itu sudah dipisah atau belum Pak?
+[06:39 - 06:44]  pemisahan kabel apa?
+[06:44 - 06:47]  iya pemisahan kabel power sama non-power
+[06:47 - 06:49]  iya pasti-pasti dipisah
+[06:49 - 06:51]  oke
+[06:51 - 06:55]  terus terkait kerapian raknya Pak?
+[06:55 - 06:58]  terkait isi kepadatan isi tray kabelnya
+[06:58 - 07:01]  apakah sudah di batas maksimal 40%
+[07:01 - 07:06]  atau dari ruang server sendiri itu punya batas maksimal tersendiri gitu?
+[07:06 - 07:12]  itu biasanya ada evaluasi bulanan kok itu
+[07:12 - 07:14]  oh ada evaluasi bulanan
+[07:14 - 07:16]  kalau khusus untuk yang sekarang
+[07:16 - 07:21]  sudah di maksimal berapa Pak?
+[07:21 - 07:24]  kalau sekarang kayaknya sudah optimal ya
+[07:24 - 07:27]  mungkin di 90% atau 95% gitu ya?
+[07:28 - 07:31]  oh baiklah Pak
+[07:31 - 07:35]  terus terkait implementasi failover otomatisnya
+[07:35 - 07:38]  terkait kayak kalau ada redundansi jaringan TIK
+[07:38 - 07:46]  apakah sudah ada kayak otomatisasinya untuk koneksi internet atau belum Pak?
+[07:46 - 07:50]  secara fisikly
+[07:50 - 07:55]  dari ISP disediakan dua jalur ya
+[07:55 - 07:58]  dari kilo 15 sama kilo 13
+[08:00 - 08:02]  itu dari ISP terus
+[08:02 - 08:03]  ada juga
+[08:03 - 08:05]  backup dari Starlink
+[08:05 - 08:09]  itu fisikly
+[08:09 - 08:12]  secara logikal
+[08:12 - 08:22]  failover cuma bisa diterapkan ketika benar-benar
+[08:22 - 08:25]  yang ISP utama itu down gitu
+[08:25 - 08:29]  oh baiklah
+[08:29 - 08:33]  oke mungkin ini yang terakhir dari checklistnya Pak
+[08:33 - 08:36]  terkait tata kelolanya berarti apakah sudah ada
+[08:36 - 08:38]  kalau SOP pasti sudah ada ya Pak?
+[08:38 - 08:43]  tapi kalau terkait kayak catatan hasil pemeliharaan rutin
+[08:43 - 08:44]  kayak setiap hariannya
+[08:44 - 08:45]  tiap bulannya
+[08:45 - 08:46]  tiap tahunnya itu apakah ada
+[08:46 - 08:48]  atau mungkin hanya tiap bulan aja
+[08:48 - 08:52]  hariannya enggak tahunannya atau bagaimana Pak?
+[08:52 - 08:54]  oh iya belum
+[08:54 - 08:55]  belum ada catatan
+[08:55 - 08:56]  sorry sorry
+[08:56 - 08:57]  belum ada
+[08:57 - 08:59]  oh belum ada catatannya ya
+[08:59 - 09:02]  jadi kalau misalnya terkait kayak
+[09:02 - 09:04]  untuk ngecek pemeliharannya
+[09:04 - 09:08]  apakah cuma dilihat aja berarti nggak ada kayak catatan dokumennya gitu ya Pak?
+[09:09 - 09:11]  iya belum ada
+[09:11 - 09:13]  belum ada catatan dokumen
+[09:13 - 09:14]  oh baiklah
+[09:14 - 09:16]  kalau dokumen SBDrawingnya ada Pak tapi?
+[09:16 - 09:21]  wah nggak tahu saya kayaknya
+[09:21 - 09:24]  ada mungkin ya
+[09:24 - 09:26]  oke baiklah
+[09:26 - 09:28]  mungkin terkait checklist
+[09:28 - 09:29]  cukup disitu Pak
+[09:29 - 09:32]  nah kemarin kan kita ini untuk UPAT IKA bermitranya
+[09:32 - 09:34]  untuk 2 mata kuliah ya Pak
+[09:34 - 09:38]  terkait manajemen pusat data dan business plan
+[09:38 - 09:40]  dan tentang BTP gitu Pak
+[09:40 - 09:42]  nah ini kita
+[09:42 - 09:46]  mau tanyain beberapa yang kemarin belum ditanyakan boleh kah Pak?
+[09:46 - 09:49]  silahkan silahkan
+[09:49 - 09:52]  mungkin dari teman-teman yang lain
+[09:52 - 10:02]  sebelumnya apakah suara saya terdengar dengan jelas Pak?
+[10:02 - 10:03]  kecil
+[10:03 - 10:11]  kecil banget suaranya
+[10:11 - 10:14]  halo Tes apakah suara saya terdengar jelas?
+[10:14 - 10:16]  nah itu oke
+[10:16 - 10:19]  baik Pak sebelumnya izin perkenalkan nama saya Ariel Pak
+[10:19 - 10:22]  dari kelompok MPD dan juga BJP untuk mata kuliah ini
+[10:22 - 10:24]  jadi mungkin kemarin ada beberapa pertanyaan
+[10:24 - 10:26]  yang belum sempat ditanyakan
+[10:26 - 10:27]  nah mungkin saya lanjutkan
+[10:27 - 10:31]  ini pertanyaan pertama itu kalau dari UPAT IKA ini
+[10:31 - 10:35]  apakah sudah ada target presentase untuk dari uptime SLA nya Pak ya
+[10:35 - 10:37]  yang dimana itu dalam periode untuk tahunan
+[10:37 - 10:42]  dan itu yang pertama Pak
+[10:42 - 10:44]  oke untuk SLA
+[10:44 - 10:49]  kita baru tahun ini baru ngelakuin pengukuran saya
+[10:49 - 10:51]  baru penetapan baseline
+[10:51 - 10:55]  untuk menetapkan sekian persen sebelum
+[10:55 - 10:58]  baru mengukur saya ini
+[10:58 - 11:04]  oke berarti untuk implementasi pengukuran SLA nya baru mau diimplementasikan di tahun ini Pak ya
+[11:04 - 11:08]  dan untuk angkanya itu presentasenya belum ada ya Pak?
+[11:08 - 11:09]  belum belum ada
+[11:09 - 11:11]  oke mungkin pertanyaan selanjutnya
+[11:11 - 11:15]  untuk target terukur sendiri yang ingin dicapai oleh UPAT IKA ini
+[11:15 - 11:19]  ketika terjadinya gangguan dan insiden krisis per semester itu seperti apa ya Pak?
+[11:19 - 11:25]  jadi seperti ada KPI nya itu apakah ada atau tidak ya Pak?
+[11:25 - 11:28]  simple sih kalau di hari kerja as soon as possible
+[11:28 - 11:30]  minimal tiap
+[11:31 - 11:33]  dua jam ada update
+[11:33 - 11:38]  rata-rata gangguan selesai dalam waktu kurang lebih dari satu jam
+[11:38 - 11:41]  itu di hari kerja
+[11:41 - 11:45]  kalau kejadiannya di Jumat malam
+[11:45 - 11:47]  ya otomatis harus
+[11:47 - 11:54]  harus nunggu sampai ada yang bersedia on call
+[11:54 - 11:56]  untuk ke site
+[11:56 - 12:06]  baik Pak mungkin pertanyaan selanjutnya untuk komponen pengadaan investasi perangkat keras hardware
+[12:07 - 12:11]  atau fasilitas fisiknya sendiri yang dibutuhkan UPAT IKA untuk memperkuat
+[12:11 - 12:14]  ketahanan sistem ketika terjadi bencana apakah ada?
+[12:14 - 12:20]  komponen ya fisikly
+[12:20 - 12:22]  betul Pak fisikly Pak
+[12:22 - 12:28]  kalau dari banjir
+[12:28 - 12:30]  udah didesain kan dari gedungnya
+[12:30 - 12:34]  kalau dari petir
+[12:34 - 12:37]  sudah juga dari gedungnya
+[12:37 - 12:43]  kalau dari gempa
+[12:43 - 12:48]  untuk mekanisme switching server
+[12:48 - 12:50]  masih belum diimplementasi
+[12:50 - 12:53]  tapi sudah ada desainnya di DRP
+[12:53 - 12:55]  dokumen
+[12:55 - 13:00]  sementara kita masih melakukan pendekatan ke pusat data nasional untuk
+[13:00 - 13:06]  untuk failover ya
+[13:06 - 13:09]  server ke pusat data nasional kalau ada
+[13:09 - 13:11]  kegagalan total di server
+[13:11 - 13:13]  sementara ini sejauh saya
+[13:13 - 13:15]  mungkin dari awal ya dari awal
+[13:15 - 13:18]  dari titik berdiri sampai sekarang belum pernah
+[13:18 - 13:21]  Alhamdulillah belum pernah ada kegagalan 100% ya
+[13:21 - 13:24]  cuman untuk
+[13:24 - 13:26]  memenuhi standar
+[13:26 - 13:30]  disaster recovery center
+[13:30 - 13:32]  ada kemungkinan kita bakal bermitra dengan telkom
+[13:32 - 13:34]  ataupun PDN
+[13:34 - 13:37]  itu baru rencana
+[13:37 - 13:39]  mungkin implementasinya di tahun depan ya
+[13:39 - 13:41]  baik Pak
+[13:41 - 13:43]  mungkin saya penasaran juga Pak untuk ISP sendiri
+[13:43 - 13:45]  sekarang
+[13:45 - 13:47]  ada satu atau lebih dari satu ya Pak?
+[13:47 - 13:50]  ISP nya satu
+[13:50 - 13:52]  menyediakan dua koneksi
+[13:52 - 13:55]  yang berbeda
+[13:55 - 13:57]  itu tadi ada
+[13:57 - 13:59]  telkom sama Starlink
+[13:59 - 14:01]  tapi untuk invoice nya
+[14:01 - 14:03]  di satu
+[14:03 - 14:05]  satu perusahaan karena
+[14:05 - 14:07]  sebagai
+[14:07 - 14:11]  institusi PTN
+[14:11 - 14:16]  itu invoice harus di satu perusahaan
+[14:16 - 14:18]  gak bisa double
+[14:18 - 14:20]  jadinya bakal bermasalah nanti di BPK
+[14:20 - 14:24]  baik Pak
+[14:24 - 14:26]  mungkin pertanyaan selanjutnya
+[14:26 - 14:28]  untuk komponen biaya operasional per tahunnya sendiri
+[14:28 - 14:30]  yang dikeluarkan UPA
+[14:30 - 14:32]  dengan mengikuti transformasi digital sekarang itu
+[14:32 - 14:34]  apakah ada Pak?
+[14:34 - 14:36]  terlebih mungkin spesifnya tentang
+[14:36 - 14:38]  saya pernah mendengar juga dari
+[14:38 - 14:40]  server itu bahkan sampai sekarang
+[14:40 - 14:42]  masih dicoba untuk ditangani oleh AI
+[14:42 - 14:44]  nah apakah ada kesiapan teknologi informasi
+[14:44 - 14:46]  yang disediakan oleh UPA TIK
+[14:46 - 14:50]  itu sendiri Pak?
+[14:50 - 14:52]  kurang mengerti pertanyaannya
+[14:52 - 14:54]  arahnya kemana ya?
+[14:54 - 14:56]  apakah ada komponen biaya operasional
+[14:56 - 14:58]  untuk mempersiapkan di kemudian hari
+[14:58 - 15:00]  dengan adanya transformasi digital
+[15:00 - 15:02]  yang saat ini sudah
+[15:02 - 15:04]  relevan dan cepat sekali Pak
+[15:04 - 15:06]  untuk contoh kasusnya
+[15:06 - 15:08]  mungkin ada
+[15:08 - 15:10]  pembiayaan operasional
+[15:10 - 15:12]  untuk penggunaan AI entah itu di server
+[15:12 - 15:14]  ataupun di bagian software ini
+[15:14 - 15:19]  mungkin seperti itu Pak
+[15:19 - 15:21]  pendanaan untuk early adapter
+[15:21 - 15:23]  tech ya maksudnya
+[15:23 - 15:25]  ya betul Pak
+[15:25 - 15:28]  ITK
+[15:28 - 15:31]  sebenarnya gak ada
+[15:31 - 15:33]  bukan
+[15:33 - 15:35]  khususnya UPA TIK yang bukan ada
+[15:35 - 15:38]  di early adapter ya
+[15:38 - 15:40]  kami
+[15:40 - 15:42]  sebenarnya
+[15:42 - 15:44]  pengen mengadopsi teknologi yang stabil
+[15:44 - 15:47]  termasuk
+[15:47 - 15:49]  AI dan juga
+[15:49 - 15:51]  privacy nya
+[15:51 - 15:53]  memang ada beberapa
+[15:53 - 15:55]  proses yang kita optimalkan
+[15:55 - 15:58]  dengan AI
+[15:58 - 16:00]  namun karena privacy
+[16:00 - 16:02]  jadi ini kita
+[16:02 - 16:04]  ngerem-ngerem dikit gitu privacy data
+[16:04 - 16:06]  untuk alokasi dana
+[16:06 - 16:08]  sementara ini
+[16:08 - 16:11]  kami di UPA TIK
+[16:11 - 16:13]  baru mengalokasikan
+[16:13 - 16:16]  biaya tahunan
+[16:16 - 16:18]  untuk antropic
+[16:18 - 16:20]  cloud pro ya
+[16:20 - 16:22]  mungkin sekitar
+[16:22 - 16:25]  baru sedikit dana ya
+[16:25 - 16:27]  sekitar untuk AI
+[16:27 - 16:29]  kurang dari 30 juta setahun
+[16:29 - 16:32]  nah itu yang kita pakai
+[16:32 - 16:34]  untuk pembiayaan
+[16:34 - 16:36]  early
+[16:36 - 16:38]  pembiayaan untuk operasional tentang
+[16:38 - 16:40]  early adapter
+[16:40 - 16:43]  tech ya
+[16:43 - 16:45]  antara untuk operasional totalnya
+[16:45 - 16:47]  untuk bandwidth
+[16:47 - 16:49]  sendiri mungkin sekitar 3M ya
+[16:49 - 16:53]  setahun ya belum lagi
+[16:53 - 16:59]  yang lain-lain gitu
+[16:59 - 17:01]  untuk pertanyaan selanjutnya
+[17:01 - 17:03]  untuk lebih spesifik di rencana
+[17:03 - 17:05]  keberlangsungan bisnis sendiri yang
+[17:05 - 17:07]  diterapkan di kampus khususnya
+[17:07 - 17:09]  UPA TIK ini itu untuk tahapan
+[17:09 - 17:11]  pelaksanaan dan pembagian fasenya
+[17:11 - 17:13]  mulai dari persiapan hingga
+[17:13 - 17:15]  pengujian itu secara
+[17:15 - 17:21]  garis besar seperti apa ya pak
+[17:21 - 17:23]  karena tim kita terbatas dan
+[17:23 - 17:25]  agak pengen cepat
+[17:25 - 17:30]  kita mengadopsi
+[17:30 - 17:32]  framework agile
+[17:32 - 17:35]  yang rata-rata
+[17:35 - 17:37]  ke personal
+[17:37 - 17:40]  extreme programming
+[17:40 - 17:42]  jadi targetnya langsung prototype
+[17:42 - 17:44]  secepat mungkin
+[17:45 - 17:47]  testing langsung ke user
+[17:47 - 17:50]  dapet feedback
+[17:50 - 17:53]  kemudian di increment lagi
+[17:53 - 17:58]  begitu terus
+[17:58 - 18:00]  untuk tahapan iterasinya sendiri itu
+[18:00 - 18:02]  rata-rata berapa lama ya pak
+[18:02 - 18:06]  dari pengalaman yang sebelumnya
+[18:06 - 18:09]  sudah pernah dilakukan
+[18:09 - 18:12]  satu iterasi seharusnya 2 minggu ya
+[18:12 - 18:14]  total project biasanya selesai
+[18:14 - 18:16]  di 3 bulan
+[18:16 - 18:21]  paling lama 6 bulan
+[18:21 - 18:23]  untuk lebih ke spesifiknya
+[18:23 - 18:25]  sendiri ketika terjadinya
+[18:25 - 18:27]  gangguan itu pembagian unit
+[18:27 - 18:29]  tim kerja tangkap darurat
+[18:29 - 18:31]  di UPA TIK itu seperti apa ya pak
+[18:31 - 18:33]  jadi situasi krisis
+[18:33 - 18:35]  entah itu bencana ataupun
+[18:35 - 18:37]  adanya gangguan server
+[18:37 - 18:40]  itu untuk insin pada saat
+[18:40 - 18:44]  kita kalau di hari kerja ya
+[18:44 - 18:46]  kalau di luar jam kerja
+[18:46 - 18:48]  ini kadangkala
+[18:48 - 18:50]  kalau memang penting ya
+[18:50 - 18:52]  biasanya kita menjadwalkan
+[18:52 - 18:54]  on call khusus
+[18:54 - 18:56]  contoh
+[18:56 - 19:00]  untuk
+[19:00 - 19:02]  input nilai di akhir semester
+[19:02 - 19:04]  itu kan kadangkala dosen
+[19:04 - 19:07]  sampai malam ya
+[19:07 - 19:09]  kalau memang ada
+[19:09 - 19:11]  event yang
+[19:11 - 19:13]  memang perlu itu baru kita
+[19:13 - 19:15]  jadwain lembur
+[19:15 - 19:17]  itu teman-teman di UPA TIK untuk
+[19:17 - 19:19]  menjaga kalau ada
+[19:19 - 19:21]  insiden apa biar langsung bisa kita
+[19:21 - 19:24]  tangani jadi enggak selamanya
+[19:24 - 19:26]  insiden mungkin langsung
+[19:26 - 19:28]  langsung bisa di respon ya
+[19:28 - 19:30]  terutama di weekend
+[19:30 - 19:32]  kalau di
+[19:32 - 19:34]  weekday atau di hari kerja
+[19:34 - 19:37]  ya itu kurang lebih kurang dari
+[19:37 - 19:39]  satu jam seharusnya sudah disolven
+[19:39 - 19:43]  oke baik pak
+[19:43 - 19:45]  mungkin pertanyaan selanjutnya ini mengenai
+[19:45 - 19:47]  study case pak jadi
+[19:47 - 19:49]  ini juga dari kami untuk mematahkan
+[19:49 - 19:51]  tabel raci sendiri
+[19:51 - 19:53]  yang mana untuk
+[19:53 - 19:55]  responsibel, akuntabel, consulted sama informat
+[19:55 - 19:57]  yang mana untuk aktivitas pertama
+[19:57 - 19:59]  nanti mungkin dari bapaknya tinggal menyebutkan
+[19:59 - 20:01]  apakah dari aktivitas pertama ini
+[20:01 - 20:03]  sampai aktivitas terakhir itu
+[20:03 - 20:05]  siapa yang responsibel
+[20:05 - 20:07]  siapa yang
+[20:07 - 20:09]  bertanggung jawab dan apakah
+[20:09 - 20:11]  lebih ke arah responsibel
+[20:11 - 20:13]  yaitu dari sisi pelaksananya
+[20:13 - 20:15]  atau sebagai pengambil keputusan
+[20:15 - 20:17]  akhirnya dan apakah
+[20:17 - 20:19]  D nya itu atau pasal
+[20:19 - 20:21]  atau sebagai kepentingan
+[20:21 - 20:23]  ini sebagai pihak
+[20:23 - 20:25]  yang diberi
+[20:25 - 20:27]  untuk aktivitas yang pertama
+[20:27 - 20:29]  sendiri itu ada pemeliharaan
+[20:29 - 20:31]  dan pengujian rutin backup data
+[20:31 - 20:33]  harian atau mingguan itu dilakukan sama
+[20:33 - 20:35]  oleh siapa ya pak
+[20:35 - 20:41]  backup data mingguan
+[20:41 - 20:43]  itu dilakukan di
+[20:43 - 20:45]  secara otomatis ya
+[20:45 - 20:48]  kalau backup data mingguan
+[20:48 - 20:50]  oke berarti by system ya pak
+[20:50 - 20:52]  iya otomatis
+[20:52 - 20:54]  malah backup datanya itu harian ya kalau di kita
+[20:54 - 20:57]  ya
+[20:57 - 20:59]  berarti di tengah malam gitu ya pak atau
+[20:59 - 21:01]  ada rentang waktu khusus
+[21:01 - 21:03]  iya bener di jam 2 malam
+[21:03 - 21:06]  oke
+[21:06 - 21:08]  baik mungkin aktivitas kedua ini untuk
+[21:08 - 21:10]  deteksi gangguan penilaian awal
+[21:10 - 21:12]  kerusakan fasilitas server dan pelaporan
+[21:12 - 21:14]  eskalasi darurat itu dilakukan
+[21:14 - 21:18]  oleh siapa ya pak
+[21:18 - 21:20]  ada gangguan yang bisa kita deteksi
+[21:20 - 21:22]  langsung dan langsung kita fix
+[21:22 - 21:24]  tanpa harus pengumuman
+[21:24 - 21:26]  ada juga yang dari laporan
+[21:26 - 21:28]  pengguna via
+[21:28 - 21:30]  website itu helpdesk
+[21:30 - 21:32]  .itk.ac.id
+[21:32 - 21:36]  berarti dari sisi user ya pak
+[21:36 - 21:39]  ada yang dari sisi user
+[21:39 - 21:41]  ada yang dari dashboard monitor kita
+[21:41 - 21:45]  dan untuk eskalasi
+[21:45 - 21:47]  dari laporan tersebut akan langsung di informasikan
+[21:47 - 21:49]  apakah dari
+[21:49 - 21:53]  manajemennya atau
+[21:53 - 21:55]  sisi staffnya yang akan mengabari
+[21:55 - 21:57]  pihak yang memiliki
+[21:57 - 21:59]  jabatan yang lebih tinggi
+[21:59 - 22:02]  oke kalau dari dashboard
+[22:02 - 22:05]  ya
+[22:05 - 22:07]  kalau dari dashboard itu
+[22:07 - 22:09]  langsung dashboard itu kan dipantau
+[22:09 - 22:11]  setiap hari kerja tiap hari gitu ya
+[22:11 - 22:13]  begitu masuk
+[22:13 - 22:17]  kerja
+[22:17 - 22:19]  masing-masing
+[22:19 - 22:21]  PIC ya buka dashboard gitu
+[22:21 - 22:23]  jadi bisa tahu kenapa
+[22:23 - 22:25]  ada error atau enggak ada
+[22:25 - 22:27]  website-an atau enggak di masing-masing
+[22:27 - 22:30]  PIC ya
+[22:30 - 22:32]  untuk dashboard ya
+[22:32 - 22:34]  kalau ada error langsung ditangani
+[22:34 - 22:37]  kalau untuk penanganan di helpdesk
+[22:37 - 22:39]  biasanya user
+[22:39 - 22:41]  posting issue dulu ya setelah user posting issue
+[22:41 - 22:43]  baru itu di
+[22:43 - 22:46]  dispatch ke
+[22:46 - 22:49]  PIC yang bertanggung jawab gitu
+[22:49 - 22:52]  nah dari situ bisa
+[22:52 - 22:54]  di tracking progressnya gimana
+[22:54 - 22:56]  apakah butuh
+[22:56 - 22:58]  pengukuran-pengukuran dari user
+[22:58 - 23:00]  ataukah langsung dikabarkan
+[23:00 - 23:02]  sudah solve atau belum
+[23:02 - 23:04]  atau butuh tambah
+[23:04 - 23:06]  tiket baru gitu
+[23:06 - 23:10]  kurang lebih begitu
+[23:10 - 23:12]  oke baik pak mungkin berikutnya
+[23:12 - 23:14]  dari sisi pelaksanaan
+[23:14 - 23:16]  dan pengawasan prosedur operasional
+[23:16 - 23:18]  seperti contohnya mungkin ketika
+[23:18 - 23:20]  di proses akademik
+[23:20 - 23:22]  misalkan pengisian KRS
+[23:22 - 23:24]  atau perwakilan yang
+[23:24 - 23:26]  itu melebihi dari
+[23:26 - 23:28]  tanggalnya itu yang
+[23:28 - 23:30]  bertanggung jawab untuk mengawasi
+[23:30 - 23:36]  itu siapa pak? terserah kalau
+[23:36 - 23:38]  di UPTK enggak ngurusin
+[23:38 - 23:40]  kepentingan user
+[23:40 - 23:42]  ya di kita
+[23:42 - 23:44]  ngurusin sistemnya
+[23:44 - 23:46]  nah kalau tentang tanggal itu
+[23:46 - 23:48]  ya itu sepenuhnya
+[23:48 - 23:50]  diatur sama user kita
+[23:50 - 23:52]  yaitu
+[23:52 - 23:55]  tim kerja akademik
+[23:55 - 23:57]  ya kita men-support apa yang mau dikerjakan
+[23:57 - 23:59]  tim kerja akademik
+[23:59 - 24:01]  kalau mereka pengennya tanggal sekian
+[24:01 - 24:03]  ya kita optimalkan
+[24:03 - 24:05]  ya bisa full
+[24:05 - 24:07]  layanan itu bisa bekerja
+[24:07 - 24:10]  di tanggal itu
+[24:10 - 24:12]  oke berarti by request ya pak
+[24:12 - 24:14]  kalau mau dibuka tanggal
+[24:14 - 24:16]  sudah melebihi dari pengisian KRS
+[24:16 - 24:18]  terus ada dari tim akademik
+[24:18 - 24:20]  meminta request untuk dibuka kembali
+[24:20 - 24:22]  maka itu tinggal request ke UPTK ya pak?
+[24:22 - 24:27]  request juga enggak sih
+[24:27 - 24:30]  kadang-kadang enggak request ya
+[24:30 - 24:32]  mungkin
+[24:32 - 24:34]  bilangnya itu by demand ya
+[24:34 - 24:36]  kalau request kan berarti mereka
+[24:36 - 24:38]  ngirim surat ke kita minta sesuatu ya
+[24:38 - 24:40]  jadi yang ini
+[24:40 - 24:42]  ya kita ngelihat gitu
+[24:42 - 24:45]  gimana aksinya mereka
+[24:45 - 24:47]  ya kita menyesuaikan by demand ya
+[24:47 - 24:49]  kalau mungkin
+[24:49 - 24:55]  sesuai kebutuhan
+[24:55 - 24:57]  selanjutnya ketika terjadi gangguan juga pak
+[24:57 - 24:59]  untuk yang pertamanya
+[24:59 - 25:01]  dari pihak internal, pihak eksternal
+[25:01 - 25:03]  dan vendor resmi mana saja
+[25:03 - 25:05]  yang wajib segera dihubungi
+[25:05 - 25:07]  saat situasi darurat terjadi
+[25:07 - 25:09]  apakah dari
+[25:09 - 25:11]  sisi vendornya terlebih dahulu
+[25:11 - 25:13]  atau misalkan langsung ke
+[25:13 - 25:15]  UPTK ya atau berdasarkan
+[25:15 - 25:17]  bencana yang terjadi ya pak
+[25:19 - 25:21]  untuk internet
+[25:21 - 25:23]  vendor luar banyak telkom aja
+[25:23 - 25:25]  kalau
+[25:25 - 25:27]  security bridge satu-satu vendor
+[25:27 - 25:30]  yang terkait dengan
+[25:30 - 25:32]  security bridge data
+[25:32 - 25:35]  di BSSN
+[25:35 - 25:37]  nah kurang lebih dua vendor itu
+[25:37 - 25:41]  yang di kontak
+[25:41 - 25:43]  baik pak dan kemarin juga
+[25:43 - 25:45]  ada wawancara
+[25:45 - 25:47]  salah satu staff di UPTK mengatakan bahwasannya
+[25:47 - 25:49]  ada tim
+[25:49 - 25:51]  telkom sendiri ya pak
+[25:51 - 25:53]  yang memang standby di UPTK
+[25:53 - 25:55]  untuk ngawasi jaringan
+[25:55 - 26:00]  jaringan secara langsung ya pak
+[26:00 - 26:02]  oh iya satu orang sih
+[26:02 - 26:04]  satu orang ya pak
+[26:04 - 26:06]  nama posisinya itu
+[26:06 - 26:08]  SRE side
+[26:08 - 26:10]  reliable engineer
+[26:10 - 26:12]  jadi dia bertugas
+[26:12 - 26:14]  memastikan layanan
+[26:14 - 26:16]  tetap reliable
+[26:16 - 26:18]  selama
+[26:18 - 26:21]  selama
+[26:21 - 26:23]  24 jam sih seharusnya
+[26:23 - 26:25]  jadi untuk telkom
+[26:25 - 26:27]  di kontak kapan aja seharusnya
+[26:27 - 26:29]  ada respon dalam kurang
+[26:29 - 26:31]  kurang lebih
+[26:31 - 26:33]  kurang lebih satu jam ya
+[26:33 - 26:37]  nah ini mungkin
+[26:37 - 26:40]  apa saja ancaman
+[26:40 - 26:42]  kegagalan perangkat teknis khususnya
+[26:42 - 26:44]  itu fasilitas fisik
+[26:44 - 26:46]  yang paling mengkhawatirkan pada ruang
+[26:46 - 26:50]  server di gedung air
+[26:50 - 26:52]  paling mengkhawatirkan ya apa ya
+[26:52 - 26:54]  ya pak tamat lampu atau
+[26:54 - 26:56]  ada bencana alam dan sebagainya
+[26:56 - 27:02]  iya
+[27:02 - 27:04]  paling mengkhawatirkan sih soal backup ya
+[27:04 - 27:06]  backup kita semuanya masih internal ya
+[27:06 - 27:08]  nanti kan
+[27:08 - 27:10]  butuh backup eksternal
+[27:10 - 27:13]  nah selama backup masih di internal
+[27:13 - 27:15]  itu ya
+[27:15 - 27:18]  kalau fail
+[27:18 - 27:20]  ya lumayan repot sih
+[27:20 - 27:22]  gak ada backup ke eksternal
+[27:22 - 27:28]  gitu kan ya
+[27:28 - 27:30]  untuk pertanyaan berikutnya
+[27:30 - 27:32]  kontrol apa saja yang saat ini aktif
+[27:32 - 27:34]  dilakukan oleh OPTIK
+[27:34 - 27:36]  untuk melindungi server itu dari itu sendiri
+[27:36 - 27:38]  dan dimana
+[27:38 - 27:40]  masih perlu diperbaiki
+[27:44 - 27:46]  titik kelemahan ya
+[27:46 - 27:52]  mungkin kalau titik kelemahan
+[27:52 - 27:54]  yang perlu diperbaiki di
+[27:54 - 27:57]  struktur organisasi kali ya
+[27:57 - 28:01]  sama
+[28:01 - 28:06]  iya kalau untuk titik kelemahan
+[28:06 - 28:08]  di struktur organisasi sama
+[28:08 - 28:10]  SDEM yang sedikit ya
+[28:10 - 28:15]  jadi
+[28:15 - 28:17]  ada kalanya satu pekerjaan itu
+[28:17 - 28:20]  harus menunggu gitu
+[28:20 - 28:22]  nah itu yang jadi titik kelemahan
+[28:22 - 28:24]  di kita sama
+[28:24 - 28:28]  jadwal kerja kan
+[28:28 - 28:30]  ngikutin pegawai
+[28:30 - 28:32]  PNS pada umumnya
+[28:32 - 28:34]  sementara untuk data center
+[28:34 - 28:36]  itu seharusnya
+[28:36 - 28:38]  ya 24 jam ya
+[28:38 - 28:40]  nah kita masih bingung menyesuaikan
+[28:40 - 28:42]  jam kerja itu
+[28:42 - 28:45]  seperti apa seharusnya gitu
+[28:45 - 28:47]  nah kalau kita mau minta
+[28:47 - 28:49]  outsource ke
+[28:49 - 28:51]  yang profesional
+[28:51 - 28:53]  itu bingung kepikiran
+[28:53 - 28:55]  outsource apa gitu ya
+[28:55 - 28:58]  kalau misal outsource tenaga
+[28:58 - 29:00]  security
+[29:00 - 29:02]  yang khusus menangani
+[29:02 - 29:04]  bridge untuk data-data
+[29:04 - 29:08]  sensitif kita
+[29:08 - 29:10]  ya jadi kurang
+[29:10 - 29:14]  kurang pede juga
+[29:14 - 29:16]  karena data kita kan
+[29:16 - 29:18]  di tangan orang lain gitu
+[29:18 - 29:20]  itu manajemen resikonya masih belum
+[29:20 - 29:22]  belum cocok buat kita
+[29:22 - 29:26]  oke
+[29:26 - 29:28]  berarti lebih ke sisi manajemen
+[29:28 - 29:30]  yaitu serta organisasi gitu ya pak
+[29:30 - 29:35]  iya
+[29:35 - 29:37]  pertanyaan berikutnya
+[29:37 - 29:44]  ini mengenai study case atau
+[29:44 - 29:46]  PLM padam
+[29:46 - 29:48]  pos itu berpindah secara otomatis
+[29:48 - 29:50]  OOTS dan dinyalakan
+[29:50 - 29:52]  atau dinyalakan secara manual oleh operator
+[29:52 - 29:54]  dan untuk
+[29:54 - 29:56]  berapa menit jeda waktu
+[29:56 - 29:58]  antara perpindahan
+[29:58 - 30:03]  source dari listriknya ini
+[30:03 - 30:05]  seketika ya karena ada UPS
+[30:05 - 30:07]  mungkin milisecond ya
+[30:07 - 30:09]  500 milisecond
+[30:09 - 30:11]  atau 300 milisecond
+[30:11 - 30:14]  atau 200 kayaknya
+[30:14 - 30:16]  perpindahannya cepet banget
+[30:16 - 30:18]  nah yang jadi masalah itu
+[30:18 - 30:21]  kalau semisal
+[30:21 - 30:23]  UPS nya itu gak
+[30:23 - 30:26]  gak hidup gitu ya
+[30:26 - 30:28]  atau gak ada power
+[30:28 - 30:31]  yang di jari
+[30:31 - 30:34]  nah itu kejadian
+[30:34 - 30:36]  biasanya pas weekend karena gak ada
+[30:36 - 30:38]  yang
+[30:38 - 30:40]  monitor kan ya
+[30:40 - 30:45]  kalau itu pun terjadi
+[30:45 - 30:47]  gensetnya sendiri
+[30:47 - 30:49]  itu akan otomatis pindah ya pak secara otomatis
+[30:51 - 30:53]  untuk genset
+[30:53 - 30:55]  ini agak-agak tricky ya
+[30:55 - 30:57]  kadangkala bisa kadangkala gak bisa gitu
+[30:57 - 31:01]  nah itu akan
+[31:01 - 31:03]  otomatis ya pak
+[31:03 - 31:07]  enggak
+[31:07 - 31:09]  untuk di gedung A belum
+[31:09 - 31:11]  untuk operator
+[31:14 - 31:16]  tadi itu adalah di bagian
+[31:16 - 31:18]  sisi
+[31:18 - 31:21]  UPS nya ya pak
+[31:21 - 31:23]  iya tapi di masih ada
+[31:23 - 31:27]  layer UPS kita kan ya
+[31:27 - 31:29]  oke baik mungkin pertanyaan berikutnya pak
+[31:29 - 31:31]  terkait dari vendor telkom itu sendiri
+[31:31 - 31:33]  jika kabel fiber
+[31:33 - 31:35]  optik utama dari telkom itu putus
+[31:35 - 31:37]  untuk pengalian
+[31:37 - 31:40]  apakah
+[31:40 - 31:42]  langsung otomatis atau secara manual juga ya pak
+[31:42 - 31:46]  ya secara otomatis
+[31:46 - 31:48]  kalau itu nah
+[31:48 - 31:51]  namun karena
+[31:51 - 31:53]  koneksi satelit gak semuanya
+[31:53 - 31:55]  kita bisa handle kebanyakan khusus
+[31:55 - 31:57]  untuk komunikasi
+[31:57 - 31:59]  whatsapp dulu gitu
+[31:59 - 32:25]  realitasnya
+[32:25 - 32:27]  penyerapan aturan backup sendiri
+[32:27 - 32:29]  itu untuk backupnya
+[32:29 - 32:31]  itu kan yang saya tangkap itu ada di
+[32:31 - 32:34]  jamnya di
+[32:34 - 32:36]  nah itu untuk salinan datanya sendiri itu ada berapa
+[32:36 - 32:38]  dan menggunakan
+[32:38 - 32:40]  dan apakah ada salinan
+[32:40 - 32:42]  di per geografis
+[32:42 - 32:44]  di daerah
+[32:44 - 32:46]  kalau hanya ada
+[32:46 - 32:48]  kampus itu untuk salinan datanya
+[32:48 - 32:53]  backupnya
+[32:53 - 32:56]  nah ini yang saya ungkapkan tadi
+[32:56 - 32:58]  salinannya cuma di internal
+[32:58 - 33:00]  di server NAS namanya
+[33:00 - 33:02]  server backup khusus
+[33:02 - 33:04]  kurang lebih kita ada 10 salinan
+[33:04 - 33:06]  10 salinan yang bisa di backup
+[33:06 - 33:09]  10 atau 15
+[33:09 - 33:11]  kayaknya 10 sampai 20
+[33:11 - 33:13]  copy gitu
+[33:13 - 33:16]  yang beda-beda
+[33:16 - 33:18]  file rotate nya 10 sampai 20
+[33:18 - 33:20]  backupnya masih internal
+[33:20 - 33:29]  dari sisi ketika
+[33:29 - 33:33]  setelah terjadinya bencana
+[33:33 - 33:36]  dan sistemnya itu lumpuh
+[33:36 - 33:38]  ketika lms down
+[33:38 - 33:40]  juga gerbang down
+[33:40 - 33:42]  dan itu untuk
+[33:42 - 33:44]  penginformasian dari PKIK ini
+[33:44 - 33:46]  apakah ada jalur khusus
+[33:46 - 33:48]  atau penyebaran informasi secara khusus
+[33:48 - 33:50]  untuk menyampaikan ke para mahasiswanya
+[33:50 - 33:52]  atau tidak ada gitu
+[33:52 - 33:54]  jadi jawaban resmi dari PKIK
+[33:54 - 33:56]  yang berwenang untuk memberikan pernyataan
+[33:56 - 33:58]  itu sebenarnya siapa pak
+[33:58 - 34:06]  mungkin seperti itu
+[34:06 - 34:08]  terdampak ke
+[34:08 - 34:10]  seluruh sivitas
+[34:10 - 34:12]  ya kita umumkan biasanya
+[34:12 - 34:14]  di grup dosen dulu dosen sama
+[34:14 - 34:17]  tenaga kependidikan
+[34:17 - 34:19]  di grup whatsapp ya
+[34:19 - 34:21]  yang bertugas untuk bertanggung jawab
+[34:21 - 34:23]  untuk menyampaikan kepala upacayika pasti
+[34:43 - 34:45]  ya sejauh ini baru
+[34:45 - 34:47]  seperti itu ya kalau memang
+[34:47 - 34:49]  sampai berhari-hari sampai
+[34:49 - 34:51]  down total
+[34:51 - 34:54]  itu biasanya kita
+[34:54 - 34:56]  lewat email
+[34:56 - 34:58]  kalau lewat email kan cukup ke seluruh sivitas
+[34:58 - 35:00]  yang
+[35:00 - 35:02]  yang terjadi mungkin
+[35:02 - 35:04]  kalau lewat email itu
+[35:04 - 35:06]  pasword kan ya
+[35:06 - 35:08]  kalau pasword yang kurang standar
+[35:08 - 35:10]  baru itu kita pernah ngimel itu
+[35:10 - 35:13]  untuk seluruh sivitas
+[35:13 - 35:17]  kemarin pertanyaan selanjutnya
+[35:17 - 35:19]  kemarin saya juga ada tanyakan
+[35:19 - 35:21]  yang ingin memastikan
+[35:21 - 35:23]  untuk pelatihan teknis sendiri
+[35:23 - 35:25]  apa saja yang sudah dibutuhkan atau bahkan
+[35:25 - 35:27]  sudah dilakukan oleh staff upacayika
+[35:27 - 35:29]  untuk meningkatkan kesiapsiagaan
+[35:29 - 35:31]  menghadapi kondisi darurat dan
+[35:31 - 35:33]  khususnya pemulihan bencana
+[35:33 - 35:36]  tersebut kepada sistem kita
+[35:39 - 35:41]  spesifik untuk
+[35:41 - 35:43]  tanggap cepat bencana
+[35:43 - 35:46]  belum untuk teknis-teknis
+[35:48 - 35:52]  lainnya
+[35:52 - 35:54]  ya seperti
+[35:54 - 35:58]  pelatihan programming
+[35:58 - 36:00]  pelatihan jaringan
+[36:00 - 36:02]  pelatihan keamanan
+[36:02 - 36:04]  itu sudah
+[36:04 - 36:06]  namun teknis spesifik
+[36:06 - 36:16]  ke tanggap darurat bencana belum
+[36:26 - 36:29]  audit sendiri
+[36:29 - 36:31]  gak ada yang bertanggung jawab
+[36:31 - 36:35]  untuk hal itu
+[36:35 - 36:37]  dan itu menurut bapak sendiri apakah
+[36:37 - 36:39]  membantu atau sebenarnya juga
+[36:39 - 36:41]  membutuhkan penilaian dari
+[36:41 - 36:43]  divisi atau tim unit kerja yang lainnya
+[36:45 - 36:47]  ya seharusnya ada struktur organisasi
+[36:47 - 36:49]  di ITK
+[36:49 - 36:52]  ada
+[36:52 - 36:54]  divisi audit
+[36:54 - 36:56]  teknologi informasi
+[36:56 - 36:58]  dan juga ada unit manajemen resiko
+[36:58 - 37:00]  dua itu yang belum ada
+[37:00 - 37:03]  di ITK
+[37:03 - 37:05]  untuk pembahasannya seharusnya sudah ada ya pak
+[37:05 - 37:08]  dan pengambilannya mungkin
+[37:08 - 37:12]  tahun depan atau tahun ini sudah dimulai gitu ya pak
+[37:12 - 37:16]  belum memang belum aja
+[37:16 - 37:19]  mungkin itu saja pak dari pertanyaan
+[37:19 - 37:22]  pertanyaan bisnis kontinu
+[37:22 - 37:27]  mungkin kami izin
+[37:27 - 37:29]  menanyakan sekali lagi buat bapak
+[37:29 - 37:32]  semoga bisa dijawab dari saat
+[37:32 - 37:34]  mungkin dari pariwisata
+[37:34 - 37:38]  oke thank you
+[37:38 - 37:40]  untuk hasilnya minta tolong di share ke kami ya
+[37:40 - 37:43]  ini nanti di validasi dulu
+[37:43 - 37:45]  dengan pariwisata ya pak
+[37:45 - 37:49]  oke
+[37:49 - 37:54]  oke terima kasih semuanya
+[37:54 - 37:56]  saya izin leave ya
+[37:56 - 38:03]  terima kasih pak
+[38:03 - 38:05]  terima kasih
+[38:05 - 38:07]  terima kasih
+
+================================================================================
+--- BAGIAN 2: TRANSKRIP NARASI KONTINU (PARAGRAF LENGKAP) ---
+================================================================================
+
+[00:00] ke bagian situ sih Pak atau mungkin pertama terkait bagian struktur ruangannya arsitekturnya, karena kita kan sebenarnya belum, kalau kemarin pernyataan dari Bapak kan belum bisa buat berkundungan, jadi mungkin saya izin buat bertanya aja, jadi terkait
+
+[00:16] struktur bangunannya itu apakah sudah dilengkapin oleh dinding partisinya, terus resflurnya sama zona sterilnya itu apakah sudah ada di dalam struktur bangunan tersebut atau belum ada ya Pak? iya, sudah Pak oh baik, berarti untuk resflurnya sudah ada, terus untuk dinding
+
+[00:38] partisinya itu sudah ada juga untuk berarti tata letak dan zona sterilnya itu sudah ada juga ya Pak yang terakhir apa? tentang zona sterilnya, jadi kayak misalnya ruang serval itu sudah steril dari tumpukan barang non-ITnya, kayak kertas, kardus, sama cairan pembersihnya
+
+[00:55] itu apakah sudah tersedia atau belum? iya, sudah sudah Pak oke, terus mungkin selanjutnya terkait tata udaranya Pak untuk tata udaranya, disini kita ada dua hal, yaitu yang pertama ada kondisi termal dan kelembabannya itu di kisaran 18% 18 derajat sampai 27 derajat
+
+[01:16] dan sama kelembabannya itu relatif apakah sudah sesuai di ruang server tersebut atau belum Pak? kalau untuk kelembaban seharusnya di bawah itu ya, mungkin sekitar 40-an persen cuman untuk untuk kontroling sampai turun lagi itu masih belum bisa sih di berapa Pak berarti?
+
+[01:42] 40 derajat ya? 40% kayaknya di 20 derajat oh di 20 derajat oke Pak terus kalau soal kertas riaan AC-nya Pak apakah sudah menggunakan PAC atau precision air conditioning atau bagaimana Pak? masih AC biasa yang AC split oh masih AC yang split oke Pak terukin lanjut lagi terkait pasokan
+
+[02:14] daya utama dan cadangannya itu apakah sudah tersedia jadi kayak semacam dual incoming feeder dari PLN itu semacam gardu induk yang terpisah dari PLN dan lain sebagainya itu apakah sudah tersedia di ruang servernya atau khusus untuk servernya atau belum?
+
+[02:35] tenaga listrik backup ada baterai yang kita punya UPS mungkin UPS-nya itu bisa supply ada kayaknya 24 sampai 48 jam ya UPS-nya untuk generator generator ada generator gedung nah generator ini kadang kalah bisa kadang kalah gak bisa yang mana itu di dikelola
+
+[03:03] dari unit surplus bukan dari unit oh berarti fokusnya ke bagian surplusnya gitu ya Pak jadi ini beda antara bagian UPS-nya itu sama surplusnya gitu atau gimana? ya surplus ngurusin listrik oh bagian mungkin selanjutnya terkait sistem proteksi untuk kebakaran
+
+[03:26] sama keselamatan daruratnya nah itu terkait ketersediaan APAR apakah sudah ada di dalam ruang server atau belum Pak? ya APAR ada ada sayangnya APAR itu apa ya? APAR yang yang tabung-tabung gitu belum APAR yang otomatis oh baik Pak berarti oh iya paham berarti
+
+[03:59] kalau smoke detectornya ada gak Pak? enggak ada oh belum ada ya enggak ada mungkin selanjutnya ini Pak kan kalau setahu saya ruang server itu tergabung sama ruang-ruang apa yang lain mungkin ruang pembelajaran dan lain sebagainya tapi ada gak sih kayak
+
+[04:17] akses tangga darurat dari bagian servernya itu? atau memang digabung di gedung A itu aja gitu? enggak ada tangga darurat karena di lantai dasar oh ya oke terus kalau terkait pembatasan akses kalau pembatasan akses berarti sudah ada kah kayak mungkin akses buat sistem biometrik siapa aja
+
+[04:42] yang memang bisa masuk ke ruang server atau sebenarnya masih apa masih pintu biasa aja gitu? masih pintu biasa berarti cara pembatasi hak akses eh Pak akses ke dalam ruang servernya itu gimana Pak? pembatasan akses di ruang server ya dari ruang TIK itu sudah dibatasin orang-orang yang masuk
+
+[05:05] enggak semua orang kan bisa masuk ke ruang TIK oh baik terus di depan ruangan itu biasanya ada pegawai juga jadi bisa ketahuan siapa yang masuk keluar sama ada CCTV juga oh oke baik Bapak terus kalau terkait CCTVnya apakah berarti ada di dalam ruangannya
+
+[05:25] dan kira-kira ada berapa CCTV di dalamnya? CCTV itu ada di jadi server itu ada di A101B untuk masuk ke A101B harus lewat A101A CCTV itu ada di A101A sama A101B ada di dua tempat jadi bisa ngelihat siapa yang masuk dan siapa yang di dalam servernya oh dan itu tersedia 24 jam gitu Pak atau?
+
+[05:59] iya seharusnya tersedia 24 jam oke baik Pak terus lagi mungkin terkait infrastruktur dan manajemen kabelnya Pak kalau terkait kabel-kabel yang memang ada di ruang server apakah sudah dipisah antara jalur-jalurnya kayak antara Pak jalur power cable terus power cable itu sudah dipisah atau belum?
+
+[06:21] sorry suaranya mengecil oh Pak maaf saya ulang jadi kalau terkait ini pemisahan jalur antara kabel-kabel jadi apakah kabel power-kabel itu sudah dipisah sama kabel yang non-power kabel UTP sama FO itu sudah dipisah atau belum Pak? pemisahan kabel apa?
+
+[06:44] iya pemisahan kabel power sama non-power iya pasti-pasti dipisah oke terus terkait kerapian raknya Pak? terkait isi kepadatan isi tray kabelnya apakah sudah di batas maksimal 40% atau dari ruang server sendiri itu punya batas maksimal tersendiri gitu?
+
+[07:06] itu biasanya ada evaluasi bulanan kok itu oh ada evaluasi bulanan kalau khusus untuk yang sekarang sudah di maksimal berapa Pak? kalau sekarang kayaknya sudah optimal ya mungkin di 90% atau 95% gitu ya? oh baiklah Pak terus terkait implementasi failover otomatisnya
+
+[07:35] terkait kayak kalau ada redundansi jaringan TIK apakah sudah ada kayak otomatisasinya untuk koneksi internet atau belum Pak? secara fisikly dari ISP disediakan dua jalur ya dari kilo 15 sama kilo 13 itu dari ISP terus ada juga backup dari Starlink itu fisikly
+
+[08:09] secara logikal failover cuma bisa diterapkan ketika benar-benar yang ISP utama itu down gitu oh baiklah oke mungkin ini yang terakhir dari checklistnya Pak terkait tata kelolanya berarti apakah sudah ada kalau SOP pasti sudah ada ya Pak? tapi kalau terkait kayak catatan hasil pemeliharaan rutin
+
+[08:43] kayak setiap hariannya tiap bulannya tiap tahunnya itu apakah ada atau mungkin hanya tiap bulan aja hariannya enggak tahunannya atau bagaimana Pak? oh iya belum belum ada catatan sorry sorry belum ada oh belum ada catatannya ya jadi kalau misalnya terkait kayak
+
+[09:02] untuk ngecek pemeliharannya apakah cuma dilihat aja berarti nggak ada kayak catatan dokumennya gitu ya Pak? iya belum ada belum ada catatan dokumen oh baiklah kalau dokumen SBDrawingnya ada Pak tapi? wah nggak tahu saya kayaknya ada mungkin ya oke baiklah
+
+[09:26] mungkin terkait checklist cukup disitu Pak nah kemarin kan kita ini untuk UPAT IKA bermitranya untuk 2 mata kuliah ya Pak terkait manajemen pusat data dan business plan dan tentang BTP gitu Pak nah ini kita mau tanyain beberapa yang kemarin belum ditanyakan boleh kah Pak?
+
+[09:46] silahkan silahkan mungkin dari teman-teman yang lain sebelumnya apakah suara saya terdengar dengan jelas Pak? kecil kecil banget suaranya halo Tes apakah suara saya terdengar jelas? nah itu oke baik Pak sebelumnya izin perkenalkan nama saya Ariel Pak dari kelompok MPD dan juga BJP untuk mata kuliah ini
+
+[10:22] jadi mungkin kemarin ada beberapa pertanyaan yang belum sempat ditanyakan nah mungkin saya lanjutkan ini pertanyaan pertama itu kalau dari UPAT IKA ini apakah sudah ada target presentase untuk dari uptime SLA nya Pak ya yang dimana itu dalam periode untuk tahunan
+
+[10:37] dan itu yang pertama Pak oke untuk SLA kita baru tahun ini baru ngelakuin pengukuran saya baru penetapan baseline untuk menetapkan sekian persen sebelum baru mengukur saya ini oke berarti untuk implementasi pengukuran SLA nya baru mau diimplementasikan di tahun ini Pak ya
+
+[11:04] dan untuk angkanya itu presentasenya belum ada ya Pak? belum belum ada oke mungkin pertanyaan selanjutnya untuk target terukur sendiri yang ingin dicapai oleh UPAT IKA ini ketika terjadinya gangguan dan insiden krisis per semester itu seperti apa ya Pak?
+
+[11:19] jadi seperti ada KPI nya itu apakah ada atau tidak ya Pak? simple sih kalau di hari kerja as soon as possible minimal tiap dua jam ada update rata-rata gangguan selesai dalam waktu kurang lebih dari satu jam itu di hari kerja kalau kejadiannya di Jumat malam
+
+[11:45] ya otomatis harus harus nunggu sampai ada yang bersedia on call untuk ke site baik Pak mungkin pertanyaan selanjutnya untuk komponen pengadaan investasi perangkat keras hardware atau fasilitas fisiknya sendiri yang dibutuhkan UPAT IKA untuk memperkuat ketahanan sistem ketika terjadi bencana apakah ada?
+
+[12:14] komponen ya fisikly betul Pak fisikly Pak kalau dari banjir udah didesain kan dari gedungnya kalau dari petir sudah juga dari gedungnya kalau dari gempa untuk mekanisme switching server masih belum diimplementasi tapi sudah ada desainnya di DRP dokumen
+
+[12:55] sementara kita masih melakukan pendekatan ke pusat data nasional untuk untuk failover ya server ke pusat data nasional kalau ada kegagalan total di server sementara ini sejauh saya mungkin dari awal ya dari awal dari titik berdiri sampai sekarang belum pernah
+
+[13:18] Alhamdulillah belum pernah ada kegagalan 100% ya cuman untuk memenuhi standar disaster recovery center ada kemungkinan kita bakal bermitra dengan telkom ataupun PDN itu baru rencana mungkin implementasinya di tahun depan ya baik Pak mungkin saya penasaran juga Pak untuk ISP sendiri
+
+[13:43] sekarang ada satu atau lebih dari satu ya Pak? ISP nya satu menyediakan dua koneksi yang berbeda itu tadi ada telkom sama Starlink tapi untuk invoice nya di satu satu perusahaan karena sebagai institusi PTN itu invoice harus di satu perusahaan gak bisa double
+
+[14:18] jadinya bakal bermasalah nanti di BPK baik Pak mungkin pertanyaan selanjutnya untuk komponen biaya operasional per tahunnya sendiri yang dikeluarkan UPA dengan mengikuti transformasi digital sekarang itu apakah ada Pak? terlebih mungkin spesifnya tentang
+
+[14:36] saya pernah mendengar juga dari server itu bahkan sampai sekarang masih dicoba untuk ditangani oleh AI nah apakah ada kesiapan teknologi informasi yang disediakan oleh UPA TIK itu sendiri Pak? kurang mengerti pertanyaannya arahnya kemana ya? apakah ada komponen biaya operasional
+
+[14:56] untuk mempersiapkan di kemudian hari dengan adanya transformasi digital yang saat ini sudah relevan dan cepat sekali Pak untuk contoh kasusnya mungkin ada pembiayaan operasional untuk penggunaan AI entah itu di server ataupun di bagian software ini mungkin seperti itu Pak
+
+[15:19] pendanaan untuk early adapter tech ya maksudnya ya betul Pak ITK sebenarnya gak ada bukan khususnya UPA TIK yang bukan ada di early adapter ya kami sebenarnya pengen mengadopsi teknologi yang stabil termasuk AI dan juga privacy nya memang ada beberapa
+
+[15:53] proses yang kita optimalkan dengan AI namun karena privacy jadi ini kita ngerem-ngerem dikit gitu privacy data untuk alokasi dana sementara ini kami di UPA TIK baru mengalokasikan biaya tahunan untuk antropic cloud pro ya mungkin sekitar baru sedikit dana ya
+
+[16:25] sekitar untuk AI kurang dari 30 juta setahun nah itu yang kita pakai untuk pembiayaan early pembiayaan untuk operasional tentang early adapter tech ya antara untuk operasional totalnya untuk bandwidth sendiri mungkin sekitar 3M ya setahun ya belum lagi
+
+[16:53] yang lain-lain gitu untuk pertanyaan selanjutnya untuk lebih spesifik di rencana keberlangsungan bisnis sendiri yang diterapkan di kampus khususnya UPA TIK ini itu untuk tahapan pelaksanaan dan pembagian fasenya mulai dari persiapan hingga pengujian itu secara
+
+[17:15] garis besar seperti apa ya pak karena tim kita terbatas dan agak pengen cepat kita mengadopsi framework agile yang rata-rata ke personal extreme programming jadi targetnya langsung prototype secepat mungkin testing langsung ke user dapet feedback kemudian di increment lagi
+
+[17:53] begitu terus untuk tahapan iterasinya sendiri itu rata-rata berapa lama ya pak dari pengalaman yang sebelumnya sudah pernah dilakukan satu iterasi seharusnya 2 minggu ya total project biasanya selesai di 3 bulan paling lama 6 bulan untuk lebih ke spesifiknya
+
+[18:23] sendiri ketika terjadinya gangguan itu pembagian unit tim kerja tangkap darurat di UPA TIK itu seperti apa ya pak jadi situasi krisis entah itu bencana ataupun adanya gangguan server itu untuk insin pada saat kita kalau di hari kerja ya kalau di luar jam kerja
+
+[18:46] ini kadangkala kalau memang penting ya biasanya kita menjadwalkan on call khusus contoh untuk input nilai di akhir semester itu kan kadangkala dosen sampai malam ya kalau memang ada event yang memang perlu itu baru kita jadwain lembur itu teman-teman di UPA TIK untuk
+
+[19:17] menjaga kalau ada insiden apa biar langsung bisa kita tangani jadi enggak selamanya insiden mungkin langsung langsung bisa di respon ya terutama di weekend kalau di weekday atau di hari kerja ya itu kurang lebih kurang dari satu jam seharusnya sudah disolven
+
+[19:39] oke baik pak mungkin pertanyaan selanjutnya ini mengenai study case pak jadi ini juga dari kami untuk mematahkan tabel raci sendiri yang mana untuk responsibel, akuntabel, consulted sama informat yang mana untuk aktivitas pertama nanti mungkin dari bapaknya tinggal menyebutkan
+
+[19:59] apakah dari aktivitas pertama ini sampai aktivitas terakhir itu siapa yang responsibel siapa yang bertanggung jawab dan apakah lebih ke arah responsibel yaitu dari sisi pelaksananya atau sebagai pengambil keputusan akhirnya dan apakah D nya itu atau pasal
+
+[20:19] atau sebagai kepentingan ini sebagai pihak yang diberi untuk aktivitas yang pertama sendiri itu ada pemeliharaan dan pengujian rutin backup data harian atau mingguan itu dilakukan sama oleh siapa ya pak backup data mingguan itu dilakukan di secara otomatis ya
+
+[20:45] kalau backup data mingguan oke berarti by system ya pak iya otomatis malah backup datanya itu harian ya kalau di kita ya berarti di tengah malam gitu ya pak atau ada rentang waktu khusus iya bener di jam 2 malam oke baik mungkin aktivitas kedua ini untuk
+
+[21:08] deteksi gangguan penilaian awal kerusakan fasilitas server dan pelaporan eskalasi darurat itu dilakukan oleh siapa ya pak ada gangguan yang bisa kita deteksi langsung dan langsung kita fix tanpa harus pengumuman ada juga yang dari laporan pengguna via
+
+[21:28] website itu helpdesk .itk.ac.id berarti dari sisi user ya pak ada yang dari sisi user ada yang dari dashboard monitor kita dan untuk eskalasi dari laporan tersebut akan langsung di informasikan apakah dari manajemennya atau sisi staffnya yang akan mengabari
+
+[21:55] pihak yang memiliki jabatan yang lebih tinggi oke kalau dari dashboard ya kalau dari dashboard itu langsung dashboard itu kan dipantau setiap hari kerja tiap hari gitu ya begitu masuk kerja masing-masing PIC ya buka dashboard gitu jadi bisa tahu kenapa
+
+[22:23] ada error atau enggak ada website-an atau enggak di masing-masing PIC ya untuk dashboard ya kalau ada error langsung ditangani kalau untuk penanganan di helpdesk biasanya user posting issue dulu ya setelah user posting issue baru itu di dispatch ke PIC yang bertanggung jawab gitu
+
+[22:49] nah dari situ bisa di tracking progressnya gimana apakah butuh pengukuran-pengukuran dari user ataukah langsung dikabarkan sudah solve atau belum atau butuh tambah tiket baru gitu kurang lebih begitu oke baik pak mungkin berikutnya dari sisi pelaksanaan
+
+[23:14] dan pengawasan prosedur operasional seperti contohnya mungkin ketika di proses akademik misalkan pengisian KRS atau perwakilan yang itu melebihi dari tanggalnya itu yang bertanggung jawab untuk mengawasi itu siapa pak? terserah kalau di UPTK enggak ngurusin
+
+[23:38] kepentingan user ya di kita ngurusin sistemnya nah kalau tentang tanggal itu ya itu sepenuhnya diatur sama user kita yaitu tim kerja akademik ya kita men-support apa yang mau dikerjakan tim kerja akademik kalau mereka pengennya tanggal sekian ya kita optimalkan
+
+[24:03] ya bisa full layanan itu bisa bekerja di tanggal itu oke berarti by request ya pak kalau mau dibuka tanggal sudah melebihi dari pengisian KRS terus ada dari tim akademik meminta request untuk dibuka kembali maka itu tinggal request ke UPTK ya pak? request juga enggak sih
+
+[24:27] kadang-kadang enggak request ya mungkin bilangnya itu by demand ya kalau request kan berarti mereka ngirim surat ke kita minta sesuatu ya jadi yang ini ya kita ngelihat gitu gimana aksinya mereka ya kita menyesuaikan by demand ya kalau mungkin sesuai kebutuhan
+
+[24:55] selanjutnya ketika terjadi gangguan juga pak untuk yang pertamanya dari pihak internal, pihak eksternal dan vendor resmi mana saja yang wajib segera dihubungi saat situasi darurat terjadi apakah dari sisi vendornya terlebih dahulu atau misalkan langsung ke
+
+[25:13] UPTK ya atau berdasarkan bencana yang terjadi ya pak untuk internet vendor luar banyak telkom aja kalau security bridge satu-satu vendor yang terkait dengan security bridge data di BSSN nah kurang lebih dua vendor itu yang di kontak baik pak dan kemarin juga
+
+[25:43] ada wawancara salah satu staff di UPTK mengatakan bahwasannya ada tim telkom sendiri ya pak yang memang standby di UPTK untuk ngawasi jaringan jaringan secara langsung ya pak oh iya satu orang sih satu orang ya pak nama posisinya itu SRE side reliable engineer
+
+[26:10] jadi dia bertugas memastikan layanan tetap reliable selama selama 24 jam sih seharusnya jadi untuk telkom di kontak kapan aja seharusnya ada respon dalam kurang kurang lebih kurang lebih satu jam ya nah ini mungkin apa saja ancaman kegagalan perangkat teknis khususnya
+
+[26:42] itu fasilitas fisik yang paling mengkhawatirkan pada ruang server di gedung air paling mengkhawatirkan ya apa ya ya pak tamat lampu atau ada bencana alam dan sebagainya iya paling mengkhawatirkan sih soal backup ya backup kita semuanya masih internal ya
+
+[27:06] nanti kan butuh backup eksternal nah selama backup masih di internal itu ya kalau fail ya lumayan repot sih gak ada backup ke eksternal gitu kan ya untuk pertanyaan berikutnya kontrol apa saja yang saat ini aktif dilakukan oleh OPTIK untuk melindungi server itu dari itu sendiri
+
+[27:36] dan dimana masih perlu diperbaiki titik kelemahan ya mungkin kalau titik kelemahan yang perlu diperbaiki di struktur organisasi kali ya sama iya kalau untuk titik kelemahan di struktur organisasi sama SDEM yang sedikit ya jadi ada kalanya satu pekerjaan itu
+
+[28:17] harus menunggu gitu nah itu yang jadi titik kelemahan di kita sama jadwal kerja kan ngikutin pegawai PNS pada umumnya sementara untuk data center itu seharusnya ya 24 jam ya nah kita masih bingung menyesuaikan jam kerja itu seperti apa seharusnya gitu
+
+[28:45] nah kalau kita mau minta outsource ke yang profesional itu bingung kepikiran outsource apa gitu ya kalau misal outsource tenaga security yang khusus menangani bridge untuk data-data sensitif kita ya jadi kurang kurang pede juga karena data kita kan di tangan orang lain gitu
+
+[29:18] itu manajemen resikonya masih belum belum cocok buat kita oke berarti lebih ke sisi manajemen yaitu serta organisasi gitu ya pak iya pertanyaan berikutnya ini mengenai study case atau PLM padam pos itu berpindah secara otomatis OOTS dan dinyalakan atau dinyalakan secara manual oleh operator
+
+[29:52] dan untuk berapa menit jeda waktu antara perpindahan source dari listriknya ini seketika ya karena ada UPS mungkin milisecond ya 500 milisecond atau 300 milisecond atau 200 kayaknya perpindahannya cepet banget nah yang jadi masalah itu kalau semisal UPS nya itu gak
+
+[30:23] gak hidup gitu ya atau gak ada power yang di jari nah itu kejadian biasanya pas weekend karena gak ada yang monitor kan ya kalau itu pun terjadi gensetnya sendiri itu akan otomatis pindah ya pak secara otomatis untuk genset ini agak-agak tricky ya kadangkala bisa kadangkala gak bisa gitu
+
+[30:57] nah itu akan otomatis ya pak enggak untuk di gedung A belum untuk operator tadi itu adalah di bagian sisi UPS nya ya pak iya tapi di masih ada layer UPS kita kan ya oke baik mungkin pertanyaan berikutnya pak terkait dari vendor telkom itu sendiri jika kabel fiber
+
+[31:33] optik utama dari telkom itu putus untuk pengalian apakah langsung otomatis atau secara manual juga ya pak ya secara otomatis kalau itu nah namun karena koneksi satelit gak semuanya kita bisa handle kebanyakan khusus untuk komunikasi whatsapp dulu gitu
+
+[31:59] realitasnya penyerapan aturan backup sendiri itu untuk backupnya itu kan yang saya tangkap itu ada di jamnya di nah itu untuk salinan datanya sendiri itu ada berapa dan menggunakan dan apakah ada salinan di per geografis di daerah kalau hanya ada kampus itu untuk salinan datanya
+
+[32:48] backupnya nah ini yang saya ungkapkan tadi salinannya cuma di internal di server NAS namanya server backup khusus kurang lebih kita ada 10 salinan 10 salinan yang bisa di backup 10 atau 15 kayaknya 10 sampai 20 copy gitu yang beda-beda file rotate nya 10 sampai 20
+
+[33:18] backupnya masih internal dari sisi ketika setelah terjadinya bencana dan sistemnya itu lumpuh ketika lms down juga gerbang down dan itu untuk penginformasian dari PKIK ini apakah ada jalur khusus atau penyebaran informasi secara khusus untuk menyampaikan ke para mahasiswanya
+
+[33:50] atau tidak ada gitu jadi jawaban resmi dari PKIK yang berwenang untuk memberikan pernyataan itu sebenarnya siapa pak mungkin seperti itu terdampak ke seluruh sivitas ya kita umumkan biasanya di grup dosen dulu dosen sama tenaga kependidikan di grup whatsapp ya
+
+[34:19] yang bertugas untuk bertanggung jawab untuk menyampaikan kepala upacayika pasti ya sejauh ini baru seperti itu ya kalau memang sampai berhari-hari sampai down total itu biasanya kita lewat email kalau lewat email kan cukup ke seluruh sivitas yang yang terjadi mungkin
+
+[35:02] kalau lewat email itu pasword kan ya kalau pasword yang kurang standar baru itu kita pernah ngimel itu untuk seluruh sivitas kemarin pertanyaan selanjutnya kemarin saya juga ada tanyakan yang ingin memastikan untuk pelatihan teknis sendiri apa saja yang sudah dibutuhkan atau bahkan
+
+[35:25] sudah dilakukan oleh staff upacayika untuk meningkatkan kesiapsiagaan menghadapi kondisi darurat dan khususnya pemulihan bencana tersebut kepada sistem kita spesifik untuk tanggap cepat bencana belum untuk teknis-teknis lainnya ya seperti pelatihan programming
+
+[35:58] pelatihan jaringan pelatihan keamanan itu sudah namun teknis spesifik ke tanggap darurat bencana belum audit sendiri gak ada yang bertanggung jawab untuk hal itu dan itu menurut bapak sendiri apakah membantu atau sebenarnya juga membutuhkan penilaian dari
+
+[36:41] divisi atau tim unit kerja yang lainnya ya seharusnya ada struktur organisasi di ITK ada divisi audit teknologi informasi dan juga ada unit manajemen resiko dua itu yang belum ada di ITK untuk pembahasannya seharusnya sudah ada ya pak dan pengambilannya mungkin
+
+[37:08] tahun depan atau tahun ini sudah dimulai gitu ya pak belum memang belum aja mungkin itu saja pak dari pertanyaan pertanyaan bisnis kontinu mungkin kami izin menanyakan sekali lagi buat bapak semoga bisa dijawab dari saat mungkin dari pariwisata oke thank you
+
+[37:38] untuk hasilnya minta tolong di share ke kami ya ini nanti di validasi dulu dengan pariwisata ya pak oke oke terima kasih semuanya saya izin leave ya terima kasih pak terima kasih terima kasih

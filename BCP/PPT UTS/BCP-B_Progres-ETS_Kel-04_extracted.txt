@@ -1,0 +1,607 @@
+=== SLIDE / PAGE 1 ===
+PERENCANAAN KEBERLANGSUNGAN BISNIS DAN
+INTEGRASI IT DISASTER RECOVERY PLAN 
+PADA PUSAT DATA UPA TIK INSTITUT TEKNOLOGI
+KALIMANTAN BERBASIS ISO 22301:2019
+KELOMPOK 4
+Disusun Oleh :
+Dzakwan Fatih Fadhilah      (10231034)
+Ariel Itsbat Nurhaq                (10231018)
+Muhammad Ariel Rayhan    (10231058)
+Raditya Yudianto                    (10231076)
+Risky Nur Fatimah Bahar    (10231084)
+
+=== SLIDE / PAGE 2 ===
+Pembahasan
+Lingkup Layanan Kritis
+Alokasi Anggaran
+Struktur Mitra
+RACI
+Analisis BIATentang UPA TIK ITK
+Pemetaan Vital Business
+Matriks Pemulihan
+Parameter
+Mini Risk Register
+
+=== SLIDE / PAGE 3 ===
+A b o u t  U P A  T I K  I T K
+7.000+ Mahasiswa Aktif:
+Ketergantungan pada akses harian
+portal akademik dan perkuliahan.
+400+ Dosen & Tenaga Kependidikan:
+Membutuhkan ketersediaan sistem
+untuk input nilai, bimbingan, dan
+administrasi.
+Trafik yang tinggi: Mengalami lonjakan
+ekstrem (peak traffic) pada periode
+pengisian FRS/KRS dan tenggat
+yudisium semester.
+T o t a l  K a r y a w a n :  1 3  O r a n g  ( d i p i m p i n  1
+K e p a l a  U P A  T I K ,  P a k  R i s k a  A b d u l l a h ) .
+T e n a g a  A h l i :  6  o r a n g  P r o g r a m m e r  ( W e b ,
+B a c k e n d ,  M o b i l e ,  H e l p d e s k ) ,  2  s t a f
+J a r i n g a n ,  1  T e k n i s i  H a r d w a r e / M E P ,  2
+P e n g e l o l a  S I ,  d a n  1  I T  S u p p o r t .
+K e n d a l a  O p e r a s i o n a l :  J a m  k e r j a
+k e d i n a s a n  r e g u l e r  ( 0 8 . 0 0  –  1 6 . 3 0  W I T A )
+t a n p a  r e g u  g i l i r a n  ( s h i f t )  2 4 / 7 ;   p a d a  1 – 2
+p e r s o n e l  s e n i o r  ( S i n g l e  P o i n t  o f
+K n o w l e d g e ) .
+BEBAN LAYANAN
+PENGGUNA
+KAPASITAS SUMBER
+DAYA MANUSIA
+INFRATRUKTUR
+PUSAT DATA
+13 unit server fisik (rackmount servers)
+melayani seluruh aplikasi kampus secara
+mandiri.
+Konektivitas melalui 2 Jalur, Fiber Optic
+Telkom via rute Kilo 13 & Kilo 15, didukung
+seorang Dedicated SRE Telkom on-site dan
+cadangan darurat satelit Starlink.
+Ketahanan Daya Listrik: UPS mampu
+memasok daya darurat 8 jam (beban penuh)
+s.d. 24 jam (standby), dengan pengalihan
+manual ke Genset Kampus (Sarpras).
+
+=== SLIDE / PAGE 4 ===
+Fase Pelaksanaan Aktivitas Utama
+Proyek BCP Periode / Durasi Penanggung
+Jawab
+Target Luaran
+(Deliverables)
+Fase 1: Inisiasi
+Proyek
+Sosialisasi urgensi
+ISO 22301 &
+pembentukan SK
+Tim Perumus BCP.
+Bulan ke-1
+(Minggu 1–4)
+Kepala UPA TIK &
+Tim BCP
+SK Tim BCP Resmi
+& Dokumen Project
+Charter.
+Fase 2: Risk & BIA
+Identifikasi
+ancaman,
+kerentanan aset,
+dan penentuan
+MTD, RTO, RPO.
+Bulan ke-2
+(Minggu 5–8)
+Koordinator BCP &
+Tim Teknis
+Dokumen Risk
+Register & Matriks
+BIA.
+Fase 3: Strategi &
+SOP
+Penentuan strategi
+pemulihan sistem,
+SOP eskalasi, &
+Runbook teknis.
+Bulan ke-3
+(Minggu 9–12)
+Tim Programmer &
+Tim Jaringan
+SOP Penanganan
+Insiden & DR
+Runbook Aplikasi.
+Fase 4: Pengadaan
+Fasilitas
+Pengadaan ATS
+otomatis, APAR
+clean agent, cold
+aisle, & backup off-
+site.
+Bulan ke-4 s.d. 5
+(Minggu 13–20)
+Tim Pengadaan &
+Sarpras ITK
+Berita Acara
+Pasang ATS/MEP &
+Cadangan Aktif.
+Fase 5: Pelatihan &
+Simulasi
+Pelatihan tanggap
+darurat 13 staf &
+simulasi meja
+(Tabletop Drill).
+Bulan ke-6
+(Minggu 21–22)
+Seluruh Personel
+BCP & Pimpinan
+Berita Acara
+Simulasi & Evaluasi
+Kesiapan Tim.
+Fase 6: Evaluasi &
+Legalitas
+Evaluasi temuan
+simulasi (AAR) &
+pengesahan Buku
+BCP terpadu.
+Bulan ke-6
+(Minggu 23–24)
+Kepala UPA TIK &
+Rektor ITK
+Dokumen After-
+Action Report &
+Buku Pedoman
+BCP.
+Gerbang ITK (SSO & SIAKAD): Portal induk
+autentikasi dan transaksi akademik seluruh
+civitas akademika.
+LMS ITK: Platform kegiatan belajar mengajar
+daring harian, penyerahan tugas, dan kuis
+perkuliahan.
+SIMKUR (Sistem Informasi Kurikulum):
+Platform penilaian capaian lulusan (OBE) dan
+pelaporan pangkalan data PDDikti.
+Core Network & Internet Gateway: Fondasi
+transmisi data fisik yang menghubungkan
+seluruh gedung kampus dan akses luar.
+Email Institusi (@itk.ac.id) & E-Office: Kanal
+resmi persuratan kedinasan pimpinan dan
+kerja sama eksternal.
+L i n g k u p  
+L a y a n a n
+
+=== SLIDE / PAGE 5 ===
+Pos Pengeluaran / Komponen
+Investasi Tipe Anggaran Estimasi Biaya (Rp) Justifikasi Kebutuhan Teknis
+Lapangan
+Panel Automatic Transfer Switch
+(ATS) Genset CapEx Rp 35.000.000
+Otomasi pengalihan suplai daya
+PLN-Genset tanpa pemadaman
+server.
+Tirai Termal Cold Aisle
+Containment (PVC) CapEx Rp 25.000.000 Menghilangkan titik panas (hotspots)
+dan optimasi 2 unit AC split.
+Tabung APAR Gas Clean Agent
+(FM-200/Novec) CapEx Rp 16.000.000 Proteksi kebakaran tanpa residu
+kimia yang merusak sirkuit server.
+Sensor IoT Monitoring Suhu, Daya
+& Kamera CapEx Rp 15.000.000
+Otomasi notifikasi bot Telegram/WA
+saat terjadi anomali
+kelistrikan/suhu.
+Langganan Cloud Backup
+Terenkripsi / PDN OpEx (Tahunan) Rp 36.000.000 Penyimpanan cadangan off-site 10-
+20 TB memenuhi Aturan 3-2-1.
+Pelatihan & Sertifikasi BCP ISO
+22301 Personel OpEx (Tahunan) Rp 25.000.000 Peningkatan kapasitas teknis krisis
+untuk 13 staf UPA TIK ITK.
+Penyelenggaraan Simulasi
+Tabletop Exercise OpEx (Semesteran) Rp 10.000.000 Uji meja tanggap darurat berkala
+bersama Rektorat dan tim teknis.
+TOTAL ESTIMASI ANGGARAN BCP Rp 162.000.000 CapEx 56% (Rp 91 Jt) - OpEx 44%
+(Rp 71 Jt/thn)
+Alokasi Anggaran
+
+=== SLIDE / PAGE 6 ===
+Struktur Mitra
+
+=== SLIDE / PAGE 7 ===
+No. Aktivitas / Siklus BCP CMT Lead BC Coordinator IT DR Team Business Ops
+1 Deteksi Awal Insiden, Triase
+Tiket Darurat & Peringatan Dini I A R R
+2
+Inspeksi Kerusakan Fisik Ruang
+Server A101B & Pengamanan
+Lokasi
+I A R I
+3
+Eskalasi Krisis, Deklarasi Status
+Bencana & Aktivasi Dokumen
+BCP
+A R C I
+4 Pemulihan Daya Listrik Darurat
+(UPS/Genset) & Pendingin AC I A R I
+5 Pemulihan Jaringan Inti (Dual-
+Route FO) & Failover Starlink I A R I
+6
+Isolasi Siber
+(Ransomware/Defacement),
+Forensik & Patching WAF
+I A R I
+7
+Restorasi Database (NAS/PDN)
+& Pemulihan Layanan Tier 1
+(Gerbang ITK)
+I A R C
+8
+Aktivasi Prosedur Kerja
+Sementara (Workaround
+Akademik & WA Posko)
+A C I R
+9
+Pemulihan Layanan Tier 2 (LMS
+Moodle, SIMKUR, & Email
+@itk.ac.id)
+I A R C
+10
+Rekonsiliasi Data, Uji
+Konsistensi DB & Sanity Check
+(Masa WRT)
+I A R R
+11
+Komunikasi Krisis Resmi ke
+Civitas Akademika & Pimpinan
+ITK
+A C I R
+12 Pemulihan Layanan Tier 3 De-
+eskalasi & Evaluasi Post-Mortem A R R C
+R A C I  M o d e l
+
+=== SLIDE / PAGE 8 ===
+No. Jabatan / Posisi dalam Tim Nama Personil / Instansi Peran dalam Rantai Komunikasi
+1 Incident Commander (IC) Riska Kurniyanto Abdullah, S.Kom., M.Kom.
+Simpul Komando Utama (Central Hub): Menerima
+laporan insiden pertama, mengaktifkan pohon panggilan
+(Call Tree), memimpin posko krisis, memberikan
+instruksi isolasi/failover, dan memegang wewenang
+penuh pemulihan unit
+2 BC Coordinator & Planning Section Danu Fajar Hendarto, S.Kom. & Achmad Fadhil Pratama,
+S.Tr.Kom.
+Mendampingi IC memantau target RTO, RPO, dan MTD;
+mencatat kronologi pada incident log;
+mengoordinasikan posko darurat serta menyusun
+laporan After-Action Report.
+3 Koordinator IT DR – Tim Jaringan, Infrastruktur &
+Fasilitas Fisik
+Barry (Pengelola Net), Satrio Putra Wibowo (IT
+Support/Jaringan), & Muh. Yunus (Teknisi)
+Melaporkan status fisik Ruang Server A101B ke IC;
+berkoordinasi dengan Bagian Sarpras ITK untuk genset
+serta Dedicated SRE Telkom untuk failover jalur FO Kilo
+13/15 dan satelit Starlink 
+4 Koordinator IT DR – Tim Basis Data & Pemulihan Aplikasi
+Sistem Kritis 
+Wahyudi Andrian, M. Iqbal Al-Haswan B, & Alief Firdaus
+Marsyah (Programmer)
+Didukung: Muhammad Yudha & M. Izzah Ramadhan
+(Mobile Programmer)
+Mengeksekusi runbook restorasi multi-DBMS (MSSQL,
+MySQL, MariaDB) dan VM dari Server NAS/PDN, load
+balancing Gerbang ITK & SIMKUR, serta pemulihan
+layanan Mobile API
+5 Koordinator Business Operations, Helpdesk & User
+Communications
+Hemy Octantia (Helpdesk/Prog.) & Dwi Rahayu Ningsih
+(IT Support/Admin) 
+Menyiarkan buletin informasi gangguan ke sivitas
+akademika (30 menit), mengalihkan tiket bantuan ke
+WhatsApp posko, memandu workaround manual serta
+sanity check (WRT) bersama Bagian Akademik. 
+6 Kontak Eskalasi Mitra Eksternal & Pendukung
+1.Bagian Sarpras & Sekuriti Gd. A ITK
+2.Dedicated SRE PT Telkom Indonesia
+3.BSSN (Gov-CSIRT)
+4.pln & Damkar Balikpapan
+Dihubungi oleh IC atau Koordinator Tim terkait untuk
+penanganan fasilitas fisik gedung, perbaikan backbone
+FO Telkom (SLA 1 jam), mitigasi serangan siber bersama
+BSSN, atau penanganan darurat utilitas. 
+E M E R G E N C Y  C A L L  T R E E
+
+=== SLIDE / PAGE 9 ===
+ID Kategori Bahaya Ancaman / Kejadian Insiden
+Terkait Kerentanan (Vulnerability) L C Skor Tingkat Risiko Kontrol Mitigasi Risiko
+R-01 Accidents &
+Technological
+Pemadaman listrik PLN
+berkepanjangan (terutama
+akhir pekan) disertai kegagalan
+UPS/genset
+Jalur daya tunggal (SPOF), genset Gedung
+A manual dan dikelola Sarpras serta
+terkadang gagal menyala, tidak ada staf
+pemantau di lokasi saat weekend
+5 4 20 Kritis
+Existing: UPS (transisi 200-500 ms,
+perawatan harian). Usulan: ATS ganda
+mandiri, monitoring daya IoT dengan
+notifikasi ke tim, SOP koordinasi
+bahan bakar dan uji genset dengan
+Sarpras
+R-02 Accidents &
+Technological
+Kehilangan data permanen
+akibat kerusakan fisik ruang
+server atau ransomware yang
+mengenkripsi penyimpanan
+lokal
+Seluruh backup (NAS, 02.00 WITA, rotasi
+10-20 salinan) berada di ruang server yang
+sama, belum immutable, belum ada
+backup off-site maupun DRC
+4 5 20 Kritis
+Existing: backup NAS otomatis harian.
+Usulan: backup 3-2-1 dengan replikasi
+off-site terenkripsi, penguncian
+backup (immutable), integrasi
+PDN/DRC, uji restorasi bulanan
+R-03 Accidents &
+Technological
+Kegagalan pendinginan dan
+overheating ruang server
+2 unit AC split non-presisi (±20°C, ±40%
+RH) tanpa kontrol kelembaban otomatis,
+tanpa hot/cold aisle, isi tray kabel 90-95%
+(ideal 40%)
+4 4 16 Kritis
+Usulan: sensor suhu dan kelembaban
+IoT, tirai termal PVC (cold aisle),
+penataan ulang kabel dan tray,
+pengadaan Precision AC bertahap
+R-04 Human-caused
+Keterlambatan respons
+insiden di luar jam kerja,
+keterbatasan SDM, dan
+ketiadaan DRP teruji
+13 personel (6 programmer), pengetahuan
+server terpusat pada 1-2 orang (single
+point of knowledge), jam kerja PNS non-
+shift, belum ada pelatihan tanggap
+darurat, DRP belum teruji, belum ada unit
+audit TI/manajemen risiko
+4 4 16 Kritis
+Usulan: pengesahan DRP dan SK Tim
+Tanggap Darurat, runbook pemulihan,
+jadwal piket/on-call bergilir, pelatihan
+dan tabletop exercise tiap semester,
+dokumentasi untuk mengurangi
+ketergantungan individu
+R-05 Accidents &
+Technological
+Overload server saat periode
+kritis (FRS/KRS dan input nilai)
+Kapasitas server mendekati batas pada
+beban puncak (>7.000 mahasiswa dan 400
+dosen), sistem pengganti masih
+dikembangkan
+4 4 16 Kritis
+Usulan: penambahan kapasitas atau
+load balancing menjelang FRS/KRS,
+pembagian jadwal akses bertahap,
+pemantauan beban real-time
+Mini Risk Register
+
+=== SLIDE / PAGE 10 ===
+Kategori CBP Karakteristik Dampak Proses Bisnis Organisasi Sistem / Aplikasi TI Pendukung Toleransi Downtime
+Mission-Critical
+Gangguan memutus akses ke seluruh sistem dan melumpuhkan
+layanan akademik secara langsung dan masif. Berdampak pada
+kalender akademik, data transaksi, reputasi, dan kepatuhan
+regulasi. Kerugian mencapai Rp 15-40 juta pada gangguan 4-8
+jam.
+1.Infrastruktur jaringan inti dan
+gerbang akses internet kampus
+2.Registrasi akademik dan pengisian
+FRS/KRS
+3.Autentikasi terpadu (SSO) akses
+layanan kampus
+Jaringan data (fiber optik Telkom dual-
+route, Starlink, jaringan kampus)
+Gerbang ITK (SIAKAD dan SSO Gateway)
+Infrastruktur penopang: server on-
+premise, sistem basis data, UPS dan
+genset, pendinginan, NAS backup
+MTD 4-8 jam
+(jaringan inti 4 jam;
+Gerbang
+ITK/SIAKAD/SSO 8 jam)
+Essential
+Gangguan menghambat proses pembelajaran dan penilaian serta
+menimbulkan kerugian operasional signifikan, tetapi masih dapat
+disiasati sementara (penyesuaian tenggat oleh dosen, kanal
+komunikasi cadangan). Dampak regulasi dan akreditasi muncul
+bila berlanjut.
+1.Perkuliahan daring dan evaluasi
+belajar
+2.Pengelolaan kurikulum dan penilaian
+hasil belajar dosen (termasuk input
+nilai)
+3.Komunikasi kedinasan resmi civitas
+akademika
+LMS (Moodle ITK)
+SIMKUR
+Email institusional (@itk.ac.id)
+MTD 12-24 jam
+(LMS 12 jam SIMKUR dan
+email 24 jam)
+Necessary
+Gangguan menurunkan efisiensi dan kenyamanan layanan, tetapi
+tidak menghentikan proses akademik inti dan dapat dialihkan ke
+mekanisme manual.
+1.Pelayanan bantuan dan pengaduan
+gangguan
+2.Persuratan dan disposisi daring
+3.Layanan tes bahasa (IAET)
+Helpdesk (helpdesk.itk.ac.id)
+E-Office
+SIM IAET
+MTD 24-48 jam
+(Helpdesk 24 jam, E-
+Office dan SIM IAET 48
+jam)
+Non-Essential Gangguan hampir tidak berdampak pada operasional akademik
+dan dapat ditunda tanpa kerugian berarti.
+1.Publikasi informasi program studi
+2.Layanan perpustakaan digital
+3.Pemantauan internal kondisi layanan
+Website program studi (prodi.itk.ac.id)
+SIM Perpustakaan
+Dashboard monitoring internal
+MTD ≥ 72 jam
+(website program studi
+72 jam)
+Pemetaan Vital Business Functions
+
+=== SLIDE / PAGE 11 ===
+Rentang Waktu Disrupsi Estimasi Kerugian Finansial
+Langsung (Rp)
+Dampak Kualitatif: Reputasi &
+Operasional Kampus
+Dampak Kepatuhan Regulasi &
+Hukum Pemerintah
+<2 Jam
+Rp 0 – Rp 2.500.000
+(Kompensasi pulsa operator & lembur
+internal).
+Gangguan minor; antrean tiket
+helpdesk meningkat (≈15 tiket
+tertunda); jadwal kuliah fleksibel.
+Tidak ada sanksi regulasi;
+penanganan melalui SOP teknis
+standar internal.
+2–4 Jam
+Rp 5.000.000 – Rp 15.000.000
+(Konsumsi posko tanggap darurat, BBM
+genset).
+Perkuliahan daring tertunda; antrean
+mahasiswa FRS/KRS mulai memadati
+posko UPA TIK Gedung A.
+Peringatan internal dari pimpinan
+jurusan/fakultas terkait
+keterlambatan kelas.
+4–8 Jam Rp 20.000.000 – Rp 50.000.000
+(Produktivitas 400 staf/dosen hilang,
+sewa cloud darurat).
+CRITICAL THRESHOLD: Seluruh
+jadwal kuliah lumpuh; kepanikan
+massal FRS; komplain viral di medsos.
+Pelanggaran Standar Pelayanan
+Minimal (SPM); ancaman penundaan
+kalender semester.
+8–24 Jam
+Rp 50.000.000 – Rp 100.000.000
+(Pengerahan konsultan ahli, restorasi
+storage NAS).
+Kredibilitas kampus teknologi
+terdegradasi; batas maksimal
+toleransi RTO Pak Riska terlampaui.
+Potensi audit investigasi dari
+Inspektorat Kementerian terkait
+kegagalan tata kelola SPBE.
+>24 Jam
+>Rp 100.000.000
+(Pengadaan server darurat, audit
+forensik siber).
+Krisis kepercayaan nasional & mitra
+industri; risiko unjuk rasa mahasiswa
+akibat gagal yudisium.
+Sanksi Hukum Berat: Pelanggaran
+UU PDP No. 27/2022 & PP 71/2019;
+ancaman akreditasi prodi akibat gagal
+lapor PDDikti.
+Analisis BIA Kualitatif & Kuantitatif
+
+=== SLIDE / PAGE 12 ===
+No Layanan TIK Kategori CBP MTD RTO RPO WRT MTTR
+1 Core Network &
+Internet Mission-Critical 4 Jam 1 Jam 0 Jam (Real-time) 0.5 Jam ≤ 0.5 Jam
+2 Gerbang ITK
+(SSO/SIAKAD) Mission-Critical 8 Jam 3 Jam ≤ 2 Jam 1.0 Jam ≤ 2.0 Jam
+3 LMS Moodle ITK
+(Kuliah) Essential 12 Jam 4 Jam ≤ 4 Jam 1.5 Jam ≤ 2.5 Jam
+4 SIMKUR (Penilaian
+Dosen) Essential 24 Jam 6 Jam ≤ 4 Jam 2.0 Jam ≤ 4.0 Jam
+5 Email Institusi
+(@itk.ac.id) Essential 24 Jam 6 Jam ≤ 6 Jam 2.0 Jam ≤ 4.0 Jam
+6 E-Office (Persuratan) Necessary 48 Jam 12 Jam ≤ 12 Jam 4.0 Jam ≤ 8.0 Jam
+7 SIM IAT (Uji Bahasa) Necessary 48 Jam 12 Jam ≤ 12 Jam 3.0 Jam ≤ 9.0 Jam
+8 Helpdesk Layanan Tiket Necessary 24 Jam 6 Jam ≤ 6 Jam 2.0 Jam ≤ 4.0 Jam
+9 Web Profil Prodi (prodi)Non-Essential 72 Jam 24 Jam ≤ 24 Jam 4.0 Jam ≤ 20.0 Jam
+M a t r i k s  P a r a m e t e r  P e m u l i h a n  K r i t i s  L a y a n a n  T I K
+
+=== SLIDE / PAGE 13 ===
+P A R A M E T E R  P E M U L I H A N
+1 . M T D  ( M a x i m u m  T o l e r a b l e  D o w n t i m e )
+B a t a s  d u r a s i  m a k s i m a l  s u a t u  l a y a n a n  b o l e h  m a t i .
+2 . R T O  ( R e c o v e r y  T i m e  O b j e c t i v e )
+T a r g e t  b a t a s  w a k t u  m a k s i m a l  b a g i  t i m  I T  u n t u k  m e m u l i h k a n
+d a n  m e n g h i d u p k a n  k e m b a l i  s i s t e m / a p l i k a s i .
+3 . R P O  ( R e c o v e r y  P o i n t  O b j e c t i v e )
+B a t a s  t o l e r a n s i  m a k s i m a l  k e h i l a n g a n  d a t a  t r a n s a k s i  y a n g
+d i u k u r  d a l a m  s a t u a n  w a k t u  k e  t i t i k  b a c k u p  t e r a k h i r .
+4 . W R T  ( W o r k  R e c o v e r y  T i m e )
+W a k t u  t a m b a h a n  s e t e l a h  s i s t e m  t e k n i s  m e n y a l a  y a n g
+d i b u t u h k a n  u n t u k  s i n k r o n i s a s i  s i s t e m  s e b e l u m  l a y a n a n  d i b u k a
+k e m b a l i .
+5 . M T T R  ( M e a n  T i m e  T o  R e p a i r  /  R e s t o r e )
+R a t a - r a t a  d u r a s i  t e k n i s  y a n g  d i h a b i s k a n  t e k n i s i  u n t u k
+m e n d e t e k s i  d a n  m e m p e r b a i k i  s e r v e r / j a r i n g a n  h i n g g a  n o r m a l .
+1 . M i s s i o n - C r i t i c a l  
+P r o s e s / l a y a n a n  y a n g  j i k a  t e r h e n t i  a k a n  m e n i m b u l k a n
+d a m p a k  f a t a l  s e k e t i k a  t e r h a d a p  k e l a n g s u n g a n  o p e r a s i o n a l
+u t a m a  i n s t i t u s i .  T i d a k  a d a  t o l e r a n s i  h e n t i .  
+2 . E s s e n t i a l  
+P r o s e s / l a y a n a n  y a n g  m e m i l i k i  d a m p a k  s i g n i f i k a n  d a l a m
+h i t u n g a n  j a m .  B e r p e n g a r u h  b e s a r  t e r h a d a p  o p e r a s i o n a l ,
+n a m u n  o r g a n i s a s i  m a s i h  b i s a  m e n a h a n  j e d a  s i n g k a t  t a n p a
+l a n g s u n g  l u m p u h  t o t a l .  
+3 . N e c e s s a r y  
+G a n g g u a n  d a p a t  d i t o l e r a n s i  s e m e n t a r a  s e l a m a  1  h a r i  k e r j a
+k a r e n a  m a s i h  d a p a t  d i t a n g a n i  d e n g a n  p r o s e d u r  o p e r a s i o n a l
+m a n u a l .  
+4 . N o n - E s s e n t i a l  
+P r o s e s  p e n u n j a n g  d e n g a n  d a m p a k  m i n i m a l  t e r h a d a p
+o p e r a s i o n a l  h a r i a n .  M e n j a d i  p r i o r i t a s  p e m u l i h a n  p a l i n g  a k h i r
+d a l a m  r e n c a n a  d a r u r a t .  
+K A T E G O R I  C R I T I C A L  B U S I N E S S
+P R O C E S S
+PARAMETER
+
+=== SLIDE / PAGE 14 ===
+KESIMPULAN PROGRES ETS & ROADMAP MENUJU BAB IV–V
+1 .   C a p a i a n  P r o g r e s  E T S  ( M i n g g u  1 – 7 )
+F o n d a s i  T a t a  K e l o l a  B C P  ( B a b  I  &  I I )
+P r o f i l  o p e r a s i o n a l  U P A  T I K  t e r i d e n t i f i k a s i
+( 1 3  s e r v e r ,  ~ 7 . 4 0 0  p e n g g u n a ) ,  p e m b e n t u k a n
+C M T  &  I n c i d e n t  C o m m a n d e r .
+A n a l i s i s  D a m p a k  &  R i s i k o  ( B a b  I I I )
+I d e n t i f i k a s i  r i s i k o ,  k l a s i f i k a s i  4  k a t e g o r i  C B P ,  d a n
+p a r a m e t e r  p e m u l i h a n  ( M T D ,  R T O ,  R P O ,  W R T )  y a n g
+v a l i d .
+2 .  R e n c a n a  T i n d a k  L a n j u t  u n t u k  U A S
+B a b  I V :  S t r a t e g i  K e b e r l a n g s u n g a n  B i s n i s  &
+I n t e g r a s i  I T  D R P  D a t a  C e n t e r
+P e n y e l a r a s a n  R T O / R P O  d e n g a n  a r s i t e k t u r
+k om p u t a s i  s e r v e r
+S k e n a r i o C l ou d  D R  /  O f f - s i t e  b a c k u p
+t e r i n t e g r a s i  P u s a t  D a t a  N a s i on a l  ( P D N )
+K e b i j a k a n  d a t a  b a c k u p  b e r j e n j a n g  d e n g a n
+p r i n s i p  3 - 2 - 1 - 1 - 0 .
+B a b  V :  K o m u n i k a s i  K r i s i s ,  S k e n a r i o  T e s t i n g
+( T a b l e t o p  E x e r c i s e ) ,  A u d i t ,  &  M a i n t e n a n c e
+
+=== SLIDE / PAGE 15 ===
+Thank you
+Institut Teknologi Kalimantan
+For your attention
+Kelompok 4

@@ -1,0 +1,1574 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Helpdesk Ticketing System for Institut Teknologi Kalimantan — manage IT support tickets, SLA compliance, and service requests in one place.">
+    <link rel="icon" type="image/png" href="https://helpdesk.itk.ac.id/images/favicon/favicon-32x32.png">
+    <title> Helpdesk </title>
+    <link rel="preload" as="style" href="https://helpdesk.itk.ac.id/build/assets/app-SyrJjZ9j.css" /><link rel="modulepreload" as="script" href="https://helpdesk.itk.ac.id/build/assets/app-DOMeoCeu.js" /><link rel="modulepreload" as="script" href="https://helpdesk.itk.ac.id/build/assets/mermaid.core-BBbEPb0-.js" /><link rel="modulepreload" as="script" href="https://helpdesk.itk.ac.id/build/assets/landing-mermaid-CayPNKLx.js" /><link rel="stylesheet" href="https://helpdesk.itk.ac.id/build/assets/app-SyrJjZ9j.css" /><script type="module" src="https://helpdesk.itk.ac.id/build/assets/app-DOMeoCeu.js"></script><script type="module" src="https://helpdesk.itk.ac.id/build/assets/landing-mermaid-CayPNKLx.js"></script></head>
+<body class="bg-white text-slate-800 antialiased">
+
+<!-- ============================================================
+     NAVBAR
+     ============================================================ -->
+<header
+    x-data="{ open: false }"
+    class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-100 shadow-sm"
+>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+
+            <!-- Logo -->
+            <a href="/" class="flex items-center gap-2.5 shrink-0">
+                <div class="w-8 h-8 rounded-lg flex items-center justify-center">
+                    <img src="https://helpdesk.itk.ac.id/images/lambang_itk_utama.webp" alt="Logo ITK" class="w-40 object-contain">
+                </div>
+                <span class="font-bold text-slate-900 text-lg leading-none">Helpdesk</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="#features"
+                class="text-sm font-medium text-slate-600 hover:text-primary-600 hover:font-semibold transition-colors
+                        relative after:block after:content-[attr(data-text)] after:font-semibold after:h-0 after:invisible after:overflow-hidden"
+                data-text="Fitur">
+                    Fitur
+                </a>
+                <a href="#services"
+                class="text-sm font-medium text-slate-600 hover:text-primary-600 hover:font-semibold transition-colors
+                        relative after:block after:content-[attr(data-text)] after:font-semibold after:h-0 after:invisible after:overflow-hidden"
+                data-text="Kontak">
+                    Layanan
+                </a>
+                <a href="#how-it-works"
+                class="text-sm font-medium text-slate-600 hover:text-primary-600 hover:font-semibold transition-colors
+                        relative after:block after:content-[attr(data-text)] after:font-semibold after:h-0 after:invisible after:overflow-hidden"
+                data-text="Alur &amp; Penggunaan">
+                    Alur &amp; Penggunaan
+                </a>
+                <a href="#contact"
+                class="text-sm font-medium text-slate-600 hover:text-primary-600 hover:font-semibold transition-colors
+                        relative after:block after:content-[attr(data-text)] after:font-semibold after:h-0 after:invisible after:overflow-hidden"
+                data-text="Kontak">
+                    Kontak
+                </a>
+            </nav>
+
+            <!-- Desktop CTA -->
+            <div class="hidden md:flex items-center gap-3">
+                
+                                <div class="relative" x-data="{ langOpen: false }" @click.outside="langOpen = false">
+                    <button @click="langOpen = !langOpen"
+                            class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-sm font-medium text-slate-600 hover:text-primary-600 hover:bg-slate-50 transition-colors"
+                            aria-label="Bahasa">
+                        <span class="text-base leading-none">🇮🇩</span>
+                        <span class="text-xs font-semibold">ID</span>
+                        <svg class="transition-transform duration-200" :class="langOpen ? 'rotate-180' : ''"
+                             width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </button>
+                    <div x-show="langOpen"
+                         x-transition:enter="transition ease-out duration-150"
+                         x-transition:enter-start="opacity-0 scale-95"
+                         x-transition:enter-end="opacity-100 scale-100"
+                         class="absolute right-0 top-full mt-2 w-48 rounded-xl border border-slate-200 bg-white shadow-lg z-50 overflow-hidden py-1"
+                         style="display: none">
+                                                    <a href="https://helpdesk.itk.ac.id/language/en"
+                               class="flex items-center gap-3 px-4 py-2.5 text-sm transition-colors hover:bg-slate-50
+                                      font-normal text-slate-700">
+                                <span class="text-base leading-none">🇺🇸</span>
+                                <span class="flex-1">English</span>
+                                                            </a>
+                                                    <a href="https://helpdesk.itk.ac.id/language/id"
+                               class="flex items-center gap-3 px-4 py-2.5 text-sm transition-colors hover:bg-slate-50
+                                      font-semibold text-primary-600 bg-blue-50/50">
+                                <span class="text-base leading-none">🇮🇩</span>
+                                <span class="flex-1">Bahasa Indonesia</span>
+                                                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="text-primary-500">
+                                        <polyline points="20 6 9 17 4 12"/>
+                                    </svg>
+                                                            </a>
+                                            </div>
+                </div>
+
+                
+            </div>
+
+            <!-- Mobile hamburger -->
+            <button
+                @click="open = !open"
+                class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100 transition-colors"
+                aria-label="Toggle menu"
+            >
+                <!-- Hamburger icon — shown when menu is closed -->
+                <svg x-show="!open" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+                <!-- Close icon — hidden by default, shown when menu is open -->
+                <svg x-show="open" style="display:none" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div
+        x-show="open"
+        x-transition:enter="transition ease-out duration-150"
+        x-transition:enter-start="opacity-0 -translate-y-2"
+        x-transition:enter-end="opacity-100 translate-y-0"
+        x-transition:leave="transition ease-in duration-100"
+        x-transition:leave-start="opacity-100 translate-y-0"
+        x-transition:leave-end="opacity-0 -translate-y-2"
+        style="display:none"
+        class="md:hidden border-t border-slate-100 bg-white px-4 pb-4 pt-2 space-y-1"
+    >
+        <a href="#features" @click="open = false" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-primary-600 transition-colors">Fitur</a>
+        <a href="#services" @click="open = false" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-primary-600 transition-colors">Layanan</a>
+        <a href="#how-it-works" @click="open = false" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-primary-600 transition-colors">Alur &amp; Penggunaan</a>
+        <a href="#contact" @click="open = false" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-primary-600 transition-colors">Kontak</a>
+
+        
+        <div class="px-3 py-2 flex items-center gap-2">
+                            <a href="https://helpdesk.itk.ac.id/language/en"
+                   class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm transition-colors
+                          font-normal text-slate-600 border border-slate-200 hover:bg-slate-50">
+                    <span class="text-base leading-none">🇺🇸</span>
+                    <span class="text-xs font-semibold">EN</span>
+                </a>
+                            <a href="https://helpdesk.itk.ac.id/language/id"
+                   class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm transition-colors
+                          font-semibold bg-primary-500 text-primary-600 border border-primary-200">
+                    <span class="text-base leading-none">🇮🇩</span>
+                    <span class="text-xs font-semibold">ID</span>
+                </a>
+                    </div>
+
+        
+    </div>
+</header>
+
+<!-- ============================================================
+     HERO SECTION
+     ============================================================ -->
+<section class="relative overflow-hidden bg-gradient-to-br from-slate-50 via-blue-50 to-violet-50 pt-16 pb-24 sm:pt-24 sm:pb-32">
+    <!-- Background decoration -->
+    <div class="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
+        <div class="absolute -top-40 -right-32 w-96 h-96 rounded-full bg-blue-100 opacity-60 blur-3xl"></div>
+        <div class="absolute -bottom-20 -left-20 w-80 h-80 rounded-full bg-violet-100 opacity-50 blur-3xl"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+            <!-- Hero text -->
+            <div class="text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 bg-blue-50 border border-blue-100 text-primary-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-6">
+                    <svg width="14" height="14" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                    </svg>
+                    Institut Teknologi Kalimantan
+                </div>
+
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-tight tracking-tight">
+                    
+                    <span class="text-slate-800"> Pusat Bantuan &amp;</span>
+                    <br class="hidden sm:block">
+                    <span class="text-slate-800">Layanan TI Kampus</span>
+                </h1>
+
+                
+
+                <div class="mt-8 flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
+                    
+                    <a href="/login" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-primary-500 hover:bg-primary-500 text-white font-semibold text-sm shadow-md hover:shadow-lg transition-all">
+                        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M11 16l-4-4m0 0l4-4m-4 4h14m-5 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h7a3 3 0 013 3v1"/>
+                        </svg>
+                        Masuk
+                    </a>
+                </div>
+
+                <p class="mt-4 text-xs text-slate-400">Untuk staf, dosen &amp; mahasiswa ITK</p>
+            </div>
+
+            <!-- Video Demo -->
+            <div class="mt-6 lg:mt-0">
+                <div class="relative px-6">
+                    <div class="bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden">
+                        <!-- Responsive 16:9 YouTube embed -->
+                        <div class="relative w-full" style="padding-bottom: 56.25%;">
+                            <iframe
+                                class="absolute inset-0 w-full h-full"
+                                src="https://www.youtube.com/embed/xcE-JmJl0x8?rel=0&modestbranding=1&autoplay=1&mute=1&controls=1&loop=1&playlist=xcE-JmJl0x8&showinfo=0&iv_load_policy=3&fs=0&disablekb=1"
+                                title="Helpdesk ITK Demo"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen
+                            ></iframe>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     STATS BAR
+     ============================================================ -->
+
+
+<!-- ============================================================
+     FEATURES SECTION
+     ============================================================ -->
+<section id="features" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section header -->
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-primary-600 mb-3">Fitur</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Fitur Pada Helpdesk TI</h2>
+            
+        </div>
+
+        <!-- Feature cards grid -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <!-- Ticket Management -->
+            <div class="group bg-white border border-slate-100 rounded-xl p-6 shadow-sm hover:shadow-md hover:border-blue-100 transition-all">
+                <div class="w-11 h-11 rounded-xl bg-blue-50 flex items-center justify-center mb-5 group-hover:bg-blue-100 transition-colors">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-primary-600">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/>
+                    </svg>
+                </div>
+                <h3 class="text-base font-bold text-slate-900 mb-2">Manajemen Tiket</h3>
+                <p class="text-sm text-slate-500 leading-relaxed">Buat, tugaskan, dan lacak tiket</p>
+            </div>
+
+            <!-- SLA Monitoring -->
+            <div class="group bg-white border border-slate-100 rounded-xl p-6 shadow-sm hover:shadow-md hover:border-blue-100 transition-all">
+                <div class="w-11 h-11 rounded-xl bg-blue-50 flex items-center justify-center mb-5 group-hover:bg-blue-100 transition-colors">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-primary-600">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </div>
+                <h3 class="text-base font-bold text-slate-900 mb-2">Pemantauan SLA</h3>
+                <p class="text-sm text-slate-500 leading-relaxed">Pemantauan SLA yang sesuai dan yang dilanggar</p>
+            </div>
+
+            <!-- Role-Based Access -->
+            
+
+            <!-- Knowledge Base -->
+            <div class="group bg-white border border-slate-100 rounded-xl p-6 shadow-sm hover:shadow-md hover:border-blue-100 transition-all">
+                <div class="w-11 h-11 rounded-xl bg-blue-50 flex items-center justify-center mb-5 group-hover:bg-blue-100 transition-colors">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-primary-600">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                    </svg>
+                </div>
+                <h3 class="text-base font-bold text-slate-900 mb-2">Bantuan Mandiri</h3>
+                <p class="text-sm text-slate-500 leading-relaxed">Panduan mandiri penyelesaian masalah ringan.</p>
+            </div>
+
+            <!-- Service Catalog -->
+            <div class="group bg-white border border-slate-100 rounded-xl p-6 shadow-sm hover:shadow-md hover:border-blue-100 transition-all">
+                <div class="w-11 h-11 rounded-xl bg-blue-50 flex items-center justify-center mb-5 group-hover:bg-blue-100 transition-colors">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-primary-600">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+                    </svg>
+                </div>
+                <h3 class="text-base font-bold text-slate-900 mb-2">Katalog Layanan</h3>
+                <p class="text-sm text-slate-500 leading-relaxed">Katalog layanan IT yang terstruktur.</p>
+            </div>
+
+            <!-- Real-time Reports -->
+            <div class="group bg-white border border-slate-100 rounded-xl p-6 shadow-sm hover:shadow-md hover:border-blue-100 transition-all">
+                <div class="w-11 h-11 rounded-xl bg-blue-50 flex items-center justify-center mb-5 group-hover:bg-blue-100 transition-colors">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-primary-600">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                    </svg>
+                </div>
+                <h3 class="text-base font-bold text-slate-900 mb-2">Laporan</h3>
+                <p class="text-sm text-slate-500 leading-relaxed">Pantau volume tiket &amp; produktivitas agent(Staf IT).</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     SERVICES SECTION
+     ============================================================ -->
+<section id="services" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section header -->
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-primary-600 mb-3">Layanan</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Katalog Layanan</h2>
+            <p class="mt-4 text-slate-500 text-lg">Jelajahi layanan TI yang tersedia berdasarkan kategori. Klik kategori untuk melihat layanan yang ditawarkan.</p>
+        </div>
+
+                    <!-- Service categories accordion -->
+            <div class="grid gap-4 max-w-4xl mx-auto" x-data="{ openCategory: null }">
+                                    
+                    <div class="border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                        <!-- Category header (clickable) -->
+                        <button
+                            @click="openCategory = openCategory === 0 ? null : 0"
+                            class="w-full flex items-center justify-between px-5 py-4 sm:px-6 sm:py-5 bg-white hover:bg-slate-50 transition-colors text-left"
+                            :aria-expanded="openCategory === 0"
+                            aria-controls="category-panel-0"
+                        >
+                            <div class="flex items-center gap-4 min-w-0">
+                                <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
+                                     :class="openCategory === 0 ? 'bg-primary-500' : 'bg-slate-100'">
+                                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                                         :class="openCategory === 0 ? 'text-white' : 'text-slate-500'">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+                                    </svg>
+                                </div>
+                                <div class="min-w-0">
+                                    <h3 class="text-sm sm:text-base font-bold truncate"
+                                        :class="openCategory === 0 ? 'text-primary-600' : 'text-slate-900'">Layanan Akun &amp; Identitas Digital</h3>
+                                    <p class="text-xs text-slate-500 mt-0.5">7 layanan</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 shrink-0 ml-4">
+                                
+                            </div>
+                        </button>
+
+                        <!-- Category children (collapsible) -->
+                        <div
+                            x-show="openCategory === 0"
+                            x-transition:enter="transition ease-out duration-200"
+                            x-transition:enter-start="opacity-0 max-h-0"
+                            x-transition:enter-end="opacity-100 max-h-[2000px]"
+                            x-transition:leave="transition ease-in duration-150"
+                            x-transition:leave-start="opacity-100 max-h-[2000px]"
+                            x-transition:leave-end="opacity-0 max-h-0"
+                            x-cloak
+                            id="category-panel-0"
+                            role="region"
+                            class="overflow-hidden"
+                        >
+                            <div class="border-t border-slate-100 bg-slate-50/50 px-5 py-4 sm:px-6">
+                                                                    <p class="text-xs text-slate-500 mb-4 italic">Layanan terkait pengelolaan akun, identitas digital, dan akses sistem</p>
+                                
+                                                                    <div class="grid gap-2">
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan reset password akun kampus</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan reset password akun kampus</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan perubahan data akun pengguna</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan perubahan data akun pengguna</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan akses VPN kampus</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan akses VPN kampus</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan akses WiFi kampus</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan akses WiFi kampus</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan penonaktifan akun pengguna</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan penonaktifan akun pengguna</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan pembuatan akun baru (email dll)</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan migrasi akun email</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan lisensi dan support akun zoom</span>
+                                                                                                    </div>
+                                            </div>
+                                                                            </div>
+                                                            </div>
+                        </div>
+                    </div>
+                                    
+                    <div class="border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                        <!-- Category header (clickable) -->
+                        <button
+                            @click="openCategory = openCategory === 1 ? null : 1"
+                            class="w-full flex items-center justify-between px-5 py-4 sm:px-6 sm:py-5 bg-white hover:bg-slate-50 transition-colors text-left"
+                            :aria-expanded="openCategory === 1"
+                            aria-controls="category-panel-1"
+                        >
+                            <div class="flex items-center gap-4 min-w-0">
+                                <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
+                                     :class="openCategory === 1 ? 'bg-primary-500' : 'bg-slate-100'">
+                                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                                         :class="openCategory === 1 ? 'text-white' : 'text-slate-500'">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+                                    </svg>
+                                </div>
+                                <div class="min-w-0">
+                                    <h3 class="text-sm sm:text-base font-bold truncate"
+                                        :class="openCategory === 1 ? 'text-primary-600' : 'text-slate-900'">Layanan Infrastruktur Server &amp; Data Center</h3>
+                                    <p class="text-xs text-slate-500 mt-0.5">11 layanan</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 shrink-0 ml-4">
+                                
+                            </div>
+                        </button>
+
+                        <!-- Category children (collapsible) -->
+                        <div
+                            x-show="openCategory === 1"
+                            x-transition:enter="transition ease-out duration-200"
+                            x-transition:enter-start="opacity-0 max-h-0"
+                            x-transition:enter-end="opacity-100 max-h-[2000px]"
+                            x-transition:leave="transition ease-in duration-150"
+                            x-transition:leave-start="opacity-100 max-h-[2000px]"
+                            x-transition:leave-end="opacity-0 max-h-0"
+                            x-cloak
+                            id="category-panel-1"
+                            role="region"
+                            class="overflow-hidden"
+                        >
+                            <div class="border-t border-slate-100 bg-slate-50/50 px-5 py-4 sm:px-6">
+                                                                    <p class="text-xs text-slate-500 mb-4 italic">Layanan terkait pengelolaan server, hosting, dan data center</p>
+                                
+                                                                    <div class="grid gap-2">
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan pembuatan VPS</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan pembuatan VPS</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan peningkatan resource server</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan peningkatan resource server</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan backup data server</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan backup data server</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan restore data server</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan restore data server</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan maintenance server</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan maintenance server</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan migrasi server</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan migrasi server</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan pembukaan port server</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan pembukaan port server</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan DNS management</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan DNS management</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan reverse proxy configuration</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan reverse proxy configuration</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan database hosting</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan database hosting</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan disaster recovery assistance</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan disaster recovery assistance</p>
+                                                                                                    </div>
+                                            </div>
+                                                                            </div>
+                                                            </div>
+                        </div>
+                    </div>
+                                    
+                    <div class="border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                        <!-- Category header (clickable) -->
+                        <button
+                            @click="openCategory = openCategory === 2 ? null : 2"
+                            class="w-full flex items-center justify-between px-5 py-4 sm:px-6 sm:py-5 bg-white hover:bg-slate-50 transition-colors text-left"
+                            :aria-expanded="openCategory === 2"
+                            aria-controls="category-panel-2"
+                        >
+                            <div class="flex items-center gap-4 min-w-0">
+                                <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
+                                     :class="openCategory === 2 ? 'bg-primary-500' : 'bg-slate-100'">
+                                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                                         :class="openCategory === 2 ? 'text-white' : 'text-slate-500'">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+                                    </svg>
+                                </div>
+                                <div class="min-w-0">
+                                    <h3 class="text-sm sm:text-base font-bold truncate"
+                                        :class="openCategory === 2 ? 'text-primary-600' : 'text-slate-900'">Layanan Website &amp; Aplikasi</h3>
+                                    <p class="text-xs text-slate-500 mt-0.5">13 layanan</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 shrink-0 ml-4">
+                                
+                            </div>
+                        </button>
+
+                        <!-- Category children (collapsible) -->
+                        <div
+                            x-show="openCategory === 2"
+                            x-transition:enter="transition ease-out duration-200"
+                            x-transition:enter-start="opacity-0 max-h-0"
+                            x-transition:enter-end="opacity-100 max-h-[2000px]"
+                            x-transition:leave="transition ease-in duration-150"
+                            x-transition:leave-start="opacity-100 max-h-[2000px]"
+                            x-transition:leave-end="opacity-0 max-h-0"
+                            x-cloak
+                            id="category-panel-2"
+                            role="region"
+                            class="overflow-hidden"
+                        >
+                            <div class="border-t border-slate-100 bg-slate-50/50 px-5 py-4 sm:px-6">
+                                                                    <p class="text-xs text-slate-500 mb-4 italic">Layanan terkait pengembangan, pemeliharaan, dan pengelolaan website dan aplikasi</p>
+                                
+                                                                    <div class="grid gap-2">
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan pembuatan website unit kerja</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan pembuatan website unit kerja/tim kerja</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan redesign website</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan redesign website</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan maintenance website</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan maintenance website</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan upload/update konten website</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan upload/update konten website</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan integrasi API</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan integrasi API</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan subdomain baru</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan subdomain baru</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan audit keamanan aplikasi</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan audit keamanan aplikasi</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan deployment aplikasi</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan deployment aplikasi</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan staging/testing server</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan staging/testing server</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan penanganan bug aplikasi</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan penanganan bug aplikasi</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan konsultasi pengembangan aplikasi</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan konsultasi pengembangan aplikasi</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan integrasi SSO aplikasi</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan integrasi SSO aplikasi</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan hosting repository Git internal</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan hosting repository Git internal</p>
+                                                                                                    </div>
+                                            </div>
+                                                                            </div>
+                                                            </div>
+                        </div>
+                    </div>
+                                    
+                    <div class="border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                        <!-- Category header (clickable) -->
+                        <button
+                            @click="openCategory = openCategory === 3 ? null : 3"
+                            class="w-full flex items-center justify-between px-5 py-4 sm:px-6 sm:py-5 bg-white hover:bg-slate-50 transition-colors text-left"
+                            :aria-expanded="openCategory === 3"
+                            aria-controls="category-panel-3"
+                        >
+                            <div class="flex items-center gap-4 min-w-0">
+                                <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
+                                     :class="openCategory === 3 ? 'bg-primary-500' : 'bg-slate-100'">
+                                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                                         :class="openCategory === 3 ? 'text-white' : 'text-slate-500'">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+                                    </svg>
+                                </div>
+                                <div class="min-w-0">
+                                    <h3 class="text-sm sm:text-base font-bold truncate"
+                                        :class="openCategory === 3 ? 'text-primary-600' : 'text-slate-900'">Layanan Jaringan &amp; Internet</h3>
+                                    <p class="text-xs text-slate-500 mt-0.5">6 layanan</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 shrink-0 ml-4">
+                                
+                            </div>
+                        </button>
+
+                        <!-- Category children (collapsible) -->
+                        <div
+                            x-show="openCategory === 3"
+                            x-transition:enter="transition ease-out duration-200"
+                            x-transition:enter-start="opacity-0 max-h-0"
+                            x-transition:enter-end="opacity-100 max-h-[2000px]"
+                            x-transition:leave="transition ease-in duration-150"
+                            x-transition:leave-start="opacity-100 max-h-[2000px]"
+                            x-transition:leave-end="opacity-0 max-h-0"
+                            x-cloak
+                            id="category-panel-3"
+                            role="region"
+                            class="overflow-hidden"
+                        >
+                            <div class="border-t border-slate-100 bg-slate-50/50 px-5 py-4 sm:px-6">
+                                                                    <p class="text-xs text-slate-500 mb-4 italic">Layanan terkait jaringan, konektivitas, dan internet kampus</p>
+                                
+                                                                    <div class="grid gap-2">
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Penanganan jaringan internet lambat</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Penanganan jaringan internet lambat</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Penanganan akses internet terputus</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Penanganan akses internet terputus</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan pemasangan titik LAN</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan pemasangan titik LAN</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan pemasangan access point</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan pemasangan access point</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan blokir akses website tertentu</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan blokir akses website tertentu</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan troubleshooting jaringan</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan troubleshooting jaringan</p>
+                                                                                                    </div>
+                                            </div>
+                                                                            </div>
+                                                            </div>
+                        </div>
+                    </div>
+                                    
+                    <div class="border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                        <!-- Category header (clickable) -->
+                        <button
+                            @click="openCategory = openCategory === 4 ? null : 4"
+                            class="w-full flex items-center justify-between px-5 py-4 sm:px-6 sm:py-5 bg-white hover:bg-slate-50 transition-colors text-left"
+                            :aria-expanded="openCategory === 4"
+                            aria-controls="category-panel-4"
+                        >
+                            <div class="flex items-center gap-4 min-w-0">
+                                <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
+                                     :class="openCategory === 4 ? 'bg-primary-500' : 'bg-slate-100'">
+                                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                                         :class="openCategory === 4 ? 'text-white' : 'text-slate-500'">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+                                    </svg>
+                                </div>
+                                <div class="min-w-0">
+                                    <h3 class="text-sm sm:text-base font-bold truncate"
+                                        :class="openCategory === 4 ? 'text-primary-600' : 'text-slate-900'">Layanan Keamanan Informasi</h3>
+                                    <p class="text-xs text-slate-500 mt-0.5">7 layanan</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 shrink-0 ml-4">
+                                
+                            </div>
+                        </button>
+
+                        <!-- Category children (collapsible) -->
+                        <div
+                            x-show="openCategory === 4"
+                            x-transition:enter="transition ease-out duration-200"
+                            x-transition:enter-start="opacity-0 max-h-0"
+                            x-transition:enter-end="opacity-100 max-h-[2000px]"
+                            x-transition:leave="transition ease-in duration-150"
+                            x-transition:leave-start="opacity-100 max-h-[2000px]"
+                            x-transition:leave-end="opacity-0 max-h-0"
+                            x-cloak
+                            id="category-panel-4"
+                            role="region"
+                            class="overflow-hidden"
+                        >
+                            <div class="border-t border-slate-100 bg-slate-50/50 px-5 py-4 sm:px-6">
+                                                                    <p class="text-xs text-slate-500 mb-4 italic">Layanan terkait keamanan siber, audit, dan perlindungan data</p>
+                                
+                                                                    <div class="grid gap-2">
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Pelaporan insiden keamanan siber</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Pelaporan insiden keamanan siber</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan scanning malware</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan scanning malware</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan audit log akses</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan audit log akses</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan recovery data</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan recovery data</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan backup email</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan backup email</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan konsultasi keamanan informasi</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan konsultasi keamanan informasi</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan enkripsi data</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan enkripsi data</p>
+                                                                                                    </div>
+                                            </div>
+                                                                            </div>
+                                                            </div>
+                        </div>
+                    </div>
+                                    
+                    <div class="border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                        <!-- Category header (clickable) -->
+                        <button
+                            @click="openCategory = openCategory === 5 ? null : 5"
+                            class="w-full flex items-center justify-between px-5 py-4 sm:px-6 sm:py-5 bg-white hover:bg-slate-50 transition-colors text-left"
+                            :aria-expanded="openCategory === 5"
+                            aria-controls="category-panel-5"
+                        >
+                            <div class="flex items-center gap-4 min-w-0">
+                                <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
+                                     :class="openCategory === 5 ? 'bg-primary-500' : 'bg-slate-100'">
+                                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                                         :class="openCategory === 5 ? 'text-white' : 'text-slate-500'">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+                                    </svg>
+                                </div>
+                                <div class="min-w-0">
+                                    <h3 class="text-sm sm:text-base font-bold truncate"
+                                        :class="openCategory === 5 ? 'text-primary-600' : 'text-slate-900'">Layanan Multimedia &amp; Pembelajaran Digital</h3>
+                                    <p class="text-xs text-slate-500 mt-0.5">5 layanan</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 shrink-0 ml-4">
+                                
+                            </div>
+                        </button>
+
+                        <!-- Category children (collapsible) -->
+                        <div
+                            x-show="openCategory === 5"
+                            x-transition:enter="transition ease-out duration-200"
+                            x-transition:enter-start="opacity-0 max-h-0"
+                            x-transition:enter-end="opacity-100 max-h-[2000px]"
+                            x-transition:leave="transition ease-in duration-150"
+                            x-transition:leave-start="opacity-100 max-h-[2000px]"
+                            x-transition:leave-end="opacity-0 max-h-0"
+                            x-cloak
+                            id="category-panel-5"
+                            role="region"
+                            class="overflow-hidden"
+                        >
+                            <div class="border-t border-slate-100 bg-slate-50/50 px-5 py-4 sm:px-6">
+                                                                    <p class="text-xs text-slate-500 mb-4 italic">Layanan terkait multimedia, e-learning, dan dukungan pembelajaran digital</p>
+                                
+                                                                    <div class="grid gap-2">
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan dukungan operator (offline, online, hybrid)</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan dukungan meeting</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan live streaming kegiatan</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan live streaming kegiatan</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan peminjaman perangkat</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan peminjaman perangkat multimedia</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan setup konferensi video</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan setup konferensi video</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan pelatihan penggunaan aplikasi pembelajaran</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan pelatihan penggunaan aplikasi pembelajaran</p>
+                                                                                                    </div>
+                                            </div>
+                                                                            </div>
+                                                            </div>
+                        </div>
+                    </div>
+                                    
+                    <div class="border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                        <!-- Category header (clickable) -->
+                        <button
+                            @click="openCategory = openCategory === 6 ? null : 6"
+                            class="w-full flex items-center justify-between px-5 py-4 sm:px-6 sm:py-5 bg-white hover:bg-slate-50 transition-colors text-left"
+                            :aria-expanded="openCategory === 6"
+                            aria-controls="category-panel-6"
+                        >
+                            <div class="flex items-center gap-4 min-w-0">
+                                <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
+                                     :class="openCategory === 6 ? 'bg-primary-500' : 'bg-slate-100'">
+                                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                                         :class="openCategory === 6 ? 'text-white' : 'text-slate-500'">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+                                    </svg>
+                                </div>
+                                <div class="min-w-0">
+                                    <h3 class="text-sm sm:text-base font-bold truncate"
+                                        :class="openCategory === 6 ? 'text-primary-600' : 'text-slate-900'">Layanan Administrasi &amp; Konsultasi TI</h3>
+                                    <p class="text-xs text-slate-500 mt-0.5">8 layanan</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 shrink-0 ml-4">
+                                
+                            </div>
+                        </button>
+
+                        <!-- Category children (collapsible) -->
+                        <div
+                            x-show="openCategory === 6"
+                            x-transition:enter="transition ease-out duration-200"
+                            x-transition:enter-start="opacity-0 max-h-0"
+                            x-transition:enter-end="opacity-100 max-h-[2000px]"
+                            x-transition:leave="transition ease-in duration-150"
+                            x-transition:leave-start="opacity-100 max-h-[2000px]"
+                            x-transition:leave-end="opacity-0 max-h-0"
+                            x-cloak
+                            id="category-panel-6"
+                            role="region"
+                            class="overflow-hidden"
+                        >
+                            <div class="border-t border-slate-100 bg-slate-50/50 px-5 py-4 sm:px-6">
+                                                                    <p class="text-xs text-slate-500 mb-4 italic">Layanan terkait konsultasi, pelatihan, dan administrasi TI</p>
+                                
+                                                                    <div class="grid gap-2">
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan konsultasi transformasi digital</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan konsultasi transformasi digital</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan konsultasi pemilihan perangkat TI</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan konsultasi pemilihan perangkat TI</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan konsultasi pengadaan software</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan konsultasi pengadaan software</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan pelatihan aplikasi perkantoran</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan pelatihan aplikasi perkantoran</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan pelatihan sistem informasi kampus</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan pelatihan sistem informasi kampus</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan dokumentasi teknis sistem</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan dokumentasi teknis sistem</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan surat dukungan teknis TI</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan surat dukungan teknis TI</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Permohonan rekomendasi spesifikasi perangkat TI</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Permohonan rekomendasi spesifikasi perangkat TI</p>
+                                                                                                    </div>
+                                            </div>
+                                                                            </div>
+                                                            </div>
+                        </div>
+                    </div>
+                                    
+                    <div class="border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                        <!-- Category header (clickable) -->
+                        <button
+                            @click="openCategory = openCategory === 7 ? null : 7"
+                            class="w-full flex items-center justify-between px-5 py-4 sm:px-6 sm:py-5 bg-white hover:bg-slate-50 transition-colors text-left"
+                            :aria-expanded="openCategory === 7"
+                            aria-controls="category-panel-7"
+                        >
+                            <div class="flex items-center gap-4 min-w-0">
+                                <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
+                                     :class="openCategory === 7 ? 'bg-primary-500' : 'bg-slate-100'">
+                                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                                         :class="openCategory === 7 ? 'text-white' : 'text-slate-500'">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+                                    </svg>
+                                </div>
+                                <div class="min-w-0">
+                                    <h3 class="text-sm sm:text-base font-bold truncate"
+                                        :class="openCategory === 7 ? 'text-primary-600' : 'text-slate-900'">Kategori Insiden &amp; Permasalahan Umum</h3>
+                                    <p class="text-xs text-slate-500 mt-0.5">8 layanan</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2 shrink-0 ml-4">
+                                
+                            </div>
+                        </button>
+
+                        <!-- Category children (collapsible) -->
+                        <div
+                            x-show="openCategory === 7"
+                            x-transition:enter="transition ease-out duration-200"
+                            x-transition:enter-start="opacity-0 max-h-0"
+                            x-transition:enter-end="opacity-100 max-h-[2000px]"
+                            x-transition:leave="transition ease-in duration-150"
+                            x-transition:leave-start="opacity-100 max-h-[2000px]"
+                            x-transition:leave-end="opacity-0 max-h-0"
+                            x-cloak
+                            id="category-panel-7"
+                            role="region"
+                            class="overflow-hidden"
+                        >
+                            <div class="border-t border-slate-100 bg-slate-50/50 px-5 py-4 sm:px-6">
+                                                                    <p class="text-xs text-slate-500 mb-4 italic">Pelaporan insiden dan permasalahan umum terkait layanan TI</p>
+                                
+                                                                    <div class="grid gap-2">
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Pelaporan website tidak dapat diakses</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Pelaporan website tidak dapat diakses</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Pelaporan akun diretas</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Pelaporan akun diretas</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Pelaporan spam email</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Pelaporan spam email</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Pelaporan jaringan down</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Pelaporan jaringan down</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Pelaporan server overload</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Pelaporan server overload</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Pelaporan kehilangan data</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Pelaporan kehilangan data</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Pelaporan kegagalan backup</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Pelaporan kegagalan backup</p>
+                                                                                                    </div>
+                                            </div>
+                                                                                                                                <div class="flex items-start gap-3 bg-white rounded-lg px-4 py-3 border border-slate-100">
+                                                <div class="w-2 h-2 rounded-full bg-primary-500 mt-1.5 shrink-0"></div>
+                                                <div class="min-w-0 flex-1">
+                                                    <span class="text-sm font-medium text-slate-800">Pelaporan akses sistem gagal</span>
+                                                                                                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Pelaporan akses sistem gagal</p>
+                                                                                                    </div>
+                                            </div>
+                                                                            </div>
+                                                            </div>
+                        </div>
+                    </div>
+                            </div>
+            </div>
+</section>
+
+<!-- ============================================================
+     HOW IT WORKS
+     ============================================================ -->
+<section id="how-it-works" class="py-16 lg:py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-violet-600 mb-3">Alur &amp; Penggunaan</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Permintaan → Penyelesaian</h2>
+            <p class="mt-4 text-slate-500 text-lg">Alur kerja sistematis memastikan setiap masalah dilacak, ditugaskan, dan diselesaikan.</p>
+        </div>
+
+        <div x-data="{ activeStep: null, modalStep: null }" class="space-y-12">
+            <!-- Steps with connecting line on desktop -->
+            <div class="relative">
+                <!-- Horizontal connecting line — desktop only -->
+                <div class="hidden lg:block absolute top-6 left-0 right-0 h-px bg-slate-200" aria-hidden="true">
+                    <div class="absolute inset-x-[12.5%] h-px bg-slate-200"></div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 relative">
+
+                    <!-- Step 1: Submit Ticket -->
+                    <div class="flex flex-col items-center text-center">
+                        <div class="w-12 h-12 rounded-2xl text-white font-extrabold text-lg flex items-center justify-center shadow-md mb-5 relative z-10 transition-all duration-200 cursor-pointer"
+                             :class="activeStep === 1 ? 'bg-primary-500 ring-4 ring-primary-200 scale-110' : 'bg-primary-500 hover:scale-105'"
+                             @click="if(window.innerWidth >= 768) { activeStep = activeStep === 1 ? null : 1 } else { modalStep = 1 }">1</div>
+                        <h3 class="text-base font-bold text-slate-900 mb-2">Ajukan Tiket</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed">Pemohon membuat tiket sesuai masalah yang dihadapi.</p>
+                        <button @click="if(window.innerWidth >= 768) { activeStep = activeStep === 1 ? null : 1 } else { modalStep = 1 }"
+                                class="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg transition-all"
+                                :class="activeStep === 1 ? 'bg-primary-500 text-primary-700' : 'text-primary-600 hover:bg-primary-500'">
+                            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                            </svg>
+                            Lihat Alur
+                        </button>
+                    </div>
+
+                    <!-- Step 2: Assignment -->
+                    <div class="flex flex-col items-center text-center">
+                        <div class="w-12 h-12 rounded-2xl text-white font-extrabold text-lg flex items-center justify-center shadow-md mb-5 relative z-10 transition-all duration-200 cursor-pointer"
+                             :class="activeStep === 2 ? 'bg-primary-500 ring-4 ring-violet-200 scale-110' : 'bg-primary-500 hover:scale-105'"
+                             @click="if(window.innerWidth >= 768) { activeStep = activeStep === 2 ? null : 2 } else { modalStep = 2 }">2</div>
+                        <h3 class="text-base font-bold text-slate-900 mb-2">Penugasan</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed">Penugasan oleh Kepala UPA TIK kepada Staf UPA TIK sesuai job desk.</p>
+                        <button @click="if(window.innerWidth >= 768) { activeStep = activeStep === 2 ? null : 2 } else { modalStep = 2 }"
+                                class="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg transition-all"
+                                :class="activeStep === 2 ? 'bg-primary-200 bg-primary-500' : 'text-primary-600 hover:bg-primary-50'">
+                            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                            </svg>
+                            Lihat Alur
+                        </button>
+                    </div>
+
+                    <!-- Step 3: Collaborate -->
+                    <div class="flex flex-col items-center text-center">
+                        <div class="w-12 h-12 rounded-2xl text-white font-extrabold text-lg flex items-center justify-center shadow-md mb-5 relative z-10 transition-all duration-200 cursor-pointer"
+                             :class="activeStep === 3 ? 'bg-primary-500 ring-4 ring-primary-200 scale-110' : 'bg-primary-500 hover:scale-105'"
+                             @click="if(window.innerWidth >= 768) { activeStep = activeStep === 3 ? null : 3 } else { modalStep = 3 }">3</div>
+                        <h3 class="text-base font-bold text-slate-900 mb-2">Kolaborasi</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed">Staf TI dapat komunikasi melalui komentar, memperbarui status tiket.</p>
+                        <button @click="if(window.innerWidth >= 768) { activeStep = activeStep === 3 ? null : 3 } else { modalStep = 3 }"
+                                class="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg transition-all"
+                                :class="activeStep === 3 ? 'bg-primary-500 text-primary-700' : 'text-primary-600 hover:bg-primary-500'">
+                            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                            </svg>
+                            Lihat Alur
+                        </button>
+                    </div>
+
+                    <!-- Step 4: Close & Feedback -->
+                    <div class="flex flex-col items-center text-center">
+                        <div class="w-12 h-12 rounded-2xl text-white font-extrabold text-lg flex items-center justify-center shadow-md mb-5 relative z-10 transition-all duration-200 cursor-pointer"
+                             :class="activeStep === 4 ? 'bg-primary-500 ring-4 ring-violet-200 scale-110' : 'bg-primary-500 hover:scale-105'"
+                             @click="if(window.innerWidth >= 768) { activeStep = activeStep === 4 ? null : 4 } else { modalStep = 4 }">4</div>
+                        <h3 class="text-base font-bold text-slate-900 mb-2">Umpan Balik</h3>
+                        <p class="text-sm text-slate-500 leading-relaxed">Setelah diselesaikan, pemohon dapat memberikan umpan balik.</p>
+                        <button @click="if(window.innerWidth >= 768) { activeStep = activeStep === 4 ? null : 4 } else { modalStep = 4 }"
+                                class="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg transition-all"
+                                :class="activeStep === 4 ? 'bg-primary-200 bg-primary-500' : 'text-primary-600 hover:bg-primary-50'">
+                            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                            </svg>
+                            Lihat Alur
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Desktop: Inline Flowchart Panel (hidden on mobile) -->
+            <div x-show="activeStep !== null"
+                 x-transition:enter="transition ease-out duration-300"
+                 x-transition:enter-start="opacity-0 translate-y-4"
+                 x-transition:enter-end="opacity-100 translate-y-0"
+                 x-transition:leave="transition ease-in duration-200"
+                 x-transition:leave-start="opacity-100 translate-y-0"
+                 x-transition:leave-end="opacity-0 translate-y-4"
+                 x-cloak
+                 class="hidden md:block bg-white rounded-2xl border border-slate-200 shadow-lg overflow-hidden">
+
+                <!-- Panel header -->
+                <div class="flex items-center justify-between px-6 py-4 border-b border-slate-100 bg-slate-50/50">
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-lg flex items-center justify-center text-white text-sm font-bold"
+                             :class="[1,3].includes(activeStep) ? 'bg-primary-500' : 'bg-violet-600'">
+                            <span x-text="activeStep"></span>
+                        </div>
+                        <h4 class="font-bold text-slate-900 text-sm sm:text-base">
+                            <span x-show="activeStep === 1">Alur Pengajuan Tiket</span>
+                            <span x-show="activeStep === 2">Alur Penugasan Tiket</span>
+                            <span x-show="activeStep === 3">Alur Kolaborasi</span>
+                            <span x-show="activeStep === 4">Alur Penutupan &amp; Umpan Balik</span>
+                        </h4>
+                    </div>
+                    <button @click="activeStep = null" class="p-2 rounded-lg text-slate-400 hover:text-slate-600 hover:bg-slate-100 transition-colors" aria-label="Close">
+                        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Rendered SVG containers -->
+                <div class="p-6 overflow-x-auto">
+                    <div x-show="activeStep === 1" id="mermaid-output-1" class="flex justify-center [&>svg]:max-w-full [&>svg]:h-auto"></div>
+                    <div x-show="activeStep === 2" id="mermaid-output-2" class="flex justify-center [&>svg]:max-w-full [&>svg]:h-auto"></div>
+                    <div x-show="activeStep === 3" id="mermaid-output-3" class="flex justify-center [&>svg]:max-w-full [&>svg]:h-auto"></div>
+                    <div x-show="activeStep === 4" id="mermaid-output-4" class="flex justify-center [&>svg]:max-w-full [&>svg]:h-auto"></div>
+                </div>
+            </div>
+
+            <!-- Mobile: Full-screen Modal -->
+            <div x-show="modalStep !== null"
+                 x-transition:enter="transition ease-out duration-200"
+                 x-transition:enter-start="opacity-0"
+                 x-transition:enter-end="opacity-100"
+                 x-transition:leave="transition ease-in duration-150"
+                 x-transition:leave-start="opacity-100"
+                 x-transition:leave-end="opacity-0"
+                 x-cloak
+                 @keydown.escape.window="modalStep = null"
+                 class="md:hidden fixed inset-0 z-[100] flex items-end justify-center"
+                 role="dialog"
+                 aria-modal="true">
+
+                <!-- Backdrop -->
+                <div class="absolute inset-0 bg-black/50 backdrop-blur-sm" @click="modalStep = null"></div>
+
+                <!-- Modal content (slides up from bottom) -->
+                <div x-show="modalStep !== null"
+                     x-transition:enter="transition ease-out duration-300"
+                     x-transition:enter-start="translate-y-full"
+                     x-transition:enter-end="translate-y-0"
+                     x-transition:leave="transition ease-in duration-200"
+                     x-transition:leave-start="translate-y-0"
+                     x-transition:leave-end="translate-y-full"
+                     class="relative w-full max-h-[85vh] bg-white rounded-t-2xl shadow-2xl flex flex-col overflow-hidden">
+
+                    <!-- Modal header -->
+                    <div class="flex items-center justify-between px-5 py-4 border-b border-slate-100 bg-slate-50/50 shrink-0">
+                        <div class="flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-lg flex items-center justify-center text-white text-sm font-bold"
+                                 :class="[1,3].includes(modalStep) ? 'bg-primary-500' : 'bg-violet-600'">
+                                <span x-text="modalStep"></span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-sm">
+                                <span x-show="modalStep === 1">Alur Pengajuan Tiket</span>
+                                <span x-show="modalStep === 2">Alur Penugasan Tiket</span>
+                                <span x-show="modalStep === 3">Alur Kolaborasi</span>
+                                <span x-show="modalStep === 4">Alur Penutupan &amp; Umpan Balik</span>
+                            </h4>
+                        </div>
+                        <button @click="modalStep = null" class="p-2 rounded-lg text-slate-400 hover:text-slate-600 hover:bg-slate-100 transition-colors" aria-label="Close">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Modal body (scrollable) -->
+                    <div class="flex-1 overflow-y-auto overflow-x-auto p-4">
+                        <div x-show="modalStep === 1" id="mermaid-output-modal-1" class="flex justify-center [&>svg]:max-w-full [&>svg]:h-auto"></div>
+                        <div x-show="modalStep === 2" id="mermaid-output-modal-2" class="flex justify-center [&>svg]:max-w-full [&>svg]:h-auto"></div>
+                        <div x-show="modalStep === 3" id="mermaid-output-modal-3" class="flex justify-center [&>svg]:max-w-full [&>svg]:h-auto"></div>
+                        <div x-show="modalStep === 4" id="mermaid-output-modal-4" class="flex justify-center [&>svg]:max-w-full [&>svg]:h-auto"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ── Manual Guide: Create Ticket ─────────────────────────────────── -->
+        <div class="mt-24">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-primary-600 mb-3">Panduan Pengguna</span>
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Cara Membuat Tiket</h3>
+                <p class="mt-3 text-slate-500 text-base">Ikuti langkah-langkah berikut untuk mengajukan permintaan bantuan.</p>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <div class="relative">
+                    <!-- Vertical connecting line -->
+                    <div class="absolute left-6 top-0 bottom-0 w-px bg-slate-200 hidden sm:block" aria-hidden="true"></div>
+
+                    <div class="space-y-6">
+                        <!-- Guide Step 1: Login -->
+                        <div class="relative flex gap-4 sm:gap-6">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-primary-500 text-white font-bold text-sm flex items-center justify-center shadow-md relative z-10">1</div>
+                            <div class="flex-1 bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+                                <h4 class="text-sm font-bold text-slate-900 mb-1.5">Login ke Sistem</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">Buka website helpdesk dan login menggunakan akun ITK Anda (email dan password).</p>
+                            </div>
+                        </div>
+
+                        <!-- Guide Step 2: Navigate to Tickets -->
+                        <div class="relative flex gap-4 sm:gap-6">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-primary-500 text-white font-bold text-sm flex items-center justify-center shadow-md relative z-10">2</div>
+                            <div class="flex-1 bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+                                <h4 class="text-sm font-bold text-slate-900 mb-1.5">Buka Halaman Tiket</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">Setelah login, klik menu &quot;Tickets&quot; di sidebar navigasi untuk melihat daftar tiket Anda.</p>
+                            </div>
+                        </div>
+
+                        <!-- Guide Step 3: Click New Ticket -->
+                        <div class="relative flex gap-4 sm:gap-6">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-primary-500 text-white font-bold text-sm flex items-center justify-center shadow-md relative z-10">3</div>
+                            <div class="flex-1 bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+                                <h4 class="text-sm font-bold text-slate-900 mb-1.5">Klik Tombol &quot;New Ticket&quot;</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">Di halaman tiket, klik tombol &quot;New Ticket&quot; di pojok kanan atas untuk membuka formulir pembuatan tiket.</p>
+                            </div>
+                        </div>
+
+                        <!-- Guide Step 4: Fill the form -->
+                        <div class="relative flex gap-4 sm:gap-6">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-primary-500 text-white font-bold text-sm flex items-center justify-center shadow-md relative z-10">4</div>
+                            <div class="flex-1 bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+                                <h4 class="text-sm font-bold text-slate-900 mb-1.5">Isi Formulir Tiket</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed mb-3">Lengkapi field berikut:</p>
+                                <div class="grid sm:grid-cols-2 gap-2">
+                                    <div class="flex items-start gap-2 bg-slate-50 rounded-lg px-3 py-2">
+                                        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-primary-500 mt-0.5 shrink-0"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+                                        <div>
+                                            <span class="text-xs font-semibold text-slate-700">Judul</span>
+                                            <p class="text-[11px] text-slate-400">Deskripsi singkat masalah</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-2 bg-slate-50 rounded-lg px-3 py-2">
+                                        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-primary-500 mt-0.5 shrink-0"><path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+                                        <div>
+                                            <span class="text-xs font-semibold text-slate-700">Layanan</span>
+                                            <p class="text-[11px] text-slate-400">Pilih layanan IT yang terkait</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-2 bg-slate-50 rounded-lg px-3 py-2">
+                                        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-primary-500 mt-0.5 shrink-0"><path stroke-linecap="round" stroke-linejoin="round" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"/></svg>
+                                        <div>
+                                            <span class="text-xs font-semibold text-slate-700">Kategori</span>
+                                            <p class="text-[11px] text-slate-400">Pilih kategori masalah</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-2 bg-slate-50 rounded-lg px-3 py-2">
+                                        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-primary-500 mt-0.5 shrink-0"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h7"/></svg>
+                                        <div>
+                                            <span class="text-xs font-semibold text-slate-700">Deskripsi</span>
+                                            <p class="text-[11px] text-slate-400">Jelaskan masalah secara detail (maks 150 karakter)</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-2 bg-slate-50 rounded-lg px-3 py-2">
+                                        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-primary-500 mt-0.5 shrink-0"><path stroke-linecap="round" stroke-linejoin="round" d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13"/></svg>
+                                        <div>
+                                            <span class="text-xs font-semibold text-slate-700">Lampiran</span>
+                                            <p class="text-[11px] text-slate-400">Opsional: screenshot atau dokumen (JPG, PNG, PDF)</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-2 bg-slate-50 rounded-lg px-3 py-2">
+                                        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-primary-500 mt-0.5 shrink-0"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+                                        <div>
+                                            <span class="text-xs font-semibold text-slate-700">Kendala Telah Diselesaikan</span>
+                                            <p class="text-[11px] text-slate-400">Aktifkan switch ini jika kendala sudah teratasi sebelum tiket dibuat (tiket menyusul)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Guide Step 5: Submit -->
+                        <div class="relative flex gap-4 sm:gap-6">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-green-500 text-white font-bold text-sm flex items-center justify-center shadow-md relative z-10">5</div>
+                            <div class="flex-1 bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+                                <h4 class="text-sm font-bold text-slate-900 mb-1.5">Kirim Tiket</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">Klik tombol &quot;Create Ticket&quot; untuk mengirim. Tiket Anda akan mendapatkan ID unik dan diteruskan ke tim terkait.</p>
+                            </div>
+                        </div>
+
+                        <!-- Guide Step 6: Track -->
+                        <div class="relative flex gap-4 sm:gap-6">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-green-500 text-white font-bold text-sm flex items-center justify-center shadow-md relative z-10">6</div>
+                            <div class="flex-1 bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+                                <h4 class="text-sm font-bold text-slate-900 mb-1.5">Pantau Progress</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">Anda dapat memantau status tiket di halaman tiket. Anda juga akan menerima notifikasi saat ada pembaruan dari tim support.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     ROLES SECTION
+     ============================================================ -->
+
+
+<!-- ============================================================
+     CTA BANNER
+     ============================================================ -->
+
+
+<!-- ============================================================
+     CONTACT / FOOTER
+     ============================================================ -->
+<footer id="contact" class="bg-primary-500 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+
+            <!-- Brand -->
+            <div class="lg:col-span-2">
+                <a href="/" class="flex items-center gap-2.5 mb-4">
+                    <div class="w-8 h-8 rounded-lg bg-primary-500 flex items-center justify-center">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-white">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 5v2m0 4v2m0 4v2M5 5a2 2 0 00-2 2v3a2 2 0 110 4v3a2 2 0 002 2h14a2 2 0 002-2v-3a2 2 0 110-4V7a2 2 0 00-2-2H5z"/>
+                        </svg>
+                    </div>
+                    <span class="font-bold text-white text-lg">ITK<span class="text-blue-400">Helpdesk</span></span>
+                </a>
+                <p class="text-sm leading-relaxed max-w-xs">
+                    Sistem tiket dukungan IT resmi Institut Teknologi Kalimantan
+                </p>
+                
+            </div>
+
+            <!-- Platform links -->
+            <div>
+                <h4 class="text-sm font-semibold text-white mb-4">Platform</h4>
+                <ul class="space-y-2.5 text-sm">
+                    <li><a href="#features" class="hover:text-white transition-colors">Fitur</a></li>
+                    <li><a href="#how-it-works" class="hover:text-white transition-colors">Alur &amp; Penggunaan</a></li>
+                    <li><a href="/login" class="hover:text-white transition-colors">Masuk</a></li>
+                    <li><a href="/register" class="hover:text-white transition-colors">Daftar</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div>
+                <h4 class="text-sm font-semibold text-white mb-4">Kontak</h4>
+                <ul class="space-y-2.5 text-sm">
+                    <li class="flex items-start gap-2">
+                        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="mt-0.5 shrink-0 text-slate-500">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                        <span>Jl. Soekarno-Hatta Km. 15, Balikpapan, Kalimantan Timur</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="shrink-0 text-slate-500">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                        </svg>
+                        <a href="mailto:helpdesk@itk.ac.id" class="hover:text-white transition-colors">upatik@itk.ac.id</a>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="shrink-0 text-slate-500">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"/>
+                        </svg>
+                        <a href="https://ict.itk.ac.id" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">ict.itk.ac.id</a>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="shrink-0 text-slate-500">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"/>
+                        </svg>
+                        <a href="https://itk.ac.id" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">itk.ac.id</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="border-t border-slate-800 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <p>&copy; 2026 Institut Teknologi Kalimantan. Hak cipta dilindungi.</p>
+            <p class="text-slate-500">ITK Helpdesk &mdash; Ticketing System</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

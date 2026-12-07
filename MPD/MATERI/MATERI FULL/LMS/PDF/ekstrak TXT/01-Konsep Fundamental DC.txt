@@ -1,0 +1,251 @@
+=== EKSTRAK TEKS: 01-Konsep Fundamental DC.pdf ===
+Total Halaman: 20
+
+--- HALAMAN 1 ---
+Konsep Fundamental Data Center
+Penyusun:
+•Ir. I Putu Deny Arthawan Sugih Prabowo, M.Eng.
+• Praktisi (Konsultan MEP/MEPIT).
+LINKEDIN: www.linkedin.com/in/ir-i-putu-deny-a-951430177
+
+--- HALAMAN 2 ---
+
+--- HALAMAN 3 ---
+
+--- HALAMAN 4 ---
+
+--- HALAMAN 5 ---
+Penyebab Downtime pada Data Center Organisasi
+Kesalahan manusia.
+Peralatan IT tidak berfungsi.
+Kejahatan Siber.
+Kehilangan pasokan listrik.
+Bencana alam.
+
+--- HALAMAN 6 ---
+Tabel Downtime (Berdasarkan “Uptime Institute”)
+Uptime SLA
+Downtime per Tahun
+90,0%
+36 hari dan 12 jam.
+95,0%
+18 hari dan 6 jam.
+99,0%
+87 jam dan 36 menit.
+99,5%
+43 jam dan 48 menit.
+99,9%
+8 jam, 45 menit, dan 36 detik.
+99,99%
+52 menit dan 33 detik.
+99,999%
+5 menit dan 15 detik.
+99,9999%
+32 detik.
+
+--- HALAMAN 7 ---
+99.999%
+High Availability (Five Nines)
+Pencapaian SLA “Five Nines“ mengharuskan eliminasi total atas
+Single
+Point
+of
+Failure
+(SPOF).
+Desain
+data
+center
+wajib
+mengintegrasikan jalur distribusi elektrikal, pendinginan presisi
+(PAC),
+serta
+rute
+kabel
+telekomunikasi/jaringan
+data
+yang
+"independen” (secara terpisah).
+Target SLA & Toleransi Downtime
+
+--- HALAMAN 8 ---
+
+--- HALAMAN 9 ---
+Contoh Kasus - 1
+Primary DB Server Availability (W1): 85%.
+Secondary DB Server Availability (W2): 90%
+85% + (100% −85%) × 90% = 85% + 15% × 90%
+= 85% + 13,5% = 98,5%.
+
+--- HALAMAN 10 ---
+Contoh Kasus - 2
+Primary Web Server Availability (W1): 85%.
+1st Backup Web Server Availability (W2): 90%.
+2nd Backup Web Server Availability (W3): 95%.
+98,5% + (100% −98,5%) × 95% = 99,925%.
+
+--- HALAMAN 11 ---
+Ragam Referensi (Standar/Best Practice/Regulasi/Panduan Teknis)
+ANSI/TIA-942 telecom infrastructure for data centers.
+SNI 8799.
+ISO/IEC-24762 International guideline for BC/DR.
+ISO 31000 Risk Management.
+ISO 27005 Information Security Risk Management.
+ISO 27001 ISMS.
+ASHRAE Guidelines HVAC in Data Center Area.
+NFPA (National Fire Protection Association) 72 fire alarm system in data center area.
+NFPA 75 fire protection of IT equipment in data center.
+NFPA 76.
+POJK No. 18/POJK.03/2016 Indonesian Financial Services Authority (OJK)’s Regulation about
+Risk Management Implementation for Commercial Banks.
+POJK No. 38/POJK.03/2016
+
+Indonesian OJK’s
+Regulation
+about
+Risk Management
+Implementation in the Use of Information Technology (IT) by Commercial Banks.
+POJK No. 13/POJK.03/2020 Amendment to POJK No. 38/POJK.03/2016.
+And others.
+
+--- HALAMAN 12 ---
+
+--- HALAMAN 13 ---
+Distingsi HAKI & Nomenklatur
+Istilah "Tier" secara resmi merupakan Hak Kekayaan Intelektual (HAKI) milik
+Uptime
+Institute.
+Sejak
+revisi
+2014,
+standar
+ANSI/TIA-942
+beralih
+menggunakan nomenklatur resmi "Rated" atau "Rating" (Rated 1-4).
+Evolusi Klasifikasi Tingkatan
+Baik Tier maupun Rating mengukur ketersediaan (AVAILABILITY) Tier I
+atau Rated 1 (Basic Non-Redundant) hingga Tier IV atau Rated 4 (Fault
+Tolerant).
+Konsep Tier (Uptime Institute) vs Rating (TIA-942)
+
+--- HALAMAN 14 ---
+
+--- HALAMAN 15 ---
+
+--- HALAMAN 16 ---
+• Sizing
+Power
+&
+PUE
+
+menghitung
+beban
+komputasi
+IT
+(kW)
+serta
+rasio
+Power
+Usage
+Effectiveness PUE) di area data center.
+• Environmental & Thermal tata letak Hot/Cold
+Aisle untuk eliminasi titik panas (hotspots) sesuai
+kriteria ASHRAE.
+• Fault Tolerance isolasi domain kegagalan agar
+insiden
+pada
+satu
+segmen
+tidak
+memicu
+“downtime”.
+• Load Balancing distribusi trafik beban komputasi
+dan pemrosesan data secara dinamis dan redundan.
+Capacity Planning & Load Balancing
+
+--- HALAMAN 17 ---
+DAS & NAS
+Direct-Attached
+Storage
+(DAS)
+untuk
+server
+mandiri.
+Network-Attached
+Storage
+(NAS)
+berakses
+file-level
+via
+protokol TCP/IP jaringan.
+SAN (Fibre Channel / iSCSI)
+Storage
+Area
+Network
+(SAN)
+berkecepatan tinggi dengan akses block-
+level
+khusus
+pemrosesan
+basis
+data
+terpusat bermuatan berat.
+All-Flash Array & NVMe
+Media penyimpanan solid-state berlatensi
+ultra-rendah
+untuk
+mengejar
+IOPS
+throughput tinggi pada aplikasi beban
+transaksi masif (OLTP).
+Ragam Teknologi Storage pada Data Center
+
+--- HALAMAN 18 ---
+Taksonomi Tipe Data Center
+• On-Premise kontrol fisik internal mandiri secara penuh,
+investasi awal CapEx tinggi.
+• Colocation menyewa ruang rack, daya listrik, & pendingin
+dari penyedia penyewaan fisik.
+• Cloud Data Center akses sumber daya komputasi elastis
+berorientasi OpEx & multi-tenant.
+• Edge Data Center fasilitas terdistribusi dekat pengguna
+akhir (endpoints) untuk kebutuhan “ultra-low latency”.
+
+--- HALAMAN 19 ---
+Struktur Finansial
+• On-Premise
+&
+Colocation
+
+didominasi
+biaya
+modal
+awal
+(CapEx).
+• Cloud
+&
+Edge
+Data
+Center
+
+berbasis biaya operasional (OpEx)
+berbayar fleksibel.
+Kontrol & Compliance
+• On-Premise kontrol keamanan
+penuh.
+• Cloud (Multi-Tenant) tunduk pada
+Shared Responsibility Model bersama
+penyedia layanan cloud data center.
+Latensi & Aksesibilitas
+• Edge Data Center unggul pada
+aplikasi IoT & pemrosesan real-time.
+• Cloud Centralized optimal untuk
+komputasi skala masif.
+Matriks Karakteristik Tipe Data Center
+
+--- HALAMAN 20 ---
+THANK YOU
+putudeny.asp@lecturer.itk.ac.id
+www.linkedin.com/in/ir-i-putu-deny-a-951430177
+GRACIAS
+谢谢
+Mihi

@@ -1,0 +1,443 @@
+=== SLIDE / HALAMAN 1 ===
+PENYUSUNAN DISASTER RECOVERY PLAN
+(DRP) PADA UPA TIK INSTITUT TEKNOLOGI
+KALIMANTAN BERDASARKAN STANDAR
+PUSAT DATA SNI 8799 DAN FRAMEWORK
+NIST SP 800-34
+Kelompok 4
+D i s u s u n  O l e h  :
+D z a k w a n  F a t i h  F a d h i l a h
+A r i e l  I t s b a t  N u r h a q  
+M u h a m m a d  A r i e l  R a y h a n  
+R a d i t y a  Y u d i a n t o  
+R i s k y  N u r  F a t i m a h  B a h a r  
+( 1 0 2 3 1 0 3 4 )
+( 1 0 2 3 1 0 1 8 )
+( 1 0 2 3 1 0 5 8 )
+( 1 0 2 3 1 0 7 6 )
+( 1 0 2 3 1 0 8 4 )
+
+=== SLIDE / HALAMAN 2 ===
+PROFIL OPERASIONAL UPA TIK &
+URGENSI KEBUTUHAN DRP
+Melayani >7.000 mahasiswa aktif dan
+~400 dosen/tendik di atas sistem
+mandiri (Gerbang ITK, SIAKAD, LMS,
+SIMKUR, Helpdesk).
+dokumen MRTI/SOP penanganan
+insiden masih tahap draf internal,
+dan belum pernah diselenggarakan
+simulasi pemulihan.
+Luas 10 x 5 meter (~50 m ² ),
+menampung 13 unit server fisik
+komputasi on-premise (total beban
+daya ~9.750 Watt).
+
+=== SLIDE / HALAMAN 3 ===
+KERANGKA PENELITIAN
+
+=== SLIDE / HALAMAN 4 ===
+KLASIFIKASI 6 KATEGORI ASET TIK UPA TIK
+SistemInformasi
+13 server on-premise,Server NASbackupinternal, rakserver tertatakabelpower/dataterpisah
+11 aplikasi intiGerbang ITK,SIAKAD, LMS,SIMKUR,Helpdesk,Webmail,Website Prodi,Sistem BasisData)
+Ruang A101Blantai dasarGedung A,pasokan listriktunggal PLN,baterai UPScadangan,genset daruratSarpras, 2 ACsplit rumahan,APAR manual
+Dual-routekabel seratoptik Telkom(jalur Kilo 13 &Kilo 15) dancadangansatelit Starlink
+13 personelinternal (6programmer, 4bidang layanan)dan 1 orangteknisi SRETelkom
+SistemInformasi &Aplikasi
+Fasilitas Fisik& MEP SistemTransmisijaringan
+Sumber DayaManusia
+
+=== SLIDE / HALAMAN 5 ===
+Aset Bergantung pada Dampak
+Gerbang ITK Server on-premise, sistem basis data, fiber Telkom,
+jaringan kampus, UPS, AC split
+Pengisian KRS/FRS dan input nilai terhenti, sistem
+pengganti masih dikembangkan
+LMS Server on-premise, sistem basis data, jaringan, listrikPerkuliahan daring terganggu, terutama pada jam
+kuliah
+SIMKUR Server on-premise, sistem basis data, jaringanPenilaian dosen dan input nilai terhambat
+Helpdesk Server, jaringan Kanal pelaporan insiden dan permohonan layanan
+mahasiswa tidak tersedia
+Sistem basis data Server on-premise, UPS, AC split, NAS Seluruh aplikasi yang membaca dan menulis data
+tidak berfungsi
+Server on-premise Ruang server, UPS lalu genset, AC split, tim UPA TIKSeluruh layanan akademik dan administrasi berhenti
+NAS dan salinan backup Listrik, jaringan, jadwal otomatis 02.00 Pemulihan data tidak dapat dilakukan, backup off-
+site belum terkonfirmasi
+Jaringan data (fiber Telkom, Starlink, jaringan
+kampus) Perangkat jaringan, UPS, SRE Telkom Seluruh akses civitas ke sistem kampus terputus
+seketika, dinilai paling kritis
+Ruang server Kontrol akses, AC split, proteksi kebakaran, kabel
+dan tray
+Gangguan fisik (suhu, kebakaran, akses) berdampak
+ke seluruh perangkat di dalamnya
+Tim UPA TIK Jumlah dan keahlian personil Penanganan insiden tertunda, tiket urgent pada hari
+libur tetap dikerjakan
+KETERGANTUNGAN ANTAR ASET
+
+=== SLIDE / HALAMAN 6 ===
+K e l i s t r i k a n  &  M E P
+P e m a d a m a n  M a s s a l  L i s t r i k  P L N  &
+K e g a g a l a n  S u p l a i  G e n s e t  K a m p u s
+A k u m u l a s i  S u h u  P a n a s  ( O v e r h e a t i n g )
+A k i b a t  M a l f u n g s i  A C  S p l i t  R u m a h a n
+T - 0 1
+T - 0 3
+P r o t e k s i  D a t a  &  M e d i a
+P e n y i m p a n a n
+T - 0 2
+K e h i l a n g a n  D a t a  P e r m a n e n  ( P e n c a d a n g a n
+H a n y a  d i  N A S  L o k a l  T a n p a  D R C )
+T - 0 9
+K e r u s a k a n  K o m p o n e n  F i s i k  S e r v e r  2 4 / 7  &
+M u l t i - D a t a b a s e  ( M S S Q L / M y S Q L / M a r i a D B )
+S u m b e r  D a y a  M a n u s i a  &  T a t a
+K e l o l a
+T - 0 4
+K e t e r l a m b a t a n  R e s p o n  D a r u r a t  d i  L u a r
+J a m  K e r j a  &  K e t i a d a a n  D R P  T e r u j i
+T - 1 0
+K e t i a d a a n  L o g  P e n c a t a t a n  P e m e l i h a r a a n
+B e r k a l a  &  B a s e l i n e  U p t i m e  S L A
+B e b a n  S i s t e m  &  K e a m a n a n
+S i b e r
+T - 0 5
+L o n j a k a n  T r a f i k  E k s t r e m  P e r i o d e  F R S / K R S
+( A k s e s  R i b u a n  M a h a s i s w a )
+T - 0 6
+S e r a n g a n  S i b e r  I n j e k s i  K o d e  &  S i t u s  J u d i
+O n l i n e  p a d a  S u b d o m a i n  W e b  P r o d i
+J a r i n g a n  &  T r a n s m i s i  D a t a
+T - 0 8
+T e r p u t u s n y a  K a b e l  S e r a t  O p t i k  T e l k o m  K i l o
+1 3  &  1 5  ( P r o y e k  J a l a n )  S e r t a  B a n d w i d t h
+S t a r l i n k  T e r b a t a s
+F a s i l i t a s  F i s i k  &  B e n c a n a
+L i n g k u n g a n
+T - 0 7
+B a h a y a  K e b a k a r a n  K o r s l e t i n g  L i s t r i k
+R u a n g  S e r v e r
+T - 1 1
+A k s e s  F i s i k  R u a n g a n  T a n p a  L o g
+B i o m e t r i k / R F I D
+T - 1 2
+S a m b a r a n  P e t i r  E k s t r e m  &  B e n c a n a  A l a m
+S k a l a  M a k r o
+ 1 2  A n c a m a n  P u s a t  D a t a  U P A  T I K  I T K
+K l a s i f i k a s i  1 2  S k e n a r i o  A n c a m a n  S p e s i f i k  B e r d a s a r k a n  N I S T  S P  8 0 0 - 3 0  R e v .  1
+
+=== SLIDE / HALAMAN 7 ===
+Evaluasi Kerentanan Ruang Server & Matriks Pemetaan
+Korelasi Matriks Risiko
+M a t r i k s  K e t e r l a c a k a n  A n c a m a n ,  K e r e n t a n a n ,  d a n  A s e t
+K O D E K E R E N T A N A N  I N T E R N A L A S E T  K R I T I S  T E R D A M P A K K O D E  R I S I K O
+T - 0 1 S i n g l e - f e d  p o w e r ,  g e n s e t  m a n u a l 1 3  S e r v e r  F i s i k  &  S w i t c h  C o r e
+ R 0 1  ( E k s t r e m )
+T - 0 2 B a c k u p  l o k a l  d i  N A S ,  t a n p a  D R C B a s i s  D a t a  A k a d e m i k  &  V M
+ R 0 2  ( E k s t r e m )
+T - 0 3 A C  s p l i t  r u m a h a n ,  t r a y  k a b e l  p a d a t C P U  S e r v e r  &  M e d i a  S t o r a g e
+ R 0 3  ( K r i t i s )
+T - 0 4 T i d a k  a d a  s h i f t  2 4 / 7 ,  t a n p a  D R P S e l u r u h  L a y a n a n  C i v i t a s
+ R 0 4  ( T i n g g i )
+T - 0 5 T a n p a  l o a d  b a l a n c e r  e l a s t i s G e r b a n g  I T K  &  S I A K A D
+ R 0 5  ( T i n g g i )
+T - 0 6 W e b  p r o d i  t a n p a  W A F  t e r p a d u S u b d o m a i n  p r o d i . i t k . a c . i d
+ R 0 6  ( S e d a n g )
+T - 0 7 A P A R  k i m i a  t a n p a  s e n s o r  V E S D A F i s i k  R u a n g  &  R a k
+ R 0 7  ( S e d a n g )
+T - 0 8 K a b e l  F O  r a w a n  p r o y e k  g a l i a n J a r i n g a n  I n t e r n e t  K a m p u s
+ R 0 8  ( E k s t r e m )
+T - 0 9 B e b a n  n o n - s t o p  m u l t i - d a t a b a s e D B M S  L M S ,  S I A K A D ,  S I M K U R
+ R 0 9  ( S e d a n g )
+T - 1 0 T a n p a  l o g  c h e c k l i s t  p e m e l i h a r a a n B a t e r a i  U P S  &  K o m p r e s o r  A C
+ R 1 0  ( S e d a n g )
+T - 1 1 K u n c i  m a n u a l  t a n p a  l o g  a k s e s A k s e s  F i s i k  S e r v e r  A 1 0 1 B
+ R 1 1  ( R e n d a h )
+T - 1 2 K e t i a d a a n  D R C  l u a r  w i l a y a h F a s i l i t a s  G e d u n g  A  I T K
+ R 1 2  ( R e n d a h )
+
+=== SLIDE / HALAMAN 8 ===
+Nilai Kategori
+Kemungkinan Deskripsi Kriteria Estimasi Frekuensi
+Kejadian
+1 Sangat Jarang
+Hampir tidak pernah terjadi;
+hanya berpeluang muncul
+pada kondisi bencana alam
+ekstrim.
+>5 tahun sekali
+2 Jarang
+Kemungkinan terjadi rendah
+karena sudah terdapat kontrol
+mitigasi dasar atau riwayat
+kejadian sangat minim.
+2 - 5 tahun sekali
+3 Mungkin
+Memiliki peluang sedang
+untuk terjadi akibat
+kerentanan infrastruktur atau
+prosedur yang belum
+terdokumentasi penuh.
+1 tahun sekali
+4 Sering
+Sering terjadi secara berulang
+pada siklus operasional,
+kalender akademik, atau
+gangguan diluar jam kerja
+reguler.
+Beberapa kali dalam
+setahun
+5 Sangat Sering
+Hampir pasti terjadi secara
+rutin akibat faktor lingkungan
+eksternal maupun ketiadaan
+redundansi otomatis pada
+fasilitas pendukung.
+Bulanan atau
+mingguan
+Nilai Kategori Dampak Deskripsi Dampak Operasional dan
+Layanan TIK
+1 Sangat Rendah
+Gangguan minor yang tidak berdampak pada
+ketersediaan layanan pengguna dan langsung
+teratasi oleh staf teknis pada jam kerja (downtime
+<15 menit).
+2 Rendah
+Penurunan performa (degraded performance) pada
+layanan pendukung non-kritis; tidak ada kehilangan
+data; dapat diselesaikan dalam target waktu
+respons normal hari kerja (<1 jam).
+3 Sedang
+Penghentian sementara pada satu atau beberapa
+aplikasi layanan; menghambat proses perkuliahan
+daring atau administrasi; penanganan tertunda
+apabila terjadi diluar jam kerja/akhir pekan
+(downtime 2 - 8 jam).
+4 Tinggi
+Kelumpuhan mayoritas sistem informasi utama
+kampus (Gerbang ITK, SIAKAD, LMS, SIMKUR,
+Helpdesk); berpotensi merusak perangkat keras
+server atau menghambat jadwal akademik krusial
+(downtime 8 - 24 jam).
+5 Sangat Tinggi
+Kelumpuhan total seluruh fasilitas Pusat Data
+gedung A; kerusakan fisik permanen pada server
+dan NAS; hilangnya data institusi secara masif
+karena belum tersedianya backup eksternal (off-
+site)/DRC; layanan lumpuh > 24 jam hingga
+mengancam reputasi institusi 
+PROCESS
+
+=== SLIDE / HALAMAN 9 ===
+Kode Risiko Aset Terdampak Peristiwa Risiko & Kerentanan
+Eksisting Analisis Dampak OperasionalL  I  Skor
+(LI) 
+R01 Sistem Kelistrikan, UPS, Genset &
+Server On-Premise
+Pemadaman listrik PLN
+berkepanjangan pada akhir pekan
+(weekend) disertai kegagalan
+UPS/Genset. 
+Seluruh 13 unit server on-promise, perangkat
+jaringan, dan AC di Gedung A mati total,
+mengakibatkan kelumpuhan seluruh layanan
+akademik dan administrasi kampus hingga
+listrik/genset berhasil dinyalakan secara
+manual.
+5 4 20
+R02 Server NAS, Salinan Backup & Sistem
+Basis Data
+Kehilangan data permanen akibat
+ketiadaan backup eksternal (off-site)
+dan DRC. 
+Jika terjadi kerusakan fisik katastropik pada
+Ruang A101B atau serangan siber yang
+mengenkripsi penyimpanan lokal, baik data
+produksi maupun seluruh salinan backup di
+NAS akan hilang bersamaan sehingga
+pemulihan data tidak dapat dilakukan.
+4 5 20
+R03 Sistem Pendinginan, Rak/Tray Kabel &
+Server On-Premise
+Kegagalan pendinginan dan
+overheating ruang server. 
+Sirkulasi udara terhambat dan apabila salah
+satu AC Split mengalami gangguan,
+akumulasi panas dari 13 server (total beban
+9.750Watt) akan memicu thermal shutdown
+serta mempercepat kerusakan komponen
+perangkat keras server.
+4 4 16
+R04 Tim Teknis UPA TIK & Organisasi
+Tanggap Darurat
+Keterlambatan respons insiden di luar
+jam kerja (weekend), keterbatasan
+SDM, dan ketiadaan DRP teruji. 
+Insiden krisis yang terjadi pada Jumat malam
+atau hari libur tidak dapat direspons seketika
+karena harus menunggu staf yang bersedia
+on-call menuju ke lokasi (site), sehingga
+memperpanjang durasi downtime layanan
+kampus.
+4 4 16
+R05 Server On-Premise & Aplikasi Akademik
+(Gerbang ITK/SIAKAD)
+Lonjakan beban akses ekstrem
+(overload) pada periode akademik
+krusial (FRS/KRS & input nilai). 
+Portal Gerbang ITK, SIAKAD, dan SIMKUR
+mengalami bottleneck atau down, sehingga
+menghambat proses pengisian KRS
+mahasiswa serta penginputan nilai akhir
+semester oleh dosen.
+4 4 16
+R06 Aplikasi Web, Sistem Basis Data &
+Jaringan Serangan siber (ransomware, malware,
+data breach, atau web defacement). 
+Terganggunya integritas data dan
+ketersediaan layanan informasi kampus,
+risiko kebocoran data akun/akademik civitas,
+serta turunnya reputasi institusi.
+4 4 16
+RISK ASESMENT
+
+=== SLIDE / HALAMAN 10 ===
+Kode Risiko Aset Terdampak Peristiwa Risiko & Kerentanan
+Eksisting Analisis Dampak Operasional L  I  Skor (LI) 
+R07 Ruang Server (A101B) & Seluruh Perangkat TIKKebakaran fisik di dalam ruang
+server.
+Api yang muncul akibat korsleting arus
+pendek di luar jam kerja tidak dapat
+terdeteksi sejak dini maupun dipadamkan
+secara otomatis, sehingga berisiko
+menghanguskan seluruh 13 server dan
+perangkat NAS.
+3 5 15
+R08 Sistem Jaringan Data (Fiber Optik Telkom &
+Starlink)
+Kegagalan serentak jalur utama
+ISP dan keterbatasan kapasitas
+bandwidth failover Starlink.
+Apabila kedua jalur fiber optik Telkom
+mengalami gangguan bersamaan, koneksi
+cadangan Starlink tidak sanggup menopang
+trafik akses ke Gerbang ITK, LMS, dan SIAKAD,
+sehingga layanan sistem informasi tetap tidak
+dapat diakses pengguna.
+3 4 12
+R09 Server On-Premise & Sistem Basis Data
+Kegagalan perangkat keras
+(hardware failure) dan
+kompleksitas multi-basis data. 
+Seluruh aplikasi yang bergantung pada basis
+data (LMS, SIAKAD, SIMKUR, Helpdesk)
+berhenti beroperasi hingga perbaikan
+perangkat atau proses restore data selesai
+dilakukan.
+3 4 12
+R10 Dokumentasi Tata Kelola & Pemeliharaan FasilitasKetiadaan catatan/log
+pemeliharaan rutin dan metrik
+baseline SLA. 
+Gejala penurunan performa komponen
+(seperti kesehatan baterai UPS, fluktuasi
+suhu, atau kapasitas storage) tidak terlacak
+secara historis, sehingga meningkatkan
+potensi kegagalan perangkat secara
+mendadak.
+4 3 12
+R11 Keamanan Akses Fisik Ruang Server (A101B)Akses fisik tanpa izin atau
+kesalahan manusia (human error)
+di ruang server.
+Tidak adanya rekam jejak log akses pintu
+digital secara otomatis serta potensi
+gangguan fisik apabila pengawasan manual
+lengah.
+2 4 8
+R12 Gedung A & Infrastruktur Fisik Kampus Bencana alam (gempa bumi,
+banjir, atau sambaran petir).
+Gangguan fisik berskala besar pada struktur
+gedung atau fasilitas utilitas kampus yang
+menghentikan operasional pusat data.
+1 5 5
+RISK ASESMENT
+
+=== SLIDE / HALAMAN 11 ===
+M A T R I K S  P E N I L A I A N  R I S I K O
+
+=== SLIDE / HALAMAN 12 ===
+S T R A T E G I  M I T I G A S I  R I S I K O :
+P E N G A M A N A N  P R E V E N T I F
+M E P  &  P E M U L I H A N  D R P
+K e l i s t r i k a n :  P e n g a d a a n  p a n e l  A u t o m a t i c  T r a n s f e r  S w i t c h
+( A T S )  m a n d i r i  r u a n g  s e r v e r  d a n  s e n s o r  d a y a  I o T  ( p e r i n g a t a n
+d i n i  T e l e g r a m / W h a t s A p p ) .
+T a t a  U d a r a :  P e n g a d a a n  u n i t  P r e c i s i o n  A i r  C o n d i t i o n i n g  ( P A C )
+b e r t a h a p  ( s u h u  1 8 ° C - 2 7 ° C ,  R H  4 0 % - 6 0 %  A S H R A E  T C  9 . 9 )
+d a n  p e n a t a a n  k o r i d o r  l o r o n g  d i n g i n  ( c o l d  a i s l e  c o n t a i n m e n t )
+t i r a i  P V C .
+K e s e l a m a t a n  F i s i k :  P e n g g a n t i a n  A P A R  b u b u k  k i m i a  d e n g a n
+g a s  p e m a d a m  r a m a h  e l e k t r o n i k  ( C l e a n  A g e n t  F M -
+2 0 0 / N o v e c )  +  s e n s o r  a s p i r a s i  a s a p  V E S D A  d a n  a k s e s  p i n t u
+R F I D / b i o m e t r i k .
+Pengamanan Preventif MEP
+ Strategi Pemulihan & Tata Kelola (NIST SP 800-34)
+A t u r a n  P e n c a d a n g a n  3 - 2 - 1 :  3  s a l i n a n  d a t a ,  2
+m e d i a  b e r b e d a  ( d i s k  l o k a l  &  N A S ) ,  1  s a l i n a n
+t e r e n k r i p s i  d i  l u a r  g e d u n g  ( i n t e g r a s i  c l o u d  /  P u s a t
+D a t a  N a s i o n a l  P D N ) .
+F o r m a l i s a s i  T i m  D R P  ( I n c i d e n t  C o m m a n d e r ,
+N e t w o r k  L e a d ,  S y s t e m / D B A  L e a d ,  H e l p d e s k  L e a d )
+d a n  p e n y u s u n a n  D i s a s t e r  R e c o v e r y  R u n b o o k
+t e k n i s .
+
+=== SLIDE / HALAMAN 13 ===
+No Ruang Lingkup  Rekomendasi Tindakan Teknis & Tata Kelola Target Waktu Implementasi Standar Acuan Penanggung Jawab
+1 Tata Kelola DRP
+Pengesahan Dokumen DRP resmi, penerbitan SK Tim Tanggap
+Darurat, penyusunan Runbook pemulihan, dan pelaksanaan
+simulasi Tabletop Exercise perdana.
+Jangka Pendek (1–3 Bulan) NIST SP 800-34 Rev. 1 &
+SNI 8799-2 Kepala UPA TIK & Tim DRP
+2 Pencadangan Data
+Konfigurasi replikasi pencadangan off-site otomatis terenkripsi
+harian untuk basis data MySQL/MSSQL ke media penyimpanan di
+luar Gedung A.
+Jangka Pendek (1–3 Bulan) NIST SP 800-34 Rev. 1
+(Klausul 3.4) Tim Programmer & DBA
+3 Kelistrikan & Daya
+Integrasi panel ATS ganda mandiri pada ruang server Gedung A,
+instalasi sensor monitoring daya IoT, dan penyusunan SOP
+koordinasi bahan bakar genset Sarpras.
+Jangka Menengah (3–6
+Bulan)
+SNI 8799-1 (Kelistrikan
+Strata 2) Tim Jaringan & Bagian Sarpras
+4 Tata Udara & Panas
+Penataan lorong dingin (cold aisle containment) dengan tirai
+termal PVC serta pemasangan sensor pemantau suhu dan
+kelembaban udara berbasis IoT.
+Jangka Menengah (3–6
+Bulan)
+SNI 8799-1 (Tata Udara
+Strata 2) Tim Jaringan & Teknisi UPA
+5 Proteksi Kebakaran
+Penggantian APAR kimia serbuk kering dengan APAR gas bersih
+(Clean Agent) ramah elektronik dan pemasangan sensor asap
+terintegrasi sirine alarm.
+Jangka Menengah (3–6
+Bulan)
+SNI 8799-1 (Proteksi
+Kebakaran) Kepala UPA TIK & K3 Kampus
+6 Arsitektur Pemulihan
+Pengadaan unit Precision Air Conditioning (PAC) secara bertahap
+serta replikasi sistem komputasi terdistribusi ke Pusat Data
+Nasional (PDN) atau DRC eksternal.
+Jangka Panjang (6–12 Bulan) NIST SP 800-34 & SNI
+8799-1 Rektorat & Kepala UPA TIK
+M A T R I K S  R E N C A N A  A K S I  D A N  R E K O M E N D A S I  P E R B A I K A N
+B E R D A S A R K A N  S T A N D A R  S N I  8 7 9 9  &  N I S T  S P  8 0 0 - 3 4
+
+=== SLIDE / HALAMAN 14 ===
+T H A N K
+Y O U
+

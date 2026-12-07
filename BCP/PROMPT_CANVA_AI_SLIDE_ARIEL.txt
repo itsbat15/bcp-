@@ -1,0 +1,159 @@
+================================================================================
+PROMPT GENERATOR CANVA AI — SLIDE PRESENTASI ETS (BAGIAN ARIEL ITSBAT NURHAQ)
+MATA KULIAH: PERENCANAAN KEBERLANGSUNGAN BISNIS (BCP - SI2514034)
+PROGRAM STUDI SISTEM INFORMASI — INSTITUT TEKNOLOGI KALIMANTAN (ITK)
+================================================================================
+
+[INSTRUKSI UMUM UNTUK CANVA AI / MAGIC DESIGN]
+Peran: Bertindaklah sebagai Desainer Presentasi Korporat dan Akademis Kelas Dunia.
+Tugas: Buat 4 slide presentasi tingkat eksekutif yang modern, rapi, canggih, dan profesional berdasarkan konten teks dan arahan layout di bawah ini.
+Gaya Desain: Clean Tech Academic, Corporate Risk & Governance.
+Palet Warna: 
+- Background Utama : Deep Dark Navy Blue (#0F172A) atau Putih Bersih Minimalis (#F8FAFC)
+- Warna Utama/Aksen: Cyan / Electric Blue (#0EA5E9), Teal (#14B8A6), dan Emerald Green (#10B981)
+- Warna Teks       : Putih Tajam (#FFFFFF) atau Slate Dark (#0F172A) untuk kontras tinggi
+Tipografi: Font Sans-Serif modern dan profesional (seperti Montserrat, Inter, atau Poppins).
+Elemen Visual: Gunakan card/container kotak modern berujung melengkung (rounded cards), tabel matriks data rapi, visual badge status, dan ikon teknologi modern (shield, server, clock, checklist).
+
+--------------------------------------------------------------------------------
+SLIDE 1: COVER PRESENTASI (TITLE SLIDE)
+--------------------------------------------------------------------------------
+[Layout Directive]
+Tata letak simetris di tengah (center-aligned), berwibawa, elegan, dengan aksen garis tipis cyan dan logo institusi di bagian atas.
+
+[Isi Teks Slide]
+BADGE DI ATAS JUDUL:
+[ LAPORAN PROGRES EVALUASI TENGAH SEMESTER (ETS) — SUB-CPMK 1 & SUB-CPMK 2 ]
+
+JUDUL UTAMA (HEADING 1):
+PERENCANAAN KEBERLANGSUNGAN BISNIS DAN INTEGRASI IT DISASTER RECOVERY PLAN PADA PUSAT DATA UPA TIK INSTITUT TEKNOLOGI KALIMANTAN
+
+SUB-JUDUL (HEADING 2):
+Perancangan Kerangka Kerja Business Continuity Plan (BCP) Berbasis Standar Internasional ISO 22301:2019
+
+KONTEN TIM PENYUSUN (KELOMPOK 2):
+• Ariel Itsbat Nurhaq (NIM: 10231018) — [Project Leader & Speaker]
+• Dzakwan Fatih Fadhilah (NIM: 10231034)
+• Muhammad Ariel Rayhan (NIM: 10231058)
+• Raditya Yudianto (NIM: 10231076)
+• Risky Nur Fatimah Bahar (NIM: 10231084)
+
+DOSEN FASILITATOR:
+1. Ir. I Putu Deny Arthawan Sugih Prabowo, S.Kom., M.Eng.
+2. Dian Ari Setia, ST., MBA. (Praktisi)
+
+FOOTER:
+Program Studi Sistem Informasi — Jurusan Ilmu Matematika dan Teknologi Informasi
+Institut Teknologi Kalimantan, Balikpapan | 2026
+
+--------------------------------------------------------------------------------
+SLIDE 2: AGENDA & ALUR PRESENTASI PROGRES ETS (OUTLINE SLIDE)
+--------------------------------------------------------------------------------
+[Layout Directive]
+Tata letak 3 Card Kolom Sejajar (Horizontal 3-Pillar Cards) dengan nomor urut besar (01, 02, 03) dan ikon tema di setiap card.
+
+[Isi Teks Slide]
+JUDUL SLIDE:
+Agenda & Alur Pembahasan Progres BCP (Bab I s.d. Bab III)
+
+SUB-JUDUL:
+Sistematika Dokumen Rencana Keberlangsungan Bisnis Sesuai Panduan Resmi & Standar ISO 22301
+
+KARTU 1 (CARD 01) — BAB I: LATAR BELAKANG & KONTEKS
+Ikon: Building / Network Icon
+• Profil Operasional UPA TIK ITK (13 Server, ~7.400 Pengguna Sivitas)
+• Ruang Lingkup Layanan Kritis & Timeline Pengerjaan BCP (Gantt Chart)
+• Sasaran Strategis BCP & Alokasi Estimasi Anggaran (CapEx vs OpEx)
+
+KARTU 2 (CARD 02) — BAB II: TATA KELOLA & MANAJEMEN KRISIS
+Ikon: Users / Shield Icon
+• Struktur Tim Tanggap Krisis BCP (CMT, Incident Commander, IT DR Team)
+• Matriks Akuntabilitas Peran RACI (Responsible, Accountable, Consulted, Informed)
+• Alur Komunikasi Darurat: Emergency Call Tree & Call-Back Verification
+
+KARTU 3 (CARD 03) — BAB III: ANALISIS RISIKO & PARAMETER BIA
+Ikon: Chart Bar / Calculator Icon
+• Penilaian Risiko Riil: Mini Risk Register (Ancaman PLN, FO Putus, Judol)
+• Identifikasi Vital Business Functions (VBF) & 4 Level Kategori CBP
+• Analisis Dampak Bisnis Kualitatif, Kuantitatif, & Batas Kritis (4-8 Jam)
+• Matriks Parameter Pemulihan Kritis (MTD, RTO, RPO, WRT, MTTR)
+
+FOOTER / HIGHLIGHT NOTE:
+Status Progres: Minggu ke-7 (Capaian 100% Target ETS) — Siap Melanjutkan ke Bab IV (Strategi IT DRP) & Bab V (Testing/Audit)
+
+--------------------------------------------------------------------------------
+SLIDE 3: MATRIKS PARAMETER PEMULIHAN KRITIS (SUB-BAB 3.4)
+--------------------------------------------------------------------------------
+[Layout Directive]
+Split Layout: 
+- 65% Sisi Kiri: Tabel Matriks Parameter 9 Layanan TIK dengan pewarnaan baris bergantian (striped table) dan badge kategori warna (Merah untuk Mission-Critical, Kuning untuk Essential, Biru untuk Necessary, Abu-abu untuk Non-Essential).
+- 35% Sisi Kanan: 2 Kotak Highlight Kontainer untuk Formula Matematis dan Justifikasi Wawancara Lapangan.
+
+[Isi Teks Slide]
+JUDUL SLIDE:
+Matriks Parameter Pemulihan Kritis Layanan TIK (Sub-bab 3.4)
+
+SUB-JUDUL:
+Penetapan Ambang Batas MTD, RTO, RPO, WRT, dan MTTR Berbasis ISO 22301:2019 & Triangulasi Empiris Wawancara
+
+KONTEN TABEL (SISI KIRI):
+Layanan TIK               | Kategori CBP     | MTD    | RTO    | RPO    | WRT    | MTTR Target
+--------------------------+------------------+--------+--------+--------+--------+------------
+Core Network (Intranet/FO)| Mission-Critical | 2 Jam  | 1 Jam  | 0 Jam  | 0.5 Jam| <= 0.5 Jam
+SSO Gerbang ITK (FRS/KRS) | Mission-Critical | 4 Jam  | 2 Jam  | 1 Jam  | 1.0 Jam| <= 1.0 Jam
+LMS ITK (Kuliah & Ujian)  | Mission-Critical | 4 Jam  | 2 Jam  | 2 Jam  | 1.0 Jam| <= 1.0 Jam
+SIMKUR (Penilaian Dosen)  | Essential        | 8 Jam  | 4 Jam  | 2 Jam  | 2.0 Jam| <= 2.0 Jam
+Webmail Resmi (@itk.ac.id)| Essential        | 8 Jam  | 4 Jam  | 4 Jam  | 2.0 Jam| <= 2.0 Jam
+E-Office (Persuratan)     | Necessary        | 24 Jam | 8 Jam  | 6 Jam  | 4.0 Jam| <= 4.0 Jam
+SIM IAT (Tracer Study)    | Necessary        | 24 Jam | 8 Jam  | 12 Jam | 4.0 Jam| <= 4.0 Jam
+Web Profil Program Studi  | Non-Essential    | 48 Jam | 24 Jam | 24 Jam | 4.0 Jam| <= 20.0 Jam
+Helpdesk Layanan Tiket    | Non-Essential    | 48 Jam | 24 Jam | 24 Jam | 4.0 Jam| <= 20.0 Jam
+
+KONTEN SISI KANAN (KOTAK 1 — PEMBUKTIAN FORMULA MATEMATIS):
+Judul Kotak: Validasi Kontinjensi Matematis (Klausul 8.2.2 ISO 22301)
+• Formula 1: RPO <= RTO < MTD
+  Contoh Gerbang ITK: 1 Jam <= 2 Jam < 4 Jam  [TERVALIDASI AMAN DARI KEHANCURAN BISNIS]
+• Formula 2: Downtime Total = MTTR + WRT <= RTO
+  Contoh Gerbang ITK: 1.0 Jam (Teknis) + 1.0 Jam (Verifikasi Data) = 2.0 Jam <= 2.0 Jam [VALID]
+
+KONTEN SISI KANAN (KOTAK 2 — JUSTIFIKASI DATA LAPANGAN):
+Judul Kotak: Konfirmasi Wawancara Kepala UPA TIK (Pak Riska Abdullah)
+• Menyelaraskan kapasitas tim teknis internal (13 staf, 6 programmer) dengan batas toleransi penanganan insiden di kampus (rata-rata 6–12 jam hingga batas atas 24 jam).
+
+--------------------------------------------------------------------------------
+SLIDE 4: KESIMPULAN PROGRES ETS & ROADMAP BAB IV-V
+--------------------------------------------------------------------------------
+[Layout Directive]
+Tata letak 2 Kolom Kontras Sejajar (Side-by-Side Dual Cards):
+- Kolom Kiri: "Capaian Progres ETS (Minggu 1–7)" dengan aksen Checklist Hijau Emerald.
+- Kolom Kanan: "Roadmap Menuju Final UAS (Minggu 8–16)" dengan aksen Panah Biru/Cyan.
+
+[Isi Teks Slide]
+JUDUL SLIDE:
+Kesimpulan Capaian ETS & Rencana Tindak Lanjut (Roadmap)
+
+SUB-JUDUL:
+Transisi Metodologis dari Penilaian Kebutuhan Bisnis (BIA) Menuju Perancangan Teknis IT DRP Data Center A101B
+
+KOLOM KIRI (CARD 1) — CAPAIAN PROGRES ETS (BAB I s.d. BAB III):
+Ikon: Check Circle / Badge
+[✓] Tata Kelola BCP Terstruktur (Bab I & II)
+    Pemetaan profil UPA TIK (13 server, ~7.400 pengguna), pembentukan hirarki tim komando darurat (CMT & Incident Commander), dan penetapan protokol verifikasi call-back.
+[✓] Penilaian Risiko Riil Berbasis Bukti (Bab 3.1)
+    Mini risk register mencakup ancaman riil: padam listrik PLN Balikpapan Utara, kabel FO putus proyek Lab Terpadu, dan serangan defacement judi online.
+[✓] Penguncian Parameter BIA Matematis (Bab 3.2 - 3.4)
+    Klasifikasi 4 kategori CBP dan penguncian matriks RTO, RPO, MTD, dan WRT yang terbukti logis serta memenuhi relasi ketidaksamaan kontinjensi ISO 22301.
+
+KOLOM KANAN (CARD 2) — ROADMAP MENUJU FINAL UAS (BAB IV & BAB V):
+Ikon: Rocket / Roadmap Arrow
+[➔] Bab IV: Strategi Keberlangsungan Bisnis & Integrasi IT DRP
+    - Penyelarasan RTO/RPO dengan arsitektur komputasi pusat data Gedung A101B.
+    - Skenario Cloud Disaster Recovery / pemanfaatan Pusat Data Nasional (PDN).
+    - Penerapan kebijakan backup berjenjang dengan kaidah 3-2-1-1-0.
+[➔] Bab V: Rencana Komunikasi Krisis, Skenario Testing, & Audit
+    - Perancangan simulasi tanggap darurat (Tabletop Exercise & Walkthrough).
+    - Mekanisme audit kepatuhan berkala dan siklus pemeliharaan dokumen (Maintenance Cycle).
+
+FOOTER SLIDE:
+"Kelompok 2 BCP — Siap Melanjutkan ke Sesi Ujian Lisan & Diskusi Tanya Jawab"
+================================================================================

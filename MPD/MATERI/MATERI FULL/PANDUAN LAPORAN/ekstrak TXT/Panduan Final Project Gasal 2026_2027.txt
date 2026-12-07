@@ -1,0 +1,669 @@
+PANDUAN FINAL PROJECT MANAJEMEN PUSAT DATA (SI2514032) – Semester Gasal 2026/2027 
+
+Ir. I Putu Deny A. S. P., M.Eng. 
+
+PANDUAN FINAL PROJECT (SI2514032) 
+
+A.  REFERENSI DAN TARGET KOMPETENSI MATA KULIAH. 
+
+FP-1 
+
+ 
+ 
+ 
+ 
+ 
+ 
+PANDUAN FINAL PROJECT MANAJEMEN PUSAT DATA (SI2514032) – Semester Gasal 2026/2027 
+
+Ir. I Putu Deny A. S. P., M.Eng. 
+
+1. Referensi Utama (U) 
+
+U1. 
+
+Telecommunication  Industry  Association.  2005.  ANSI/TIA-942.  Telecommunication 
+Industry Association. 
+
+U2.  Badan  Standardisasi  Nasional  Republik 
+
+Indonesia.  2023.  SNI  8799.  Badan 
+
+Standardisasi Nasional Republik Indonesia. 
+
+U3. 
+
+I Putu  Deny Arthawan Sugih  Prabowo &  I Nengah Suweden. 2026. Justifikasi  Teknis 
+untuk Desain dan Pengembangan Data Center (Kasus: Sektor Perbankan). ITK Press. 
+
+U4.  K.  Jayaswal.  2026.  Administering  Data  Center:  Servers,  Storage,  and  Voice  Over  IP. 
+
+Wiley Publishing. 
+
+U5. 
+
+I  Putu  Deny  Arthawan  Sugih  Prabowo,  I  Nengah  Suweden,  Adiek  A.  C.  Sudarni, 
+Muchammad  Chandra  Cahyo  Utomo,  Ridho  Mufrih  Jazil,  Yesi  Destri  Seppang,  & 
+Ahmad  Rusdianto  Andarina  Syakbani.  2025.  Technical  Justification  for 
+the 
+Development 
+Center.  DOI: 
+Bank 
+10.5220/0013224500004605. 
+
+Province's  Data 
+
+of  XYZ 
+
+of 
+
+U6. 
+
+I  Putu  Deny  Arthawan  Sugih  Prabowo,  Riska  Kurniyanto  Abdullah,  Yesi  Destri 
+Seppang.  2026.  Rencana  Pemulihan  Bencana  (Disaster  Recovery  Plan)  dan  Justifikasi 
+Teknis UPA TIK Institut Teknologi Kalimantan. EC002026017708 
+
+U7.  H. Taylor. 2023. The Edge Data Center: Building the Connected Future. BEP Press. 
+
+U8. 
+
+S. D. Lowe, J. Green, & D. Davis. 2016. Building a Modern Data Center: Principles and 
+Strategies of Design. 1st Edition. Bluffton: ActualTech Media. 
+
+U9. 
+
+P. Gregory. 2008. IT Disaster Recovery Planning for Dummies. Wiley Publishing. 
+
+2. Referensi Pendukung (P) 
+
+P1. 
+
+Tim  Manajemen  Konstruksi  Proyek  Gedung/Tower  Bank  Pembangunan  Daerah 
+Provinsi XYZ Tahap 2. 2023. Dokumen Justifikasi Teknis – Pekerjaan Jaringan Data/IT 
+dan  Rencana  Data  Center  Gedung  Baru  Kantor  Pusat  Bank  Pembangunan  Daerah 
+
+FP-2 
+
+ 
+ 
+ 
+ 
+ 
+PANDUAN FINAL PROJECT MANAJEMEN PUSAT DATA (SI2514032) – Semester Gasal 2026/2027 
+
+Ir. I Putu Deny A. S. P., M.Eng. 
+
+Provinsi  XYZ  (Terbatas  untuk  Pendidikan/Tidak  Dipublikasikan  untuk  Umum).  Tim 
+Manajemen  Konstruksi  Proyek  Gedung/Tower  Bank  Pembangunan  Daerah  Provinsi 
+XYZ Tahap 2. 
+
+Joseph  B.  Wujek  &  Frank  R.  Dagostino.  2010.  Mechanical  and  Electrical  Systems  in 
+Architecture,  Engineering,  and  Construction.  5th  Edition..Upper  Saddle  River  (New 
+Jersey, USA): Pearson. 
+
+ISO/IEC. 2022. ISO 27001:2022. 
+
+ISO/IEC. 2018. ISO 31000:2018. 
+
+P2. 
+
+P3. 
+
+P4. 
+
+P5.  ASHRAE. 2021. ASHRAE Handbook: Fundamentals. 
+
+P6.  Otoritas  Jasa  Keuangan  Republik  Indonesia.  2020.  Peraturan  Otoritas  Jasa  Keuangan 
+no.  13/POJK.03/2020  tentang  Penerapan  Manajemen  Risiko  dalam  Penggunaan 
+Teknologi Informasi oleh Bank Umum. Otoritas Jasa Keuangan Republik Indonesia. 
+
+P7.  Otoritas  Jasa  Keuangan  Republik  Indonesia.  2021.  Peraturan  Otoritas  Jasa  Keuangan 
+tentang  Penerapan  Manajemen  Risiko  dalam  Penggunaan 
+no.  4/POJK.05/2021 
+Teknologi Informasi oleh Lembaga Jasa Keuangan Non-Bank. Otoritas Jasa Keuangan 
+Republik Indonesia. 
+
+B.  FORMAT FINAL PROJECT MATA KULIAH. 
+
+Luaran: Dokumen Disaster Recovery Plan (DRP) Data Center pada Suatu Kasus Nyata Organisasi. 
+
+1.  HALAMAN JUDUL (COVER). 
+
+2.  LEMBAR PENGESAHAN. → WAJIB ditandatangani oleh asisten mata kuliah sebelum submit. 
+
+3.  DAFTAR ISI, DAFTAR TABEL, DAN DAFTAR GAMBAR. 
+
+4.  BAB 1: PENDAHULUAN. 
+
+● Profil  Organisasi  dan  Lingkup  Layanan  TIK  →  memaparkan  visi,  misi,  dan  tujuan/sasaran 
+strategis organisasi, serta ketergantungan operasional organisasi terhadap TIK (cakupan layanan-
+layanan TIK organisasi). 
+
+● Pemilihan  Taksonomi/Model  Arsitektur  Data  Center  (DC)  →  analisis  komprehensif  dan 
+
+justifikasi pemilihan jenis DC: On-Premise, Colocation, Cloud DC, dan/atau Edge DC. 
+
+● Tujuan  dan  Ruang  Lingkup  Penyusunan  DRP  (Menjelaskan  batasan  penerapan  dokumen  DRP 
+
+pada infrastruktur pusat data organisasi). 
+
+5.  BAB  2:  ACUAN/STANDAR  TEKNIS  TERKAIT  →  DRP  ini  disusun  wajib  mengacu  pada 
+acuan/standar  teknis  terkait  (termasuk  juga  regulasi/dasar  hukum  terkait,  apabila  ada)  yang  tidak 
+hanya terbatas pada ANSI/TIA-942 dan SNI 8799. 
+
+6.  BAB 3: ANALISIS ASET KRITIS DAN MANAJEMEN RISIKO. 
+
+● Inventarisasi  Aset  Infrastruktur  TIK  →  misalnya:  server,  storage  (DAS,  NAS,  SAN),  router, 
+
+switch, dan perangkat pendukung lainnya). 
+
+● Identifikasi  Ancaman  dan  Kerentanan  →  analisis  potensi  disaster  atau  incident  (misalnya: 
+
+bencana alam, kegagalan teknis MEP, human error, serangan siber, dan sebagainya). 
+
+● Matriks  Penilaian  Risiko  (Risk  Assessment)  dan  Strategi  Mitigasi  Pengamanan  →  strategi 
+
+FP-3 
+
+ 
+ 
+ 
+ 
+PANDUAN FINAL PROJECT MANAJEMEN PUSAT DATA (SI2514032) – Semester Gasal 2026/2027 
+
+Ir. I Putu Deny A. S. P., M.Eng. 
+
+pengamanan  dimaksud  ialah  mencakup  strategi  pengamanan  fisik  dan  siber  (tergantung  risiko 
+terkait seperti apa). 
+
+7.  BAB 4: BUSINESS IMPACT ANALYSIS (BIA). 
+
+● Identifikasi  Layanan/Proses  Bisnis  Kritikal  Organisasi  → Misal: Proses Bisnis  Akademik  yang 
+juga mencakup layanan-layanan SIAKAD dan LMS (pada kasus perguruan tinggi), dan sebagainya. 
+
+● Analisis  Dampak  Bisnis  (BIA)  →  terhadap  aspek  finansial,  operasional,  hukum,  reputasi,  dan 
+sebagainya (wajib ingat kembali, apa yang sudah pernah dipelajari pada Mata Kuliah Manajemen 
+Risiko IT). 
+
+● Penetapan  Metrik  Pemulihan  Kritis  →  mencakup  Recovery  Time  Objective  (RTO),  Recovery 
+
+Point Objective (RPO), dan Maximum Tolerable Downtime (MTD). 
+
+8.  BAB 5: DESAIN TEKNIS PADA DATA CENTER. 
+
+● Klasifikasi  Strata/Tier  Data  Center  (DC)  →  mengacu  pada  ANSI/TIA-942  dan  SNI  8799,  juga 
+menjelaskan kondisi “before” (eksisting organisasi) dan kondisi “after” (rencana improvement dari 
+kondisi “before”, termasuk menjelaskan apa dasar justifikasi terkait). 
+
+● Kalkulasi Kapasitas dan Redundansi Sistem MEP/MEPIT pada DC → wajib mencakup: 
+
+➢ Capacity  planning  daya  listrik  dan  skema  redundansi  kelistrikan  ganda  (Dual-Fed  Power → 
+
+UPS, Genset) → sesuai uraian “Bagian/Sub-Bab Klasifikasi Strata/Tier DC”. 
+
+➢ Sistem pendinginan presisi (Precision Air Cooling/PAC, mengacu pada Panduan ASHRAE). 
+
+➢ Sistem proteksi kebakaran (Fire Suppression System, mengacu pada masing-masing NFPA 72, 
+
+NFPA 75, dan NFPA 76). 
+
+➢ Redundansi Jaringan Data/IT → Fault Tolerance & Load Balancing. 
+
+● Strategi  Fasilitas  Pemulihan  (Alternate  Recovery  Site)  →  Hot  Site,  Warm  Site,  Cold  Site,  atau 
+
+Cloud DR) serta Strategi Replikasi Data (Backup & Synchronization Policy). 
+
+9.  BAB 6: STRUKTUR TIM PEMULIHAN BENCANA DAN KOMUNIKASI KRISIS. 
+
+● Struktur Organisasi Tim Pemulihan Bencana (Disaster Recovery atau DR) → misalnya 
+Infrastructure  Team,  Application  Team,  Public 
+
+mencakup:  DR  Team  Leader, 
+Relations/Crisis Team. 
+
+● Matriks  Pohon  Panggilan  (Call  Tree  Structure)  dan  Prosedur  Eskalasi  Kontak 
+
+Darurat. 
+
+● Protokol  Komunikasi  Krisis  →  protokol/prosedur  yang  diterapkan  saat  terjadi  disaster 
+
+atau incident. 
+
+10. BAB 
+
+7: 
+PROCEDURES). 
+
+PROSEDUR  OPERASIONAL 
+
+PEMULIHAN  BENCANA 
+
+(RECOVERY 
+
+● Fase 1: Deteksi, Penilaian Awal (Outage Assessment), dan Deklarasi Kondisi Darurat. 
+
+● Fase  2:  Prosedur  Eksekusi  Pemulihan  Teknis  (Failover)  →  pemulihan  infrastruktur  TIK 
+(Hardware/Network-Level  Recovery)  serta  pemulihan  aplikasi  dan  basis  data  (Application-Level 
+Recovery). 
+
+● Fase  3:  Pemulihan  atau  Normalisasi  Sistem  (Failback/Reconstitution)  →  pengembalian 
+
+operasional sistem ke “kondisi normal” pasca perbaikan/mitigasi telah selesai dilakukan. 
+
+FP-4 
+
+ 
+ 
+ 
+PANDUAN FINAL PROJECT MANAJEMEN PUSAT DATA (SI2514032) – Semester Gasal 2026/2027 
+
+Ir. I Putu Deny A. S. P., M.Eng. 
+
+11. BAB 8: PENGUJIAN, PELATIHAN, DAN PEMELIHARAAN DRP. 
+
+● Strategi  dan  Metode  Pengujian  DRP  →  misalnya  dengan:  Tabletop  Exercise,  Simulation  Test, 
+
+dan/atau Full-Interruption Test. 
+
+● Pelatihan DRP → program pelatihan dan kesadaran bencana bagi staf pengelola data center atau 
+
+direktorat/UPA TIK di organisasi yang menjadi lokus pengerjaan final project ini. 
+
+● Jadwal Pemeliharaan (Maintenance), Evaluasi, dan Audit Berkala Dokumen DRP → mengacu 
+
+pada SNI 8799 (terutama Bagian 3 – SNI 8799 tentang Panduan Audit Pusat Data). 
+
+12. LAMPIRAN-LAMPIRAN  PENDUKUNG  →  (apabila  ada,  menjadi  nilai  plus),  misalnya 
+
+mencakup: 
+
+● Detail  Engineering  Design  (DED)  MEP/MEPIT  Data  Center,  seperti:  sistem  kelistrikan  dan 
+
+jaringan data/IT data center. 
+
+● Data (List) Incident IT. 
+
+● Risk Register. 
+
+● Lembar Checklist Inventarisasi atau Aset Master (Manajemen Aset) Data Center. 
+
+● dan sebagainya. 
+
+C.  MAPPING FINAL PROJECT (DRP) DAN KETERCAPAIAN KOMPETENSI MATA KULIAH. 
+
+Bab Final 
+Project (DRP) 
+
+Sub-CPMK 
+
+Referensi Terkait 
+
+Bab 1 
+
+Bab 2 
+
+Bab 3 
+
+Bab 4 
+
+Bab 5 
+
+Sub-CPMK 1 
+
+Semua referensi. 
+
+Sub-CPMK 1 
+
+Semua referensi (termasuk/terutama U1, U2, P1, P2, 
+P3, P4, dan P5). 
+
+• Sub-CPMK 3. 
+• Sub-CPMK 4. 
+
+• Semua referensi utama. 
+• Referensi pendukung (kasus-kasus umum): P1, P2, 
+
+P3, P4, dan P5. 
+
+• P6 dan P7 (khusus kasus-kasus pada sektor/proyek 
+
+data center perbankan). 
+
+• Sub-CPMK 3. 
+• Sub-CPMK 4. 
+
+• Semua referensi utama. 
+• Referensi pendukung (kasus-kasus umum): P1 dan 
+
+P4. 
+
+• P6 dan P7 (khusus kasus-kasus pada sektor/proyek 
+
+data center perbankan). 
+
+Semua referensi. 
+
+• Sub-CPMK 2. 
+• Sub-CPMK 3. 
+• Sub-CPMK 4. 
+
+FP-5 
+
+ 
+ 
+ 
+ 
+PANDUAN FINAL PROJECT MANAJEMEN PUSAT DATA (SI2514032) – Semester Gasal 2026/2027 
+
+Ir. I Putu Deny A. S. P., M.Eng. 
+
+Bab Final 
+Project (DRP) 
+
+Bab 6 
+
+Bab 7 
+
+Bab 8 
+
+Sub-CPMK 
+
+Referensi Terkait 
+
+• Sub-CPMK 4. 
+• Sub-CPMK 5. 
+
+• Sub-CPMK 4. 
+• Sub-CPMK 5. 
+
+• Sub-CPMK 4. 
+• Sub-CPMK 5. 
+
+• Semua referensi utama. 
+• Referensi pendukung (kasus-kasus umum): P1. 
+• P6 dan P7 (khusus kasus-kasus pada sektor/proyek 
+
+data center perbankan). 
+
+• Semua referensi utama. 
+• Referensi pendukung (kasus-kasus umum): P1. 
+• P6 dan P7 (khusus kasus-kasus pada sektor/proyek 
+
+data center perbankan). 
+
+• Semua referensi utama. 
+• Referensi pendukung (kasus-kasus umum): P1. 
+• P6 dan P7 (khusus kasus-kasus pada sektor/proyek 
+
+data center perbankan). 
+
+D.  KOMPOSISI PENILAIAN LAPORAN/DOKUMEN FINAL PROJECT. 
+
+Komponen Penilaian Final Project 
+
+Bobot Penilaian 
+
+Orisinalitas Karya (Hasil Cek Plagiasi Harus < 10%). 
+
+Kualitas/kelengkapan final project sesuai Panduan Final Project. 
+
+Ketepatan Metodologi Digunakan, termasuk Standar/Acuan Teknis dan 
+Dasar Justifikasi dalam Final Project ini. 
+
+35% 
+
+40% 
+
+25% 
+
+Sesuai penegasan standar kompetensi, terdapat ketentuan terkait pencapaian nilai laporan final project 
+mahasiswa: 
+
+Nilai Final Project 
+
+Syarat & Kriteria Kelayakan Utama 
+
+> 84 (maksimal 100) 
+
+Syarat  Utama:  dokumen  DRP  yang  disusun  memenuhi  standar 
+kualitas tertinggi dan wajib: 
+• Telah dipresentasikan  pada suatu  seminar/conference  internasional 
+bereputasi (misalnya: IEEE, SCOPUS, dsb.), dan memiliki letter of 
+acceptance (LOA) terkait, 
+
+• Diterima  untuk  dipublikasikan  pada  suatu 
+
+jurnal  bereputasi, 
+
+FP-6 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PANDUAN FINAL PROJECT MANAJEMEN PUSAT DATA (SI2514032) – Semester Gasal 2026/2027 
+
+Ir. I Putu Deny A. S. P., M.Eng. 
+
+Nilai Final Project 
+
+Syarat & Kriteria Kelayakan Utama 
+
+77 - 84 
+
+70 – 76,99 
+
+60 – 69,99 
+
+50 – 59,99 
+
+minimal  Jurnal  SINTA  3  (dibuktikan  dengan  LOA  terkait), 
+dan/atau 
+
+• Masuk  secara 
+
+resmi  pada 
+GEMASTIK atau sebagainya. 
+
+finalis  ajang  bergengsi  seperti 
+
+NILAI  MAKSIMAL  diberikan  bagi  kelompok  yang  menyusun 
+dokumen  DRP  dengan  sangat  presisi  (memenuhi  seluruh  komposisi 
+penilaian  final  project),  lengkap,  dan  sukses  defense  di  presentasi 
+progres  final pada Minggu ke-14 dan Minggu ke-15, tetapi TIDAK 
+MEMILIKI  bukti  prestasi  khusus/luaran  eksternal 
+(untuk 
+memenuhi nilai > 84). 
+
+• Hasil Cek Plagiasi Harus > 10%, tetapi masih di bawah 25%, atau 
+• Dokumen  DRP  disusun  dengan  baik,  tetapi  terdapat  kekurangan 
+minor  pada  kalkulasi  redundansi,  analisis  risiko,  atau  penetapan 
+target RTO/RPO. 
+
+• Hasil Cek Plagiasi Harus > 10%, tetapi masih di bawah 25%, serta 
+• Kekurangan  major  pada  kualitas/kelengkapan  final  project  (sesuai 
+Panduan Final Project) dan ketepatan metodologi yang digunakan 
+dalam  final  project  (termasuk  Standar/Acuan  Teknis  dan  Dasar 
+Justifikasi dalam Final Project ini). 
+
+• Hasil Cek Plagiasi Harus ≥ 25%, serta 
+• Dokumen DRP tidak lengkap, tidak memenuhi format dasar, serta 
+kemampuan  defense  buruk  saat  presentasi  progres  final  pada 
+Minggu ke-14 dan Minggu ke-15. 
+
+< 50 
+
+Tidak  mengumpulkan  laporan  akhir  (dokumen  DRP),  terindikasi 
+plagiarism (lebih dari 50%), dan mangkir dari sesi presentasi progres 
+final pada Minggu ke-14 dan Minggu ke-15. 
+
+E.  KOMPOSISI PENILAIAN ASISTENSI DAN PRESENTASI PROGRES FINAL PROJECT. 
+
+Penilaian pada komposisi/komponen penilaian ini merupakan komponen penilaian yang terpisah yang 
+mana masing-masing: 
+
+•  Penilaian Asistensi dan Progres Final Project 
+
+: 15%. 
+
+•  Penilaian Final Submission (Dokumen/Laporan Akhir Final Project) 
+
+: 25%. 
+
+FP-7 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PANDUAN FINAL PROJECT MANAJEMEN PUSAT DATA (SI2514032) – Semester Gasal 2026/2027 
+
+Ir. I Putu Deny A. S. P., M.Eng. 
+
+Komponen Penilaian Asistensi dan 
+Presentasi Final Project 
+
+Keterangan 
+
+Bobot 
+Penilaian 
+
+Progres Awal 
+
+• Progres 
+
+pada 
+
+4  minggu 
+
+15% 
+
+pertama perkuliahan. 
+
+Kontribusi  Aktif  Mahasiswa  dalam 
+Final Project 
+
+Keaktifan dalam Asistensi (Keseriusan 
+Progres/Konsistensi Asistensi 
+
+• Progres  awal  minimal  sudah 
+mendapatkan  mitra 
+final 
+project  secara  pasti  dan  sudah 
+mengurus  surat  ijin  pengerjaan 
+dari 
+final 
+project 
+kampus/fakultas 
+asal 
+dengan  mitra 
+mahasiswa 
+organisasi  yang  menjadi  kasus 
+final project. 
+
+• Walaupun  dikerjakan  secara 
+berkelompok, 
+setiap 
+kelompok  final  project  wajib 
+setiap 
+memiliki  komposisi 
+personil  kelompok  dengan 
+role (peran) dalam pengerjaan 
+final project yang jelas (tidak 
+overlapping). 
+
+• Jika  setiap  kelompok 
+
+final 
+project  memiliki  RACI 
+Model  yang  menjelaskan  role 
+setiap  personil  di 
+internal 
+kelompok  final  project,  ini 
+menjadi nilai plus. 
+
+• Frekuensi 
+kualitas 
+dan 
+bimbingan 
+(logbook 
+rutin 
+asistensi)  dengan  asisten  mata 
+kuliah. 
+
+• Peran  aktif  setiap 
+
+individu 
+dalam  asistensi  final  project 
+menjadi  pertimbangan  utama 
+pada penilaian ini. 
+
+20% 
+
+40% 
+
+• Penilaian 
+
+mutlak  dari 
+kuliah. 
+
+asistensi 
+
+ialah 
+asisten  mata 
+
+Presentasi  Progres  Final  (Minggu  ke-
+14 atau Minggu ke-15) 
+
+Kesiapan  dokumen/laporan  final 
+(DRP)  dan  kualitas 
+project 
+(termasuk 
+argumen/ 
+menjawab 
+kemampuan 
+
+defense 
+
+25% 
+
+FP-8 
+
+ 
+ 
+ 
+PANDUAN FINAL PROJECT MANAJEMEN PUSAT DATA (SI2514032) – Semester Gasal 2026/2027 
+
+Ir. I Putu Deny A. S. P., M.Eng. 
+
+Komponen Penilaian Asistensi dan 
+Presentasi Final Project 
+
+Keterangan 
+
+Bobot 
+Penilaian 
+
+pertanyaan 
+progres). 
+
+saat 
+
+sesi  defens 
+
+FP-9 
+
+ 
+ 
+ 
+ 
+ 
+

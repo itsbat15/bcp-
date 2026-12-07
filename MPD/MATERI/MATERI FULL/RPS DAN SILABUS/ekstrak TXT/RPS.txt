@@ -1,0 +1,1892 @@
+RENCANA PEMBELAJARAN SEMESTER
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Ajaran 2026/2027
+
+No. Dok.
+
+Tgl. Terbit
+
+No. Revisi
+
+Hal.
+
+:
+
+:
+
+:
+
+:
+
+01
+
+01/02/2024
+
+01
+
+1/15
+
+IDENTITAS MATA KULIAH
+
+MATA KULIAH
+
+KODE MATA KULIAH
+
+DOSEN PENGAMPU
+
+SKS
+
+SEMESTER
+
+TANGGAL PENETAPAN
+
+Manajemen Pusat Data
+
+SI2514032
+
+I Putu Deny Arthawan Sugih Prabowo S.Kom., M.Eng.
+
+3
+
+7
+
+23 Agustus 2026
+
+KOORDINATOR MATA KULIAH
+
+RUMPUN MATA KULIAH
+
+KOORDINATOR PROGRAM STUDI
+
+OTORISASI
+
+I Putu Deny Arthawan Sugih Prabowo S.Kom., M.Eng.
+
+Aidil Saputra Kirsan, S.ST., M.Tr.Kom.
+
+Sri Rahayu Natasia, S. Komp., M.Si
+
+CAPAIAN
+PEMBELAJARAN
+LULUSAN
+
+CAPAIAN
+PEMBELAJARAN
+MATAKULIAH
+
+KATEGORI NILAI
+
+CAPAIAN PEMBELAJARAN LULUSAN (CPL) YANG DITITIPKAN PADA MATA KULIAH
+
+CPL-6
+Mampu menghasilkan rekomendasi manajemen dan SI/TI dengan mempertimbangkan keselarasan bisnis dan SI/TI serta mengevaluasi dampak dan
+penggunaannya untuk mencapai tujuan organisasi
+
+CPL-9
+Mampu merancang infrastruktur TI, arsitektur jaringan, layanan fisik dan cloud, serta menganalisa konsep identifikasi, otentikasi, otorisasi akses dalam konteks
+perlindungan data dan informasi
+
+CPMK-1
+Mahasiswa mampu menyusun disaster recovery plan (DRP) data center pada suatu organisasi (C6, A4, P4).
+
+CAPAIAN PEMBELAJARAN MATAKULIAH (CPMK)
+
+No
+
+1
+
+Sikap dan Profesionalisme
+
+Bentuk Penilaian
+
+Persen
+
+25.00%
+
+RENCANA PEMBELAJARAN SEMESTER
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Ajaran 2026/2027
+
+No. Dok.
+
+Tgl. Terbit
+
+No. Revisi
+
+Hal.
+
+:
+
+:
+
+:
+
+:
+
+01
+
+01/02/2024
+
+01
+
+2/15
+
+No
+
+2
+
+3
+
+4
+
+5
+
+Problem/Studi Kasus
+
+Tes / Ujian (Quiz)
+
+Tes / Ujian (UTS)
+
+Proyek
+
+Bentuk Penilaian
+
+Total
+
+Persen
+
+13.00%
+
+2.00%
+
+20.00%
+
+40.00%
+
+100%
+
+DESKRIPSI MATA
+KULIAH
+
+Mata kuliah Manajemen Pusat Data membekali mahasiswa dengan kompetensi utama yakni menganalisis, merancang, dan menyusun dokumen Disaster Recovery
+Plan (DRP) Pusat Data/Data Center di suatu organisasi yang menjadi lokus tugas akhir (final project) mata kuliah ini secara komprehensif, berdasarkan kasus nyata
+organisasi  terkait.  Perkuliahan  ini  menekankan  penguasaan  infrastruktur  MEP/MEPIT,  seperti  sistem  elektrikal,  pendingin  presisi  (PAC),  dan  komunikasi  data/IT
+yang redundan, serta proteksi kebakaran memadai sesuai standar data center yang semestinya, sebagai fondasi fisik vital keberlanjutan operasional serta penentu
+utama  keberhasilan  skenario  pemulihan  bencana.  Pembahasan  dalam  mata  kuliah  ini  juga  diselaraskan  dengan  standar/acuan  teknis  utama  yakni ANSI/TIA-942
+dan  SNI  8799,  serta  standar/acuan  teknis  lain  yang  terkait  dengan  desain  dan  manajemen  data  center,  serta  didukung  materi/bahan  kajian  tentang  capacity
+planning,  taksonomi  arsitektur  pusat  data  (On-Premise,  Cloud,  Edge  Data  Center),  manajemen  risiko  dan  K3,  keamanan  cyber/IT,  serta  SOP  operasional  dalam
+manajemen data center.
+
+BAHAN KAJIAN
+
+1. Fungsi/Peran Vital Data Center Bagi Suatu Organisasi.
+
+2. Perhitungan Tingkat Availability/Redundansi Infrastruktur Data Center (Berdasarkan Tingkatan/Tier Data Center yang Mengacu pada ANSI/TIA-942 dan SNI
+8799).
+
+3. Komponen-Komponen Vital MEP/MEPIT dalam Manajemen Data Center.
+
+4. Kesesuaian Desain Data Center (Mengacu pada ANSI/TIA-942, SNI 8799, serta Referensi/Standar Teknis Terkait Lainnya).
+
+5. Manajemen Risiko dan Keamanan pada Data Center Organisasi (termasuk SOP/prosedur terkait).
+
+6. Manajemen Aset Data Center
+
+7. Disaster Recovery Management (DRM) pada Data Center
+
+8. Ragam Teknologi Storage (Storage Requirements) pada Data Center.
+
+9. Capacity Planning, Fault Tolerance, & Load Balancing.
+
+RENCANA PEMBELAJARAN SEMESTER
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Ajaran 2026/2027
+
+No. Dok.
+
+Tgl. Terbit
+
+No. Revisi
+
+Hal.
+
+:
+
+:
+
+:
+
+:
+
+01
+
+01/02/2024
+
+01
+
+3/15
+
+10. Perbedaan Masing-Masing Tipe Data Center: Colocation, On-Premise, Cloud, dan Edge Data Center.
+
+11. Ragam Acuan/Referensi/Standar Teknis berkaitan dengan Desain dan Manajemen Data Center.
+
+12. Konsep Tier (Tingkatan/Level) pada Data Center.
+
+13. Kuliah Tamu/Sharing Session Bersama Praktisi Berpengalaman di Bidang Terkait
+
+PUSTAKA
+
+Referensi PPM Pengampu
+
+1. I Putu Deny Arthawan Sugih Prabowo, I Nengah Suweden, Adiek A. C. Sudarni, Muchammad Chandra Cahyo Utomo, Ridho Mufrih Jazil, Yesi Destri
+Seppang, Ahmad Rusdianto Andarina Syakbani(2025).Technical Justification for the Development of Bank of XYZ Province's Data
+Center.10.5220/0013224500004605
+
+2. I Putu Deny Arthawan Sugih Prabowo, Riska Kurniyanto Abdullah, Yesi Destri Seppang(2026).Rencana Pemulihan Bencana (Disaster Recovery Plan) dan
+Justifikasi Teknis UPA TIK Institut Teknologi Kalimantan.EC002026017708
+
+Utama
+
+1. I Putu Deny Arthawan Sugih Prabowo & I Nengah Suweden(2026).Justifikasi Teknis untuk Desain dan Pengembangan Data Center (Kasus: Sektor
+Perbankan).ITK Press
+
+2. K. Jayaswal(2026).Administering Data Center: Servers, Storage, and Voice Over IP.Wiley Publishing
+
+3. H. Taylor(2023).The Edge Data Center: Building the Connected Future..BEP Press
+
+4. S. D. Lowe, J. Green, & D. Davis.(2016).Building a Modern Data Center: Principles and Strategies of Design. 1st Edition.Bluffton: ActualTech Media.
+
+5. Badan Standardisasi Nasional Republik Indonesia.(2023).SNI 8799.Badan Standardisasi Nasional Republik Indonesia
+
+6. Telecommunication Industry Association.(2005).ANSI/TIA-942.Telecommunication Industry Association.
+
+7. P. Gregory.(2008).IT Disaster Recovery Planning for Dummies.Wiley Publishing.
+
+1. ISO/IEC(2022).ISO 27001:2022..ISO/IEC
+
+Pendukung
+
+RENCANA PEMBELAJARAN SEMESTER
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Ajaran 2026/2027
+
+No. Dok.
+
+Tgl. Terbit
+
+No. Revisi
+
+Hal.
+
+:
+
+:
+
+:
+
+:
+
+01
+
+01/02/2024
+
+01
+
+4/15
+
+2. ISO/IEC(2018).ISO 31000:2018..ISO/IEC
+
+3. Joseph B. Wujek & Frank R. Dagostino.(2010).Mechanical and Electrical Systems in Architecture, Engineering, and Construction. 5th Edition..Upper Saddle
+River (New Jersey, USA): Pearson
+
+4. ASHRAE(2021).ASHRAE Handbook: Fundamentals..ASHRAE
+
+5. Tim Manajemen Konstruksi Proyek Gedung/Tower Bank Pembangunan Daerah Provinsi XYZ Tahap 2(2023).Dokumen Justifikasi Teknis – Pekerjaan Jaringan
+Data/IT dan Rencana Data Center Gedung Baru Kantor Pusat Bank Pembangunan Daerah Provinsi XYZ (Terbatas untuk Pendidikan/Tidak Dipublikasikan untuk
+Umum).Tim Manajemen Konstruksi Proyek Gedung/Tower Bank Pembangunan Daerah Provinsi XYZ Tahap 2
+
+6. Otoritas Jasa Keuangan Republik Indonesia.(2020).Peraturan Otoritas Jasa Keuangan no. 13/POJK.03/2020 tentang Penerapan Manajemen Risiko Dalam
+Penggunaan Teknologi Informasi oleh Bank Umum..Otoritas Jasa Keuangan Republik Indonesia.
+
+7. Otoritas Jasa Keuangan Republik Indonesia.(2021).Peraturan Otoritas Jasa Keuangan no. 4/POJK.05/2021 tentang Penerapan Manajemen Risiko dalam
+Penggunaan Teknologi Informasi oleh Lembaga Jasa Keuangan Non-Bank..Otoritas Jasa Keuangan Republik Indonesia.
+
+Jenis Beban Belajar
+
+Jenis Waktu
+
+Nilai
+
+BEBAN BELAJAR
+
+Tatap Muka
+
+Tugas
+
+Belajar Mandiri
+
+Jam
+
+Jam
+
+Jam
+
+40.00
+
+48.00
+
+47.00
+
+RENCANA PEMBELAJARAN SEMESTER
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Ajaran 2026/2027
+
+No. Dok.
+
+Tgl. Terbit
+
+No. Revisi
+
+Hal.
+
+:
+
+:
+
+:
+
+:
+
+01
+
+01/02/2024
+
+01
+
+5/15
+
+PETA KONSEP
+
+RENCANA PEMBELAJARAN SEMESTER
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Ajaran 2026/2027
+
+PETA KOMPETENSI
+
+No. Dok.
+
+Tgl. Terbit
+
+No. Revisi
+
+Hal.
+
+:
+
+:
+
+:
+
+:
+
+01
+
+01/02/2024
+
+01
+
+6/15
+
+RENCANA PEMBELAJARAN SEMESTER
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Ajaran 2026/2027
+
+MINGGU PERKULIAHAN
+
+No. Dok.
+
+Tgl. Terbit
+
+No. Revisi
+
+Hal.
+
+:
+
+:
+
+:
+
+:
+
+01
+
+01/02/2024
+
+01
+
+7/15
+
+RENCANA MATERI
+
+RENCANA KEGIATAN
+
+RENCANA PENILAIAN
+
+MINGGU
+
+SUB CPMK
+
+INDIKATOR
+
+BENTUK
+KEGIATAN
+
+METODE
+PEMBELAJARAN
+
+JENIS
+KEGIATAN
+
+DURASI
+
+INSTRUMENT
+PENILAIAN
+
+BOBOT
+
+KATEGORI
+NILAI
+
+BENTUK
+PENILAIAN
+
+CPMK-1
+
+Sub-CPMK-1:  Mahasiswa
+mampu 
+menjelaskan
+konsep  fundamental  data
+termasuk
+center, 
+fungsi/peran 
+vital  data
+center  pada  organisasi
+serta 
+ragam
+acuan/referensi/standar
+teknis  berkaitan  dengan
+desain  dan  manajemen
+data 
+(terutama
+ANSI/TIA-942  dan  SNI
+8799).
+
+center 
+
+1-3
+
+Ketepatan uraian/penjelasan yang
+berkaitan dengan materi-materi
+pembelajaran dalam Konsep
+Fundamental Data Center.
+
+Fungsi/Peran Vital Data
+Center Bagi Suatu
+Organisasi.
+Ragam
+Acuan/Referensi/Standar
+Teknis berkaitan dengan
+Desain dan Manajemen
+Data Center.
+Konsep Tier
+(Tingkatan/Level) pada
+Data Center.
+Ragam Teknologi
+Storage (Storage
+Requirements) pada
+Data Center.
+Capacity Planning, Fault
+Tolerance, & Load
+Balancing.
+Perbedaan Masing-
+Masing Tipe Data Center:
+Colocation, On-Premise,
+Cloud, dan Edge Data
+Center.
+
+Kegiatan
+Belajar
+Terbimbing
+
+Kuliah
+
+Tatap Muka
+
+405.00
+Menit
+
+Keaktifan dan
+Kontribusi
+Mahasiswa
+(termasuk
+Kehadiran di
+Kelas/Diskusi
+Kelompok)
+
+2.00%
+
+Sikap dan
+Profesionalisme
+
+Performa
+
+Kegiatan
+Penugasan
+Terstruktur
+
+Pembelajaran
+Berbasis Proyek
+
+Proyek
+
+450.00
+menit
+
+Tugas
+Harian/Diskusi
+Kelompok
+
+2.00%
+
+Problem/Studi
+Kasus
+
+Presentasi
+
+Kegiatan
+Mandiri
+
+Kegiatan Mandiri
+lainnya
+
+Mandiri
+
+507.00
+menit
+
+Kegiatan
+Penugasan
+Terstruktur
+
+Pembelajaran
+Kolaboratif
+
+Kolaboratif
+
+163.00
+menit
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+RENCANA PEMBELAJARAN SEMESTER
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Ajaran 2026/2027
+
+No. Dok.
+
+Tgl. Terbit
+
+No. Revisi
+
+Hal.
+
+:
+
+:
+
+:
+
+:
+
+01
+
+01/02/2024
+
+01
+
+8/15
+
+RENCANA MATERI
+
+RENCANA KEGIATAN
+
+RENCANA PENILAIAN
+
+MINGGU
+
+SUB CPMK
+
+INDIKATOR
+
+BENTUK
+KEGIATAN
+
+METODE
+PEMBELAJARAN
+
+JENIS
+KEGIATAN
+
+DURASI
+
+INSTRUMENT
+PENILAIAN
+
+BOBOT
+
+KATEGORI
+NILAI
+
+BENTUK
+PENILAIAN
+
+CPMK-1
+
+mampu
+tingkat
+
+Sub-CPMK-2:
+Mahasiswa 
+menghitung 
+availability/redundansi
+infrastruktur data center
+berdasarkan
+data
+tingkatan/tier 
+center  yang  mengacu
+pada ANSI/TIA-942 dan
+SNI 8799.
+
+4-5
+
+Ketepatan perhitungan tingkat
+availability/redundansi
+infrastruktur data center
+berdasarkan tingkatan/tier data
+center yang mengacu pada
+ANSI/TIA-942 dan SNI 8799.
+
+Perhitungan Tingkat
+Availability/Redundansi
+Infrastruktur Data
+Center (Berdasarkan
+Tingkatan/Tier Data
+Center yang Mengacu
+pada ANSI/TIA-942 dan
+SNI 8799).
+
+Kegiatan
+Belajar
+Terbimbing
+
+Kegiatan
+Penugasan
+Terstruktur
+
+Kuliah
+
+Tatap Muka
+
+Pembelajaran
+Kolaboratif
+
+Kolaboratif
+
+270.00
+Menit
+
+180.00
+menit
+
+Diskusi Kasus
+Berkelompok/Latihan
+Soal
+
+2.00%
+
+Problem/Studi
+Kasus
+
+Portofolio
+
+Pre-Test/Post-Test
+
+2.00%
+
+Tes / Ujian
+(Quiz)
+
+Portofolio
+
+Kegiatan
+Mandiri
+
+Kegiatan Mandiri
+lainnya
+
+Mandiri
+
+338.00
+menit
+
+Keaktifan dan
+Kontribusi
+Mahasiswa
+(termasuk Kehadiran
+di Kelas/Diskusi
+Kelompok)
+
+2.00%
+
+Sikap dan
+Profesionalisme
+
+Performa
+
+Kegiatan
+Penugasan
+Terstruktur
+
+Pembelajaran
+Berbasis Proyek
+
+Proyek
+
+338.00
+menit
+
+-
+
+-
+
+-
+
+-
+
+MINGGU
+
+6-8
+
+RENCANA PEMBELAJARAN SEMESTER
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Ajaran 2026/2027
+
+No. Dok.
+
+Tgl. Terbit
+
+No. Revisi
+
+Hal.
+
+:
+
+:
+
+:
+
+:
+
+01
+
+01/02/2024
+
+01
+
+9/15
+
+RENCANA MATERI
+
+RENCANA KEGIATAN
+
+RENCANA PENILAIAN
+
+SUB CPMK
+
+INDIKATOR
+
+BENTUK
+KEGIATAN
+
+METODE
+PEMBELAJARAN
+
+JENIS
+KEGIATAN
+
+DURASI
+
+INSTRUMENT
+PENILAIAN
+
+BOBOT
+
+KATEGORI
+NILAI
+
+BENTUK
+PENILAIAN
+
+CPMK-1
+
+Mahasiswa
+Sub-CPMK-3: 
+menganalisis
+mampu 
+integrasi 
+komponen-
+komponen  vital  MEP/MEPIT
+data
+dalam  manajemen 
+center 
+menilai
+kesesuaian 
+teknis  dalam
+desain  data  center  yang
+mengacu  pada  ANSI/TIA-
+serta
+942,  SNI 
+referensi/acuan/standar
+teknis terkait yang lain (C4).
+
+8799, 
+
+serta 
+
+Analisis yang kritis tentang
+integrasi komponen-komponen
+vital MEP/MEPIT dalam
+manajemen data center dan
+kesesuaian teknis dalam desain
+data center, mengacu pada
+ANSI/TIA-942, SNI 8799, serta
+referensi/acuan/standar teknis
+terkait yang lain.
+
+Komponen-Komponen
+Vital MEP/MEPIT
+dalam Manajemen
+Data Center.
+Kesesuaian Desain
+Data Center
+(Mengacu pada
+ANSI/TIA-942, SNI
+8799, serta
+Referensi/Standar
+Teknis Terkait
+Lainnya).
+Kuliah Tamu/Sharing
+Session Bersama
+Praktisi
+Berpengalaman di
+Bidang Terkait
+
+Kegiatan
+Belajar
+Terbimbing
+
+Kegiatan
+Belajar
+Terbimbing
+
+Kegiatan
+Belajar
+Terbimbing
+
+Kegiatan
+Penugasan
+Terstruktur
+
+Diskusi Kelompok
+
+Tatap Muka
+
+Lainnya
+
+Tatap Muka
+
+Presentasi
+Mahasiswa
+
+Tatap Muka
+
+Pembelajaran
+Kolaboratif
+
+Kolaboratif
+
+Kegiatan
+Mandiri
+
+Kegiatan Mandiri
+lainnya
+
+Mandiri
+
+135.00
+Menit
+
+180.00
+menit
+
+135.00
+menit
+
+520.00
+menit
+
+507.00
+menit
+
+Tugas,
+Kehadiran, dan
+Keaktifan saat
+Sesi Kuliah
+Tamu Praktisi
+
+Keaktifan dan
+Kontribusi
+Mahasiswa
+(termasuk
+Kehadiran di
+Kelas/Diskusi
+Kelompok)
+
+Tugas Diskusi
+dan Presentasi
+Kelompok
+
+15.00%
+
+Sikap dan
+Profesionalisme
+
+Performa
+
+2.00%
+
+Sikap dan
+Profesionalisme
+
+Performa
+
+3.00%
+
+Problem/Studi
+Kasus
+
+Presentasi
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+RENCANA PEMBELAJARAN SEMESTER
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Ajaran 2026/2027
+
+No. Dok.
+
+Tgl. Terbit
+
+No. Revisi
+
+Hal.
+
+:
+
+:
+
+:
+
+:
+
+01
+
+01/02/2024
+
+01
+
+10/15
+
+RENCANA MATERI
+
+RENCANA KEGIATAN
+
+RENCANA PENILAIAN
+
+MINGGU
+
+SUB CPMK
+
+INDIKATOR
+
+BENTUK
+KEGIATAN
+
+METODE
+PEMBELAJARAN
+
+JENIS
+KEGIATAN
+
+DURASI
+
+INSTRUMENT
+PENILAIAN
+
+BOBOT
+
+KATEGORI
+NILAI
+
+BENTUK
+PENILAIAN
+
+CPMK-1
+
+Sub-CPMK-3:  Mahasiswa
+menganalisis
+mampu 
+komponen-
+integrasi 
+vital
+komponen 
+MEP/MEPIT 
+dalam
+manajemen  data  center
+serta  menilai  kesesuaian
+teknis  dalam  desain  data
+center  yang  mengacu  pada
+ANSI/TIA-942,  SNI  8799,
+serta
+referensi/acuan/standar
+teknis terkait yang lain (C4).
+
+9
+
+Ketercapaian kompetensi-
+kompetensi yang telah dipelajari
+melalui bahan kajian/materi dari
+minggu ke-1 hingga minggu ke-8
+perkuliahan.
+
+Fungsi/Peran Vital Data
+Center Bagi Suatu
+Organisasi.
+Perhitungan Tingkat
+Availability/Redundansi
+Infrastruktur Data Center
+(Berdasarkan
+Tingkatan/Tier Data
+Center yang Mengacu
+pada ANSI/TIA-942 dan
+SNI 8799).
+Komponen-Komponen
+Vital MEP/MEPIT dalam
+Manajemen Data Center.
+Kesesuaian Desain Data
+Center (Mengacu pada
+ANSI/TIA-942, SNI 8799,
+serta Referensi/Standar
+Teknis Terkait Lainnya).
+Ragam Teknologi Storage
+(Storage Requirements)
+pada Data Center.
+Capacity Planning, Fault
+Tolerance, & Load
+Balancing.
+Perbedaan Masing-
+Masing Tipe Data Center:
+Colocation, On-Premise,
+Cloud, dan Edge Data
+Center.
+Ragam
+Acuan/Referensi/Standar
+Teknis berkaitan dengan
+Desain dan Manajemen
+Data Center.
+Konsep Tier
+(Tingkatan/Level) pada
+Data Center.
+
+Kegiatan
+Belajar
+Terbimbing
+
+Ujian
+
+Tatap Muka
+
+150.00
+Menit
+
+Evaluasi/Ujian
+Tengah
+Semester
+
+20.00%
+
+Tes / Ujian
+(UTS)
+
+Ujian Tulis
+
+Kegiatan
+Penugasan
+Terstruktur
+
+Pembelajaran
+Berbasis Proyek
+
+Proyek
+
+200.00
+menit
+
+Kegiatan
+Mandiri
+
+Literature Review
+
+Mandiri
+
+169.00
+menit
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+RENCANA PEMBELAJARAN SEMESTER
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Ajaran 2026/2027
+
+No. Dok.
+
+Tgl. Terbit
+
+No. Revisi
+
+Hal.
+
+:
+
+:
+
+:
+
+:
+
+01
+
+01/02/2024
+
+01
+
+11/15
+
+MINGGU
+
+10-11
+
+RENCANA MATERI
+
+RENCANA KEGIATAN
+
+RENCANA PENILAIAN
+
+SUB CPMK
+
+INDIKATOR
+
+BENTUK
+KEGIATAN
+
+METODE
+PEMBELAJARAN
+
+JENIS
+KEGIATAN
+
+DURASI
+
+INSTRUMENT
+PENILAIAN
+
+BOBOT
+
+KATEGORI
+NILAI
+
+BENTUK
+PENILAIAN
+
+CPMK-1
+
+ancaman 
+siber, 
+
+Mahasiswa
+Sub-CPMK-4: 
+mampu  menganalisis  potensi
+risiko 
+(ISO
+operasional 
+31000),  penerapan  K3  (ISO
+fisik
+45001), 
+serta
+maupun 
+kebutuhan
+merumuskan 
+manajemen  aset  data  center
+(termasuk  server 
+fisik  dan
+server  virtual)  dan  SOP  tata
+kelola  &  manajemen  data
+center  pada  suatu  organisasi
+acuan/standar
+berdasarkan 
+teknis 
+terkait,
+termasuk/terutama SNI 8799.
+
+Kualitas hasil analisis
+yang kritis terkait aspek-
+aspek terkait.
+
+Manajemen
+Risiko dan
+Keamanan
+pada Data
+Center
+Organisasi
+(termasuk
+SOP/prosedur
+terkait).
+Manajemen
+Aset Data
+Center
+
+Kegiatan
+Penugasan
+Terstruktur
+
+Kegiatan
+Penugasan
+Terstruktur
+
+Pembelajaran
+Berbasis Kasus
+
+Studi Kasus
+
+180.00
+Menit
+
+Pembelajaran
+Berbasis Proyek
+
+Proyek
+
+188.00
+menit
+
+Keaktifan dan
+Kontribusi Mahasiswa
+(termasuk Kehadiran di
+Kelas/Diskusi
+Kelompok)
+
+Pemaparan Hasil
+Kuliah
+Lapangan/Pengamatan
+Kasus Nyata
+
+2.00%
+
+Sikap dan
+Profesionalisme
+
+Performa
+
+3.00%
+
+Problem/Studi
+Kasus
+
+Presentasi
+
+Kegiatan
+Mandiri
+
+Kegiatan Mandiri
+lainnya
+
+Mandiri
+
+340.00
+menit
+
+Kegiatan
+Belajar
+Terbimbing
+
+Presentasi
+Mahasiswa
+
+Tatap Muka
+
+135.00
+menit
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+RENCANA PEMBELAJARAN SEMESTER
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Ajaran 2026/2027
+
+No. Dok.
+
+Tgl. Terbit
+
+No. Revisi
+
+Hal.
+
+:
+
+:
+
+:
+
+:
+
+01
+
+01/02/2024
+
+01
+
+12/15
+
+RENCANA MATERI
+
+RENCANA KEGIATAN
+
+RENCANA PENILAIAN
+
+MINGGU
+
+SUB CPMK
+
+INDIKATOR
+
+BENTUK
+KEGIATAN
+
+METODE
+PEMBELAJARAN
+
+JENIS
+KEGIATAN
+
+DURASI
+
+INSTRUMENT
+PENILAIAN
+
+BOBOT
+
+KATEGORI
+NILAI
+
+BENTUK
+PENILAIAN
+
+CPMK-1
+
+Sub-CPMK-5: 
+Mahasiswa
+mampu mengevaluasi disaster
+recovery  (DR)  management
+dalam manajemen data center
+pada suatu organisasi.
+
+12-15
+
+Kualitas hasil evaluasi kondisi
+eksisting penerapan DR
+management pada suatu
+organisasi.
+
+Disaster Recovery
+Management (DRM)
+pada Data Center
+
+Kegiatan
+Penugasan
+Terstruktur
+
+Pembelajaran
+Berbasis Proyek
+
+Proyek
+
+700.25
+Menit
+
+Keaktifan dan
+Kontribusi
+Mahasiswa
+(termasuk
+Kehadiran di
+Kelas/Diskusi
+Kelompok)
+
+2.00%
+
+Sikap dan
+Profesionalisme
+
+Performa
+
+Kegiatan
+Mandiri
+
+Kegiatan Mandiri
+lainnya
+
+Mandiri
+
+680.00
+menit
+
+Tugas
+Berkelompok
+
+3.00%
+
+Problem/Studi
+Kasus
+
+Portofolio
+
+Kegiatan
+Belajar
+Terbimbing
+
+Kegiatan
+Belajar
+Terbimbing
+
+Ujian
+
+Tatap Muka
+
+Diskusi Kelompok
+
+Tatap Muka
+
+420.00
+menit
+
+135.00
+menit
+
+Penilaian
+Progres Final
+Project Mata
+Kuliah
+
+15.00%
+
+Proyek
+
+Proyek
+
+-
+
+-
+
+-
+
+-
+
+RENCANA PEMBELAJARAN SEMESTER
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Ajaran 2026/2027
+
+No. Dok.
+
+Tgl. Terbit
+
+No. Revisi
+
+Hal.
+
+:
+
+:
+
+:
+
+:
+
+01
+
+01/02/2024
+
+01
+
+13/15
+
+RENCANA MATERI
+
+RENCANA KEGIATAN
+
+RENCANA PENILAIAN
+
+MINGGU
+
+SUB CPMK
+
+INDIKATOR
+
+BENTUK
+KEGIATAN
+
+METODE
+PEMBELAJARAN
+
+JENIS
+KEGIATAN
+
+DURASI
+
+INSTRUMENT
+PENILAIAN
+
+BOBOT
+
+KATEGORI
+NILAI
+
+BENTUK
+PENILAIAN
+
+CPMK-1
+
+Sub-CPMK-5:
+Mahasiswa  mampu
+mengevaluasi
+disaster 
+recovery
+(DR)  management
+dalam  manajemen
+data 
+center  pada
+suatu organisasi.
+
+16
+
+Kesesuaian Luaran Akhir dari Mata Kuliah
+Manajemen Pusat Data (DRP Versi Final),
+mengacu pada panduan pengerjaan final
+project terkait.
+
+Fungsi/Peran Vital Data Center
+Bagi Suatu Organisasi.
+Perhitungan Tingkat
+Availability/Redundansi
+Infrastruktur Data Center
+(Berdasarkan Tingkatan/Tier
+Data Center yang Mengacu
+pada ANSI/TIA-942 dan SNI
+8799).
+Komponen-Komponen Vital
+MEP/MEPIT dalam Manajemen
+Data Center.
+Kesesuaian Desain Data Center
+(Mengacu pada ANSI/TIA-942,
+SNI 8799, serta
+Referensi/Standar Teknis Terkait
+Lainnya).
+Ragam Teknologi Storage
+(Storage Requirements) pada
+Data Center.
+Disaster Recovery Management
+(DRM) pada Data Center
+Manajemen Aset Data Center
+Manajemen Risiko dan
+Keamanan pada Data Center
+Organisasi (termasuk
+SOP/prosedur terkait).
+Capacity Planning, Fault
+Tolerance, & Load Balancing.
+Perbedaan Masing-Masing Tipe
+Data Center: Colocation, On-
+Premise, Cloud, dan Edge Data
+Center.
+Ragam
+Acuan/Referensi/Standar Teknis
+berkaitan dengan Desain dan
+Manajemen Data Center.
+Konsep Tier (Tingkatan/Level)
+pada Data Center.
+
+Kegiatan
+Penugasan
+Terstruktur
+
+Pembelajaran
+Berbasis Proyek
+
+Proyek
+
+506.25
+Menit
+
+Final Project
+Mata Kuliah
+(Versi Akhir
+Dokumen)
+
+25.00%
+
+Proyek
+
+Portofolio
+
+Kegiatan
+Mandiri
+
+Kegiatan Mandiri
+lainnya
+
+Mandiri
+
+168.50
+menit
+
+-
+
+-
+
+-
+
+-
+
+RENCANA PEMBELAJARAN SEMESTER
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Ajaran 2026/2027
+
+KOMPOSISI EVALUASI
+
+No. Dok.
+
+Tgl. Terbit
+
+No. Revisi
+
+Hal.
+
+:
+
+:
+
+:
+
+:
+
+01
+
+01/02/2024
+
+01
+
+14/15
+
+SKALA PENIALAIAN
+
+Nilai Angka
+
+Nilai Huruf
+
+Nilai Numerik
+
+Sebutan
+
+86 ≤ Nilai Angka = 100
+
+76 ≤ Nilai Angka < 86
+
+66 ≤ Nilai Angka < 76
+
+56 ≤ Nilai Angka < 66
+
+51 ≤ Nilai Angka < 56
+
+41 ≤ Nilai Angka < 51
+
+0 = Nilai Angka < 41
+
+A
+
+AB
+
+B
+
+BC
+
+C
+
+D
+
+E
+
+4.00
+
+3.50
+
+3.00
+
+2.50
+
+2.00
+
+1.00
+
+0.00
+
+Luar Biasa
+
+Sangat Memuaskan
+
+Memuaskan
+
+Cukup Memuaskan
+
+Cukup
+
+Perlu Belajar
+
+Perlu Belajar
+
+KONTRAK KULIAH
+
+1. Mahasiswa wajib mengikuti peraturan dan etika yang berlaku di Institut Teknologi Kalimantan
+
+2. Mahasiswa wajib mengikuti rencana pembelajaran dan hadir pada jadwal yang ditentukan
+
+3. Mahasiswa wajib menjaga konduktivitas kelas selama aktivitas pembelajaran berlangsung
+
+4. Mahasiswa wajib menjaga fokus pada mata kuliah yang sedang diikuti dan tidak mengerjakan aktivitas lain
+
+5. Mahasiswa dipersilahkan mengajukan izin tidak mengikuti kelas dengan alasan dan bukti yang wajar, seperti: bukti kondisi kesehatan (bed rest / rawat inap), kondisi darurat lokal atau
+nasional, meninggalnya keluarga (ayah, ibu, adik, atau kakak kandung/angkat), dan surat izin resmi minimal pada tingkat program studi.
+
+6. Mahasiswa dipersilahkan meminum minuman yang sehat selama perkuliahan selama tidak mengganggu berjalannya kelas.
+
+7. Mahasiswa tidak diijinkan makan makanan ringan maupun berat tanpa izin dari pengampu.
+
+RENCANA PEMBELAJARAN SEMESTER
+PROGRAM STUDI SISTEM INFORMASI
+Tahun Ajaran 2026/2027
+
+No. Dok.
+
+Tgl. Terbit
+
+No. Revisi
+
+Hal.
+
+:
+
+:
+
+:
+
+:
+
+01
+
+01/02/2024
+
+01
+
+15/15
+
+8. Mahasiswa tidak memenuhi kehadiran sebanyak 62,5% diakhir perkuliahan dinyatakan tidak lulus/mendapat nilai akhir maksimal D (nilai maksimal 30) di seluruh komponen penilaian.
+
+9. Mahasiswa datang lebih dari 45 menit setelah waktu perkuliahan dimulai dianggap tidak menghadiri perkuliahan.
+
+10. Mahasiswa WAJIB menghadiri MINIMAL 2 kali sesi/pertemuan kelas praktisi secara online atau MINIMAL 1 kali sesi kuliah tamu yang diselenggarakan secara offline, berlaku untuk
+seluruh mahasiswa mata kuliah ini (baik mahasiswa reguler dan konversi MBKM).
+
+

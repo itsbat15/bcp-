@@ -1,0 +1,8124 @@
+d/s
+
+.:
+
+KEMENTERIAN  PENDIDIKAN TINCTGI, SAINS,
+DAN TEKNOLOGI
+INSTITUT  TEKNOLOGI  KALIMANTAN
+Kampus  ITK Karang  Joang,  Balikpapan 76127
+Telepon  (0542) 8530801  Faksimile (0542)  8530800
+Surat  elektronik  : humas@itk.ac.id  laman: www.itk.ac.id
+
+KEPUTUSAN  REKTOR  INSTITUT TEKNOI,OGI  KALIMANTAN
+NOMOR : 862r / rTrO / AK.O7 I 2025
+TENTANG
+
+PAN DUAN RENCANA  PEMULIHAN  BENCANA  ( DISASIER  RECOVERY  PLANI
+INSTITUT TEKNOLOGI  KALIMANTAN
+
+REKTOR  INSTITUT TEKNOLOGI  KALIMANTAN
+
+Menimbang
+
+a. bahwa dalam rangka menjamin  keberlangsungan  penyelenggaraan
+tridharma pergunran tinggi serta layanan  administrasi di lingkungan
+Institut  Teknologi  Kalimantan,  diperlukan  kesiapsiagaan  dan
+kemampuan  pemulihan terhadap  bencana;
+
+b. bahwa bencana yang disebabkan  oleh faktor alam, non-alam, maupun
+manusia  dapat  berpotensi  mengganggu  hingga  menghentikan kegiatan
+akademik, penelitian,  pengabdian kepada masyarakat,  serta layanan
+pendukung  lainnya;
+
+c. bahwa untuk meminimalkan dampak bencana dan mempercepat
+pemulihan operasional  institusi, diperlukan panduan  rencana
+pemulihan bencana  yang  terstruldur, sistematis,  dan terintegrasi;
+
+d. bahwa  sehubungan  dengan huruf a, b, dan c di atas,  maka  dipandang
+perlu menetapkan Panduan  Rencana  Pemulihan Bencana (Dsoster
+Recouery PIan) Institut Teknologi Kalimattan  dengan  keputusan rektor.
+
+Mengingat
+
+1. Undang-Undang  Nomor  20 Tahun 2003 tentang  Sistem  Pendidikan
+
+Nasional;
+
+2. Undang-Undang  Nomor  12 Tahun 2012 tentang  Pendidikan Tinggi;
+3. Peraturan  Pemerintah Nomor 4 Tahun  2O14 tentang Penyelenggaraan
+
+Pendidikan Tinggi dan Pengelolaan Perguruan Ti.gg;
+
+4. Peraturan  Pemerintah  Nomor 4 Tahun 2022 terrtang Perubahan atas
+Peraturan  Pemerintah  Nomor 57 Tahun  2O2l tentang  Standar Nasional
+Pendidikan;
+
+5. Peraturan Presiden Nomor 125 Tahun 2014 tentang Pendirian Institut
+
+Teknologi Kalimantan;
+
+6. Peraturan Menteri Pendidikan,  Kebudayaan, Riset,  dan Teknologi,
+Republik  Indonesia  Nomor  41 Tahun  2024 tentztg Organisasi dan Tata
+Kerja  Institut Teknologi Kalimantan;
+
+7. Peraturan Menteri  Pendidikan  Tinggi, Sains, dan Teknologi Republik
+Indonesia  Nomor 36 Tahun 2O25  tentang Statuta Institut Teknologi
+Kalimantan;
+
+8. Keputusan  Menteri  Pendidikan,  Kebudayaan,  Riset, dan Teknologi,
+Republik Indonesia  Nomor 74030/MPK.AlKP.06.02l2022  tentang
+Pengangkatan  Rektor Institut Teknologi Kalimantan Periode Tahun
+2022-2026.
+
+MEMUTUSI(AN:
+
+Menetapkan
+
+KESATU
+
+KEPUTUSAN REKTOR INSTITUT  TEKNOLOGI  KALIMANTAN  TENTANG
+PANDUAN RENCANA  PEMULIHAN  BENCANA  (DISASTER  RECOVERY
+PLAN) INSTITUT TEKNOLOGI  I(ALIMANTAN;
+Menetapkan  Palduan  Rencana Pemulihan Bencana lDsa.ster Recouery
+Planl Institut Teknologi  Kalimantan  sebagaimana tercantum  pada
+lampiran  surat keputusan ini;
+
+KEDUA
+
+KBTIGA
+
+Panduan sebagaimana  dimaksud dalam diktum  kesatu digunakan  sebagai
+acuan bag, seluruh unit  kerja dalam  melakukan  pencegahan,
+kesiapsiagaan, tanggap  darurat,  dan pemulihan pasca bencana;
+Keputusan  ini berlaku  sejak  tanggal ditetapkan  dengan  ketentuan apabila
+di kemudian hari ternyata terdapat  kekeliruan  dalam keputusan ini, akan
+dilakukan  perbaikan sebagaimana  mestinya.
+
+Salinan  keputusan ini
+kepada Yth  :
+1. Para Wakil Rektor
+2- Yang  bersalgku  tarr
+di lingkungan  ITK
+
+disampaikan
+
+Ditetapkan di Balikpapan
+
+tanggal 15 Desember 2025
+
+ANTO
+
+LEMBARAN INFORMASI DOKUMEN 
+
+Rencana Pemulihan Bencana 
+
+Subjek: UPA TIK Institut Teknologi Kalimantan 
+
+Tanggal:  9 Desember 2025 
+
+Penulis: I Putu Deny Arthawan Sugih Prabowo; Riska Kurniyanto Abdullah 
+
+Jabatan:  TIM Proyek DRP UPA TIK 
+
+Departemen: UPA TIK 
+
+Telepon: 085251539696 
+
+ Email:  IPutuDenyArthawanSugihPrabowo@lecturer.itk.ac.id 
+
+Status: Draft 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DAFTAR ISI 
+
+Contents 
+LEMBARAN INFORMASI DOKUMEN .......................................................... 1 
+
+ISI ........................................................................................................................... 5 
+
+1.0 
+
+PERNYATAAN TUJUAN DAN SASARAN ........................................ 9 
+
+1.1. 
+
+Tujuan  PENYUSUNAN  DISASTER  RECOVERY  PLAN  Pada 
+
+UPA TIK Institut Teknologi Kalimantan .................................................... 9 
+
+1.2. 
+
+1.3. 
+
+Rencana Implementasi Dokumen DRP pada UPA TIK .............. 9 
+
+Integrasi Dokumen DRP Dengan Perencanaan Pemulihan Bisnis 
+
+dan Keselamatan Kerja. .............................................................................. 10 
+
+1.4. 
+
+Nilai  Strategis  dan  Urgensi  Rencana  Pemulihan  Bencana  bagi 
+
+UPA TIK ........................................................................................................ 10 
+
+2.0 
+
+ASUMSI PERENCANAAN .................................................................. 12 
+
+2.1. 
+
+Asumsi Persyaratan ....................................................................... 12 
+
+2.1.1. 
+
+2.1.2. 
+
+Aset UPA TIK ....................................................................... 12 
+
+Risk Assessment ................................................................... 32 
+
+2.2. 
+
+Asumsi Pemulihan ......................................................................... 38 
+
+2.2.1 
+
+2.2.2 
+
+2.2.3 
+
+2.2.4 
+
+2.2.5 
+
+Sistem Yang Tercakup dan Kapasitas Pemulihannya ........... 38 
+
+Daftar Skenario Yang Dicakup Oleh Rencana...................... 38 
+
+Durasi Pemadaman yang Ditangani ...................................... 38 
+
+Dependensi Internal dan Eksternal........................................ 39 
+
+DAFTAR PENGECUALIAN (SCOPE LIMITATION) ........ 40 
+
+3.0 
+
+KRITERIA  AKTIVASI  RENCANA ................................................... 41 
+
+3.1. 
+
+3.2. 
+
+Kriteria Aktivasi Paket.................................................................. 41 
+
+Prosedur Aktivasi Rencana ........................................................... 42 
+
+3.2.1. 
+
+3.2.2. 
+
+3.2.3. 
+
+Evaluasi Awal Bencana......................................................... 42 
+
+Prosedur Penyampaian Rekomendasi Penilaian ................... 42 
+
+Otoritas Persetujuan Aktivasi ................................................ 43 
+
+3.3. 
+
+3.4. 
+
+3.5. 
+
+Mekanisme Aktivasi Rencana ....................................................... 44 
+
+Persyaratan Aktivasi ..................................................................... 44 
+
+Komunikasi Aktivasi ..................................................................... 45 
+
+4.0 
+
+SKENARIO DAN STRATEGI TANGGAPAN .................................. 46 
+
+ 
+ 
+ 
+ 
+5.0 
+
+PERSYARATAN  PEMULIHAN  BENCANA ................................... 49 
+
+5.1. 
+
+Persyaratan Teknologi................................................................... 49 
+
+5.1.1. 
+
+5.1.2. 
+
+5.1.3. 
+
+5.1.4. 
+
+5.1.5. 
+
+5.1.6. 
+
+Sistem Kritis yang ada ........................................................... 49 
+
+Konfigurasi Sistem Kritis ...................................................... 49 
+
+Lokasi Sistem ........................................................................ 49 
+
+Peran Sistem dalam Organisasi ............................................. 50 
+
+Alasan Sistem Dikategorikan Kritis ...................................... 50 
+
+Kebutuhan Perangkat Keras, Perangkat Lunak dan Data untuk 
+
+Pemulihan  50 
+
+5.2. 
+
+Persyaratan  Operasional .............................................................. 51 
+
+5.2.1. 
+
+5.2.2. 
+
+5.2.3. 
+
+5.2.4. 
+
+5.2.5. 
+
+5.2.6. 
+
+5.2.7. 
+
+Operasional UPA TIK ........................................................... 51 
+
+Operasi Bisnis Paling Penting ............................................... 51 
+
+Fungsi Pekerjaan yang Paling Penting .................................. 52 
+
+Jenis Layanan Yang Diberikan UPA TIK ............................. 52 
+
+Peran Layanan dalam Pemulihan dan Restart Operasi ......... 52 
+
+Strategi Pemeliharaan Layanan Selama Bencana .................. 52 
+
+Kebutuhan Sumber Daya Tambahan Saat Bencana .............. 53 
+
+5.3. 
+
+Persyaratan Cadangan .................................................................. 53 
+
+5.3.1. 
+
+5.3.2. 
+
+5.3.3. 
+
+5.3.4. 
+
+Jenis Cadangan yang Diperlukan .......................................... 53 
+
+Jadwal Percadangan yang Diperlukan .................................. 53 
+
+Lokasi Penyimpanan Pencadangan ....................................... 54 
+
+Waktu yang Dibutuhkan untuk Memulihkan Data Penting .. 54 
+
+5.4. 
+
+5.5. 
+
+5.6. 
+
+Persyaratan Dokumentasi ............................................................. 54 
+
+Persyaratan Perlengkapan ............................................................ 55 
+
+Persyaratan Pelatihan ................................................................... 56 
+
+5.6.1. 
+
+5.6.2. 
+
+5.6.3. 
+
+Pelatihan untuk Staf Teknologi (Tim IT UPA TIK) ............. 56 
+
+Pelatihan untuk Staf Non-IT dan Karyawan Umum ............. 56 
+
+Pelatihan 
+
+atau 
+
+Informasi 
+
+untuk 
+
+Pihak 
+
+Eksternal 
+
+(Vendor/Pelanggan) ................................................................................. 57 
+
+6.0 
+
+PROSEDUR  PEMULIHAN  BENCANA ............................................ 58 
+
+6.1. 
+
+Prosedur Komunikasi .................................................................... 58 
+
+6.1.1 Langkah Komunikasi ...................................................................... 58 
+
+ 
+ 
+ 
+ 
+6.1.2 Prosedur Peningkatan dan Garis Wewenang .................................. 58 
+
+6.1.3 Penyediaan Informasi Selama Krisis .............................................. 59 
+
+6.2. 
+
+Prosedur Akses Jarak Jauh ........................................................... 59 
+
+6.2.1 Jenis Fungsi Pekerjaan dan Operasi Internal yang Dapat Dilakukan 
+
+dari Lokasi Kantor Rumah ....................................................................... 59 
+
+6.2.2 Jenis Perangkat Keras dan Perangkat Lunak yang Dibutuhkan ..... 60 
+
+6.3. 
+
+Prosedur Pelaksanaan Teknis ....................................................... 60 
+
+6.3.1 Pemasangan, Konfigurasi dan Pengelolaan Sistem Selama Bencana
+
+ ................................................................................................................. 60 
+
+6.3.2  Fungsi  Pekerjaan  dan  Operasi  Internal  yang  Bisa  Dilakukan  dari 
+
+Rumah ...................................................................................................... 61 
+
+6.3.3 Perangkat Keras dan Perangkat Lunak yang Dibutuhkan .............. 61 
+
+6.3.4 Kebutuhan Pelatihan bagi Pengguna .............................................. 62 
+
+6.3.5 Aktivasi Sistem Alternatif dan Prosedur Akses Jarak Jauh ............ 62 
+
+6.4. 
+
+Prosedur Pencadangan dan Pemulihan Data ............................. 62 
+
+6.4.1 Pemulihan Cadangan untuk Akses Darurat dan Jangka Panjang ........ 62 
+
+6.4.2 Pengambilan Cadangan Saat Aktivasi Rencana Bencana ............... 63 
+
+6.5. 
+
+Prosedur Akses Sementara ............................................................ 64 
+
+6.5.1 Akses ke Perangkat Keras dan Perangkat Lunak Alternatif Sistem 64 
+
+6.5.2 Akses ke Lokasi Kantor/Bisnis Alternatif ...................................... 64 
+
+6.6. 
+
+Prosedur Dukungan Teknis .......................................................... 65 
+
+6.6.1 Sesuai NIST SP 800-34 Bab 6.2 dan SNI 8799 Klausul 9.1.1 ....... 65 
+
+6.6.2 Jenis Layanan Dukungan Teknis yang Diberikan .......................... 65 
+
+6.6.3 Waktu Layanan Dukungan Tersedia ............................................... 65 
+
+6.6.4 Proses Penanganan Permintaan Dukungan ..................................... 66 
+
+6.7. 
+
+Prosedur Operasional Alternatif .................................................. 67 
+
+6.7.1 Operasi Bisnis yang Dapat Dipenuhi dengan Standalone Komputer
+
+ ................................................................................................................. 67 
+
+6.7.2 Durasi Operasi Mandiri .................................................................. 67 
+
+6.7.3 Langkah Transisi Menuju Operasi Standalone ............................... 67 
+
+6.7.4 Penyediaan Berkas Data Penting Selama Krisis ............................. 67 
+
+6.7.5 Operasi Bisnis yang Dapat Dipenuhi dengan Prosedur Manual ..... 68 
+
+ 
+ 
+ 
+ 
+6.7.6 Durasi Operasi Manual yang Efektif .............................................. 68 
+
+6.7.7 Persyaratan Perangkat Keras & Lunak untuk Operasi Alternatif ... 68 
+
+7.0 
+
+PERAN DAN TANGGUNG JAWAB .................................................. 71 
+
+7.1. 
+
+7.2. 
+
+7.3. 
+
+Pernyataan Misi Tim Pemulihan Bencana ................................... 71 
+
+Bagan Organisasi ........................................................................... 72 
+
+Persyaratan Sumber Daya ............................................................ 73 
+
+8.0 
+
+ADMINISTRASI RENCANA .............................................................. 73 
+
+8.1. 
+
+8.2. 
+
+Prosedur Persetujuan Rencana  .................................................... 73 
+
+Prosedur Distribusi Rencana ........................................................ 74 
+
+8.3.  prosedur Pemeliharaan Perencanaan ............................................... 75 
+
+8.4. 
+
+Tabel Simulasi yang Telah di lakukan ......................................... 77 
+
+9.0 
+
+RANCANGAN ANGGARAN BIAYA ................................................. 80 
+
+10.0  DOKUMENTASI  PENDUKUNG ........................................................ 82 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1.0  PERNYATAAN TUJUAN DAN SASARAN 
+
+1.1.Tujuan  PENYUSUNAN  DISASTER  RECOVERY  PLAN  Pada 
+
+UPA TIK Institut Teknologi Kalimantan 
+
+Tujuan  dari  perencanaan  pemulihan  bencana  (DRP)  ini  adalah  untuk 
+
+memberikan pedoman yang  sistematis dan terstruktur dalam menghadapi, 
+
+mengelola,  dan  memulihkan  sistem  informasi  serta  infrastruktur  TI  yang 
+
+terdampak oleh bencana di UPA TIK. Adapun tujuan dari Dokumen DRP 
+
+ini yaitu: 
+
+1.  Menjamin  ketersediaan  layanan  teknologi,  finansial,  reputasi 
+
+maupun integritas data. 
+
+2.  Mengurangi  dampak  kerusakan  baik  dari  operasional,  finansial, 
+
+reputasi dan integritas data. 
+
+3.  Menentukan  prioritas  pemulihan  aset  berdasarkan  tingkat  risiko 
+
+melalui  identifikasi  RTO  (Recovery  Time  Objective)  dan  RPO 
+
+(Recovery Point Objective). 
+
+4.  Memberikan  prosedur  teknis  pemulihan  yang  sesuai  dengan 
+
+karakteristik  masing  – masing  ancaman  dan  aset  yang  terdampak 
+
+seperti  server  akademik,  database  mahasiswa,  sistem  keuangan 
+
+host-to-host dan layanan jaringan. 
+
+1.2. Rencana Implementasi Dokumen DRP pada UPA TIK 
+
+Rencana pemulihan bencana dirancang untuk digunakan seluruh SDM 
+
+UPA  TIK  yang  terlibat  langsung  dalam  pengelolaan  layanan  teknologi 
+
+informasi. Implementasi ini dilakukan dengan pendekatan: 
+
+1.  Dokumen  DRP  akan  dibagikan  kepada  tim  teknik,  pengelola 
+
+server, manajemen UPA TIK, serta pemangku kebijakan di bidang 
+
+infrastruktur TI ITK. 
+
+2.  Dokumen ini akan digunakan sebagai pedoman dalam pelaksanaan 
+
+simulasi  bencana  (disaster  recovery  drill),  pelatihan  teknis,  dan 
+
+evaluasi  berkala  terhadap  kesiapan  SDM  dalam  menghadapi 
+
+bencana. 
+
+3.  Dokumen  tersedia  dalam  bentuk    hardfile  dan  softfile,    disimpan 
+
+ 
+ 
+ 
+ 
+ 
+pada 
+
+lokasi  yang  dapat  diakses  oleh  para  pihak  yang 
+
+berkepentingan dengan mudah, terutama saat bencana berlangsung. 
+
+4.  Dokumen  DRP  perlu  dikaji  ulang  atau  dievaluasi  secara  berkala 
+
+sesuai  kondisi  atau  kebutuhan  UPA  TIK  ITK,  termasuk  apabila 
+
+ada perubahan topologi infrastruktur TI di ITK. 
+
+1.3. Integrasi  Dokumen  DRP  Dengan  Perencanaan  Pemulihan  Bisnis 
+
+dan Keselamatan Kerja. 
+
+Perencanaan pemulihan  ini disusun untuk  nantinya  terintegrasi  secara 
+
+fungsional dengan perencanaan kelangsungan bisnis (Business Continuity 
+
+Plan/BCP) dan sistem keselamatan kerja ketika: 
+
+1.  Dokumen  ini  menjadi  salah  satu  komponen  penting  dalam 
+
+keberlangsungan  operasional  akademik  dan  administrasi  yang 
+
+merupakan bagian dalam menjamin keberlangsungan proses bisnis 
+
+di ITK . 
+
+2.  Dokumen  ini  mencakup  tindakan  evaluasi  darurat,  prosedur 
+
+penanganan  insiden  fisik  (seperti  kebakaran),  serta  pengguna 
+
+peralatan  keselamatan  (APAR,  genset,  UPS)  yang  selaras  dengan 
+
+dokumen  justifikasi  teknis  Infrastruktur  TI  ITK  yang  disusun 
+
+berdasarkan standar atau acuan terkait. 
+
+3.  Dalam  implementasinya,  dokumen  ini  menggunakan  keterkaitan 
+
+antara UPA TIK, bagian umum, SPI, dan pimpinan institusi untuk 
+
+memastikan pemulihan tidak hanya dari sisi  teknologi,  tetapi  juga 
+
+organisasi serta keamanan dan keselamatan kerja setiap personil. 
+
+1.4. Nilai  Strategis  dan  Urgensi  Rencana  Pemulihan  Bencana  bagi 
+
+UPA TIK 
+
+1.  Menjaga keberlangsungan layanan sistem informasi yang dikelola 
+
+UPA TIK ITK. 
+
+2.  Perlindungan  terhadap  data  strategis  seperti  data  mahasiswa, 
+
+dosen,  keuangan,  serta  dokumen  penting  lainnya  merupakan  aset 
+
+yang harus dilindungi dari kehilangan, kerusakan, atau kebocoran. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+3.  Dengan  adanya  prosedur  yang  jelas,  risiko  kehilangan  data, 
+
+downtime 
+
+layanan,  dan  kerugian  finansial  dapat  ditekan  
+
+seminimal mungkin. 
+
+4.  Dokumen DRP menunjukkan bahwa ITK memiliki kesiapan dalam 
+
+menghadapi  bencana  dan  menjaga  integritas  layanannya,  yang 
+
+berkontribusi pada profesional institusi. 
+
+5.  Penyusunan  dokumen  DRP 
+
+ini 
+
+juga  menjadi  bagian  dari 
+
+pemenuhan  standar  manajemen  risiko  dan  kesiapan  UPA  TIK 
+
+dalam  menghadapi  bencana  yang  dapat  menjadi  nilai  tambah 
+
+dalam 
+
+audit 
+
+internal  maupun 
+
+eksternal, 
+
+akreditasi  dan 
+
+pengembangan ISO/BCP. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2.0  ASUMSI PERENCANAAN 
+
+2.1.Asumsi Persyaratan 
+
+2.1.1. Aset UPA TIK 
+
+NO  Jenis 
+
+Daftar Aset 
+
+Proses Bisnis Terkait 
+
+1 
+
+Perangkat 
+Lunak 
+
+Proxmax License 
+
+•  Mengelola lisensi virtualisasi server 
+menggunakan  platform  Proxmox 
+untuk 
+penggunaan 
+hardware server. 
+
+efisiensi 
+
+•  Menyediakan 
+machine 
+aplikasi internal.  
+
+layanan 
+
+virtual 
+(VM)  untuk  hosting 
+
+Domain 
+Indonesia 
+
+IP Address 
+
+Proxmox 
+
+•  Melakukan  monitoring  lisensi  dan 
+untuk 
+pembaruan 
+memastikan 
+keberlangsungan 
+layanan virtualisasi tanpa gangguan. 
+•  Memastikan  legalitas  penggunaan 
+software  virtualisasi  sesuai  dengan 
+ketentuan hukum dan audit internal. 
+
+•  Mengelola  nama  domain  institusi 
+(*.ac.id)  untuk  semua  portal  web 
+resmi ITK (misal: itk.ac.id). 
+
+•  Mengatur konfigurasi domain untuk 
+layanan 
+eksternal 
+internal  dan 
+seperti  web  akademik,  web  prodi, 
+repository, dan jurnal online. 
+
+•  Melakukan  pendaftaran,  pembaruan 
+tahunan,  dan  perlindungan  domain 
+untuk menjaga branding, keamanan, 
+dan keaslian situs resmi ITK. 
+
+layanan  pengalihan 
+•  Menyediakan 
+domain, 
+dan 
+subdomain, 
+konfigurasi  DNS  (Domain  Name 
+System) 
+sesuai  kebutuhan  unit 
+kerja. 
+
+untuk 
+
+dinamis 
+
+•  Mengelola  alokasi  IP  address  statis 
+dan 
+perangkat 
+jaringan kampus (server, PC, access 
+point, printer, kamera CCTV). 
+•  Memastikan  pengaturan  IP  address 
+untuk  kebutuhan  internal  (intranet) 
+maupun akses eksternal (internet). 
+
+•  Melakukan 
+
+jaringan 
+berdasarkan IP untuk meningkatkan 
+
+segmentasi 
+
+ 
+ 
+ 
+ 
+SIM Dokumen 
+
+SIM PMB 
+
+keamanan 
+manajemen trafik. 
+
+jaringan  dan  efisiensi 
+
+•  Monitoring  penggunaan  IP  address 
+dan  mendeteksi  anomali 
+trafik 
+untuk  mencegah  penyalahgunaan 
+jaringan. 
+
+•  Melakukan  publikasi  keterbukaan 
+informasi 
+peraturan 
+terkait 
+kementerian,  keputusan  rektor,  dan 
+surat edaran. 
+
+•  Menyediakan  akses  dokumen  resmi 
+internal  dan 
+
+kepada  pengguna 
+eksternal sesuai hak akses. 
+pengarsipan 
+
+•  Melakukan 
+
+digital 
+regulasi  dan 
+
+terhadap  dokumen 
+surat edaran. 
+
+•  Menyediakan  layanan  pendaftaran 
+calon mahasiswa baru.Menyediakan 
+layanan 
+calon 
+pendaftaran 
+mahasiswa baru. 
+
+•  Memfasilitasi  proses  verifikasi  data 
+
+calon mahasiswa. 
+
+•  Menyelenggarakan  proses  seleksi 
+
+penerimaan mahasiswa baru. 
+
+•  Mengelola  proses  daftar  ulang  bagi 
+mahasiswa baru yang diterima. 
+
+SIM Manajemen 
+
+•  Mengelola 
+
+perencanaan 
+
+dan 
+
+realisasi anggaran dana. 
+
+•  Melakukan pengelolaan data belanja 
+modal  dan  dokumen  perencanaan 
+(seperti ERB). 
+
+•  Menyusun 
+
+memonitor 
+dan 
+perjanjian  kinerja  pegawai  dan  unit 
+kerja. 
+
+•  Mendukung proses administrasi dan 
+penyusunan laporan keuangan ITK. 
+
+•  Mengelola pengumpulan data untuk 
+evaluasi akademik dan layanan. 
+•  Melakukan  analisis  data  evaluasi 
+
+secara berkala. 
+
+•  Menyusun  laporan  hasil  evaluasi 
+peningkatan 
+
+untuk  mendukung 
+mutu layanan. 
+
+SIM Evaluasi 
+
+ 
+ 
+ 
+ 
+SIM SIPEKA 
+
+•  Menyediakan 
+
+layanan 
+
+absensi 
+
+harian pegawai. 
+
+•  Memfasilitasi  pengisian  log  harian 
+
+aktivitas pegawai. 
+
+•  Melakukan  monitoring  kehadiran 
+laporan 
+
+pegawai  dan  menyusun 
+kepegawaian. 
+
+SIM SPEAK 
+
+SIM SUMMIT 
+
+•  Menyediakan 
+
+untuk 
+penerimaan aspirasi dari masyarakat 
+umum. 
+
+platform 
+
+•  Melakukan  klasifikasi,  respon,  dan 
+tindak lanjut  terhadap aspirasi  yang 
+diterima. 
+
+•  Menyusun  laporan  terkait  aspirasi 
+
+dan pengelolaannya. 
+
+•  Memfasilitasi  pendaftaran 
+mahasiswa  baru  melalui 
+mandiri. 
+•  Menyediakan 
+
+layanan  pengisian 
+formulir  pendaftaran  dan  upload 
+dokumen pendukung. 
+
+calon 
+jalur 
+
+•  Mengelola 
+pendaftaran 
+dokumen. 
+•  Melakukan 
+
+pembayaran 
+
+dan 
+
+biaya 
+verifikasi 
+
+pengumuman 
+
+hasil 
+
+SIM SIMPAS 
+
+seleksi jalur mandiri. 
+
+•  Mengelola 
+
+pendaftaran 
+proses 
+proposal  penelitian  dan  pengabdian 
+kepada masyarakat. 
+
+•  Melakukan monitoring dan evaluasi 
+terhadap  kegiatan  penelitian  dan 
+pengabdian. 
+
+•  Memfasilitasi  penginputan  laporan 
+dan 
+
+penelitian 
+
+kegiatan 
+
+akhir 
+pengabdian. 
+
+SIM JAMU 
+
+•  Mengumpulkan  data-data  akreditasi 
+
+program studi atau institusi. 
+
+•  Menyusun 
+
+laporan 
+
+akreditasi 
+
+berdasarkan standar penilaian. 
+•  Melakukan  verifikasi  dan  evaluasi 
+
+dokumen akreditasi. 
+
+•  Menyimpan  hasil  akreditasi  untuk 
+keperluan audit dan pelaporan. 
+
+ 
+ 
+ 
+ 
+SIM Short Link 
+
+•  Menyediakan 
+
+layanan  pembuatan 
+berbagai 
+
+pendek 
+
+link 
+kebutuhan internal civitas ITK. 
+•  Melakukan pemantauan penggunaan 
+
+untuk 
+
+SIM E-Office 
+
+SIM Banding 
+
+SIM Gerbang  
+
+SIM Host to Host 
+BNI 
+
+link pendek. 
+
+•  Melakukan pemantauan penggunaan 
+
+link pendek. 
+
+•  Mengelola  surat  masuk  dan  surat 
+keluar di lingkungan kampus secara 
+elektronik. 
+
+•  Melakukan  koordinasi  dan  tindak 
+internal,  dan 
+
+lanjut  surat  dinas, 
+eksternal. 
+
+•  Melakukan  pengarsipan  dokumen 
+
+surat secara digital. 
+
+•  Menyusun 
+laporan 
+untuk 
+persuratan 
+monitoring dan audit. 
+
+administrasi 
+keperluan 
+
+proses 
+
+•  Melakukan 
+
+•  Memfasilitasi 
+
+pengajuan 
+banding  Uang  Kuliah  Tunggal 
+(UKT) oleh mahasiswa. 
+evaluasi 
+
+terhadap 
+dokumen  dan  alasan  banding  yang 
+diajukan. 
+•  Menetapkan 
+banding 
+mendokumentasikannya. 
+
+keputusan 
+UKT 
+
+hasil 
+dan 
+
+•  Menyediakan 
+akademik 
+melalui satu portal. 
+
+dan 
+
+akses 
+
+informasi 
+kemahasiswaan 
+
+•  Mengintegrasikan  layanan  Simaru, 
+Siakad,  dan  Sikap/SK2PM  untuk 
+kebutuhan  akademik,  administrasi, 
+dan monitoring kinerja mahasiswa. 
+•  Menyajikan  laporan  akademik  dan 
+laporan  evaluasi  kemahasiswaan 
+berbasis sistem. 
+
+•  Menjembatani 
+
+proses 
+
+pembayaran  antara 
+dengan Bank BNI. 
+
+transaksi 
+internal  ITK 
+
+•  Melakukan 
+
+verifikasi 
+
+dan 
+
+persetujuan transaksi pembayaran. 
+•  Mencatat  dan  melaporkan  transaksi 
+dilakukan  melalui 
+
+telah 
+
+yang 
+
+ 
+ 
+ 
+ 
+SIM Host to Host 
+BRI 
+
+SIM Host to Host 
+Bank Mandiri 
+
+sistem. 
+
+•  Transaksi Pembayaran 
+•  Verifikasi 
+Transaksi 
+
+dan 
+
+•  Pencatatan Transaksi 
+•  Laporan Transaksi 
+
+Persetujuan 
+
+•  Menjembatani 
+
+proses 
+
+pembayaran  antara 
+dengan Bank BRI. 
+
+transaksi 
+internal  ITK 
+
+•  Memproses  verifikasi  transaksi  dan 
+
+persetujuan pembayaran. 
+
+•  Melakukan 
+
+pencatatan 
+
+dan 
+pelaporan transaksi untuk keperluan 
+audit keuangan. 
+
+SIM 
+Study 
+
+Tracer 
+
+•  Mengelola 
+
+pendaftaran 
+proses 
+alumni untuk pengisian survei tracer 
+study. 
+
+•  Mengumpulkan  data  umpan  balik 
+terkait  pengalaman 
+
+dari  alumni 
+akademik dan karier. 
+•  Menganalisis  hasil 
+
+tracer  study 
+untuk  mendukung  perbaikan  dan 
+pengembangan sistem pendidikan. 
+•  Menyusun laporan hasil tracer study 
+sebagai bahan evaluasi institusi. 
+
+SIM LMS 
+
+SIM Sister 
+
+•  Mengelola  Rencana  Pembelajaran 
+Semester  (RPS)  dan  materi  ajar 
+secara digital. 
+•  Menyediakan 
+
+platform 
+penyampaian  materi  kuliah  kepada 
+mahasiswa. 
+
+•  Memfasilitasi  pengelolaan  presensi, 
+penilaian,  dan  laporan  akademik 
+mahasiswa. 
+
+•  Mengelola 
+
+tridarma 
+aktivitas 
+perguruan  tinggi  yang  dilakukan 
+oleh  dosen  (pendidikan,  penelitian, 
+dan pengabdian masyarakat). 
+
+•  Memfasilitasi  pengajuan  kenaikan 
+
+pangkat dosen. 
+
+•  Mengelola perhitungan Beban Kerja 
+
+Dosen (BKD). 
+
+•  Menyediakan  layanan  administrasi 
+
+ 
+ 
+ 
+ 
+untuk  proses 
+(serdos). 
+•  Menyusun 
+
+sertifikasi  dosen 
+
+laporan  dan  evaluasi 
+
+aktivitas tridarma dosen. 
+
+SIM Repository 
+
+•  Mengelola  proses  unggah  dokumen 
+
+tugas akhir mahasiswa. 
+
+•  Melakukan  verifikasi  dan  validasi 
+
+dokumen tugas akhir. 
+
+•  Menyimpan 
+tugas 
+dokumen 
+keperluan akses dan pencarian. 
+
+dan  mengarsipkan 
+untuk 
+
+akhir 
+
+SIM 
+Perpustakaan 
+
+SIM Feeder 
+
+SIM Lab Terpadu 
+
+SIM PPDI 
+
+•  Menyediakan 
+katalog 
+perpustakaan untuk civitas ITK. 
+•  Memfasilitasi  proses  peminjaman 
+
+layanan  pencarian 
+koleksi 
+
+buku 
+
+dan 
+
+dan pengembalian buku. 
+
+•  Melakukan 
+
+pencatatan 
+
+dan 
+pengelolaan  daftar  koleksi  buku  di 
+perpustakaan. 
+
+•  Menyinkronkan 
+mahasiswa 
+nasional PDDIKTI. 
+
+data 
+ITK  dengan 
+
+akademik 
+sistem 
+
+•  Memperbarui dan memvalidasi data 
+
+mahasiswa secara berkala. 
+
+•  Mengelola  integrasi  data  akademik 
+untuk  keperluan  nasional  dan 
+institusional. 
+
+•  Mengelola  pendaftaran  praktikum 
+mahasiswa di laboratorium terpadu. 
+•  Menyediakan  layanan  peminjaman 
+
+alat dan fasilitas praktikum. 
+
+•  Mengatur 
+
+jadwal 
+dan 
+laboratorium 
+penggunaan aset lab. 
+
+penggunaan 
+memonitor 
+
+•  Mengelola 
+dokumen 
+administrasi. 
+•  Mengelola  aset 
+
+arsip 
+akademik 
+
+elektronik 
+dan 
+
+informasi  digital 
+
+ITK. 
+
+•  Memfasilitasi  pencarian,  akses,  dan 
+pengamanan dokumen penting ITK. 
+
+SIM 
+Learning 
+
+Fun 
+
+•  Menyediakan 
+pembelajaran 
+
+platform 
+interaktif  berbasis 
+
+ 
+ 
+ 
+ 
+SIM DPM 
+
+SIM Open House 
+
+SIM Kerjasama 
+
+konsep gamifikasi. 
+
+•  Mengembangkan 
+memperbaharui 
+pembelajaran secara berkala. 
+
+dan 
+konten 
+
+•  Memotivasi  partisipasi  mahasiswa 
+melalui  elemen  game  dalam  proses 
+belajar. 
+
+•  Mengelola  informasi  program  kerja 
+Perwakilan  Mahasiswa 
+
+Dewan 
+(DPM). 
+
+•  Menyediakan  fasilitas  pengajuan, 
+evaluasi,  dan  pelaporan  kegiatan 
+DPM. 
+
+•  Menyediakan 
+
+informasi 
+
+publik 
+terkait  kegiatan  dan  program  DPM 
+ITK. 
+
+•  Mengelola 
+
+informasi 
+
+terkait 
+kegiatan  pameran  atau  event  yang 
+diadakan oleh seluruh program studi 
+di ITK. 
+
+•  Menyediakan  fasilitas  pendaftaran 
+peserta,  dokumentasi  event,  dan 
+publikasi kegiatan. 
+
+•  Memfasilitasi  proses  pengajuan  dan 
+pelaksanaan  kerjasama  antara  ITK 
+dan mitra eksternal. 
+
+•  Melakukan monitoring dan evaluasi 
+
+implementasi kerjasama. 
+•  Menyusun  perjanjian  dan 
+lanjut hasil kerjasama. 
+
+tindak 
+
+SIM PILREK 
+
+•  Menyediakan platform untuk proses 
+
+SIM 
+Unit 
+Layanan Terpadu 
+
+pendaftaran calon rektor ITK. 
+
+•  Mengelola 
+
+tahapan 
+
+seleksi  dan 
+
+pemilihan rektor. 
+
+•  Menyajikan  hasil  pemilihan  rektor 
+secara transparan dan terintegrasi. 
+
+•  Menyediakan platform untuk proses 
+
+pendaftaran calon rektor ITK. 
+
+•  Mengelola 
+
+tahapan 
+
+seleksi  dan 
+
+pemilihan rektor. 
+
+•  Menyajikan  hasil  pemilihan  rektor 
+secara transparan dan terintegrasi. 
+
+ 
+ 
+ 
+ 
+Web 
+Matematika 
+
+Prodi 
+
+•  Menyediakan 
+akademik 
+
+layanan 
+program 
+
+informasi 
+studi. 
+
+•  Mempublikasikan 
+
+berita, 
+pengumuman,  dan  dokumentasi 
+kegiatan  akademik  Program  Studi 
+
+•  Menyediakan 
+
+layanan 
+
+bagi  mahasiswa 
+mahasiswa. 
+
+informasi 
+calon 
+
+dan 
+
+Web 
+Informatika 
+
+Prodi 
+
+Prodi 
+Web 
+Sistem Informasi 
+
+Web  Prodi  Ilmu 
+Aktuaria 
+
+Web Prodi Bisnis 
+Digital 
+
+Web 
+Statistika 
+
+Prodi 
+
+Web Prodi Fisika 
+
+Prodi 
+
+Web 
+Teknik 
+Perkapalan 
+
+Web 
+Prodi 
+Teknik Kelautan 
+
+Prodi 
+
+Web 
+Teknologi 
+Pangan 
+
+Web 
+Teknik Mesin 
+
+Prodi 
+
+Web 
+Teknik Elektro 
+
+Prodi 
+
+Web 
+Teknik Kimia 
+
+Prodi 
+
+Web 
+Teknik Industri 
+
+Prodi 
+
+Prodi 
+
+Web 
+Rekayasa 
+Keselamatan 
+
+Web 
+Teknik Sipil 
+
+Prodi 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Prodi 
+
+Web 
+Perencanaan 
+Wilayah Kota 
+
+Web 
+Arsitektur 
+
+Prodi 
+
+Prodi 
+
+Web 
+Teknik 
+Lingkungan 
+
+Web 
+Teknik Logistik 
+
+Prodi 
+
+Web ITK 
+
+•  Menyediakan 
+mengenai 
+Kalimantan (ITK). 
+
+Institut 
+
+informasi 
+
+umum 
+Teknologi 
+
+•  Menyajikan 
+
+informasi  akademik, 
+baru, 
+promosi 
+
+penerimaan  mahasiswa 
+layanan 
+publik, 
+kampus. 
+
+dan 
+
+•  Menjadi  portal  utama  komunikasi 
+
+eksternal ITK. 
+
+Web SPI 
+
+•  Mengelola  informasi  terkait  satuan 
+
+pengawas internal (SPI) ITK. 
+
+•  Menyajikan 
+
+•  Mendukung 
+
+laporan  hasil  audit, 
+pengawasan, dan pengaduan publik. 
+prinsip 
+Good  University  Governance  di 
+lingkungan ITK. 
+
+penerapan 
+
+Web UPT TIK 
+
+•  Menyediakan 
+
+layanan 
+
+informasi 
+terkait  teknologi  informasi  untuk 
+civitas ITK. 
+
+•  Memfasilitasi pengajuan permintaan 
+dokumentasi 
+
+dan 
+
+layanan  TI 
+layanan TI. 
+
+Web UPT Bahasa 
+
+•  Menyediakan  layanan  pendaftaran 
+kursus  bahasa  asing  (Inggris,  Arab, 
+Mandarin,  Prancis)  untuk  civitas 
+akademika ITK. 
+
+•  Menyediakan 
+
+kelas, 
+informasi placement test, dan proses 
+sertifikasi bahasa. 
+
+jadwal 
+
+Web LPPM 
+
+•  Mengelola  dan  mempublikasikan 
+kegiatan  penelitian  dan  pengabdian 
+
+ 
+ 
+ 
+ 
+kepada masyarakat di bawah LPPM 
+ITK. 
+
+•  Memfasilitasi  proses  pendaftaran 
+proposal,  monitoring  kegiatan,  dan 
+publikasi output penelitian. 
+
+Web 
+Aptitude 
+Mahasiswa  
+
+Test 
+
+•  Mengelola  proses  pendaftaran  tes 
+
+aptitude mahasiswa ITK. 
+
+•  Menyediakan  layanan  pelaksanaan 
+
+tes aptitude secara online. 
+
+•  Menyajikan  hasil  skor  tes  aptitude 
+
+kepada mahasiswa. 
+
+SIM Jurnal 
+
+•  Mengelola pendaftaran artikel jurnal 
+
+internal ITK. 
+•  Memfasilitasi 
+penilaian, 
+artikel jurnal. 
+
+proses 
+
+review, 
+revisi,  dan  publikasi 
+
+•  Menerbitkan  jurnal  akademik  yang 
+
+dikelola oleh institusi. 
+
+SIM IAET 
+
+Siakad 
+
+SIM 
+Mobile 
+(SIAKAD ITK) 
+
+SIM SNBP 
+
+Mirror SNBP 
+
+Mirror SNBT 
+
+•  Menyediakan  layanan  pendaftaran 
+tes  Internal  Academic  English  Test 
+(IAET). 
+•  Mengelola 
+
+penjadwalan, 
+skoring,  dan 
+
+pelaksanaan 
+pengumuman hasil tes. 
+
+tes, 
+
+•  Menyediakan 
+informasi 
+aplikasi mobile untuk mahasiswa. 
+
+akademik 
+
+akses 
+berbasis 
+
+layanan 
+
+•  Memfasilitasi 
+
+informasi 
+jadwal  kuliah,  nilai,  presensi,  dan 
+notifikasi akademik. 
+
+akses 
+
+•  Mengelola proses input data peserta 
+Berdasarkan 
+
+Seleksi  Nasional 
+Prestasi (SNBP). 
+
+•  Melakukan  verifikasi  data,  seleksi 
+
+prestasi, dan penilaian. 
+
+•  Menyajikan  hasil  seleksi  kepada 
+
+calon mahasiswa. 
+
+•  Menyediakan 
+
+untuk 
+pengumuman  hasil  seleksi  SNBP 
+ITK secara online. 
+
+platform 
+
+•  Menyediakan 
+
+untuk 
+pengumuman  hasil  seleksi  SNBT 
+
+platform 
+
+ 
+ 
+ 
+ 
+Web 
+Bisnis 
+
+ITK secara online. 
+
+Inkubator 
+
+•  Mengelola 
+
+pendaftaran 
+
+tenant 
+
+inkubator bisnis di ITK. 
+
+•  Memfasilitasi  seleksi 
+
+mentoring, 
+perkembangan tenant bisnis. 
+
+dan 
+
+ide  bisnis, 
+monitoring 
+
+2 
+
+Dokumen 
+/ Data 
+
+SIM Kurikulum 
+
+•  Mengelola  pengajuan  perubahan 
+
+kurikulum program studi. 
+
+•  Melakukan  review,  validasi,  dan 
+
+evaluasi kurikulum baru. 
+
+•  Memfasilitasi 
+
+dan 
+sosialisasi  kurikulum  ke  civitas 
+akademika. 
+
+publikasi 
+
+Mobile Presensi 
+
+•  Menyediakan 
+
+layanan 
+pegawai berbasis mobile. 
+
+absensi 
+
+•  Memfasilitasi 
+
+pegawai, 
+pencatatan  kehadiran  harian,  dan 
+penyusunan laporan rekap presensi. 
+
+login 
+
+Data Mahasiswa 
+
+•  Mengelola 
+
+pendaftaran 
+
+calon 
+jalur  SNBP, 
+
+mahasiswa  melalui 
+SNBT, Mandiri, dan kerjasama. 
+•  Memverifikasi  dokumen  dan  data 
+
+calon mahasiswa. 
+
+•  Menetapkan 
+
+hasil 
+
+seleksi 
+
+penerimaan mahasiswa baru. 
+
+•  Melakukan 
+
+registrasi 
+mahasiswa yang diterima. 
+
+ulang 
+
+•  Menyediakan layanan pengisian dan 
+pengajuan  KRS  oleh  mahasiswa 
+setiap awal semester. 
+
+•  Memverifikasi KRS oleh dosen wali 
+
+dan administrasi akademik. 
+
+•  Menetapkan 
+
+jadwal 
+
+kuliah 
+
+berdasarkan KRS yang disetujui. 
+•  Mengelola  data  mata  kuliah  yang 
+diambil,  nilai  akademik,  kehadiran, 
+dan catatan akademik mahasiswa. 
+
+•  Memproses 
+akademik 
+dropout, lulus). 
+
+perubahan 
+
+status 
+(cuti,  aktif  kembali, 
+
+•  Menyusun 
+mahasiswa. 
+
+transkrip 
+
+akademik 
+
+•  Menetapkan dosen wali untuk setiap 
+
+mahasiswa baru. 
+
+ 
+ 
+ 
+ 
+•  Mengelola  pendaftaran,  bimbingan, 
+akhir 
+
+penilaian 
+
+tugas 
+
+dan 
+mahasiswa. 
+
+•  Menyediakan  layanan  upload  tugas 
+
+akhir di SIM Repository. 
+
+•  Menerbitkan  sertifikat  lulus  tugas 
+dari 
+
+sebagai 
+
+bagian 
+
+akhir 
+persyaratan kelulusan. 
+
+•  Mengelola 
+
+pembayaran  Uang 
+Kuliah Tunggal (UKT) mahasiswa. 
+•  Mengelola  permohonan  banding 
+UKT  dan  pengajuan  keringanan 
+biaya. 
+
+•  Mencatat  dan  memonitor  status 
+
+pembayaran mahasiswa. 
+
+•  Mengelola  administrasi  yudisium 
+
+dan wisuda mahasiswa. 
+
+•  Menerbitkan  ijazah  dan  transkrip 
+
+akademik setelah kelulusan. 
+
+•  Melakukan 
+
+tracer 
+
+study  untuk 
+alumni  guna  mengevaluasi  kualitas 
+lulusan dan relevansi pendidikan. 
+
+Data Dosen 
+
+•  Melakukan  perencanaan  kebutuhan 
+formasi dosen berdasarkan program 
+studi  dan  rencana  pengembangan 
+akademik. 
+
+•  Membuka lowongan dan melakukan 
+seleksi administrasi, tes kompetensi, 
+serta wawancara calon dosen. 
+
+•  Mengelola  jadwal  perkuliahan  dan 
+distribusi  mata  kuliah  untuk  tiap 
+semester. 
+
+•  Monitoring  kehadiran  dosen  dalam 
+mengajar  sesuai  dengan  kontrak 
+kerja akademik. 
+
+•  Menugaskan 
+
+sebagai 
+pembimbing akademik (dosen wali) 
+bagi mahasiswa. 
+
+dosen 
+
+•  Mengelola penugasan dosen sebagai 
+pembimbing  tugas  akhir,  skripsi, 
+dan penelitian mahasiswa. 
+
+•  Menunjuk  dosen  sebagai  penguji 
+seminar,  sidang  tugas  akhir,  dan 
+ujian komprehensif. 
+
+•  Mengelola 
+
+internal  dan 
+LPPM. 
+
+kegiatan 
+
+penelitian 
+eksternal  melalui 
+
+ 
+ 
+ 
+ 
+•  Menyusun  program  pengabdian 
+masyarakat berbasis hasil penelitian 
+dosen. 
+
+•  Melakukan  evaluasi  kinerja  dosen 
+tri  dharma  perguruan 
+
+berbasis 
+tinggi. 
+
+•  Mengelola  database  biodata  dosen 
+jabatan, 
+
+pendidikan, 
+
+(riwayat 
+sertifikasi, keahlian). 
+
+•  Menyediakan  layanan  administrasi 
+kepegawaian seperti cuti, SK tugas, 
+dan pensiun. 
+
+•  Melakukan  sinkronisasi  data  dosen 
+seperti 
+
+sistem  nasional 
+
+dengan 
+PDDIKTI dan SISTER. 
+
+3 
+
+Perangkat 
+Keras 
+
+Server Database 
+(1  Primary  dan  1 
+Backup) 
+
+•  Menyimpan  seluruh  data  akademik 
+termasuk  data  KRS, 
+jadwal  kuliah,  dan 
+
+mahasiswa, 
+KHS,  nilai, 
+kehadiran. 
+•  Menyimpan 
+data 
+administrasi 
+kegiatan 
+terkait 
+akademik 
+perkuliahan,  tugas  akhir,  yudisium, 
+dan kelulusan. 
+
+•  Mengelola  sistem  otentikasi  untuk 
+login mahasiswa, dosen, dan admin 
+akademik 
+ke 
+(SIAKAD, 
+Portal 
+Mahasiswa). 
+
+sistem 
+LMS, 
+
+berbagai 
+
+•  Menetapkan otorisasi berbasis peran 
+pengguna 
+mengakses, 
+untuk 
+mengubah,  atau  menghapus  data  di 
+sistem. 
+•  Menyimpan 
+
+pendaftar 
+mahasiswa  baru  dari  jalur  SNBP, 
+SNBT,  Mandiri,  dan  jalur  khusus 
+lainnya. 
+
+data 
+
+•  Menyimpan  data  hasil 
+
+seleksi 
+penerimaan  mahasiswa  baru  dan 
+verifikasi dokumen. 
+
+•  Menyimpan 
+
+transaksi 
+pembayaran  UKT  dan  pembayaran 
+administrasi lainnya. 
+
+data 
+
+•  Mengelola 
+
+transaksi 
+pencatatan 
+Host  to  Host  antara  ITK  dengan 
+bank (BNI, BRI, Mandiri). 
+
+•  Menyimpan 
+dosen 
+
+tetap,  dosen 
+
+tidak 
+
+database 
+
+pegawai, 
+tetap, 
+
+ 
+ 
+ 
+ 
+termasuk  data  kehadiran,  beban 
+kerja, dan aktivitas tridharma. 
+
+•  Melakukan  backup 
+
+rutin  data 
+keuangan, 
+dan 
+akademik, 
+administrasi 
+untuk  mencegah 
+kehilangan  data  akibat  kerusakan 
+sistem. 
+
+layanan  pemulihan 
+•  Menyediakan 
+(restore) 
+kasus 
+kegagalan  sistem  atau  kehilangan 
+data. 
+
+dalam 
+
+data 
+
+Server Akademik 
+
+•  Menyimpan  data  akademik  utama 
+seperti Kartu Rencana Studi (KRS), 
+Kartu  Hasil  Studi  (KHS),  transkrip 
+nilai,  kehadiran  perkuliahan,  dan 
+status akademik mahasiswa. 
+
+•  Memproses  data  untuk  administrasi 
+yudisium, 
+
+akademik 
+kelulusan, dan pencetakan ijazah. 
+•  Menyimpan data jadwal perkuliahan 
+
+seperti 
+
+per semester. 
+
+•  Mengelola penjadwalan penggunaan 
+laboratorium,  dan 
+
+ruang  kuliah, 
+fasilitas kampus. 
+
+•  Menyimpan  data  beban  ajar  dosen 
+berdasarkan  mata  kuliah  yang 
+diampu. 
+•  Mengelola 
+
+perkuliahan 
+jadwal 
+dosen  termasuk  perubahan  kelas, 
+dosen pengganti, dan absensi dosen 
+layanan  otentikasi 
+pengguna  (login)  untuk  mahasiswa, 
+dosen, dan admin akademik. 
+
+•  Menyediakan 
+
+•  Memberikan  akses  berbasis  hak 
+access) 
+(role-based 
+pengguna 
+terhadap  sistem  akademik  seperti 
+Siakad, LMS, dan portal akademik. 
+presensi 
+sesi 
+
+data 
+dalam 
+
+•  Menyimpan 
+mahasiswa 
+perkuliahan. 
+
+tiap 
+
+•  Mengelola  input  dan  rekapitulasi 
+nilai  tugas,  UTS,  UAS,  dan  nilai 
+akhir mata kuliah. 
+
+•  Memfasilitasi evaluasi IPK dan SKS 
+setiap 
+
+mahasiswa 
+
+kumulatif 
+semester. 
+•  Menyediakan 
+
+sinkronisasi 
+
+data 
+
+ 
+ 
+ 
+ 
+Server  Host 
+Host 
+
+to 
+
+akademik  mahasiswa  ke  sistem 
+nasional 
+•  Mendukung 
+akademik 
+untuk 
+akreditasi,  evaluasi 
+tracer study. 
+
+data 
+keperluan 
+internal,  dan 
+
+pelaporan 
+
+•  Melakukan  backup  rutin  terhadap 
+untuk 
+
+seluruh 
+menjaga keamanan informasi. 
+
+akademik 
+
+data 
+
+•  Menyediakan layanan recovery data 
+terjadi  kerusakan  sistem 
+
+apabila 
+atau kehilangan data. 
+
+•  Menyediakan 
+
+layanan 
+
+transaksi 
+pembayaran  Uang  Kuliah  Tunggal 
+(UKT)  secara real-time  antara bank 
+mitra  (BNI,  BRI,  Mandiri)  dan 
+sistem keuangan ITK. 
+
+•  Menerima  data  pembayaran  dari 
+bank 
+transaksi 
+dan  mencatat 
+pembayaran  ke  database  keuangan 
+kampus. 
+•  Melakukan 
+
+otomatis 
+terhadap  data  pembayaran  yang 
+masuk. 
+
+verifikasi 
+
+•  Mencocokkan data transaksi dengan 
+
+tagihan akademik mahasiswa. 
+
+status 
+(lunas, 
+
+•  Memberikan 
+
+notifikasi 
+pembayaran  mahasiswa 
+kurang bayar, atau belum bayar). 
+•  Menghubungkan  data  pembayaran 
+sistem  akademik 
+UKT  dengan 
+(Siakad) untuk mengatur status aktif 
+mahasiswa 
+berdasarkan 
+pembayaran. 
+•  Memberikan 
+
+atau 
+layanan  akademik  lainnya  hanya 
+telah 
+kepada  mahasiswa  yang 
+menyelesaikan 
+kewajiban 
+pembayaran. 
+
+akses  KRS 
+
+•  Menyusun 
+
+transaksi 
+laporan 
+pembayaran  untuk  keperluan  audit 
+internal dan eksternal. 
+
+•  Menyediakan 
+
+rekapitulasi 
+pembayaran  berdasarkan  program 
+studi, 
+jalur 
+penerimaan. 
+
+angkatan, 
+
+atau 
+
+•  Melakukan  backup 
+
+rutin  data 
+
+ 
+ 
+ 
+ 
+Server PNBP 
+
+Switch 
+
+Router  
+
+Access Point 
+
+transaksi  Host 
+menghindari kehilangan informasi. 
+
+to  Host  untuk 
+
+•  Menyimpan 
+
+data 
+
+transaksi 
+Penerimaan  Negara  Bukan  Pajak 
+(PNBP) 
+dari 
+atau  pihak 
+mahasiswa,  dosen, 
+eksternal. 
+
+diterima 
+
+yang 
+
+•  Mengelola  catatan  keuangan  non-
+UKT  seperti  pembayaran  sertifikat, 
+seminar, 
+laboratorium, 
+layanan 
+pelatihan, dan layanan lainnya. 
+
+•  Menyediakan 
+
+laporan 
+
+keperluan 
+
+pelaporan 
+
+transaksi 
+audit 
+ke 
+
+PNBP 
+internal 
+pemerintah. 
+
+untuk 
+dan 
+
+•  Melakukan  backup  dan  pemulihan 
+data  transaksi  PNBP  secara  rutin 
+untuk  menjamin 
+integritas  data 
+keuangan. 
+
+•  Mengelola distribusi lalu lintas data 
+antar  perangkat  jaringan  di  seluruh 
+area kampus. 
+
+untuk 
+
+(LAN) 
+
+•  Menyediakan  konektivitas  jaringan 
+lokal 
+server, 
+komputer, printer, access point, dan 
+perangkat jaringan lainnya. 
+•  Monitoring  performa  dan 
+
+trafik 
+jaringan  untuk  memastikan  koneksi 
+stabil  dan  cepat  antar  pengguna  di 
+lingkungan ITK. 
+
+•  Menghubungkan jaringan lokal ITK 
+(internet) 
+Service 
+
+jaringan  eksternal 
+
+(Internet 
+
+ISP 
+
+ke 
+melalui 
+Provider). 
+
+•  Mengatur  rute  lalu  lintas  data  agar 
+setiap  permintaan  pengguna  (misal 
+akses  ke  website  eksternal)  bisa 
+diteruskan ke tujuan yang benar. 
+•  Menerapkan sistem keamanan dasar 
+seperti  firewall  dan  VPN  untuk 
+melindungi  jaringan  kampus  dari 
+serangan eksternal. 
+
+•  Menyediakan layanan akses internet 
+civitas 
+
+(Wi-Fi)  untuk 
+
+nirkabel 
+
+ 
+ 
+ 
+ 
+UPS LAB TIK 
+
+UPS PNBP 
+
+UPS 
+Server 
+
+Ruangan 
+
+akademika di berbagai area kampus 
+(gedung  kuliah,  laboratorium,  area 
+umum). 
+
+•  Mengelola  autentikasi  pengguna 
+yang  terhubung  ke  jaringan  Wi-Fi 
+kampus. 
+
+•  Melakukan  monitoring 
+
+kualitas 
+jaringan nirkabel untuk memastikan 
+kecepatan  dan  cakupan 
+jaringan 
+tetap optimal. 
+
+•  Menyediakan 
+
+cadangan 
+
+listrik 
+(backup  power)  untuk  perangkat 
+server,  komputer,  dan  jaringan  di 
+Laboratorium TIK. 
+
+•  Melindungi 
+
+peralatan 
+
+di 
+laboratorium  dari  kerusakan  akibat 
+atau 
+pemadaman 
+lonjakan listrik. 
+
+mendadak 
+
+TI 
+
+•  Memastikan kontinuitas operasional 
+laboratorium  saat  terjadi  gangguan 
+listrik. 
+
+•  Menyediakan 
+
+cadangan 
+
+listrik 
+khusus  untuk  perangkat  yang 
+mengelola  sistem  dan 
+transaksi 
+berbasis PNBP. 
+
+•  Menjamin 
+
+kelangsungan 
+operasional server PNBP agar tidak 
+terganggu  saat 
+terjadi  gangguan 
+listrik. 
+
+•  Meningkatkan 
+
+data 
+transaksi  dan  mencegah  kehilangan 
+data akibat mati listrik mendadak. 
+
+keandalan 
+
+pasokan 
+
+•  Menyediakan 
+
+listrik 
+cadangan  untuk  seluruh  perangkat 
+server utama di ruangan server ITK. 
+•  Menjaga  kestabilan  suplai  daya 
+listrik  untuk  mencegah  kerusakan 
+sistem  akibat  gangguan  listrik  atau 
+pemadaman. 
+•  Memastikan 
+
+server 
+akademik,  keuangan,  host-to-host, 
+repository,  dan  database  kampus 
+tetap 
+selama  gangguan 
+listrik. 
+
+uptime 
+
+terjaga 
+
+•  Melakukan monitoring kondisi UPS 
+
+ 
+ 
+ 
+ 
+HARD 
+EXPANSION 
+
+DISK 
+
+Printer 
+dan 
+Scanner Lab TIK 
+
+Wall-
+
+AC 
+Mounted 
+Kapasitas  
+
+secara  berkala  untuk  memastikan 
+kesiapan 
+cadangan 
+operasional 
+listrik. 
+
+kapasitas 
+•  Menyediakan 
+penyimpanan 
+untuk 
+server  database  dan  server  aplikasi 
+di ITK. 
+
+tambahan 
+
+•  Menunjang kebutuhan penyimpanan 
+administratif, 
+tugas 
+
+data 
+akademik, 
+transaksi  keuangan,  arsip 
+akhir, dan repository digital. 
+
+•  Mengelola  distribusi  penyimpanan 
+untuk optimalisasi performa server. 
+•  Melakukan  backup  otomatis  data 
+dan 
+
+keamanan 
+
+untuk 
+
+penting 
+kontinuitas operasional. 
+
+praktikum, 
+
+•  Menyediakan 
+
+layanan  pencetakan 
+dan  pemindaian  dokumen  untuk 
+tugas 
+kebutuhan 
+administrasi 
+mahasiswa, 
+laboratorium, dan laporan proyek. 
+•  Mendukung  aktivitas  administrasi 
+laboratorium  TIK  seperti  cetak 
+sertifikat,  kartu  praktikum,  dan 
+dokumentasi hasil praktikum. 
+
+•  Mencatat  penggunaan  alat  untuk 
+monitoring, 
+kebutuhan 
+pemeliharaan,  dan  pengendalian 
+biaya operasional laboratorium. 
+
+sistem 
+
+•  Menyediakan 
+
+pendingin 
+udara  (air  cooling)  untuk  menjaga 
+suhu optimal di ruangan server. 
+•  Menjaga kestabilan suhu server agar 
+mengalami 
+tidak 
+dapat 
+
+perangkat 
+overheating 
+menyebabkan kegagalan sistem. 
+
+yang 
+
+•  Melakukan 
+
+otomatis 
+kontrol 
+terhadap  suhu  dan  kelembaban 
+ruangan  server  untuk  memastikan 
+kelangsungan 
+TI 
+kampus. 
+
+operasional 
+
+Personal 
+Computer (PC) 
+
+•  Menyediakan  sarana  kerja  bagi  staf 
+UPT  TIK  untuk  menjalankan 
+seperti 
+operasional 
+
+sehari-hari, 
+
+ 
+ 
+ 
+ 
+Komputer 
+Rakitan 
+
+Pemadam 
+
+Alat 
+Kebakaran 
+(APAR) Ruangan 
+UPA TIK 
+
+CISCO 
+laboratorium 
+Kimia dan Fisika 
+
+administrasi,  pengelolaan  jaringan, 
+dan maintenance sistem. 
+
+•  Mengelola  input  data,  pemantauan 
+server, dan pelaporan layanan TI. 
+
+•  Menyediakan 
+
+platform 
+pengembangan  dan  testing  aplikasi 
+internal kampus. 
+
+•  Digunakan 
+pendukung 
+teknis dan operasional TI. 
+komputer 
+
+•  Menyediakan 
+
+sebagai  workstation 
+administrasi 
+untuk 
+
+rakitan 
+khusus  untuk  kebutuhan  fleksibel 
+testing 
+seperti  simulasi 
+perangkat  lunak,  dan  pemantauan 
+jaringan lokal. 
+
+jaringan, 
+
+•  Menyesuaikan  spesifikasi  komputer 
+teknis 
+
+sesuai  dengan  kebutuhan 
+proyek-proyek internal. 
+
+•  Menjadi 
+
+•  Menyediakan  perlindungan  darurat 
+terhadap  potensi  kebakaran  di 
+ruangan UPA TIK. 
+bagian 
+
+sistem 
+manajemen  risiko  keselamatan  ITK 
+untuk melindungi aset TI kritikal. 
+•  Memfasilitasi  respon  cepat  dalam 
+penanganan  insiden  kebakaran  di 
+area berisiko tinggi. 
+
+dari 
+
+•  Menyediakan  perangkat 
+
+jaringan 
+(switch,  router,  access  point)  untuk 
+berbasis 
+mendukung 
+jaringan di Laboratorium Kimia dan 
+Fisika. 
+
+praktikum 
+
+•  Mendukung  eksperimen  mahasiswa 
+terkait  jaringan  komputer,  simulasi 
+transfer 
+pengujian 
+konfigurasi jaringan. 
+
+data, 
+
+dan 
+
+•  Menyediakan 
+
+sarana 
+
+pelatihan 
+jaringan  berbasis  teknologi  CISCO 
+untuk 
+skill 
+pengembangan 
+mahasiswa  di  bidang  teknik  dan 
+sains. 
+
+4 
+
+Jaringan   Gedung A 
+
+•  Menyediakan 
+
+layanan 
+
+akses 
+
+ 
+ 
+ 
+ 
+Gedung  B 
+
+Gedung E 
+
+Gedung F 
+
+Gedung G 
+
+Laboratorium 
+Terpadu 
+
+Laboratorium 
+Terpadu 2 
+
+jaringan  lokal  (LAN)  dan  jaringan 
+internet di seluruh area gedung. 
+
+•  Menyediakan 
+
+layanan  Wi-Fi 
+kampus  melalui  access  point  di 
+setiap 
+lantai  dan  area  strategis 
+gedung. 
+
+•  Memfasilitasi  pertukaran  data  antar 
+ruangan,  antar  gedung,  dan  ke 
+server pusat ITK. 
+
+•  Mendukung  komunikasi  data  untuk 
+layanan akademik, administrasi  dan 
+kemahasiswaan. 
+
+•  Melakukan 
+
+perawatan 
+
+rutin 
+terhadap  perangkat  jaringan  seperti 
+switch,  router,  access  point,  dan 
+kabel fiber optic. 
+
+upgrade 
+
+•  Melakukan 
+
+jaringan 
+berkala untuk memenuhi kebutuhan 
+bandwidth dan pertumbuhan jumlah 
+pengguna. 
+•  Menyediakan 
+
+jaringan 
+untuk  laboratorium  terpadu  guna 
+mendukung  kegiatan  praktikum, 
+simulasi  berbasis 
+jaringan,  dan 
+penelitian berbasis data 
+
+koneksi 
+
+ 
+ 
+ 
+ 
+2.1.2. Risk Assessment 
+
+Disaster 
+
+Likelihood  Impact  Risk 
+level 
+
+Mitigasi Risiko 
+
+Kebakaran  Hutan 
+dan Lahan  
+
+3 
+
+Gempa 
+(Skala Rendah) 
+
+Bumi 
+
+2 
+
+Banjir 
+
+3 
+
+5 
+
+3 
+
+4 
+
+15 
+
+6 
+
+Instalasi dengan sistem deteksi asap dan APAR 
+
+• 
+•  Backup data off-side 
+•  Simulasi evakuasi dan pelatihan kebakaran rutin 
+
+•  Menggunakan rak server anti geser 
+•  Menempatkan perangkat berat di tempat yang aman 
+•  Backup data secara berkala 
+
+12 
+
+•  Melakukan  pemeriksaan  secara  rutin  terhadap  saluran  air,  Instalasi  pipa  air, 
+
+kondisi atap dan dinding yang lembab yang berada di sekitar ruangan IT 
+
+•  Menggunakan waterproofing lantai dan dinding di ruang server 
+•  Menggunakan  rak  server  yang  tinggi  agar  tidak  bersentuhan  langsung  dengan 
+
+lantai 
+
+•  Tidak meletakkan UPS langsung di lantai 
+•  Menggunakan  server  cadangan  di  lokasi  berbeda  atau  ruangan  yang  terisolasi 
+
+dari air 
+
+•  Gunakan alarm air otomatis yang aktif saat lembapan di atas batas. 
+
+Tanah Longsor 
+
+2 
+
+4 
+
+8 
+
+•  Membuat jalur jaringan yang tidak melalui area rawan longsor 
+•  Menggunakan  link  backup  antar  gedung  melalui  jalur  aman  atau  jalur  di  atas 
+
+gedung 
+
+ 
+ 
+ 
+ 
+  
+Petir  
+
+4 
+
+4 
+
+16 
+
+•  Menggunakan  penangkan  petir  di  atap  gedung  UPA  TIK  dan  gedung  yang 
+
+terdapat server 
+
+•  Menggunakan grounding sistem terintegrasi untuk menyalurkan energi sambaran 
+
+petir langsung ke tanah  
+
+•  Pastikan UPS tidak langsung bersentuhan dengan lantai untuk menghindari efek 
+
+sambaran tidak langsung. 
+
+Hujan 
+Berkepanjangan 
+
+Deras 
+
+4 
+
+3 
+
+12 
+
+•  Meletakkan server pada rak yang tinggi 
+•  UPS dam switch diletakan minimal 30-50 cm di atas permukaan lantai 
+•  Menggunakan  penutup  air  untuk  access  point  dan  perangkat  jaringan  di  luar 
+
+ruangan 
+
+•  Lapisi dinding luar dan lantai ruangan server dengan at waterproof 
+•  Menyediakan jalur jaringan cadangan yang tidak melalui area rawan tergenang. 
+
+Tanah Retak 
+
+3 
+
+2 
+
+6 
+
+•  Melakukan  monitoring  secara  berkala  dan  dokumentasi  tanah  di  sekitar  jalur 
+
+kabel bawah tanah. 
+
+•  Kabel bawah tanah harus di tanam dalam pipa pelindung untuk melindungi dari 
+
+gesekan akibat retakan. 
+
+•  Hindari aspal atau beton tanah langsung di atas jalur kabel tanpa ventilasi 
+
+Angin Kencang 
+
+3 
+
+Kegagalan Server  4 
+
+Kebakaran 
+
+3 
+
+3 
+
+5 
+
+5 
+
+9 
+
+20 
+
+15 
+
+•  Proteksi fisik access point dan kabel luar ruangan 
+•  Memasang kabel bawah tanah untuk koneksi  utama 
+•  Melakukan audit jaringan secara berkala 
+
+•  Mempersiapkan server cadangan 
+•  Melakukan pemulihan server 
+
+• 
+
+Instalasi APAR aktif, detektor asap, dan sistem peringatan dini di ruang server 
+
+ 
+ 
+ 
+Gedung 
+
+Kegagalan UPS 
+
+3 
+
+Kegagalan 
+jaringan 
+
+Mati listrik 
+
+Human Error 
+
+4 
+
+4 
+
+3 
+
+Kehilangan Data 
+
+3 
+
+Cyberattack 
+
+4 
+
+Pencurian 
+
+atau  2 
+
+•  Perangkat panas seperti UPS diberi ventilasi memadai 
+•  Monitoring pemeliharaan sistem listrik dan grounding berkala 
+•  Simulasi evakuasi personel dan SOP pemadaman api ringan 
+•  Backup data harian otomatis dan off-site 
+
+4 
+
+4 
+
+3 
+
+4 
+
+5 
+
+5 
+
+4 
+
+12 
+
+16 
+
+12 
+
+12 
+
+15 
+
+20 
+
+•  Mengimplementasikan server cadangan 
+•  Penggunaan sistem failover otomatis. 
+•  Backup harian. 
+
+•  Pemeliharaan dan pengujian rutin UPS. 
+• 
+•  Monitoring baterai UPS secara berkala. 
+
+Instalasi genset otomatis sebagai backup listrik utama. 
+
+•  Monitoring jaringan aktif 24/7. 
+•  Pengganti spare part switch dan router disiapkan. 
+
+Instalasi UPS dan genset otomatis. 
+
+• 
+•  Monitoring kondisi listrik (voltage detector). 
+•  Simulasi failover daya secara berkala. 
+
+  Training berkala untuk operator dan admin. 
+• 
+•  Penerapan role-based access control (RBAC). 
+•  Audit rutin terhadap perubahan konfigurasi sistem. 
+
+•  Backup harian dan off-site. 
+•  Penyimpanan backup di lokasi berbeda. 
+•  Verifikasi rutin integritas backup 
+
+8 
+
+•  Firewall dan IDS/IPS aktif. 
+
+ 
+ 
+ 
+Sabotase 
+
+•  Update patch keamanan secara berkala. 
+•  Simulasi penanganan insiden keamanan (incident response). 
+
+Kelalaian 
+Backup Data 
+
+pada 
+
+3 
+
+5 
+
+15 
+
+Jadwal backup otomatis. 
+
+• 
+•  Audit dan validasi hasil backup berkala. 
+•  Simulasi restore data untuk memastikan keandalan. 
+
+ 
+ 
+ 
+2.1.2.1. 
+
+Risk Matrix 
+
+1  2 
+
+3 
+
+4 
+
+5 
+
+Impact  ↓  / 
+Likelihood 
+→ 
+
+5 
+
+4 
+
+3 
+
+2 
+
+1 
+
+•  Kebakaran 
+Hutan  dan 
+lahan 
+
+•  Kehilangan 
+
+•  Kegagalan 
+Server 
+
+•  MatI Listrik 
+•  Cyberattack 
+
+Data 
+
+•  Kebakaran 
+Gedung 
+
+•  Tanah 
+
+•  Kegagalan 
+
+Longsor 
+
+Gempa 
+Bumi 
+
+UPS 
+•  Kelalaian 
+pada 
+backup 
+data 
+•  Banjir 
+
+•  Angin 
+
+Kencang 
+
+•  Human 
+Error 
+
+•  Tanah 
+retak 
+
+•  Kegagalan 
+Jaringan 
+
+•  Petir 
+
+•  Hujan  deras 
+berkepanjan
+gan 
+
+Pencurian 
+atau 
+sabotase 
+
+2.1.2.2. 
+
+Skala Prioritas RTO dan RPO 
+
+Ancaman 
+
+Risk 
+Level 
+
+RTO  RPO  Keterangan 
+
+Kebakaran  Hutan 
+dan Lahan  
+
+15 
+
+4 
+
+≤ 
+jam 
+
+≤ 
+jam 
+
+1 
+
+Pemulihan cepat, backup off-site wajib 
+
+Gempa 
+(Skala Rendah) 
+
+Bumi 
+
+6 
+
+≤  48 
+jam 
+
+≤  24 
+jam 
+
+Recovery  setelah insiden,  backup dengan waktu 
+tertentu 
+
+Banjir  
+
+12 
+
+4 
+
+≤ 
+jam 
+
+1 
+
+≤ 
+jam 
+
+Keringkan area yang terdampak banjir, evaluasi 
+kerusakan area dan infrastruktur 
+
+Tanah Longsor 
+
+8 
+
+≤  24  ≤  12  Perkuat  area  longsor  dengan  pondasi,  relokasi 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+jam 
+
+jam 
+
+sementara ruangan, infrastruktur, dan SDM yang 
+terdampak dari longsor. 
+
+petir 
+
+16 
+
+4 
+
+≤ 
+jam 
+
+1 
+
+≤ 
+jam 
+
+Periksa  dan  ganti  perangkat  rusak,  validasi 
+backup data, evaluasi proteksi petir. 
+
+Hujan 
+Berkepanjangan 
+
+Deras 
+
+12 
+
+4 
+
+≤ 
+jam 
+
+1 
+
+≤ 
+jam 
+
+Survei area yang terkena banjir, dokumentasikan 
+kerusakan,  dan  kembalikan 
+secara 
+bertahap. 
+
+sistem 
+
+Tanah retak 
+
+6 
+
+≤  48 
+jam 
+
+≤  24 
+jam 
+
+Tutup  area  rawan,  inspeksi  jalur  kabel  bawah 
+tanah,  identifikasi  titik  putus,  dan  relokasi  jalur 
+kabel. 
+
+Angin Kencang 
+
+9 
+
+≤  24 
+jam 
+
+≤  12 
+jam 
+
+Perbaikan jaringan fisik dan recovery layanan 
+
+Kegagalan Server 
+
+20 
+
+4 
+
+≤ 
+jam 
+
+≤ 
+jam 
+
+1 
+
+Failover server harus aktif cepat 
+
+Kegagalan UPS 
+
+12 
+
+≤  24 
+jam 
+
+≤  12 
+jam 
+
+Recovery sistem daya alternatif 
+
+Kegagalan 
+jaringan 
+
+Kebakaran 
+Gedung 
+
+16 
+
+15 
+
+4 
+
+≤ 
+jam 
+
+≤ 
+jam 
+
+1 
+
+Backup koneksi internet segera aktif 
+
+4 
+
+≤ 
+jam 
+
+1 
+
+≤ 
+jam 
+
+lokasi 
+Mengaktifkan  backup 
+cadangan, pulihkan sistem menggunakan backup 
+terakhir, melakukan audit sistem proteksi seperti 
+APAR, dan Detektor Asap. 
+
+server  dari 
+
+Mati listrik 
+
+20 
+
+4 
+
+≤ 
+jam 
+
+≤ 
+jam 
+
+1 
+
+Aktivasi genset otomatis, minimal downtime 
+
+Human Error 
+
+9 
+
+≤  24 
+jam 
+
+≤  12 
+jam 
+
+Perbaikan sistem dan restore backup data 
+
+Kehilangan Data 
+
+15 
+
+4 
+
+≤ 
+jam 
+
+≤ 
+jam 
+
+1 
+
+Recovery dari backup terbaru secepatnya 
+
+Cyberattack 
+
+20 
+
+4 
+
+≤ 
+jam 
+
+1 
+
+≤ 
+jam 
+
+Menggunakan  DRP  cybersecurity, 
+cepat 
+
+recovery 
+
+Pencurian 
+Sabotase 
+
+atau 
+
+10 
+
+≤  24 
+jam 
+
+≤  12 
+jam 
+
+Ganti perangkat, restore data secure 
+
+Kelalaian 
+Backup Data 
+
+pada 
+
+12 
+
+≤  24 
+jam 
+
+≤  12 
+jam 
+
+Penegakan backup otomatis dan verifikasi 
+
+ 
+ 
+ 
+ 
+2.2.Asumsi Pemulihan 
+
+2.2.1  Sistem Yang Tercakup dan Kapasitas Pemulihannya 
+
+RTO 
+
+RPO 
+
+Keterangan 
+
+Kapasitas 
+Pemulihan 
+50%  fungsi  penting 
+dipulihkan 
+
+≤ 24 jam 
+
+≤ 12 jam 
+
+fungsi 
+
+100% 
+penting 
+dipulihkan 
+
+≤ 48 jam 
+(Maksimal) 
+
+≤ 24 jam  
+(maksimal) 
+
+Sistem  akademik, 
+pembayaran  (Host 
+to  Host),  layanan 
+jaringan dasar 
+Semua 
+termasuk 
+database, 
+keuangan, 
+repository, 
+office dll. 
+
+layanan 
+SIM, 
+
+e-
+
+2.2.2  Daftar Skenario Yang Dicakup Oleh Rencana 
+
+Daftar Skenario 
+Situs Bisnis Tidak Aktif 
+
+Akibat 
+
+Situs Teknologi Tidak Aktif 
+
+Semua Situs Tidak  Aktif 
+
+Teknologi Tidak Aktif 
+
+-  Kebakaran 
+-  Banjir akibat kebocoran 
+-  Gempa bumi skala rendah 
+-  Kegagalan Server 
+-  Kegagalan UPS 
+-  Kegagalan 
+
+Jaringan 
+
+(Switch/router) 
+
+-  Mati Listrik 
+-  Cyberattack besar 
+-  Kehilangan daya total 
+-  Serangan fisik ke pusat data 
+-  Gangguan  spesifik  sistem 
+
+akademik 
+-  Pembayaran 
+-  Backup, 
+
+2.2.3  Durasi Pemadaman yang Ditangani 
+
+  Paket ini berlaku untuk  peristiwa bencana yang berlangsung tidak 
+
+lebih dari 60 hari; 
+
+1. Pemulihan tahap Kritis : ≤ 4 jam 
+
+2. Pemulihan penuh fungsi sistem vital : ≤ 48 jam 
+
+3. Dukungan  pemulihan  penuh  infrastruktur:  hingga  60  hari  setelah 
+
+insiden 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2.2.4  Dependensi Internal dan Eksternal 
+
+2.2.4.1 
+
+Dependensi Internal (Pendukung Internal) 
+
+Unit/TIM 
+UPA TIK ITK 
+
+Unit Akademik 
+
+Unit Keuangan dan PNBP 
+
+Peran/Tanggung Jawab Utama 
+
+-  Manajemen sistem TI 
+-  Pemeliharaan Jaringan 
+-  Pemulihan Server dan Data 
+-    Koordinasi  sistem  akademik 
+
+(SIAKAD, LMS) 
+
+-  Validasi  data  mahasiswa  dan 
+
+dosen 
+-  Operasional 
+
+sistem 
+pembayaran  (Host  to  Host, 
+SIAKAD) 
+-  Audit transaksi 
+
+Tim Administrasi 
+
+Unit Layanan Terpadu 
+
+Manajemen Fakultas/Prodi 
+
+Koordinasi  komunikasi  antar  unit  kerja 
+selama pemulihan 
+Layanan  komunikasi  darurat  ke  pengguna 
+dan pihak luar 
+Validasi  sistem  berbasis  prodi  (SIM,  Web 
+Prodi, E-Office) 
+
+2.2.4.2  
+
+Dependensi  Eksternal 
+
+(Vendor/Dukungan  Pihak 
+
+Ketiga) 
+
+Vendor 
+Bank BNI, BRI dan Mandiri 
+
+ISP  
+
+Registrar Domain Indonesia (.ac.id) 
+Vendor UPS 
+
+Vendor Server 
+
+Vendor Jaringan 
+Layanan Cloud Backup 
+
+Penyedia Sistem Keamanan 
+
+to  host  untuk 
+
+Peran/Tanggung Jawab Utama 
+Integrasi  sistem  host 
+pembayaran mahasiswa 
+Konektivitas  internet  dan  backup  link 
+jaringan 
+Pengelolaan domain itk.ac.id dan DNS 
+Sistem  backup  daya  untuk  server, 
+jaringan, dan peralatan kritis 
+Penyedia 
+hardware 
+database, akademik, dan transaksi 
+Infrastruktur router, switch, access point 
+Penyimpanan off-site untuk data penting 
+(Sesuai dengan kebijakan backup) 
+Proteksi siber dan deteksi serangan 
+
+utama 
+
+server 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2.2.5  DAFTAR PENGECUALIAN (SCOPE LIMITATION) 
+
+1.  Gangguan pada sistem/vendor cloud eksternal di luar kontrol 
+
+langsung ITK 
+
+2.  Bencana di luar wilayah kampus 
+
+3.  Bencana  berskala 
+
+  rasional  seperti  gempa  besar  atau 
+
+kerusakan politik 
+
+4.  Gangguan pada lokasi partner Internasional 
+
+5.  Serangan  siber  yang  menargetkan  layanan  nasional  jika 
+
+akses backbone nasional terputus. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3.0  KRITERIA  AKTIVASI  RENCANA 
+
+3.1.Kriteria Aktivasi Paket 
+
+Kategori 
+Bencana 
+
+Jenis Ancaman  Aset yang terdampak 
+
+Kebakaran Hutan 
+dan Lahan 
+
+Server, PC, Switch, Router, Access Point, UPS 
+
+Gempa 
+(Skala Rendah) 
+
+Bumi 
+
+Server,  Rak  Server,  dan  seluruhinfrastruktur 
+yang ada. 
+
+Banjir 
+
+Server, Switch, Router, Access Point, UPS, PC, 
+Printer 
+
+Tanah Longsor 
+
+Nature 
+Hazard 
+
+Petir 
+
+Infrastruktur yang berada di luar ruangan (kabel 
+bawah  tanah,  access  point  outdoor,  jaringan 
+gedung) 
+
+Seluruh  perangkat  elektronik  yang  ada  pada 
+UPA TIK. 
+
+Hujan 
+Berkepanjangan 
+
+Deras 
+
+Infrastruktur  jaringan  luar  ruangan  dan  kabel 
+terbuka 
+
+Retak 
+
+Tanah 
+(akibat 
+kekeringan) 
+
+Angin Kencang 
+
+Infrastruktur  bawah  tanah  seperti  kabel  fiber 
+optic dan jalur kabel di luar ruangan. 
+
+Seluruh  infrastruktur  jaringan  yang  berada  di 
+luar ruangan 
+
+Kegagalan 
+Server 
+
+Server Database, Server Akademik, server Host 
+to Host 
+
+Kegagalan UPS  UPS LAB TIK, UPS PNBP, UPS Server 
+
+Technology 
+Hazard 
+
+Kegagalan 
+jaringan 
+
+Mati listrik 
+
+Switch, Router, Access Point 
+
+Mencakup 
+terhubung dengan aliran listrik 
+
+semua  aset  UPA  TIK  yang 
+
+Human Error 
+
+Router, Switch, Server 
+
+Human 
+Hazard 
+
+Kehilangan Data  Server Database, Repository 
+
+Cyberattack 
+
+Server Host to Host, Website PMB, Repository 
+
+ 
+ 
+ 
+ 
+Pencurian 
+Sabotase 
+
+atau 
+
+PC,  Printer,  Komputer  Rakitan,  Hard  Disk, 
+UPS 
+
+Kelalaian 
+Backup Data 
+
+pada 
+
+Server Database, Server Akademik 
+
+3.2.Prosedur Aktivasi Rencana 
+
+3.2.1.  Evaluasi Awal Bencana 
+
+Berdasarkan  daftar  aset  UPA  TIK  ITK,  evaluasi  terhadap  bencana 
+
+dilakukan melalui analisis risiko yang mencakup: 
+
+1.  Penilaian  Likelihood  (Kemungkinan)  dan  Impact  (dampak)  dari  setiap 
+
+bencana. 
+
+2.  Klasifikasi risiko berdasarkan level. 
+
+3.  Perbandingan terhadap parameter RTO dan RPO. 
+
+4.  Kategoori Aset yang Terdampak. 
+
+5.  Dampak Potensialnya (Impact Analysis) 
+
+3.2.2.  Prosedur Penyampaian Rekomendasi Penilaian 
+
+  Prosedur  penyampaian  rekomendasi  penilaian  dilakukan  untuk 
+
+memastikan bahwa hasil dari proses risk assessment, impact analysis dan 
+
+penentuan  RTO  dan  RPO  dapat  diterjemahkan  ke  dalam  tindakan  yang 
+
+dapat dieksekusi oleh pihak terkait di UPA TIK. Prosedur ini mengikuti 
+
+prinsip dasar dari SNI 8799 tentang sistem manajemen keberlangsungan 
+
+layanan  teknologi  informasi  serta  NIST  SP  800-34  yang  menekankan 
+
+komunikasi formal dan struktural dalam manajemen pemulihan bencana. 
+
+1.  Dokumentasi Hasil Penilaian Risiko 
+
+Seluruh hasil risk assessment termasuk likelihood, impact, risk level, 
+
+RTO, dan RPO direkapitulasi dalam dokumen formal dan disimpan 
+
+secara terpusat di sistem dokumentasi UPA TIK. 
+
+2.  Validasi oleh Tim Terkait 
+
+Dokumen hasil penilaian diverifikasi oleh tim teknis UPA TIK yang 
+
+membawahi  aset  terkait.  Evaluasi  dilakukan  untuk  memastikan 
+
+akurasi terhadap kondisi aset riil yang tercantum dalam daftar aset. 
+
+3.  Penyusunan Rekomendasi Teknis 
+
+Berdasarkan  hasil  risk  assessment,  disusun  daftar  rekomendasi 
+
+ 
+ 
+ 
+ 
+ 
+mitigasi dan strategi tanggapan. 
+
+4.  Penyampaian Kepada Pimpinan 
+
+Rekomendasi  teknis  dibuat  dalam  bentuk  ringkasan  eksekutif  dan 
+
+disampaikan  secara  resmi  melalui  surat  dinas  atau  notulensi  rapat 
+
+kepada Kepala UPA TIK. Dalam situasi darurat, penyampaian dapat 
+
+dilakukan  melalui  jalur  komunikasi  cepat  seperti  email  resmi,  WA 
+
+grup unit, dan rapat koordinasi cepat. 
+
+5.  Pengambilan Keputusan dan Tindak Lanjut 
+
+Pimpinan  UPA  TIK  melakukan  review  terhadap  rekomendasi  dan 
+
+menyetujui 
+
+tindakan  prioritas.  Rekomendasi  yang  disetujui 
+
+kemudian  masuk  ke  dalam  rencana  pemulihan  (DRP)  dan  rencana 
+
+anggaran tahunan (RAB TI) jika menyangkut investasi infrastruktur. 
+
+2.  Pelaporan dan Sosialisasi 
+
+Hasil 
+
+keputusan 
+
+serta 
+
+tindak 
+
+lanjut 
+
+dari 
+
+rekomendasi 
+
+dikomunikasikan  ke  seluruh  anggota  tim  UPA  TIK  dan  unit  terkait 
+
+lainnya.  
+
+3.2.3.  Otoritas Persetujuan Aktivasi 
+
+Jabatan / Peran  Kewenangan 
+
+Wakil  Rektor 
+
+II 
+
+Otoritas  utama  dalam  menyetujui  aktivasi  rencana  secara 
+
+(Umum 
+
+& 
+
+formal, khususnya bila menyangkut aset strategis dan layanan 
+
+Keuangan) 
+
+keuangan TI kampus. 
+
+Berwenang  mengaktifkan  rencana  secara  langsung  dalam 
+
+Kepala UPA TIK 
+
+keadaan  darurat,  dengan  kewajiban  melaporkan  dan 
+
+mendapatkan konfirmasi dari pimpinan secepatnya. 
+
+Aktivasi  awal  dapat  dimulai  oleh  kepala  UPA  TIK  jika  terdapat 
+
+gangguan sistem dengan level risiko ≥12 dan fungsi vital seperti server, 
+
+jaringan,  database  terganggu  >  2  jam.  Namun  jika  untuk  keberlanjutan 
+
+formal, aktivasi harus disetujui oleh pihak struktural yang lebih tinggi. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3.3.Mekanisme Aktivasi Rencana 
+
+Mengacu pada standar dari SNI 8799 dan NIST 800-34, prosedur 
+
+aktivasi  rencana  pemulihan  bencana  (DRP)  dilakukan  melalui  tahapan 
+
+teknis dan koordinatif: 
+
+1.  Penetapan Status Darurat 
+
+Kepala  UPA  TIK  menyatakan  status  pemulihan  bencana  aktif 
+
+berdasarkan hasil penilaian bencana dan rekomendasi teknis. 
+
+2.  Pemanggilan Tim Pemulihan 
+
+Seluruh  tim  teknis  dan  administrasi  terkait  (server,  jaringan, 
+
+akademik,  keuangan)  dihubungi  untuk  mengimplementasikan 
+
+rencana pemulihan. 
+
+3.  Aktivasi Sistem Pemulihan 
+
+1. Failover System dijalankan (jika tersedia) 
+
+2. Server Cadangan diaktifkan 
+
+3. Backup data direstorasi sesuai RPO yang ditetapkan 
+
+4. Jalur jaringan alternatif digunakan jika jalur utama terganggu. 
+
+4.  Koordinasi Vendor dan Pihak Eksternal Jika dibutuhkan, koordinasi 
+
+dilakukan dengan : 
+
+• 
+
+ISP (Penyedia Internet) 
+
+•  Vendor perangkat server, UPS dan Jaringan 
+
+•  Mitra Perbankan (host to host) 
+
+5.  Monitoring dan Dokumentasi 
+
+1.  Setiap  langkah  pemulihan  didokumentasikan  untuk  audit  dan 
+
+evaluasi. 
+
+2.  Monitoring  berkelanjutan 
+
+terhadap 
+
+sistem  yang 
+
+sedang 
+
+dipulihkan. 
+
+3.4.Persyaratan Aktivasi 
+
+1.  Tingkat Risiko ≥ 12 (Tinggi – Sangat Tinggi) pada UPA TIK risiko seperti 
+
+petir,  cyberattack,  banjir,  dan  kegagalan  jaringan  masuk  dalam  kategori 
+
+ini. 
+
+2.  Sistem  strategis  terganggu  seperti  server  akademik,  server  database,  host 
+
+ 
+ 
+ 
+ 
+ 
+to host (sistem pembayaran) dan jaringan utama atau UPS  
+
+3.5.Komunikasi Aktivasi 
+
+Aktivasi  rencana  akan  dikomunikasikan  melalui  jalur  koordinasi  internal 
+
+UPA TIK dengan memperhatikan aset terdampak, jenis ancaman, serta tanggung 
+
+jawab  tim  berdasarkan  dokumentasi  sistem  dan  proses  operasional  yang  sudah 
+
+ditetapkan. Langkah – langkah komunikasi aktivasi rencana mencakup. 
+
+1.  Pemberitahuan Internal Cepat 
+
+Ketika  bencana  atau  gangguan 
+
+terdeteksi, 
+
+informasi  akan  segera 
+
+disampaikan melalui koordinasi internal UPA TIK (bisa berupa grup WA, email 
+
+darurat atau sistem alarm otomatis). 
+
+2.  Koordinasi Antar Tim 
+
+Tim  yang  bertanggung 
+
+jawab  atas 
+
+infrastruktur 
+
+terdampak  akan 
+
+mengaktifkan  tim  pemulihan  sesuai  protokol  yang  sudah  dijabarkan  dalam 
+
+mitigasi dan RTO/RPO. 
+
+3.  Dokumentasi dan Pelaporan 
+
+Aktivasi 
+
+rencana  harus  dicatat  dalam 
+
+log 
+
+insiden  dan  akan 
+
+dikomunikasikan  kepada  pimpinan  ITK  melalui  laporan  singkat.  Komunikasi  ke 
+
+stakeholder dilakukan menggunakan media resmi seperti email ITK. 
+
+4.  Komunikasi ke Pengguna Layanan 
+
+Jika  berdampak  ke  pengguna  maka  tim  UPA  TIK  akan  memberikan 
+
+pengumuman  melalui  web  UPA  TIK,  sistem  notifikasi  layanan  email,  dan 
+
+koordinasi dengan unit terkait seperti akademik dan keuangan 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4.0  SKENARIO DAN STRATEGI TANGGAPAN 
+
+Skenario 
+Bencana 
+
+Keterangan  
+
+Kebakaran 
+Hutan 
+Lahan 
+
+dan 
+
+Gempa  Bumi 
+(Skala Rendah) 
+
+Banjir 
+
+Asap 
+dan 
+panas  akibat 
+kebakaran 
+hutan  dapat 
+mengancam 
+ruangan 
+sever 
+Getaran 
+mengganggu 
+kestabilan 
+perangkat 
+
+Air  masuk 
+ruang 
+perangkat TI  
+
+Tanah Longsor  Gangguan 
+
+Petir 
+
+jaringan  fisik 
+antar-gedung 
+
+Lonjakan 
+listrik 
+perangkat 
+
+rusak 
+
+Hujan  Deras 
+Berkepanjanga
+n 
+
+Rembesan air 
+dan 
+kelembapan 
+tinggi 
+Retakan 
+tanah 
+mengganggu 
+jalur kabel 
+Angin Kencang  Rusaknya 
+
+Tanah  Retak 
+(akibat 
+kekeringan) 
+
+infrastruktur 
+yang  berada 
+
+8799 
+NIST 
+
+Strategi 
+Respons  
+(SNI 
+dan 
+800-34) 
+Aktivasi 
+failover; 
+pemindahan 
+operasional ke 
+sistem cloud 
+
+Hasil  Yang 
+Diharapkan 
+
+Langkah  Pasca 
+Bencana 
+
+Layanan 
+berjalan 
+dari  sistem 
+alternatif 
+
+Evaluasi  sistem 
+proteksi 
+dan 
+audit APAR 
+
+dan 
+
+Evaluasi 
+struktur 
+konektivitas; 
+aktifkan 
+backup VM, 
+Tempatkan 
+perangkat 
+IT 
+rak 
+pada 
+penyimpanan 
+yang 
+tinggi, 
+aktifkan 
+backup 
+site 
+Tentukan jalur 
+ke 
+jaringan 
+jalur alternatif 
+
+off-
+
+Gunakan 
+penangkal 
+petir 
+grounding 
+
+& 
+
+Gunakan 
+sensor suhu & 
+pelindung 
+perangkat 
+Inspeksi  kabel 
+dan  proteksi 
+ulang 
+
+Tidak  ada 
+data hilang, 
+sistem 
+stabil 
+
+rak 
+Reposisi 
+server  dan  uji 
+keandalan 
+
+Sistem 
+tetap 
+berjalan 
+
+Audit 
+dan 
+proteksi fisik 
+
+drainase 
+perkuat 
+
+Layanan 
+jaringan 
+aktif 
+kembali 
+<12 jam 
+Perangkat 
+tetap  aman, 
+layanan 
+tidak 
+terganggu 
+Suhu 
+terkendali, 
+tidak 
+kerusakan 
+Koneksi 
+tetap stabil 
+
+ada 
+
+Perbaikan 
+relokasi 
+kabel 
+
+dan 
+jalur 
+
+Pemeliharaan 
+sistem  proteksi 
+lonjakan 
+
+Evaluasi  sistem 
+ventilasi 
+& 
+kelembapan 
+
+Penguatan 
+struktur 
+dan jalur kabel 
+
+tanah 
+
+Pindahkan 
+perangkat    & 
+backup 
+
+Layanan 
+jaringan 
+kembali  <6 
+
+Relokasi 
+perangkat 
+outdoor  ke  area 
+
+ 
+ 
+ 
+ 
+jaringan 
+Jalankan 
+failover  VM 
+(Proxmox), 
+restore backup 
+
+jam 
+Sistem 
+pulih 
+jam, 
+aman 
+
+<4 
+data 
+
+aman 
+Perbaikan  server 
+dan 
+validasi 
+failover 
+
+Kegagalan 
+Server 
+
+Kebakaran 
+Gedung 
+
+dari 
+
+di luar 
+Server  utama 
+tidak 
+berfungsi 
+karena  mati 
+listrik 
+Api 
+korsleting 
+atau 
+perangkat 
+elektronik 
+menyebabka
+n  kerusakan 
+pada 
+fisik 
+ruang  server 
+dan 
+perangkat 
+jaringan. 
+
+Kegagalan UPS  UPS 
+saat 
+listrik mati 
+
+gagal 
+aliran 
+
+Kegagalan 
+jaringan 
+
+Switch/router 
+bermasalah 
+
+Mati listrik 
+
+Power  utama 
+terputus 
+
+aktifkan 
+
+Aktifkan 
+sistem 
+pemadam 
+(APAR), 
+putuskan  arus 
+listrik  utama, 
+evakuasi 
+perangkat, 
+dan 
+sistem 
+cadangan 
+(cloud/VM). 
+Ganti  UPS, 
+aktifkan 
+sistem  backup 
+seperti 
+daya 
+genset 
+Ganti 
+perangkat, 
+alihkan 
+koneksi 
+Nyalakan 
+dan 
+genset 
+UPS otomatis 
+
+jalur 
+
+Human Error 
+
+Kehilangan 
+Data 
+
+data 
+
+Salah 
+konfigurasi 
+atau 
+hilang 
+Kabel  optik 
+putus  akibat 
+proyek 
+di 
+ITK 
+Data  penting 
+hilang karena 
+sistem gagal 
+
+Cyberattack 
+
+Serangan 
+Cyber 
+
+Rollback 
+konfigurasi, 
+restore data 
+
+Pulihkan  dari 
+backup, 
+verifikasi 
+integritas 
+Isolasi, restore 
+backup,  ubah 
+kredensial 
+
+Pencurian  atau  Perangkat 
+
+Aktifkan 
+
+ulang 
+Audit 
+sistem  proteksi 
+kebakaran, 
+pelatihan  ulang 
+dan 
+staf, 
+penempatan 
+ulang  perangkat 
+ke zona aman. 
+
+Layanan 
+berjalan 
+kembali 
+dari backup 
+alternatif 
+dalam  ≤4 
+jam, 
+kehilangan 
+data 
+maksimal 
+≤1 jam. 
+
+Sistem 
+menyala 
+stabil 
+
+Monitoring 
+perawatan 
+pengujian UPS 
+
+dan 
+
+Akses 
+kembali 
+normal  <4 
+jam 
+Operasiona
+tidak 
+l 
+terganggu 
+
+Layanan 
+kembali 
+stabil 
+jam 
+
+<4 
+
+dan 
+
+Audit 
+pembaruan 
+perangkat 
+jaringan 
+Cek 
+listrik 
+simulasi 
+pemulihan 
+Pelatihan 
+dan 
+konfigurasi 
+
+sistem 
+dan 
+
+staf 
+SOP 
+
+Data 
+kembali 
+dalam  <1 
+jam 
+Sistem 
+bersih  dan 
+aman 
+<4 
+jam 
+Sistem 
+
+sistem 
+Audit 
+backup  dan  log 
+kejadian 
+
+Audit  keamanan 
+dan 
+edukasi 
+pengguna 
+
+Evaluasi  kontrol 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Sabotase 
+
+hilang 
+dirusak 
+
+atau 
+
+cadangan, 
+lapor 
+keamanan 
+
+ke 
+
+Kelalaian  pada 
+Backup Data 
+
+Backup gagal 
+atau 
+tidak 
+dilakukan 
+
+Perbaiki 
+sistem  backup 
+data 
+
+berjalan 
+dengan 
+perangkat 
+cadangan 
+Data  pulih 
+sebagian 
+besar 
+
+akses fisik 
+
+dan 
+
+Audit 
+otomatisasi 
+sistem backup 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+5.0  PERSYARATAN  PEMULIHAN  BENCANA 
+
+5.1.Persyaratan Teknologi 
+
+5.1.1.  Sistem Kritis yang ada 
+
+Berdasarkan  NIST  SP  800-34  (Bab  3.4)  dan  SNI  8799  (Klausul  6.4): 
+
+Sistem dikategorikan sebagai kritis jika: 
+
+1.  Menyokong layanan utama organisasi 
+
+2.  Mempengaruhi  kelangsungan  kegiatan  operasional  dan 
+
+akademik 
+
+3.  Tidak  dapat  digantikan  atau  ditunda 
+
+fungsinya  dalam  jangka  waktu  lama  Sistem 
+
+Kritis UPA TIK ITK: 
+
+1.  Sistem Informasi Akademik (SIAKAD) 
+
+2.  SIM Host to Host (integrasi bank) 
+
+3.  Server Database (pusat data akademik dan keuangan) 
+
+4.  SIM Feeder & Repository 
+
+5.  Sistem  Virtualisasi  Proxmox  (menjalankan  VM  layanan 
+
+penting) 
+
+5.1.2.  Konfigurasi Sistem Kritis 
+
+Sesuai NIST 800-34 Bab 4.2.2 dan SNI 8799 Klausul 7.4: 
+
+1.  Sistem  dikonfigurasi  dalam  lingkungan  redundant  dan  berbasis 
+
+virtualisasi. 
+
+2.  Server  utama  dan  cadangan  (VM)  dikelola  melalui 
+
+Proxmox,  yang  memungkinkan  pemulihan  cepat  jika 
+
+terjadi gangguan. 
+
+3.  UPS,  Genset,  dan  RAID  storage  digunakan 
+
+untuk  menjamin  ketersediaan  daya  dan 
+
+penyimpanan. 
+
+4.  Backup  dilakukan  secara  rutin  dengan  sistem  otomatis  dan 
+
+terenkripsi. 
+
+5.  Sistem memiliki role-based access control (RBAC) dan terhubung 
+
+ke sistem monitoring internal. 
+
+5.1.3.  Lokasi Sistem 
+
+ 
+ 
+ 
+ 
+Sesuai NIST 800-34 Bab 4.1.2 dan SNI 8799 Klausul 6.2: 
+
+1.  Infrastruktur fisik berada di ruang server UPA TIK dalam kampus 
+
+ITK. 
+
+2.  Lokasi  mencakup  rak  server,  sistem  UPS,  switch,  router,  dan 
+
+pendingin ruangan. 
+
+3.  Sebagian  sistem  jaringan  tersebar  di  Gedung  A,  B,  E,  F,  G  dan 
+
+Laboratorium Terpadu. 
+
+5.1.4.  Peran Sistem dalam Organisasi 
+
+Mengacu pada NIST 800-34 Bab 3.4 dan SNI 8799 Klausul 6.3: 
+
+Sistem  digunakan  oleh  mahasiswa,  dosen,  tenaga  kependidikan,  dan 
+
+keuangan kampu 
+
+1.  Fungsinya mencakup: 
+
+2.  Pengisian KRS dan KHS 
+
+3.  Pencetakan transkrip 
+
+4.  Pembayaran UKT (host-to-host dengan bank mitra) 
+
+5.  Sinkronisasi ke PDDIKTI (melalui Feeder) 
+
+6.  Penyimpanan data akademik dan tugas akhir 
+
+5.1.5.  Alasan Sistem Dikategorikan Kritis 
+
+Sesuai SNI 8799 Klausul 6.4.1 dan NIST SP 800-34 Bab 3.5: 
+
+1.  Sistem  masuk  kategori  prioritas  tingkat  1  karena 
+
+menyokong proses pendidikan dan pendanaan kampus. 
+
+2.  Tidak tersedianya sistem ini akan mengakibatkan: 
+
+3.  Gangguan  pelayanan  akademik  nasional  (terkait  pelaporan 
+
+KRS/KHS/PDDIKTI 
+
+4.  Kegagalan pembayaran mahasiswa 
+
+5.  Kehilangan kepercayaan dan reputasi kampus 
+
+6.  Ketidakpatuhan terhadap kewajiban administratif ke pemerintah 
+
+5.1.6.  Kebutuhan  Perangkat  Keras,  Perangkat  Lunak  dan  Data 
+
+untuk Pemulihan 
+
+Sesuai SNI 8799 Klausul 7.2 dan NIST SP 800-34 Bab 4.3–4.5: 
+
+4.  Perangkat Keras: 
+
+•  Server cadangan (dengan Proxmox atau alternatif) 
+•  UPS + Genset otomatis 
+
+ 
+ 
+ 
+ 
+•  Storage RAID & backup disk eksternal 
+•  Switch dan router cadangan 
+•  Access point & perangkat distribusi jaringan 
+•  PC Admin/Operator 
+
+5.  Perangkat Lunak: 
+
+•  Proxmox VE (Virtualisasi) 
+•  Sistem operasi server (Linux, Windows) 
+•  Aplikasi: SIAKAD, SIM Host-to-Host, SIM Feeder 
+•  Firewall dan endpoint protection 
+•  Database management system (MySQL/PostgreSQL) 
+
+6.  Data Penting: 
+
+•  Backup harian database akademik & keuangan 
+•  Snapshot VM terakhir 
+•  File konfigurasi sistem 
+•  Data master pengguna dan login 
+
+5.2.Persyaratan  Operasional 
+
+5.2.1.  Operasional UPA TIK 
+
+Berdasarkan  SNI  8799  Klausul  6.2  dan  NIST  SP  800-34  Bab  3.1,  UPA 
+
+TIK  ITK  beroperasi  sebagai  unit  layanan  teknologi  informasi  dan 
+
+komunikasi yang menyediakan: 
+
+Infrastruktur jaringan dan sistem informasi: 
+
+•  Sistem layanan akademik (SIAKAD, LMS, SIM Feeder), 
+
+• 
+
+Integrasi pembayaran mahasiswa (Host-to-Host), 
+
+•  Dukungan teknis dan pemeliharaan perangkat TI, 
+
+•  Portal pelayanan digital seluruh unit di kampus ITK. 
+
+Operasional berjalan berbasis sistem terpusat yang dikendalikan dari ruang 
+
+server dan sistem monitoring internal. 
+
+5.2.2.  Operasi Bisnis Paling Penting 
+
+Sesuai NIST SP 800-34 Bab 3.4 
+
+1.  Operasi akademik dan administratif kampus yang melibatkan akses 
+
+ke SIAKAD, sistem Feeder, dan layanan repositori tugas akhir. 
+
+2.  Transaksi pembayaran real-time mahasiswa melalui sistem Host-to-
+
+ 
+ 
+ 
+ 
+ 
+ 
+Host. 
+
+3.  Layanan sinkronisasi data nasional ke PDDIKTI, serta pengelolaan 
+
+domain dan sistem jaringan internal. 
+
+5.2.3.  Fungsi Pekerjaan yang Paling Penting 
+
+Mengacu pada NIST SP 800-34 Bab 4.2.2: 
+
+•  Server virtualisasi Proxmox digunakan untuk menjalankan 
+
+sistem-sistem 
+
+penting 
+
+(SIAKAD, 
+
+Feeder, 
+
+SIM 
+
+Manajemen, dll.). 
+
+•  Backup otomatis harian untuk database penting. 
+
+•  Penggunaan  UPS,  Genset,  dan  sensor  suhu  untuk  menjaga 
+
+kestabilan fisik. 
+
+•  Akses  pengguna  menggunakan  SIM  Dokumen,  SIM  Evaluasi, 
+
+dan SIM Jaringan 
+
+5.2.4.  Jenis Layanan Yang Diberikan UPA TIK 
+
+Sesuai SNI 8799 Klausul 7.2, layanan UPA TIK meliputi: 
+
+•  Pengelolaan infrastruktur TI dan jaringan kampus. 
+
+•  Hosting sistem informasi akademik, administrasi, dan keuangan. 
+
+•  Dukungan teknis perangkat keras dan lunak. 
+
+•  Pengamanan data dan backup sistem. 
+
+•  Monitoring dan pelaporan layanan kampus berbasis TIK. 
+
+5.2.5.  Peran Layanan dalam Pemulihan dan Restart Operasi  
+
+Berdasarkan NIST SP 800-34 Bab 5.1 dan SNI 8799 Klausul 9.1: 
+
+•  Layanan  UPA  TIK  menjadi  kunci  utama  aktivasi  rencana 
+
+pemulihan  karena  mengelola  sistem  yang  mendukung  hampir 
+
+seluruh kegiatan kampus. 
+
+•  Sistem  SIAKAD,  Host-to-Host,  dan  jaringan  kampus  harus 
+
+dipulihkan  lebih  dulu  agar  fungsi  akademik,  keuangan,  dan 
+
+layanan umum dapat berjalan kembali. 
+
+5.2.6.  Strategi Pemeliharaan Layanan Selama Bencana 
+
+Mengacu pada SNI 8799 Klausul 8.2.3: 
+
+•  Aktivasi  VM 
+
+cadangan 
+
+di 
+
+server 
+
+backup 
+
+ 
+ 
+ 
+ 
+ 
+menggunakan snapshot Proxmox. 
+
+•  Pemindahan  operasional  ke  lokasi  atau  server  alternatif  jika 
+
+ruang server rusak. 
+
+•  Komunikasi  darurat  dilakukan  menggunakan  jaringan 
+
+cadangan dan sistem offline. 
+
+•  SOP  darurat  dipicu  secara  otomatis  berdasarkan  pemantauan 
+
+gangguan. 
+
+5.2.7.  Kebutuhan Sumber Daya Tambahan Saat Bencana 
+
+Sesuai NIST SP 800-34 Bab 6.2: 
+
+Beberapa layanan memerlukan: 
+
+•  Koneksi internet dari ISP sekunder jika jaringan utama lumpuh. 
+
+•  Pendukung listrik eksternal (genset atau UPS tambahan). 
+
+•  Vendor  perangkat  atau  software  untuk  penggantian  darurat 
+
+atau lisensi ulang. 
+
+•  Dukungan dari bank mitra dalam aktivasi ulang Host-to-
+
+Host pasca pemulihan. 
+
+5.3.Persyaratan Cadangan 
+
+5.3.1.  Jenis Cadangan yang Diperlukan 
+
+Mengacu pada NIST SP 800-34 Bab 5.2 dan SNI 8799 Klausul 8.2.2: 
+
+UPA TIK memerlukan jenis cadangan sebagai berikut: 
+
+•  Full Backup: Backup menyeluruh terhadap sistem informasi 
+
+utama (SIAKAD, Feeder, Host-to-Host, dll.). 
+
+• 
+
+Incremental  Backup:  Backup  tambahan  harian  untuk  file 
+
+atau database yang berubah sejak backup terakhir. 
+
+•  Snapshot  VM:  Snapshot  mesin  virtual  (Proxmox)  untuk 
+
+pemulihan cepat dalam kasus sistem crash. 
+
+•  Configuration  Backup:  Salinan  konfigurasi  perangkat 
+
+seperti router, switch, server, dan DNS. 
+
+5.3.2.  Jadwal Percadangan yang Diperlukan 
+
+Sesuai NIST SP 800-34 Bab 5.2.3 dan SNI 8799 Klausul 7.4 
+
+Jenis Cadangan 
+
+Frekuensi 
+
+ 
+ 
+ 
+ 
+ 
+Full Backup 
+
+Mingguan 
+
+Incremental Backup 
+
+Harian (otomatis malam hari) 
+
+Snapshot VM 
+
+Setiap  6 
+
+jam  (untuk  sistem 
+
+kritis) 
+
+Backup Konfigurasi 
+
+Setiap perubahan atau seminggu 
+
+5.3.3.  Lokasi Penyimpanan Pencadangan 
+
+sekali 
+
+Mengacu  pada  NIST  SP  800-34  Bab  5.2.4  dan  SNI  8799  Klausul 
+
+8.2.3 Cadangan data disimpan di dua lokasi: 
+
+7. 
+
+On-site  Backup  (dalam  kampus):  Disimpan  dalam  hard  disk 
+
+external dan storage lokal dengan proteksi suhu dan UPS. 
+
+8. 
+
+Off-site  Backup  (di  luar  kampus):  Disimpan  di  cloud  server 
+
+atau lokasi fisik terpisah untuk mitigasi risiko bencana fisik 
+
+5.3.4.  Waktu yang Dibutuhkan untuk Memulihkan Data Penting 
+
+Berdasarkan hasil RTO/RPO dan standar NIST-SNI: 
+
+1. 
+
+Sistem kritis 
+
+Estimasi pemulihan data: RTO ≤ 4 jam, RPO ≤ 1 jam 
+
+2. 
+
+Estimasi pemulihan data: 
+
+•  Snapshot VM: 1–2 jam 
+
+•  Full  Backup  Recovery:  2–4  jam  tergantung  besar 
+
+file 
+
+• 
+
+Incremental Recovery: ≤ 1 jam 
+
+5.4.Persyaratan Dokumentasi 
+
+Menurut NIST SP 800-34 Rev.1 dan SNI 8799:2019,  proses  pemulihan bencana 
+
+harus didukung oleh dokumen-dokumen berikut: 
+
+Dokumen 
+
+Fungsi 
+
+Disaster Recovery Plan (DRP) 
+
+Dokumen  utama  yang  menjelaskan 
+
+prosedur  aktivasi  pemulihan,  struktur 
+
+tim, dan urutan prioritas layanan. 
+
+Business Impact Analysis (BIA) 
+
+Menentukan  aset  dan  sistem  kritis, 
+
+dampaknya, 
+
+serta  waktu 
+
+toleransi 
+
+ 
+ 
+ 
+ 
+ 
+pemulihan (RTO/RPO). 
+
+Risk Assessment Document 
+
+Mengidentifikasi  jenis  ancaman,  tingkat 
+
+risiko, dan kemungkinan dampaknya. 
+
+Daftar Aset TIK 
+
+Daftar  perangkat  keras,  lunak,  data, 
+
+jaringan,  dan  personel  pendukung  yang 
+
+harus dipulihkan. 
+
+Konfigurasi Sistem dan Jaringan 
+
+Berisi  pengaturan  perangkat  dan  sistem 
+
+untuk mempercepat rekonstruksi. 
+
+Dokumen Backup dan Restore SOP 
+
+Petunjuk  teknis  prosedur  backup  harian 
+
+dan cara mengembalikan sistem 
+
+Dokumen  Uji  Pemulihan  (Testing  & 
+
+Catatan  hasil  simulasi  pemulihan  untuk 
+
+Evaluation) 
+
+memastikan keandalan rencana. 
+
+Prosedur Komunikasi Krisis 
+
+Panduan 
+
+komunikasi 
+
+internal 
+
+dan 
+
+eksternal selama gangguan layanan. 
+
+Keadaan Saat Ini di UPA TIK ITK 
+
+Tersedia: 
+
+3.  Beberapa SOP sistem dan backup harian internal 
+
+4.  Sebagian konfigurasi server tersimpan dalam dokumentasi internal 
+
+Belum Tersedia atau Perlu Disusun: 
+
+1.  Dokumen DRP yang terstruktur penuh (sedang kamu siapkan) 
+
+2.  Inventaris aset UPA TIK 
+
+3.  Business  Impact  Analysis  (BIA)  dan  Risk  Assessment  formal 
+
+(masih dalam bentuk tabel/manual) 
+
+4.  Dokumen uji pemulihan (belum ada catatan simulasi resmi) 
+
+5.  Prosedur  komunikasi  krisis  dan  daftar  kontak  tanggap  darurat 
+
+belum terdokumentasi secara resmi 
+
+5.5.Persyaratan Perlengkapan 
+
+Berdasarkan  NIST  SP  800-34  Bab  5.2.5  dan  SNI  8799  Klausul  7.6.1, 
+
+peralatan non-TI berikut dibutuhkan, yaitu: 
+
+ 
+ 
+ 
+ 
+Jenis Perlengkapan 
+
+Fungsi dalam Pemulihan 
+
+UPS Portable (Non-server) 
+
+Genset Cadangan (Portable) 
+
+APAR (Alat Pemadam Api Ringan)  Proteksi awal dari kebakaran ringan 
+di  ruang  server  dan  area  kerja 
+teknis 
+Menyokong  peralatan  komunikasi 
+atau  pencahayaan  penting  saat 
+listrik padam 
+Menyediakan daya untuk perangkat 
+esensial  non-komputasi 
+(lampu, 
+printer) 
+Menjamin  penerangan  cukup  di 
+ruang kerja/server saat krisis 
+Memungkinkan 
+perangkat 
+cadangan 
+Menangani  cedera  ringan  bagi  staf 
+di lokasi pemulihan 
+Mencatat 
+proses, 
+komunikasi 
+pencatatan digital tidak tersedia 
+
+Pencahayaan  Darurat 
+LED/Surya) 
+Kabel  Ekstensi  &  Terminal  Listrik 
+Cadangan 
+
+Kotak  P3K  &  Alat  Kesehatan 
+Ringan 
+Buku  Log  Manual  &  Kertas 
+Formulir 
+
+penyambungan 
+ruang 
+
+tambahan  di 
+
+dan 
+sistem 
+
+(Lampu 
+
+status, 
+
+ketika 
+
+5.6.Persyaratan Pelatihan 
+
+5.6.1.  Pelatihan untuk Staf Teknologi (Tim IT UPA TIK) 
+
+Berdasarkan NIST SP 800-34 Bab 6.3 dan SNI 8799 Klausul 9.3.1 
+
+Jenis Pelatihan yang Diberikan: 
+
+1.  Simulasi pemulihan sistem (DR drill): Latihan berkala memulihkan sistem 
+
+dari snapshot, backup, atau server cadangan. 
+
+2.  Konfigurasi  ulang  infrastruktur  (network  failover,  VM  recovery):  Staf 
+
+belajar menangani skenario gagal koneksi dan server. 
+
+3.  Prosedur aktivasi  rencana pemulihan (DRP activation protocol):  Langkah 
+
+demi langkah aktivasi rencana darurat. 
+
+4.  Penggunaan  alat  proteksi  bencana  (APAR,  sistem  UPS,  genset):  Praktik 
+
+fisik untuk pengamanan aset dan infrastruktur. 
+
+5.  Keamanan  sistem  pasca-incident  (post-breach  security  reconfiguration): 
+
+Respons terhadap serangan siber atau kehilangan data. 
+
+5.6.2.  Pelatihan untuk Staf Non-IT dan Karyawan Umum 
+
+Berdasarkan SNI 8799 Klausul 8.3.1 dan NIST SP 800-34 Bab 6.2.3 
+
+Jenis Pelatihan yang Diberikan: 
+
+ 
+ 
+ 
+ 
+ 
+1.  SOP  Evakuasi  dan  Keamanan  Gedung:  Pengetahuan  dasar  jika  terjadi 
+
+kebakaran, korsleting, atau bencana fisik. 
+
+2.  Penggunaan  APAR  dan  alat  darurat:  Pelatihan  dasar  penggunaan  alat 
+
+pemadam ringan di area kerja. 
+
+3.  Pelaporan gangguan sistem atau potensi risiko: Prosedur melaporkan error 
+
+sistem kepada tim UPA TIK. 
+
+4.  Kesadaran  keamanan  data:  Edukasi 
+
+tentang  phishing,  penggunaan 
+
+password kuat, dan etika TI. 
+
+5.  Simulasi  respons  non-teknis:  Apa  yang  harus  dilakukan  ketika  layanan 
+
+SIM, internet, atau sistem akademik tidak aktif. 
+
+5.6.3.  Pelatihan 
+
+atau 
+
+Informasi  untuk  Pihak  Eksternal 
+
+(Vendor/Pelanggan) 
+
+Berdasarkan NIST SP 800-34 Bab 6.4 dan SNI 8799 Klausul 8.3.3 
+
+Jenis Pelatihan atau Informasi yang Diberikan: 
+
+1.  SOP  akses  vendor  darurat:  Prosedur  teknis  jika  penyedia  layanan  TI 
+
+(seperti ISP, penyedia cloud, atau bank mitra) perlu akses saat pemulihan. 
+
+2.  Panduan  komunikasi  saat  gangguan  layanan:  Template  email,  notifikasi 
+
+web, atau call center ketika terjadi gangguan. 
+
+3.  Perjanjian  Layanan  (SLA)  dalam  situasi  darurat:  Informasi  kepada  mitra 
+
+mengenai batas layanan saat masa pemulihan sistem. 
+
+4.  Checklist integrasi ulang layanan: Langkah-langkah teknis yang disepakati 
+
+jika sistem host-to-host perlu diinisialisasi ulang setelah kerusakan. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+6.0  PROSEDUR  PEMULIHAN  BENCANA 
+
+Bagian  ini  harus  digunakan  untuk  menentukan  prosedur  “langkah  demi 
+
+langkah” yang harus diikuti jika terjadi bencana yang dicakup: 
+
+6.1.Prosedur Komunikasi 
+
+6.1.1 Langkah Komunikasi 
+
+Sesuai  NIST  SP  800-34  Bab  6.4  dan  SNI  8799  Klausul  9.3.2  media 
+
+komunikasi yang digunakan saat krisis: 
+
+Media 
+
+Fungsi 
+
+Telepon seluler 
+
+Koordinasi cepat antar anggota tim 
+
+WhatsApp group darurat 
+
+Koordinasi teknis internal 
+
+Email Institusi 
+
+Pemberitahuan resmi ke pimpinan dan 
+
+unit lain 
+
+Intranet ITK 
+
+Pengumuman internal layanan 
+
+Website UPA TIK 
+
+Notifikasi 
+
+publik 
+
+jika 
+
+layanan 
+
+terganggu 
+
+Google Drive/Docs 
+
+Dokumen 
+
+kolaboratif 
+
+dan 
+
+log 
+
+6.1.2 Prosedur Peningkatan dan Garis Wewenang 
+
+pemulihan real-time 
+
+Berdasarkan NIST SP 800-34 Bab 5.3.3 dan SNI 8799 Klausul 9.4 
+
+Struktur Peningkatan: 
+
+1.  Koordinator Teknis Sistem mendeteksi insiden 
+
+2.  Melapor ke Kepala UPA TIK (Kontak utama) 
+
+3.  Jika  insiden  besar,  aktivasi  Command  Center  Kampus  di 
+
+lokasi cadangan 
+
+4.  Koordinasi lintas unit (keuangan, akademik) dimulai 
+
+5.  Rektor ITK diinformasikan dalam waktu <1 jam jika insiden 
+
+berskala tinggi. 
+
+ 
+ 
+ 
+ 
+Lokasi Garis Wewenang: 
+
+1.  Primer: Ruang Rapat UPA TIK 
+
+2.  Cadangan:  Gedung  Terpadu  2  (jika  ruang  utama  tidak  dapat 
+
+digunakan) 
+
+6.1.3 Penyediaan Informasi Selama Krisis 
+
+Langkah  yang  dilakukan  untuk 
+
+terus  menginformasikan  staf  saat 
+
+krisis:sesuai NIST SP 800-34 Bab 7 dan SNI 8799 Klausul 9.3 
+
+1.  Menggunakan 
+
+intranet 
+
+atau  Google  Site 
+
+internal  untuk 
+
+mengunggah: 
+
+•  Status sistem (aktif/down) 
+
+•  Link alternatif ke sistem penting (jika dipindahkan) 
+
+•  SOP operasional saat recovery 
+
+•  FAQ sementara untuk pengguna 
+
+2.  Melibatkan staf Humas kampus untuk 
+
+•  Menyampaikan informasi umum via website kampus 
+
+•  Menyalurkan pertanyaan teknis ke kontak UPA TIK 
+
+3.  Gunakan broadcast WhatsApp jika sistem utama tidak dapat diakses 
+
+6.2.Prosedur Akses Jarak Jauh 
+
+6.2.1  Jenis  Fungsi  Pekerjaan  dan  Operasi  Internal  yang  Dapat 
+
+Dilakukan dari Lokasi Kantor Rumah 
+
+Sesuai NIST SP 800-34 Bab 6.2 & SNI 8799 Klausul 8.2.3 fungsi internal yang 
+
+tetap dapat dilakukan dari rumah (remote working) antara lain: 
+
+1.  Pemantauan sistem dan layanan menggunakan tools monitoring online. 
+
+2.  Akses ke VM cadangan untuk pemulihan sistem kritis (SIAKAD, Host-to-
+
+Host, SIM Feeder). 
+
+3.  Restore  data  backup  dari  server  cloud  atau  NAS  (network  attached 
+
+ 
+ 
+ 
+ 
+ 
+storage). 
+
+4.  Update situs web dan pengiriman pengumuman kepada civitas ITK. 
+
+5.  Koordinasi  tim  pemulihan  bencana  melalui  platform  virtual  (Zoom, 
+
+Google Meet). 
+
+6.  Pengolahan laporan teknis dan dokumentasi status pemulihan. 
+
+6.2.2  Jenis  Perangkat  Keras  dan  Perangkat  Lunak  yang 
+
+Dibutuhkan 
+
+Mengacu pada NIST SP 800-34 Bab 5.2.5 & SNI 8799 Klausul 7.6.1 
+
+1.   Perangkat Keras: 
+
+•  Laptop admin/operator (RAM min. 8 GB, koneksi internet stabil) 
+
+•  Modem/Hotspot internet pribadi (minimal 20 Mbps) 
+
+•  UPS kecil (untuk mengatasi listrik padam) 
+
+•  Smartphone (untuk komunikasi grup dan autentikasi) 
+
+2.  Perangkat Lunak 
+
+•  VPN  Client  (misal:  OpenVPN,  FortiClient)  untuk  akses  jaringan 
+
+internal 
+
+•  Remote desktop tools (AnyDesk, TeamViewer, RDP) 
+
+•  SSH Client (PuTTY), Web Console (Proxmox, VirtualBox) 
+
+•  Platform kolaborasi: Google Workspace, Zoom, Trello 
+
+•  Antivirus dan firewall aktif. 
+
+6.3.Prosedur Pelaksanaan Teknis 
+
+6.3.1  Pemasangan,  Konfigurasi  dan  Pengelolaan  Sistem  Selama 
+
+Bencana 
+
+Sesuai NIST SP 800-34 Bab 5.1.2 dan SNI 8799 Klausul 8.2.3, selama 
+
+terjadinya  bencana,  sistem  utama  yang  terdampak  akan  dipulihkan 
+
+dengan cara: 
+
+ 
+ 
+ 
+ 
+ 
+ 
+1.  Mengaktifkan snapshot VM melalui Proxmox Virtual Environment 
+
+dari server cadangan atau cloud. 
+
+2.  Mengakses  konfigurasi  sistem  melalui  konsol  manajemen  jarak 
+
+jauh (VPN + Remote Access). 
+
+3.  Restore data menggunakan incremental backup yang disimpan off-
+
+site. 
+
+6.3.2 Fungsi Pekerjaan dan Operasi Internal yang Bisa Dilakukan 
+
+dari Rumah 
+
+Mengacu  pada  NIST  SP  800-34  Bab  5.3  dan  SNI  8799 
+
+Klausul 9.3 fungsi yang tetap dapat dijalankan dari lokasi 
+
+rumah/kantor cadangan antara lain: 
+
+1.  Pemantauan layanan (uptime sistem dan jaringan). 
+
+2.  Restore sistem dan database secara remote. 
+
+3.  Pengiriman pengumuman status  layanan ke pengguna 
+
+(via website/email). 
+
+4.  Pengolahan laporan backup dan recovery. 
+
+5.  Koordinasi  tim  TI  melalui  platform  komunikasi  online  (Zoom, 
+
+Google Meet, WhatsApp grup teknis) 
+
+6.3.3 Perangkat Keras dan Perangkat Lunak yang Dibutuhkan 
+
+Berdasarkan  NIST  SP  800-34  Bab  5.2.5  dan  SNI  8799 
+
+Klausul 7.6 
+
+Perangkat Keras 
+
+Perangkat Lunak 
+
+Laptop admin/operatori 
+
+VPN  client  &  remote 
+
+desktop tools 
+
+Internet 
+
+cadangan 
+
+Proxmox  Console 
+
+/ 
+
+(modem) 
+
+Web UI 
+
+UPS kecil untuk laptop 
+
+SSH, Putty, WinSCP 
+
+Smartphone (komunikasi) 
+
+Google  Workspace, 
+
+Microsoft Office 
+
+ 
+ 
+ 
+ 
+Akses jaringan ISP rumah 
+
+Antivirus, 
+
+firewall 
+
+6.3.4 Kebutuhan Pelatihan bagi Pengguna 
+
+lokal 
+
+Sesuai  SNI  8799  Klausul  9.3.3,  pengguna  (staff  non-TI,  dosen, 
+
+operator) memerlukan pelatihan dalam bentuk: 
+
+1.  Panduan  akses  sistem  secara  jarak  jauh  (misal:  login  ke  SIM 
+
+Akademik melalui VPN). 
+
+2.  Simulasi tanggap darurat ketika terjadi downtime (apa yang harus 
+
+dilakukan saat tidak bisa login). 
+
+3.  Tutorial SOP penggunaan layanan alternatif (misal: pengisian KRS 
+
+offline, update data manual). 
+
+6.3.5 Aktivasi Sistem Alternatif dan Prosedur Akses Jarak Jauh 
+
+Sesuai NIST SP 800-34 Bab 6.4 dan SNI 8799 Klausul 9.2, prosedur 
+
+aktivasi : 
+
+1.  DRP dinyatakan aktif oleh Kepala UPA TIK. 
+
+2.  Tim admin mengaktifkan layanan alternatif melalui: 
+
+•  Server backup (VM snapshot) 
+
+•  Cloud-based access 
+
+•  Redirect domain ke server cadangan (DNS switch) 
+
+3.  Tim  komunikasi  menyampaikan  pengumuman  ke  pengguna 
+
+melalui: 
+
+•  Website UPA TIK 
+
+•  Email kampus 
+
+•  WhatsApp/Telegram grup resmi 
+
+6.4.Prosedur Pencadangan dan Pemulihan Data 
+
+6.4.1  Pemulihan  Cadangan  untuk  Akses  Darurat  dan  Jangka 
+
+Panjang 
+
+Sesuai NIST SP 800-34 Bab 5.3 dan SNI 8799 Klausul 8.2.3: 
+
+ 
+ 
+ 
+ 
+Akses Darurat: 
+
+1.  Sistem  dipulihkan  secara  minimum  viable  service  untuk  menjalankan 
+
+fungsi kritis. 
+
+2.  Pemulihan  dilakukan  di  VM  server  cadangan  atau  cloud,  agar  dapat 
+
+diakses oleh user dari luar kampus melalui VPN. 
+
+Akses Jangka Panjang (Full Recovery): 
+
+1.  Setelah kondisi aman, sistem dipulihkan sepenuhnya dari backup lengkap 
+
+(full backup mingguan). 
+
+2.  Proses termasuk: 
+
+•  Mengembalikan konfigurasi sistem 
+
+•  Menyinkronkan data pengguna 
+
+•  Memulihkan seluruh log operasional 
+
+3.  Sistem diuji dan disertifikasi ulang untuk memastikan tidak ada data rusak 
+
+4.  RTO target jangka panjang: 4–12 jam 
+
+5.  RPO target: Maksimal kehilangan data 1 jam sebelum kejadian 
+
+6.4.2 Pengambilan Cadangan Saat Aktivasi Rencana Bencana 
+
+Sesuai  NIST  SP  800-34  Bab  5.2.3  dan  SNI  8799  Klausul  8.2.2,  Jika  rencana 
+
+pemulihan bencana (DRP) diaktifkan, proses pengambilan cadangan dilakukan 
+
+dengan tahapan berikut: 
+
+Identifikasi sistem terdampak 
+
+Tim  pemulihan  mengonfirmasi  sistem  mana  yang  gagal  (misal: 
+
+SIAKAD, SIM Host-to-Host). 
+
+Akses lokasi backup 
+
+•  Backup  on-site  (hard  disk  lokal  atau  NAS)  diambil  jika  ruang 
+
+server masih aman. 
+
+•  Backup  off-site/cloud  digunakan  jika  lokasi  utama  tidak  dapat 
+
+diakses. 
+
+Aktivasi prosedur pengambilan otomatis/manual 
+
+•  Snapshot VM terakhir diaktifkan dari Proxmox. 
+
+•  Database dikembalikan dari backup incremental/harian. 
+
+•  File konfigurasi sistem dan credential disinkronkan ulang. 
+
+ 
+ 
+ 
+ 
+Verifikasi integritas backup 
+
+Tim akan mengecek checksum atau hash untuk memastikan data tidak 
+
+rusak selama disimpan. 
+
+Waktu target pengambilan data: Dilakukan dalam 30–60 menit pertama 
+
+setelah aktivasi DRP. 
+
+6.5.Prosedur Akses Sementara 
+
+6.5.1 Akses ke Perangkat Keras dan Perangkat Lunak Alternatif 
+
+Sistem 
+
+Sesuai  NIST  SP  800-34  Bab  5.2  &  6.2  serta  SNI  8799  Klausul  8.2.4  dan  9.2.3, 
+
+Selama masa bencana, sistem  utama akan dialihkan ke perangkat  cadangan atau 
+
+virtual  machine  di  server  alternatif  atau  cloud.  Akses  diberikan  dengan  langkah 
+
+berikut: 
+
+1.  Otentikasi pengguna dilakukan menggunakan user ID dan password yang 
+
+telah ditetapkan dalam sistem manajemen akun (RBAC). 
+
+2.  VPN  client  diaktifkan  bagi  pengguna  yang  bekerja  dari  luar  jaringan 
+
+kampus (misal: rumah atau command center). 
+
+3.  Sistem  aplikasi  (SIAKAD,  Feeder,  Host-to-Host)  dipulihkan  di  VM 
+
+cadangan dengan credential yang sama seperti sistem utama. 
+
+4.  Hak  akses  terbatas  diberikan  sesuai  peran  pengguna  (admin,  operator, 
+
+staf). 
+
+5.  Recovery  logs  dan  perubahan  konfigurasi  dicatat  secara  terpusat  untuk 
+
+keperluan audit. 
+
+6.5.2 Akses ke Lokasi Kantor/Bisnis Alternatif 
+
+Mengacu  pada  NIST  SP  800-34  Bab  5.3  dan  SNI  8799  Klausul  7.5,  Jika 
+
+lokasi  utama  UPA  TIK  tidak  dapat  digunakan  (misalnya  karena  kebakaran, 
+
+banjir, atau listrik padam), maka aktivitas akan dialihkan ke lokasi alternatif. 
+
+Prosedur akses adalah sebagai berikut: 
+
+1.  Penunjukan  lokasi  fisik  cadangan  (contoh:  Gedung  Terpadu  2  atau  area 
+
+lab yang tidak terdampak). 
+
+ 
+ 
+ 
+ 
+2.  Daftar  personel  berwenang  yang  dapat  masuk  ke  lokasi  alternatif 
+
+ditetapkan dan disosialisasikan sebelumnya. 
+
+3.  Kartu akses atau surat tugas diberikan ke personel TI dan unit penting. 
+
+4.  Peralatan  teknis  darurat  (UPS,  server  cadangan,  internet  portabel)  sudah 
+
+disiapkan di lokasi alternatif. 
+
+5.  Tim  keamanan kampus  diberi  salinan protokol dan daftar staf pemulihan 
+
+agar proses dapat berjalan tanpa hambatan. 
+
+6.6.Prosedur Dukungan Teknis 
+
+6.6.1 Sesuai NIST SP 800-34 Bab 6.2 dan SNI 8799 Klausul 9.1.1 
+
+A.  Penanggung  jawab  utama:  Koordinator  Pemulihan  Sistem  UPA  TIK  yang 
+
+ditunjuk  langsung  oleh  Kepala  UPA  TIK  dan  bertanggung  jawab  atas  seluruh 
+
+aspek teknis selama bencana. 
+
+B. Penanggung jawab cadangan: taf Infrastruktur dan Jaringan, untuk menangani 
+
+kegagalan listrik, jaringan, dan perangkat keras server. 
+
+C. Pendukung tambahan: Tim Operator Sistem Informasi 
+
+6.6.2 Jenis Layanan Dukungan Teknis yang Diberikan 
+
+Mengacu pada SNI 8799 Klausul 7.4 dan NIST SP 800-34 Bab 5.3, layanan yang 
+
+disediakan selama bencana mencakup: 
+
+1.  Pemulihan  sistem  aplikasi  dan  database  (SIAKAD,  Host-to-Host, 
+
+Repository) 
+
+2.  Pengalihan  trafik  ke  server  cadangan  /  cloud  (via  DNS  switch  atau  VM 
+
+snapshot) 
+
+3.  Pemantauan uptime server dan konektivitas jaringan 
+
+4.  Dukungan remote access untuk pengguna internal 
+
+5.  Koordinasi  teknis  dengan  vendor  eksternal  (ISP,  cloud  provider,  bank 
+
+mitra) 
+
+6.6.3 Waktu Layanan Dukungan Tersedia 
+
+ 
+ 
+ 
+ 
+ 
+Sesuai NIST SP 800-34 Bab 6.3.3 
+
+1.  24/7 sejak rencana pemulihan dinyatakan aktif 
+
+2.  Berlaku hingga sistem pulih dan layanan berjalan stabil  (minimal 72 jam 
+
+setelah gangguan) 
+
+3.  Jadwal  personel  menggunakan  sistem  shift  3×8  jam  untuk  menjaga 
+
+ketahanan tim. 
+
+6.6.4 Proses Penanganan Permintaan Dukungan 
+
+Berdasarkan  NIST  SP  800-34  Bab  6.4  dan  SNI  8799  Klausul  9.3.4,  langkah  – 
+
+langkah penanganan: 
+
+1.  Pengajuan Permintaan 
+
+•  Dilakukan melalui form online, email, atau hotline teknis darurat. 
+
+•  Jika  sistem  online  tidak  tersedia,  permintaan  dicatat  manual  oleh 
+
+operator. 
+
+2.  Pencatatan dan Klasifikasi 
+
+•  Tiap permintaan dicatat dan diberi nomor tiket atau log. 
+
+•  Dikelompokkan  berdasarkan  kategori:  kritis  /  tinggi  /  menengah  / 
+
+rendah. 
+
+3.  Penanganan oleh Tim Teknis 
+
+•  Tiket  dialihkan  ke  personel  sesuai  kompetensi  (jaringan,  server, 
+
+aplikasi). 
+
+•  Permintaan yang tidak bisa ditangani internal dikomunikasikan ke 
+
+vendor. 
+
+4.  Update dan Komunikasi Status 
+
+•  Pemohon 
+
+diberikan 
+
+update 
+
+secara 
+
+berkala  melalui 
+
+WhatsApp/email. 
+
+•  Semua aktivitas terekam di sistem log (digital/manual). 
+
+5.  Penyelesaian dan Penutupan  
+
+ 
+ 
+ 
+ 
+•  Setelah ditangani, masalah ditutup dan status layanan diperbarui di 
+
+dashboard internal. 
+
+•  Dilakukan  validasi  bahwa  masalah 
+
+telah 
+
+terselesaikan  dan 
+
+terdokumentasi. 
+
+6.7.Prosedur Operasional Alternatif 
+
+6.7.1  Operasi  Bisnis  yang  Dapat  Dipenuhi  dengan  Standalone 
+
+Komputer 
+
+Sesuai NIST SP 800-34 Bab 5.4 & SNI 8799 Klausul 9.3.4,  Operasi yang dapat 
+
+tetap berjalan menggunakan komputer lokal tanpa jaringan: 
+
+1.  Pengolahan dokumen administrasi (surat menyurat, laporan teknis) 
+
+2.  Pengetikan laporan akademik atau administrasi keuangan 
+
+3.  Pengisian form isian backup (offline KRS, berita acara) 
+
+4.  Simulasi teknis non-jaringan (misal konfigurasi dummy server) 
+
+5.  Backup manual dari file lokal jika jaringan rusak 
+
+6.7.2 Durasi Operasi Mandiri 
+
+1.  Operasi  standalone  bisa  bertahan  selama  2–3  hari  kerja,  tergantung 
+
+ketersediaan baterai, UPS, dan kapasitas penyimpanan lokal. 
+
+2.  Durasi  diperpanjang  jika  tersedia  backup  listrik  (genset)  dan  storage 
+
+eksternal. 
+
+6.7.3 Langkah Transisi Menuju Operasi Standalone 
+
+1.  Pindahkan pekerjaan kritis ke laptop/PC lokal staf IT atau staf admin. 
+
+2.  Salin konfigurasi dan form digital ke flashdisk/external HDD. 
+
+3.  Aktifkan backup daya (UPS atau powerbank). 
+
+4.  Berikan SOP sederhana untuk proses kerja tanpa akses internet. 
+
+5.  Dokumentasikan  semua  aktivitas  lokal  untuk  sinkronisasi  setelah  sistem 
+
+pulih. 
+
+6.7.4 Penyediaan Berkas Data Penting Selama Krisis 
+
+ 
+ 
+ 
+ 
+Cara menyimpan data penting: 
+
+1.  Backup file penting disimpan pada: 
+
+•  Hard disk eksternal 
+
+•  Flashdisk terenkripsi 
+
+•  Google Drive/Dropbox offline sync 
+
+2.  Data operasional (KRS, keuangan, absensi) disediakan dalam format: 
+
+•  Excel 
+
+•  PDF form 
+
+•  CSV template untuk upload ulang pasca krisis 
+
+6.7.5  Operasi  Bisnis  yang  Dapat  Dipenuhi  dengan  Prosedur 
+
+Manual 
+
+Operasi yang bisa dijalankan secara manual saat semua sistem down: 
+
+1.  Pencatatan pembayaran manual dari bank mitra 
+
+2.  Laporan kehadiran harian dosen/staf secara manual 
+
+3.  Dokumentasi berita acara, distribusi tugas, dan shift petugas IT 
+
+6.7.6 Durasi Operasi Manual yang Efektif 
+
+1.  Operasi manual efektif maksimal 3–5 hari kerja. 
+
+2.  Melebihi  itu,  risiko  backlog,  kesalahan  input,  dan  kehilangan  data 
+
+meningkat signifikan. 
+
+6.7.7  Persyaratan  Perangkat  Keras  &  Lunak  untuk  Operasi 
+
+Alternatif 
+
+Perangkat Keras 
+
+Perangkat Lunak 
+
+Laptop/PC 
+
+dengan 
+
+daya  baterai 
+
+tahan 
+
+lama 
+
+Aplikasi  lokal  (MS 
+
+Office, LibreOffice) 
+
+Printer 
+
++ 
+
+tinta 
+
+File 
+
+template  form 
+
+ 
+ 
+ 
+ 
+cadangan 
+
+operasional 
+
+UPS kecil/portable 
+
+PDF reader/editor 
+
+Flashdisk  dan  HDD 
+
+Enkripsi  file  dasar 
+
+eksternal 
+
+(WinRAR, 
+
+BitLocker) 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+7.0  PERAN DAN TANGGUNG JAWAB 
+
+7.1.Pernyataan Misi Tim Pemulihan Bencana 
+
+7.1.1 Tujuan dan Sasaran Utama Organisasi dan Struktur Tim 
+
+Sesuai SNI 8799 Klausul 6.4 dan NIST SP 800-34 Bab 5.1.1, struktur dan sasaran 
+
+tim meliputi: 
+
+A.  Tujuan 
+
+1.  Menangani 
+
+insiden  darurat  dengan  protokol 
+
+teknis  yang 
+
+telah 
+
+direncanakan 
+
+2.  Memulihkan sistem utama dalam RTO ≤ 4 jam 
+
+3.  Menyediakan dukungan teknis 24/7 selama krisis berlangsung 
+
+4.  Melaporkan status pemulihan secara berkala kepada pimpinan institusi 
+
+B.  Sasaran 
+
+1.  Mengaktifkan backup dan snapshot VM dalam waktu 30 menit 
+
+2.  Memastikan  ketersediaan  jaringan  dan  server  alternatif  dalam 
+
+waktu <2 jam 
+
+3.  Melayani permintaan teknis pengguna selama proses pemulihan 
+
+4.  Melakukan  dokumentasi 
+
+lengkap  setiap  proses  aktivasi  dan 
+
+penyelesaian pemulihan 
+
+7.1.2 Operasi Tim dalam Struktur Organisasi 
+
+Mengacu  pada  NIST  SP  800-34  Bab  6.2.2  dan  SNI  8799  Klausul  9.1.2,  Tim 
+
+Pemulihan  Bencana  akan  beroperasi  sebagai  unit  taktis  di  bawah  koordinasi 
+
+langsung Kepala UPA TIK dan berkoordinasi dengan unit lain seperti: 
+
+1.  Pimpinan ITK/Rektorat (untuk pelaporan dan otorisasi tindakan besar) 
+
+2.  Keuangan & Akademik (terkait sistem administratif dan akademik) 
+
+3.  Tim Keamanan Kampus (akses fisik dan evakuasi gedung) 
+
+4.  Vendor eksternal/mitra (ISP, cloud provider, bank mitra) 
+
+Struktur organisasi dibagi menjadi 3 fungsi utama: 
+
+1.  Tim Pemulihan Sistem dan Aplikasi 
+
+2.  Tim Infrastruktur dan Jaringan 
+
+3.  Tim Komunikasi dan Dukungan Pengguna 
+
+ 
+ 
+ 
+ 
+7.2.Bagan Organisasi 
+
+Bagan  berikut  menggambarkan  peran  manajerial  dan  hubungan  pelaporan  untuk 
+
+Tim Pemulihan Bencana. 
+
+• Komite  Persetujuan  Akhir  (Rektor)  :  Menyetujui  kebijakan  strategis 
+
+DRP dan langkah pemulihan skala besar.  
+
+• Pengarah  Umum  (Wakil  Rektor):  Memberi  arahan,  supervisi,  dan 
+
+komunikasi lintas bidang agar DRP sejalan dengan tujuan institusi. 
+
+• Koordinator DRP (Kepala UPA TIK) Mengaktifkan rencana DRP saat 
+
+terjadi  bencana,  Mengkoordinasikan  seluruh  tim  teknis  dan  Menjadi 
+
+penghubung antara Wakil Rektor dan Tim Pelaksana Teknis. 
+
+• Monitoring  dan  Evaluasi  (Auditor  DRP)  Memastikan  seluruh  proses 
+
+dijalankan  sesuai  standar,  Mengevaluasi  efektivitas  dan  mengusulkan 
+
+perbaikan dan Menyusun laporan audit pasca-bencana. 
+
+• Perencanaan  DRP  (Tim  Perencanaan)  Melakukan  business  impact 
+
+analysis (BIA) dan risk assessment, Menentukan prioritas layanan dan 
+
+rencana skenario dan Merancang simulasi pengujian DRP. 
+
+• Tim  Teknologi  (Server,  Jaringan,  Backup)  Mengelola  server  utama 
+
+dan cadangan, Menyiapkan virtualisasi (Proxmox), snapshot VM, dan 
+
+backup  recovery  dan  Memastikan  jaringan  internal  dan  internet  tetap 
+
+berjalan. 
+
+• Tim Operasi (Eksekusi & Pengujian DRP) Melakukan aktivasi sistem 
+
+cadangan,  Mengalihkan  layanan  prioritas  ke  sistem  alternatif  dan 
+
+Mengatur pemulihan dari bencana secara teknis di lapangan. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+• Tim Pendukungan (Komunikasi & Bantuan Pengguna) Memberikan 
+
+informasi kepada pengguna dan stakeholder, Membantu pengguna yang 
+
+mengalami  kendala  saat  pemulihan  dan  Menangani  dokumentasi 
+
+logistik  dan  pengadaan  darurat.Tim  Administrasi  (Dokumentasi, 
+
+Anggaran,  Logistik)  Mencatat  semua  aktivitas  selama  pemulihan, 
+
+Mengelola  anggaran  DRP  dan  logistik  tim  dan  Mengarsipkan  laporan 
+
+DRP, termasuk form manual dan form pemulihan. 
+
+7.3.Persyaratan Sumber Daya 
+
+Jenis Sumber Daya dan Keterampilan yang Dibutuhkan 
+
+Sesuai NIST SP 800-34 Bab 5.2 & 6.2, serta SNI 8799 Klausul 
+
+6.4 & 7.4: 
+
+Kategori 
+Teknologi 
+Informasi 
+
+Manajerial 
+
+Administratif 
+
+Komunikasi 
+Publik 
+
+Audit 
+Evaluasi 
+
+& 
+
+virtualisasi 
+
+server  & 
+
+Jenis Keterampilan atau Sumber Daya 
+-  Administrasi 
+(Proxmox) 
+- Pengelolaan jaringan dan firewall 
+- Backup & recovery data 
+- Cloud systems & DNS management 
+- Koordinasi tim pemulihan 
+- Penyusunan dokumen perencanaan DRP 
+- Komunikasi lintas unit 
+- Pelaporan insiden 
+- Dokumentasi, log sistem, pengarsipan 
+- Koordinasi vendor & logistik 
+- Penulisan pengumuman resmi 
+-  Manajemen  WhatsApp  grup,  email,  dan 
+kanal informasi pengguna 
+- Audit kepatuhan prosedur 
+- Penilaian efektivitas skenario DRP 
+- Pelaporan pasca-bencana 
+
+8.0  ADMINISTRASI RENCANA 
+
+8.1.Prosedur Persetujuan Rencana • 
+
+ Sesuai  dengan  prinsip  yang  diatur  dalam  NIST  SP  800-34  Rev.1  Bab  7 
+
+dan  SNI  8799:2019  Klausul  9.1.2,  proses  persetujuan  DRP  (Disaster 
+
+Recovery Plan) dilakukan melalui pendekatan kolaboratif dan partisipatif, 
+
+dengan tahapan sebagai berikut: 
+
+1.  Penyusunan Rencana Awal oleh Tim Perencanaan 
+
+ 
+ 
+ 
+ 
+ 
+Tim  Perencanaan  UPA  TIK  terlebih  dahulu  menyusun 
+
+rancangan DRP berdasarkan: 
+
+•  Hasil Business Impact Analysis (BIA) 
+
+•  Risk Assessment 
+
+•  Daftar aset kritis 
+
+•  RTO/RPO dan skenario pemulihan 
+
+2.  Pelaksanaan FGD (Focus Group Discussion) 
+
+Untuk menjamin akurasi dan relevansi isi rencana, dilakukan 
+
+FGD (Focus Group Discussion) dengan: 
+
+Peserta FGD 
+
+Tujuan Keterlibatan 
+
+Kepala UPA TIK 
+
+Validasi 
+
+kebutuhan 
+
+dan 
+
+kesiapan teknis 
+
+Koordinator Infrastruktur 
+
+Penyesuaian  kapasitas  sistem 
+
+dan backup 
+
+Tim Operasional 
+
+Evaluasi  skenario  bencana  dan 
+
+kesiapan pemulihan 
+
+Tim Dukungan Pengguna 
+
+Penyesuaian 
+
+SOP 
+
+layanan 
+
+darurat 
+
+Auditor DRP 
+
+Verifikasi 
+
+awal 
+
+terhadap 
+
+kepatuhan prosedural 
+
+3.  Revisi Final Berdasarkan Masukan FGD 
+
+8.2.Prosedur Distribusi Rencana 
+
+Distribusi Rencana Pemulihan Bencana Sesuai NIST SP 800-34 Bab 
+
+7.2  dan  SNI  8799  Klausul  9.3.5,  distribusi  rencana  harus  dilakukan 
+
+secara  terstruktur  dan  terdokumentasi,  baik  dalam  format  digital 
+
+maupun fisik. 
+
+A.  Metode utama 
+
+1.  Dikirim via email resmi institusi (.ac.id) 
+
+2.  Diunggah  ke  Sistem  Manajemen  Dokumen  (SIM 
+
+Dokumen)  yang  diakses  secara  terbatas  oleh  pihak 
+
+yang berwenang. 
+
+ 
+ 
+ 
+ 
+ 
+3.  Disimpan  dalam  Google  Drive/Cloud  ITK  dengan 
+
+hak akses hanya untuk tim DRP dan pimpinan. 
+
+B.  Fisik (Cadangan) 
+
+1.  Dicetak dan disimpan dalam ruang server serta arsip 
+
+UPA TIK. 
+
+2.  Satu  salinan  disimpan  di  lokasi  alternatif  (off-site) 
+
+sebagai backup darurat. 
+
+3.  ringkasan  ditempel  di 
+
+ruang  kerja 
+
+strategis 
+
+(misalnya di Command Center DRP). 
+
+8.3. prosedur Pemeliharaan Perencanaan 
+
+8.3.1 Pemeliharaan dan Pembaharuan Rencana 
+
+Mengacu pada NIST SP 800-34 Bab 7.3 dan SNI 8799 Klausul 9.4: 
+
+A.  Pemeliharaan 
+
+Perencanaan  DRP  diperbarui  secara  rutin  minimal  1  kali  per  tahun, 
+
+atau: 
+
+•  Setelah terjadi bencana nyata 
+
+•  Setelah pengujian DRP 
+
+•  Jika ada perubahan besar pada sistem, organisasi, atau aset 
+
+B.  Tanggung Jawab Pemeliharaan 
+
+1.  Dilakukan  oleh  Tim  Perencanaan  DRP,  bersama  dengan  Tim 
+
+Administrasi dan diverifikasi oleh Auditor DRP. 
+
+2.  Pembaruan  harus  didokumentasikan  melalui  log  revisi  yang 
+
+mencatat: tanggal, perubahan, dan penanggung jawab. 
+
+8.3.2  Pengujian Dokumen DRP 
+
+Sesuai NIST SP 800-34 Bab 7.4 dan SNI 8799 Klausul 9.5: 
+
+A.  Metode Pengujian Rencana DRP: 
+
+1.  Walkthrough Test – Seluruh tim membaca dan memahami 
+
+alur DRP 
+
+2.  Tabletop Exercise – Simulasi berdasarkan skenario (misal: 
+
+server down) 
+
+3.  Functional  Test  –  Pengaktifan  server  cadangan  atau 
+
+failover Proxmox 
+
+ 
+ 
+ 
+ 
+4.  Full Interruption Test (opsional) – Semua layanan dialihkan 
+
+secara langsung 
+
+B.  Frekuensi Pengujian: 
+
+1.  Minimal  1  kali  per  tahun  atau  setiap  perubahan  signifikan 
+
+sistem 
+
+2.  Pengujian  dapat  dilakukan  lebih  sering  untuk  sistem 
+
+prioritas tinggi 
+
+C.  Verifikasi dan Evaluasi: 
+
+1.  Dilakukan oleh Auditor DRP 
+
+2.  Hasil pengujian disusun dalam Laporan Evaluasi DRP 
+
+3.  Jika ditemukan celah, rencana direvisi dan diuji 
+
+ 
+ 
+ 
+ 
+ 
+ 
+8.4.Tabel Simulasi yang Telah di lakukan 
+
+NO 
+
+Jenis 
+
+Dampak 
+
+Strategi 
+
+RTO/RPO  Hasil yang di 
+
+Langkah 
+
+Dokumentasi 
+
+Bencana 
+
+Langsung 
+
+Tanggapan 
+
+harapkan 
+
+pasca 
+
+1 
+
+Kegagalan 
+
+Server UTBK 
+
+Aktivasi 
+
+≤ 4 jam / ≤ 1 
+
+Sistem  kritis 
+
+Validasi 
+
+Server 
+
+tidak 
+
+failover  server 
+
+jam 
+
+pulih, 
+
+tidak 
+
+konfigurasi 
+
+bencana 
+
+merespon 
+
+melalui  VM 
+
+ada 
+
+ulang, 
+
+audit 
+
+saat 
+
+tes 
+
+Proxmox, 
+
+kehilangan 
+
+performa 
+
+UTBK 
+
+restore  backup 
+
+data 
+
+server UTBK 
+
+berlangsung 
+
+terbaru, 
+
+signifikan 
+
+pengalihan 
+
+sistem 
+
+ke 
+
+server 
+
+cadangan  atau 
+
+cloud 
+
+2 
+
+Kegagalan 
+
+Koneksi 
+
+Ganti 
+
+≤ 48 jam /  ≤ 
+
+Akses 
+
+Audit 
+
+dan 
+
+Jaringan 
+
+internet  pada 
+
+perangkat 
+
+1 jam 
+
+layanan 
+
+penguatan 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+gedung 
+
+B 
+
+jaringan 
+
+kembali 
+
+infrastruktur 
+
+terputus, 
+
+(switch/router), 
+
+normal 
+
+jaringan  serta 
+
+akses 
+
+ke 
+
+alihkan jalur ke 
+
+sistem 
+
+link  cadangan, 
+
+terganggu 
+
+aktifkan 
+
+backup koneksi 
+
+ISP 
+
+dokumentasi 
+
+log 
+
+3 
+
+Kabel  Optik 
+
+Putusnya 
+
+Inspeksi  lokasi 
+
+≤ 48 jam /  ≤ 
+
+Koneksi 
+
+Relokasi 
+
+Bawah 
+
+jalur  koneksi 
+
+Tanah Putus 
+
+antar  gedung, 
+
+khususnya 
+
+kerusakan, 
+
+pengalihan 
+
+jalur 
+
+kabel 
+
+melalui 
+
+jalur 
+
+jalur 
+
+pada 
+
+alternatif, 
+
+laboratorium 
+
+aktifkan 
+
+link 
+
+24 jam 
+
+jaringan  pada 
+
+laboratorium 
+
+terpadu  aktif 
+
+kembali 
+
+terpadu 
+
+backup 
+
+antar 
+
+gedung 
+
+(via 
+
+udara/atas 
+
+bangunan) 
+
+permanen 
+
+jalur 
+
+kabel, 
+
+proteksi  pipa 
+
+kabel  bawah 
+
+tanah, 
+
+kontraktor 
+
+perlu 
+
+mengikuti 
+
+prosedur 
+
+kerja 
+
+yang 
+
+tepat 
+
+untuk 
+
+setiap  proyek 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+yang  ada  di 
+
+lingkungan  
+
+ITK 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+9.0  RANCANGAN ANGGARAN BIAYA 
+
+No  Kategori 
+
+1 
+
+2 
+
+3 
+
+4 
+
+5 
+
+6 
+
+7 
+
+8 
+
+9 
+
+Item 
+Kebutuhan 
+Server 
+cadangan  
+
+Switch  
+
+/ 
+
+Estimasi 
+Biaya (Rp) 
+
+Keterangan 
+
+untuk 
+
+Menampung 
+VM 
+keseluruhan 
+sistem  terutama 
+sistem kritis  
+Untuk 
+menggantikan 
+jika 
+kegagalan 
+jaringan 
+
+terjadi 
+
+Perangkat Keras 
+
+Perangkat Lunak 
+
+Layanan Cloud 
+
+Dokumentasi 
+Simulasi 
+
+& 
+
+Router  
+UPS  kapasitas 
+tinggi 
+(untuk 
+ruangan server) 
+
+Genset portable 
+
+Disk 
+
+Hard 
+Eksternal 
+fiber 
+Kabel 
+optik  &  pipa 
+pelindung 
+bawah tanah 
+
+Lisensi firewall 
+& 
+endpoint 
+protection 
+Cloud  backup 
+(1 
+storage 
+tahun) 
+Dokumentasi 
+DRP  (termasuk 
+bencana 
+log 
+SOP 
+dan 
+terkait), 
+serta 
+simulasi 
+bencana 
+
+Rp 
+4.800.000/bulan 
+
+>Rp 10.000.000 
+
+Untuk 
+mendukung 
+failover  &  daya 
+darurat 
+Daya  cadangan 
+saat  UPS  gagal 
+atau mati listrik 
+Untuk 
+full 
+backup 
+Untuk 
+perbaikan  kabel 
+jaringan 
+yang 
+terputus  akibat 
+tanah 
+retak/longsor 
+
+Untuk  proteksi 
+terhadap 
+cyberattack 
+Lokasi  backup 
+sesuai 
+off-site 
+kebijakan DRP 
+Untuk 
+keperluan 
+pelatihan 
+distribusi 
+
+dan 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Perlindungan 
+kebakaran 
+ringan 
+
+10 
+
+11 
+
+Peralatan Darurat 
+
+12 
+
+Relokasi Peralatan IT 
+ke 
+baru 
+gedung 
+termasuk  grounding 
+– 
+pada  perangkat 
+perangkat 
+jaringan 
+(mengacu  pada  SNI 
+8799  dan  ANSI/TIA-
+942) 
+
+APAR 
+Thermatic 
+untuk 
+di 
+ruangan server 
+APAR Portable 
+untuk 
+di 
+ruangan  office 
+atau  selain  di 
+ruangan server 
+Ruangan server 
+sesuai 
+yang 
+dengan  standar 
+referensi 
+atau 
+(SNI 
+terkait 
+harus 
+8799) 
+berada 
+pada 
+gedung 
+tersendiri  dan 
+terpisah dengan 
+gedung yang di 
+fungsikan 
+untuk umum.   
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+10.0  DOKUMENTASI  PENDUKUNG 
+
+Bagian  ini  harus  digunakan  untuk  mengidentifikasi  semua  dokumen  dan 
+
+informasi  terkait  yang  diperlukan  untuk  mendukung  rencana  dan  semua 
+
+prosedur implementasi terkait. 
+
+(Catatan: Tambahkan baris untuk menyisipkan item tambahan). 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INFRASTRUKTUR TEKNOLOGI INFORMASI DAN KOMUNIKASI 
+
+JUSTIFIKASI TEKNIS 
+
+PENGEMBANGAN DATA CENTER 
+
+INSTITUT TEKNOLOGI KALIMANTAN 
+
+TIM PENYUSUN JUSTIFIKASI TEKNIS 
+
+INFRASTRUKTUR TIK/DATA CENTER 
+
+INSTITUT TEKNOLOGI KALIMANTAN 
+
+2025
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Revisions Control Page 
+
+Tanggal 
+
+Versi 
+Dokumen 
+
+Informasi/ 
+Keterangan 
+Perubahan 
+
+Disusun oleh 
+(Disertai 
+TTD 
+Penyusun) 
+
+Vers. 1.0 
+
+Dokumen 
+Perdana 
+
+Direviu 
+oleh 
+(Disertai 
+TTD 
+Reviewer) 
+
+Diterima/ 
+Disetujui 
+oleh 
+(Disertai 
+TTD Pihak 
+Penerima/ 
+Client) 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DAFTAR ISI  
+
+DAFTAR ISI ................................................................................................................................. 3 
+
+BAB I 
+
+ PENDAHULUAN ......................................................................................................... 4 
+
+1.1.  Latar Belakang ................................................................................................................ 4 
+
+1.2.  Tujuan ............................................................................................................................. 4 
+
+1.3.  Tindak Lanjut .................................................................................................................. 5 
+
+1.4. 
+
+Justifikasi Teknis ............................................................................................................ 5 
+
+1.5.  Rekomendasi ................................................................................................................... 5 
+
+BAB II   TINJAUAN PUSTAKA ................................................................................................ 7 
+
+2.1.  Penjelasan Umum ........................................................................................................... 7 
+
+2.2.  Dasar Acuan (Referensi) ................................................................................................. 7 
+
+BAB III  URAIAN JUSTIFIKASI TEKNIS .............................................................................. 9 
+
+3 
+
+ 
+ 
+ 
+ 
+BAB I 
+
+PENDAHULUAN 
+
+1.1.  Latar Belakang 
+
+Institut  Teknologi  Kalimantan  (ITK)  sebagai  perguruan  tinggi  berbasis  teknologi 
+memerlukan data center berstandar tinggi untuk mendukung layanan-layanan: 
+
+• Sistem  Informasi  Akademik  (SIAKAD)  dan  Learning  Management  System 
+
+(LMS). 
+
+• Repositori penelitian, publikasi ilmiah, dan tugas akhir mahasiswa. 
+
+• Layanan-layanan 
+
+administrasi  umum 
+
+terkait 
+akademik), 
+layanan-layanan  keuangan,  sumber  daya  manusia 
+(kepegawaian),  perencanaan,  serta  pengelolaan  aset  dan  inventaris  ITK 
+(termasuk dalam barang milik negara/BMN). 
+
+layanan-layanan 
+
+termasuk 
+
+(selain 
+
+Beberapa disaster (bencana) yang pernah atau kerap terjadi di ITK seperti power 
+outage  (pemadaman 
+listrik)  dan  kesalahan  prosedur  kerja  pada  proyek 
+pengembangan infrastruktur/konstruksi  di  ITK  yang  berakibat  pada  jalur/kabel 
+fiber optic (FO) terputus yang berakibat pada gangguan (incident) diakibatkan 
+oleh  disaster  terkait  seperti  service  downtime  pada  layanan-layanan  di  ITK 
+(misalnya,  LMS  ITK  pernah  mengalami  downtime  akibat  power  outage  serta 
+koneksi  internet  yang  downtime  pada  Gedung  Lab.  Terpadu  ITK  akibat 
+terputusnya  kabel  FO  pada  jalur  Gedung  A  ke  Lab.  Terpadu  ITK  akibat 
+kesalahan  prosedur  kerja  pada  Proyek  ITK).  Dengan  demikian,  incident 
+dimaksud yang diakibatkan oleh disaster yang pernah terjadi di ITK, berdampak 
+negatif  pada  operasional atau proses bisnis di ITK, terutama proses bisnis yang 
+bersifat core (proses bisnis terkait akademik di ITK). 
+
+Berdasarkan  kondisi  tersebut,  masing-masing  data  center  yang  didesain 
+memenuhi  kualifikasi  minimal  Tier-3  serta  ketersediaan  dokumen  yang  terkait 
+dengan  disaster  recovery  plan  (DRP)  menjadi  kebutuhan  yang  bersifat 
+“mendesak” bagi ITK untuk menjamin keberlangsungan seluruh proses bisnis di 
+ITK ketika layanan teknologi informasi dan komunikasi (TIK) di ITK mengalami 
+incident akibat disaster yang terjadi, baik yang disebabkan oleh faktor teknologi, 
+manusia,  atau  alam,  dengan  “belajar”  dari  disaster  yang  pernah  terjadi  di  ITK 
+sebelumnya. 
+
+1.2.  Tujuan 
+
+1. Memenuhi  standar  desain  data  center  dengan  kuliafikasi  minimal  Tier-3 
+dengan  mengacu  pada  ANSI/TIA-942,  yakni  redundansi  N+1  untuk  listrik, 
+pendingin, dan jaringan data/TIK pada data center di ITK. 
+
+2. Memastikan  kesesuaian  atau  kepatuhan  pada  acuan/standar  seperti:  ANSI/TIA-
+942,  SNI  8799,  Pedoman  ASHRAE,  ISO  27001:2022,  ISO  27005:2022,  ISO 
+31000:2018,  NFPA  72,  NFPA  75,  NFPA  76,  ITU-T  H.265,  ISO  27031:2011, 
+NIST SP 800-34, dan NFPA 110 
+4 
+
+ 
+ 
+ 
+ 
+3. Menyusun justifikasi teknis yang “sinkron” (menjadi referensi) bagi penyusunan 
+DRP infrastruktur TIK atau data center di ITK, sesuai dengan ISO 27031:2011 
+dan NIST SP 800-34. 
+
+1.3.  Tindak Lanjut 
+
+Melakukan kajian teknis terkait penyusunan dokumen justifikasi teknis ini, yakni: 
+
+1.  Infrastruktur  TIK/Jaringan  Data  untuk  melakukan  analisis/perhitungan 
+kapasitas  infrastruktur  TIK  yang  mendukung  seluruh  layanan  TIK  di  ITK, 
+termasuk layanan-layanan terkait akademik seperti LMS, SIAKAD, serta  video 
+conference. 
+
+2.  Sistem  Elektrikal  yang  dapat  mendukung  operasional  data  center  di  ITK, 
+mengacu  pada  SNI  8799  dan  NFPA  110  untuk  dapat  memenuhi  kualifikasi 
+minimal data center pada Tier-3 (mengacu pada ANSI/TIA-942). 
+
+3.  Sistem Tata Udara (HVAC) yang dapat mendukung operasional data center di 
+ITK,  mengacu  pada  ASHRAE  Guideliness  secara  utama  dan  didukung  dengan 
+SNI  8799  untuk  dapat  memenuhi  kualifikasi  minimal  data  center  pada  Tier-3 
+(mengacu pada ANSI/TIA-942). 
+
+4.  Manajemen  Risiko  dan  Keamanan  pada  data  center  di  ITK,  termasuk 
+penerapan  proteksi  kebakaran  pada  area  data  center,  mengacu  pada  ISO 
+27001:2022,  ISO  27005:2022,  ISO  31000:2018,  NFPA  75,  NFPA  76,  ITU-T 
+H.265, dan SNI 8799. 
+
+5.  “Arah  Integrasi”  dalam  Adopsi  Justifikasi  Teknis  dengan  Penerapan  DRP 
+terkait infrastruktur TIK/data center di ITK, mengacu pada ISO 27031:2011 dan 
+NIST SP 800-34. 
+
+1.4.  Justifikasi Teknis 
+
+Bagian ini dijelaskan dalam Bab III secara lebih rinci. 
+
+1.5.  Rekomendasi 
+
+1. Melalui dokumen justifikasi teknis ini, rekomendasi terkait diberikan oleh Tim 
+Penyusun Dokumen Justifikasi Teknis dan DRP Infrastruktur TIK/Data Center 
+ITK  kepada  Pihak  ITK  melalui  Tim  Unit  Penunjang  Akademik  Teknologi 
+Informasi  dan  Komunikasi  (UPA  TIK)  ITK,  sebagai  “tindak  lanjut  jangka 
+panjang” (continual improvement) dalam operasional seluruh layanan TIK di 
+ITK. 
+
+2. Rekomendasi  dimaksud  memiliki  konsekuensi  tersendiri  bagi  ITK,  terutama 
+terkait  pengembangan  Data  Center  ITK  untuk  dapat  memenuhi  kualifikasi 
+minimal  data center  pada  Tier-3 yakni konsekuensi pada aspek cost structure 
+(anggaran terkait yang perlu dipersiapkan). 
+
+5 
+
+ 
+ 
+ 
+ 
+3. Sharing session (pelatihan) terkait penerapan justifikasi teknis dan DRP harus 
+dilakukan buat pihak-pihak terkait yang berkepentingan, terutama tim di UPA 
+TIK  ITK  yang  bertanggung  jawab  atas  pengelolaan  infrastruktur  TIK  secara 
+khusus  dan  secara  umum,  seluruh  sumber  daya TIK  di  ITK  (infrastruktur  dan 
+non infrastruktur TIK). 
+
+6 
+
+ 
+ 
+BAB II 
+
+TINJAUAN PUSTAKA 
+
+2.1.  Penjelasan Umum 
+
+Justifikasi teknis ini mengacu pada kebutuhan operasional jangka panjang ITK dan 
+kepatuhan  acuan/standar  internasional  dan  nasional.  Namun  keputusan  akhir 
+terkait berada pada pihak ITK. 
+
+2.2.  Dasar Acuan (Referensi) 
+
+1.  ANSI/TIA-942:  standar  dari  Telecommunications  Industry  Association 
+(TIA)  untuk  infrastruktur  telekomunikasi  pada  data  center  yang  mencakup 
+desain, pengaturan, dan manajemen data center, termasuk sistem kelistrikan, 
+tata udara (HVAC), keamanan fisik, dan redundansi. 
+
+2.  SNI  8799:  standar  yang  berlaku  di  Indonesia  yang  memberikan  pedoman 
+tentang pengelolaan dan pengoperasian pusat data (data center). Standar ini 
+mencakup  berbagai  aspek  teknis  dan  manajemen  yang  harus  diperhatikan 
+untuk  memastikan  data  center  dapat  beroperasi  dengan  efisien,  aman,  dan 
+sesuai dengan regulasi yang berlaku. 
+
+3.  ASHRAE  Guideline:  pedoman  dari  American  Society  of  Heating, 
+terkait 
+
+Refrigerating  and  Air-Conditioning  Engineers 
+pengelolaan lingkungan termal di data center. 
+
+(ASHRAE) 
+
+4. 
+
+5. 
+
+6. 
+
+ISO 27001:2022: standar internasional untuk sistem manajemen keamanan 
+informasi  (SMKI  atau  ISMS)  yang  fokus  pada  melindungi  informasi  yang 
+sensitif dengan menerapkan kontrol keamanan yang sesuai. 
+
+ISO  27005:2022:  standar  internasional  untuk  manajemen  risiko  keamanan 
+informasi  → secara khusus,  standar ini diterapkan untuk  manajemen risiko 
+keamanan TIK pada data center. 
+
+ISO  31000:2018:  standar  internasional  untuk  manajemen  risiko  yakni 
+memberikan  prinsip,  kerangka  kerja,  dan  proses  untuk  mengelola  risiko 
+dalam organisasi. 
+
+7.  NFPA  72:  standar  yang  diterbitkan  oleh  National  Fire  Protection 
+Association  (NFPA)  yang  mengatur  sistem  alarm  kebakaran  dan  sinyal 
+terkait. Standar ini mencakup desain, instalasi, pemeliharaan, dan pengujian 
+sistem  alarm  kebakaran  untuk  memastikan  deteksi  dini  dan  respon  yang 
+cepat terhadap kejadian kebakaran di fasilitas kritikal seperti data center. 
+
+8.  NFPA  75:  standar  NFPA  yang  menyediakan  panduan  tentang  proteksi 
+bahaya kebakaran untuk peralatan teknologi informasi (TIK) di data center. 
+Standar ini mencakup persyaratan untuk desain, instalasi, dan pemeliharaan 
+sistem  proteksi  kebakaran yang dirancang untuk melindungi peralatan  TIK 
+dan meminimalisir risiko kerusakan terkait akibat kebakaran. 
+
+7 
+
+ 
+ 
+ 
+ 
+9.  NFPA  76:  standar  NFPA  yang  memberikan  pedoman  untuk  proteksi 
+kebakaran di fasilitas telekomunikasi, termasuk data center yang berfungsi 
+sebagai pusat telekomunikasi. Standar ini mencakup berbagai aspek proteksi 
+kebakaran  seperti  desain,  instalasi,  dan  pemeliharaan  sistem  proteksi 
+kebakaran  untuk  memastikan  keselamatan  dan  kelangsungan  operasional 
+fasilitas telekomunikasi. 
+
+10.  NFPA  110:  standar  NFPA  yang  mengatur  emergency  and  standby  power 
+systems,  bertujuan  untuk  memastikan  ketersediaan  sistem  elektrikal  yang 
+handal  (high  availability)  saat  sumber  utama  mengalami  incident  (power 
+outage)  →  sistem elektrikal pada data center harus stabil atau tidak boleh 
+mengalami incident. 
+
+11.  ITU-T  H.265:  standar 
+
+internasional  berkaitan  dengan  HEVC  (high 
+efficiency  video  coding)  yakni  standar  kompresi  video  yang  umum 
+digunakan  untuk  merekam,  mengompres,  dan  mendistribusikan  video  → 
+secara  khusus,  standar  ini  juga  menjadi  acuan  dalam  sistem  CCTV  pada 
+data center karena berkaitan dengan transmisi data video CCTV. 
+
+12.  ISO  27031:2011:  standar  internasional  untuk  penerapan  DRP,  khususnya 
+DRP  infrastruktur  TIK/data  center,  yang  mana  dokumen  justifikasi  teknis 
+ini  juga  menjadi  “acuan”  dalam  penyusunan/penerapan  DRP  infrastruktur 
+TIK/data center. 
+
+13.  NIST  SP  800-34:  panduan  teknis  penyusunan/penerapan  DRP,  khususnya 
+DRP infrastruktur TIK/data center, juga mengacu pada ISO 27031:2011. 
+
+8 
+
+ 
+ 
+BAB III 
+
+URAIAN JUSTIFIKASI TEKNIS 
+
+1.  Data  center  berfungsi  vital  bagi  perguruan  tinggi,  khususnya  ITK  karena  data  center 
+merupakan pusat operasional dan penyimpanan data yang sangat penting bagi proses bisnis 
+atau operasional perguruan tinggi (ITK) secara efisien dan aman. Beberapa alasan mengapa 
+data center sangat penting bagi perguruan tinggi: 
+
+• Penyimpanan  dan  Keamanan  Data  →  data  yang  berkaitan  dengan  data  akademik, 
+termasuk  data  terkait  Civitas  Akademik  ITK  merupakan  data  yang  sangat  sensitif 
+sehingga  keamanan  data  ini  harus  diproteksi  sesuai  “Prinsip  CIA”  (confidentiality, 
+integrity, dan availability). 
+
+• Prinsip  “Best  Service”  →  suatu  perguruan  tinggi,  dalam  kasus  ini  ialah  ITK, 
+berkewajiban  menyediakan  layanan-layanan  terbaik  bagi  setiap  insan  civitas  akademik, 
+terutama  mahasiswa  melalui  layanan-layanan  TIK  perguruan  tinggi  yang  berkualitas 
+“terbaik” (secure & high availability services). 
+
+• Kontinuitas  Bisnis  (Business  Continuity)  →  data  center  memiliki  peran  sentral  dalam 
+mewujudkan  Prinsip  “Best Service” dari perguruan tinggi, yakni dalam situasi bencana 
+(disaster)  atau  gangguan  (incident),  data  center  yang  dibangun  dengan  baik  dapat 
+memastikan  bahwa  operasional  atau  proses  bisnis  pada  perguruan  tinggi  dapat  terus 
+berjalan  dengan  meminimalisir  dampak  negatif  atau  risiko  dari  disaster  atau  incident 
+terkait. 
+
+• Skalabilitas  →  dalam  menghadapi  perkembangan  yang  “semakin  dinamis”  (misalnya, 
+jumlah  dosen,  mahasiswa,  dan/atau  tenaga  kependidikan  suatu  perguruan  tinggi  yang 
+bertambah, seiring dengan perkembangan perguruan tinggi dari masa ke masa yang sesuai 
+dengan  “roadmap”  perguruan tinggi), kondisi ini tentu berpengaruh terhadap kapasitas 
+dalam mengakses sumber daya TIK, khususnya infrastruktur TIK perguruan tinggi untuk 
+mengakomodasi seluruh kebutuhan civitas akademik perguruan tinggi. Dengan demikian, 
+capacity planning terkait pemanfaatan sumber daya TIK, termasuk infrastruktur TIK atau 
+data center pergruuan tinggi perlu dilakukan secara berkala. 
+
+Oleh karena itu, data center yang efektif, efisien, dan aman sangat penting bagi perguruan 
+tinggi  karena  berkaitan  dengan  operasional  atau  proses  bisnis  perguruan  tinggi,  serta 
+memastikan  keamanan  dan  kepuasan  civitas  akademik  perguruan  tinggi.  Kehandalan, 
+keamanan, dan kinerja data center adalah faktor-faktor kunci dalam kesuksesan operasional 
+pada perguruan tinggi sesuai Prinsip “Best Service”. 
+
+2.  Penentuan tier (level atau tingkatan) untuk data center pada perguruan tinggi sangat penting 
+karena data center berperan penting dalam menjaga keamanan, ketersediaan, dan integritas 
+data  akademik,  termasuk  juga  civitas  akademik  perguruan  tinggi.  Uptime  Institute  telah 
+mengembangkan  sistem  tier  untuk  mengklasifikasikan  data  center  berdasarkan  tingkat 
+ketersediaan  dan  redundansi  pada  data  center  tersebut.  Secara  umum,  terdapat  4  (empat) 
+tier pada data center: 
+
+• Tier I → Tier I data center adalah yang paling dasar, memiliki tingkat ketersediaan yang 
+rendah, dan tidak memiliki redundansi utama. Tier I cocok untuk lingkungan atau sektor 
+
+9 
+
+ 
+ 
+bisnis  yang  tidak  kritikal  (berisiko  tinggi)  serta  tidak  memiliki  kebutuhan  tinggi  untuk 
+ketersediaan sistem/layanan secara terus menerus. 
+
+• Tier  II  →  Tier  II  data  center  memiliki  tingkat  ketersediaan  yang  sedikit  lebih  baik 
+daripada  Tier  I,  memiliki  beberapa  komponen  redundansi  seperti  alat  pendingin  ganda, 
+komponen  perangkat  TIK  (server,  router,  dsb)  ganda,  serta  komponen  pendukung 
+elektrikal  yang  ganda  (ketersediaan  UPS).  Tier  II  biasanya  digunakan  oleh  perusahaan 
+yang  membutuhkan  sedikit  lebih  banyak  ketersediaan,  tetapi  tidak  memerlukan  tingkat 
+kritis. 
+
+• Tier III: Tier III data center merupakan pilihan yang baik untuk perusahaan dengan sektor 
+bisnis  kritikal  atau  berisiko  tinggi  seperti  bank/lembaga  keuangan  dan  telekomunikasi, 
+dengan  tingkat  ketersediaan  yang  sangat  baik  dan  memiliki  redundansi  jalur  yang 
+mendukung sistem elektrikal, telekomunikasi/TIK, dan tata udara. Tier III memungkinkan 
+pemeliharaan  dan  pembaharuan  infrastruktur  pada  data  center  tanpa  mengganggu 
+keberlangsungan operasional organisasi (Concurrently Maintainable). 
+
+• Tier IV: Tier IV adalah tingkat tertinggi dalam sistem tier pada data center dengan tingkat 
+ketersediaan  paling  tinggi  dan  redundansi  penuh  untuk  semua  sistem  utama  pada  data 
+center (Fault Tolerance). Tier  IV  sangat  cocok  untuk  perusahaan yang membutuhkan 
+tingkat ketersediaan (availability) hampir absolut. 
+
+3.  Walaupun perguruan tinggi, pada kasus ini ialah ITK, bukan sektor yang sama dalam posisi 
+kritikal  dengan  sektor  perbankan  atau  telekomunikasi,  perguruan  tinggi  (ITK)  perlu 
+memiliki  data  center  yang  memenuhi  kualifikasi  "minimal"  pada  Tier-3  apabila 
+perguruan  tinggi  (ITK)  menerapkan  “Prinsip  Best  Service”  dalam  menyediakan  layanan-
+layanan untuk civitas akademik perguruan tinggi, secara  tidak langsung berdampak positif 
+bagi citra perguruan tinggi pada era digitalisasi layanan seperti saat ini.  
+
+4.  Dalam rangka memenuhi kualifikasi desain atau tingkatan data center dimaksud: 
+
+• Redundansi sistem: 
+
+  Listrik: menggunakan 2 electrical line dari PLN dan 1 genset berkapasitas 500 kVA 
+
+(mengacu pada NFPA 110 dan SNI 8799). 
+
+  Tata  udara  (sistem  pendingin):  menggunakan  2  unit  AC  presisi  dan  1  unit  AC 
+
+presisi cadangan (mengacu pada Pedoman ASHRAE dan SNI 8799). 
+
+  Jaringan data/TIK: menggunakan 2 internet service provider (ISP) dengan failover 
+
+otomatis (mengacu pada ANSI/TIA-942 dan SNI 8799). 
+
+backup 
+
+  Khusus  server:  minimal  ada  server  utama  (primary  server)  dan  backup  server 
+(jumlah 
+kebutuhan 
+organisasi/perguruan  tinggi,  tetapi  minimal  jumlah  backup  server  tersedia  ialah 
+satu). Sangat disarankan, selain backup server, juga tersedia server yang berfungsi 
+untuk replikasi (replication server). 
+
+disesuaikan 
+
+urgensi 
+
+dengan 
+
+server 
+
+atau 
+
+• Tata letak ruang/area: 
+
+  Server Room: jarak minimal 1 meter antar rak untuk sirkulasi udara. 
+
+10 
+
+ 
+  UPS Room: terpisah dari server room sebagai bagian dari mitigasi risiko kebakaran 
+
+(mengacu pada NFPA 75). 
+
+• Manajemen  risiko  dan  keamanan  data  center  (mengacu  pada  SNI  8799,  ISO 
+
+27001:2022, ISO 31000:2018, dan ISO 27005:2022): 
+
+ Menerapkan Biometric Access Control (minimal menerapkan control access ke area 
+data center dengan fingerprint, tetapi penggunakan akses dengan retina mata sangat 
+disarankan). 
+
+ Menerapkan  administrative  control,  misalnya  menerapkan  pencatatan  setiap 
+aktivitas  (activity  log)  kunjungan  oleh  guest,  setelah  guest  menukarkan  ID  card  di 
+resepsionis  atau sekuriti yang berjaga dengan  “kartu khusus kunjungan” dan wajib 
+didampingi  dengan  PIC  ditunjuk  karena  tidak  semua  area  di  data  center  bisa 
+dikunjungi secara bebas karena data center merupakan area yang termasuk kategori 
+“very high risk”. 
+
+ CCTV  adalah  sistem  pengawasan  video  yang  digunakan  untuk  memantau  dan 
+merekam  aktivitas  di  dalam  dan  sekitar  area  data  center,  ditempatkan  di  lokasi 
+strategis  di  seluruh  area  data  center  (terutama  server  room,  UPS  room,  battery 
+room,  serta  area  lain  di  data  center  yang  termasuk  dalam  kategori  “super  critical 
+risk”) untuk memungkinkan pemantauan yang efektif. CCTV juga membantu dalam 
+mengidentifikasi dan merekam insiden atau aktivitas yang mencurigakan, termasuk 
+membantu penyelidikan keamanan jika terjadi suatu insiden di dalam data center. 
+
+ CCTV  4K  dengan  rekaman  30  hari  direkomendasikan  digunakan  di  Data  Center 
+ITK. 
+
+ Bila  dibutuhkan,  Data  Center  ITK  perlu  dilengkapi  dengan  panic  button  yakni 
+perangkat yang digunakan untuk memberikan sinyal keadaan darurat segera, seperti 
+penyusupan  (bahkan  berujung  pada  tindakan  sabotase  di  dalam  area  data  center), 
+kebakaran,  atau  ancaman  keselamatan  lain  di  area  data  center  yang  memang 
+memerlukan respon cepat.  
+
+ Di  area  data  center,  panic  button  dapat  ditempatkan  di lokasi  yang  mudah  diakses 
+oleh  staf  dan  digunakan  untuk  mengirim  sinyal  ke  Tim  Keamanan  (Sekuriti)  ITK, 
+khususnya tim sekuriti yang bertugas di Area Data Center ITK. 
+
+ Mengadopsi  enkripsi  data  yang  menggunakan  AES-256  untuk  sistem  keamanan 
+pada data center. 
+
+ Menerapkan pemindaian kerentanan bulanan pada data center. 
+
+ Melakukan identifikasi risiko terkait yakni: 
+
+❖  Alam, misalnya: banjir dan gempa (mitigasi: replikasi data ke cloud). 
+
+❖  Teknologi/Teknis, misalnya: power outage (mitigasi: ketersediaan genset). 
+
+❖  Manusia,  misalnya:  kesalahan  operasional/prosedur  kerja/human  error 
+(mitigasi:  pelatihan  SOP  terkait  yang  wajib  diikuti  oleh  karyawan  serta 
+penerapan sanksi tegas yang menunjukkan bahwa SOP terkait memang konsisten 
+diterapkan). 
+
+11 
+
+ 
+ Melakukan  penilaian  risiko  berdasarkan  hasil  identifikasi  risiko  terkait  dengan 
+menggunakan matriks yang mengacu pada ISO 31000:2018. 
+
+ Terkait sistem proteksi kebakaran pada seluruh area  data center  (NFPA 72,  NFPA 
+75, dan NFPA 76): 
+
+❖  APAR  thermatic,  wajib  digunakan  untuk  area  “super  critical  risk”  pada  data 
+center seperti server room, UPS room, battery room, dan control room (area di 
+mana terdapat perangkat atau benda  yang termasuk “super critical risk” seperti 
+server, monitor, router, dan perangkat-perangkat TIK/elektronik, termasuk juga 
+UPS  dan  battery,  apabila  sprinkle  yang  terpasang  pada  area  tersebut  dapat 
+berdampak “sangat berbahaya” untuk operasional data center). 
+
+❖  APAR portable, digunakan pada area yang tidak terdapat perangkat atau benda 
+
+yang termasuk “super critical risk” (misalnya office area atau ruang staf). 
+
+❖  Smoke & Heat Detectors, dipasang di seluruh area  data center. Khusus smoke 
+detectors,  dipasang  pada  area  di  data  center  yang  termasuk  dalam  kategori 
+“super critical risk”. 
+
+5.  Lokasi data center merupakan faktor kunci dalam merencanakan dan mengoperasikan data 
+
+center perguruan tinggi, dengan kriteria atau ketentuan:  
+
+•  Keamanan  Fisik:  lokasi  data  center  harus  aman  dari  ancaman  fisik  seperti  pencurian, 
+vandalisme, dan bencana alam. Pemilihan lokasi yang aman dari risiko ini sangat penting. 
+
+•  Konektivitas:  lokasi  data  center  harus  memiliki  akses  ke  infrastruktur  jaringan 
+data/telekomunikasi  yang  handal.  Ketersediaan  koneksi  internet  yang  cepat  dan  dapat 
+diandalkan sangat penting untuk menjaga operasional data center. 
+
+•  Daya  Listrik:  data  center  memerlukan  pasokan  daya  listrik  yang  stabil.  Lokasi  harus 
+mendukung  pasokan  listrik  yang  handal  dan  memiliki  cadangan  daya  seperti  generator 
+darurat untuk mengatasi pemadaman listrik. 
+
+•  Pengaturan Iklim: data center menghasilkan panas yang signifikan. Lokasi data center 
+harus memiliki sistem pendinginan yang efisien untuk menjaga suhu di dalam data center 
+agar tetap dalam kisaran yang aman. 
+
+•  Aksesibilitas:  lokasi  data  center  harus  mudah  diakses  oleh  personil  yang  memerlukan 
+
+akses, termasuk staf teknis yang melakukan pemeliharaan dan perbaikan perangkat. 
+
+•  Ketersediaan  Ruang  dan  Perluasan:  data  center  harus  memiliki  cukup  ruang  fisik 
+untuk  mengakomodasi  perangkat  keras  atau  infrastruktur  yang  diperlukan.  Selain  itu, 
+lokasi harus memungkinkan untuk perluasan jika dibutuhkan di masa depan. 
+
+•  Bencana  Alam:  pemilihan lokasi  data  center  harus mempertimbangkan  risiko  bencana 
+alam  seperti  gempa  bumi,  banjir,  badai,  dan  lainnya.  Bila  memungkinkan,  lokasi 
+sebaiknya aman dari risiko ini atau memiliki langkah-langkah mitigasi yang kuat. 
+
+•  Peraturan dan Kepatuhan: lokasi data center harus mematuhi semua regulasi/peraturan 
+dan  persyaratan  hukum  yang  berlaku,  termasuk  regulasi  terkait  keamanan  dan  privasi 
+untuk data dan informasi. 
+
+12 
+
+ 
+•  Biaya  Operasional:  lokasi  data  center  harus  memungkinkan  pengelolaan  data  center 
+
+dengan biaya operasional yang terjangkau. 
+
+•  Pemantauan  dan  Manajemen  Jarak  Jauh:  lokasi  data  center  harus  memungkinkan 
+pemantauan  dan  manajemen  jarak  jauh  yang  efektif  sehingga  dapat  diawasi  dan 
+dikendalikan tanpa harus selalu hadir secara fisik di lokasi. 
+
+6.  Luas data center bisa sangat bervariasi, tergantung pada kebutuhan dan skala operasi. Data 
+center dapat berkisar dari ruang kecil yang digunakan oleh organisasi kecil hingga fasilitas 
+besar  yang  mencakup  beberapa  lantai  atau  bahkan  gedung-gedung  terpisah.  Beberapa  tipe 
+data center yang umum termasuk: 
+
+•  Data Center Kecil → mungkin hanya memerlukan beberapa rak server di ruang kantor 
+atau area terbatas, cocok untuk organisasi yang lebih kecil dengan kebutuhan TIK yang 
+terbatas. 
+
+•  Data  Center  Regional  →  data  center  ini  lebih  besar  dan  melayani  area  geografis 
+tertentu,  mencakup  beberapa  rak  server  dan  infrastruktur  tambahan  seperti  sistem 
+pendingin dan sistem cadangan daya elektrikal. 
+
+•  Data  Center  Korporat  →  data  center  ini  ialah  fasilitas  yang  lebih  besar  dan  lebih 
+kompleks  yang  digunakan  oleh  perusahaan  besar.  Data  center  ini  mungkin  memiliki 
+beberapa  lantai atau  gedung  terpisah  dan  dapat  mendukung  sejumlah  besar  server  dan 
+infrastruktur/perangkat keras lainnya. 
+
+•  Data Center Khusus → fasilitas yang dirancang dan dibangun khusus untuk perusahaan 
+tertentu, biasanya sangat besar dan memiliki semua fitur keamanan dan ketahanan yang 
+diperlukan. 
+
+•  Data  Center  Publik  →  layanan  data  center  yang  tersedia  dengan  fasilitas  dan 
+infrastruktur  data  center  yang  digunakan  oleh  berbagai  organisasi,  yang  mungkin 
+memiliki fasilitas yang sangat besar untuk mengakomodasi berbagai nasabah/pelanggan. 
+
+7.  Idealnya suatu data center, termasuk data di perguruan tinggi, perlu ditentukan layout-nya 
+
+sebagai berikut: 
+
+• Holding Area  → area di mana peralatan/perangkat yang digunakan di  data  center  yang 
+
+13 
+
+ 
+ 
+ 
+baru datang ke lokasi data center diterima, dibuka pembungkusnya, diinspeksi fisik, dan 
+dipersiapkan untuk dipindah ke staging area. Prasyarat untuk area ini adalah tersedianya 
+akses mudah untuk pasokan barang dari luar (loading dock dan rute menuju staging area), 
+luas, sistem pembuangan sampah yang benar dan aman. 
+
+• Staging  Area  →  merupakan  area  di  mana  peralatan/perangkat  akan  diperiksa, 
+dikonfigurasi (hardware dan software) dan diuji secara aman untuk memastikan kesiapan 
+deployment. Prasyarat untuk area ini adalah tersedianya ruang terpisah dan aman, jaringan 
+terpisah (bila memungkinkan), power distribution unit (PDU) terpisah, lingkungan (suhu, 
+kelembaban, dan sebagainya) terkendali dan termonitor, sistem pencegah kebakaran, dan 
+hal-hal lain terkait keamanan. 
+
+• Server  Room  →  merupakan  area  di  mana  semua  peralatan/perangkat  operasional 
+diletakkan, di mana perangkat-perangkat ini akan beroperasi 24 jam sehari dengan kondisi 
+interupsi minimum. Prasyarat untuk area ini adalah ruang terpisah dan sistem keamanan 
+yang  ketat,  proteksi  dan  kontrol  kualitas  listrik,  lingkungan  (suhu,  kelembaban,  dsb) 
+terkendali  dan  termonitor,  serta  aman  dari  interferensi  elektromagnetik  (EMF  atau 
+electromagnetic field). 
+
+• Media  Storage  Area  →  menyediakan  lokasi  dan  lingkungan  yang  aman  di  mana  media 
+(dokumentasi,  tape,  CD,  dll)  dapat  disimpan  dalam  kondisi  terkendali.  Prasyarat  untuk 
+area ini adalah ruang yang terpisah dan aman, lingkungan yang terkendali dan senantiasa 
+diawasi  (termonitor  dengan  CCTV),  proteksi  kebakaran,  dan  syarat-syarat  lain  terkait 
+keamanan area data center yang berlaku. 
+
+• Control  Room  →  merupakan  area  di  mana  seluruh  infrastruktur  TIK  dan  fasilitas 
+pendukungnya dimonitor dan dikontrol selama 24 jam sehari (terpantau dari CCTV yang 
+terpasang  pada  seluruh  area  data  center, terutama  di  server  room).  Prasyarat  untuk  area 
+ini  adalah  ruang  yang  terpisah  dan  aman,  kontrol  kualitas  listrik,  lingkungan  (suhu, 
+kelembaban, dsb) terkendali dan termonitor, sistem proteksi kebakaran, dan hal-hal lainnya 
+terkait keamanan area data center. 
+
+• UPS  Room  →  menyediakan  lokasi  dan  lingkungan  yang  aman  di  mana  sistem  power 
+protection  &  conditioning  dapat beroperasi selama "24 Jam x 7 Hari". Prasyarat untuk 
+area ini adalah ruang yang terpisah dan aman, lingkungan yang terkendali dan senantiasa di 
+monitor. Terdapat sistem penangkal kebakaran dan syarat-syarat lainnya terkait dukungan 
+keamanan pada area data center. 
+
+• Battery Room  → menyediakan  lokasi dan  lingkungan yang aman  di  mana battery dapat 
+disimpan. Prasyarat untuk area ini adalah ruang yang terpisah dan aman (idealnya terpisah 
+dari UPS Room), lingkungan yang terkendali dan senantiasa termonitor. Terdapat sistem 
+penangkal  kebakaran  dan  syarat-syarat  lain  terkait  dukungan  keamanan  pada  area  data 
+center. 
+
+• Standby Generator Set (GENSET) Area → menyediakan area yang aman di mana genset 
+dapat diposisikan agar dapat difungsikan untuk meminimalisir  bencana (disaster) terkait 
+power outage  yang berdampak  negatif pada  data center.  Prasyarat untuk area ini adalah 
+area  yang  terpisah dan aman  serta  terdapat  sistem  proteksi  kebakaran  serta  syarat-syarat 
+
+14 
+
+ 
+lain terkait dukungan keamanan pada area data center. 
+
+• Security Room → area di mana fungsi-fungsi keamanan bisa dijalankan selama "24 jam x 
+7 hari". Prasyarat untuk area ini adalah ruang terpisah dan  sistem keamanan yang ketat, 
+proteksi  dan  kontrol  kualitas  listrik,  sistem  pencegah  kebakaran  serta  syarat-syarat  lain 
+terkait dukungan keamanan pada area data center. 
+
+• Network  Operation  Control  (NOC)  →  merupakan  area  di  mana  semua  infrasktur  TIK 
+dan  pendukungnya  dapat  dimonitor  dan  dikendalikan  selama  24  jam  dengan  interupsi 
+minimum. Prasyarat untuk area ini adalah ruang terpisah dan sistem keamanan yang ketat, 
+proteksi dan kontrol kualitas listrik, lingkungan (suhu, kelembaban, dan sebagainya) yang 
+terkendali dan termonitor, sistem proteksi kebakaran serta syarat/hal lain terkait dukungan 
+keamanan pada area data center. 
+
+8.  Luas  area  pada  data  center  tergantung  pada  berapa  banyak  jumlah  perangkat  atau 
+
+infrastruktur di data center, termasuk jumlah rak serta server di data center. 
+
+9.  Jumlah  server  pada  ruang  server  atau  data  center  tergantung  pada  kebutuhan  organisasi. 
+Pada  kasus  ini, jumlah  server  yang  tersedia  pada  Data  Center  ITK menyesuaikan  dengan 
+jumlah layanan TIK (service portfolio) di ITK saat ini yang mana tidak hanya terbatas pada 
+layanan-layanan TIK yang aktif saat ini (service catalogue) tetapi juga layanan-layanan TIK 
+yang  akan  dikembangkan  dan  beroperasi  pada  masa  mendatang,  menyesuaikan  dengan 
+“perkembangan masing-masing jangka pendek, menengah, dan panjang” untuk setiap 
+proses bisnis di ITK (service pipeline). 
+
+10. Penegasan → ruang server hanya khusus diperuntukkan untuk perangkat atau infrastruktur 
+TIK (termasuk server) dan sebaiknya “dihindari” untuk operasional jangka  panjang,  pada 
+penempatan  dan  operasional  perangkat/infrastruktur  utama  selain  perangkat/infrastruktur 
+TIK (misalnya, perangkat master untuk CCTV). 
+
+demikian, 
+
+Dengan 
+untuk 
+perangkat/infrastruktur utama non TIK sebaiknya ditempatkan pada ruang yang terpisah dari 
+ruang server. 
+
+penempatan 
+
+operasional 
+
+panjang 
+
+jangka 
+
+dan 
+
+11. Berkaitan dengan fungsi/operasional perangkat-perangkat elektronik (IT) pada data center, 
+perlu  diperhatikan  terkait  “umur”  perangkat  yang  disebut  sebagai  end  of  support  life 
+(EoSL): 
+
+• Umur perangkat dengan kondisi operasional normal: ≤ atau kurang dari sama dengan 
+
+5 tahun. 
+
+• Umur  perangkat  dengan  kondisi  operasional  “perlu  diwaspadai”  (masih  layak  fungsi, 
+tapi sudah mulai mengalami gangguan/penurunan performa): > atau lebih dari 5 tahun 
+hingga maksimal 10 tahun. 
+
+• Umur perangkat dengan kondisi operasional “tidak layak” (kerap mengalami gangguan 
+atau  bahkan  downtime,  sehingga  kondisi  ini  juga  disebut  tidak  layak  fungsi):  >  atau 
+lebih dari 10 tahun. 
+
+12. Mengacu  pada  SNI  8799,  grounding  yang  harus  “dipenuhi”  pada  area/bangunan  khusus 
+untuk  data  center  ialah  1  ohm,  yang  mana  ini  berbeda  dengan  ketentuan  grounding  pada 
+
+15 
+
+ 
+bangunan/gedung umum (non data center) yakni 5 ohm. 
+
+Hal ini karena terdapat perangkat-perangkat elektronik (IT) yang mana perangkat-perangkat 
+tersebut  ialah  “sensitif”  sehingga  gedung/bangunan  yang  difungsikan  untuk  data  center 
+memang harus berbeda dengan gedung/bangunan yang difungsikan untuk umum/non data 
+center. 
+
+13. Mengacu  pada  Standar  ASHRAE  (American  Society  of  Heating,  Refrigerating  and  Air- 
+Conditioning Engineers), rentang temperatur ideal pada data center atau ruang server ialah 
+18°C - 27°C serta kelembaban relatif yang direkomendasikan ialah antara 40% - 60%. 
+
+14. Terkait  sistem  tata  udara  atau  HVAC  pada  data  center  atau  ruang  server  seharusnya 
+menggunakan AC Presisi (Precision Air Conditioning). AC presisi dirancang khusus untuk 
+menjaga  suhu  dan  kelembaban  yang  stabil  di  dalam  ruang  server  atau  data  center.  Lebih 
+lanjut,  alasan-alasan  AC  presisi  memang  perlu  digunakan  pada  ruang  server  atau  data 
+center: 
+
+• Stabilisasi  Suhu  →  server  dan  perangkat  elektronik  lainnya  pada  data  center  sangat 
+sensitif terhadap fluktuasi suhu. AC presisi mampu menjaga suhu secara konsisten pada 
+tingkat  yang  diinginkan  sehingga  mencegah  kondisi  overheating  yang  dapat  merusak 
+perangkat keras dan menyebabkan downtime. 
+
+• Pengendalian  Kelembaban  →  kelembaban  yang  tidak  sesuai  dapat  menyebabkan 
+masalah  korosi,  kondensasi,  dan  kerusakan  pada  perangkat  elektronik.  AC  presisi 
+memungkinkan  pengendalian  kelembaban  untuk  mempertahankan  tingkat  kelembaban 
+yang ideal di dalam ruang server atau data center. 
+
+• Distribusi  Udara  yang  Presisi  →  AC  presisi  dirancang  untuk  mendistribusikan  udara 
+dingin  dengan  sangat  presisi  di  sekitar  peralatan  server.  Hal  ini  membantu  menghindari 
+“hot-spots” (area dengan suhu yang lebih tinggi) dan memastikan bahwa semua perangkat 
+elektronik/TIK (termasuk server) mendapatkan pendinginan yang cukup. 
+
+• Reduksi Partikel Debu → AC presisi sering dilengkapi dengan filter udara yang efisien 
+untuk  mengurangi  jumlah  partikel  debu  dan  kotoran  di  udara,  yang  membantu  menjaga 
+kebersihan dan kualitas udara di dalam ruang server atau data center. 
+
+• Kebisingan Rendah → AC presisi umumnya dirancang untuk beroperasi dengan tingkat 
+
+kebisingan yang rendah (sangat penting dalam lingkungan server yang tenang). 
+
+• Efisiensi  Energi  →  beberapa  AC  presisi  juga  dirancang  dengan  teknologi  yang 
+menerapkan  efisiensi  energi,  seperti  penggunaan  pendinginan  berdasarkan  “demand-
+based  cooling”.  Hal  ini  dapat  membantu  mengurangi  konsumsi  energi  dan  biaya 
+operasional pada ruang server atau data center. 
+
+• Pemantauan dan Manajemen Sistem  →  sebagian besar AC presisi modern dilengkapi 
+dengan  pemantauan  dan  kontrol  otomatis,  yang  memungkinkan  pengawasan  jarak  jauh 
+dan manajemen yang lebih baik dari kondisi lingkungan di dalam ruang  server atau data 
+center. 
+
+• Keselamatan  dan  Ketahanan  →  sistem  AC  presisi  yang  baik  juga  dapat  memberikan 
+kehandalan  dan  ketahanan  terhadap  gangguan  seperti  pemadaman  listrik  atau  perubahan 
+
+16 
+
+ 
+suhu  yang  ekstrim,  yang  penting  untuk  menjaga  ketersediaan  (availability)  perangkat-
+perangkat elektronik/TIK di dalam area ruang server atau data center, termasuk juga data 
+pada server di data center. 
+
+15. Dengan  demikian,  AC  presisi  sangat  penting  diadakan  dalam  ruang  server  (data  center) 
+karena  membantu  menjaga  suhu,  kelembaban,  kebersihan  udara,  dan  kondisi  lingkungan 
+secara  keseluruhan  dalam  lingkungan  server  yang  sangat  sensitif  dan  kritis.  Hal  ini 
+membantu menjaga ketersediaan (availability) dan kinerja perangkat keras serta melindungi 
+investasi TIK yang mahal. 
+
+16. Terkait  sistem  elektrikal  pada  data  center,  distribusi  dari  PLN  harus  terpisah  antara  yang 
+khusus  untuk  bangunan  atau  gedung  yang  difungsikan  untuk  data  center  serta  distribusi 
+elektrikal untuk kebutuhan “gedung umum” (di luar fungsi untuk mendukung operasional 
+data center), untuk menjamin kontinuitas (continuity) sistem elektrikal pada data center. 
+
+17. Mengacu  pada  ISO  27031:2011  dan  NIST  SP  800-34,  adopsi  justifikasi  teknis  ini  untuk 
+pengembangan infrastruktur TIK atau data center di ITK secara berkelanjutan juga menjadi 
+“referensi”  bagi  penyusunan/penerapan  DRP  di  ITK,  khususnya  DRP  infrastruktur 
+TIK/data center di ITK. 
+
+18. Dengan demikian, RTO (Recovery Time Objective) dan RPO (Recovery Point Objective) 
+
+untuk masing-masing layanan TIK di ITK ialah: 
+
+Layanan TIK 
+
+SIAKAD 
+
+LMS 
+
+Layanan-Layanan  Repositori  Penelitian, 
+Publikasi 
+Ilmiah,  dan  Tugas  Akhir 
+Mahasiswa. 
+Layanan-Layanan Administrasi Umum*) 
+
+RTO 
+
+≤2 jam 
+
+≤2 jam 
+
+≤4 jam 
+
+RPO 
+
+≤15 menit 
+
+≤15 menit 
+
+≤1 jam 
+
+≤6 jam 
+
+≤3 jam 
+
+*)Layanan-layanan  selain  layanan-layanan  terkait  akademik,  termasuk  layanan-layanan 
+keuangan,  sumber  daya  manusia  (kepegawaian),  perencanaan,  serta  pengelolaan  aset  dan 
+inventaris ITK (termasuk dalam barang milik negara/BMN). 
+
+19. Beberapa rekomendasi terkait penerapan DRP di ITK: 
+
+• Aktivasi genset  dilakukan  dalam waktu ≤ 10 detik ketika sistem elektrikal utama (PLN) 
+
+mengalami pemadaman (power outage). 
+
+• Simulasi DRP disarankan untuk dilakukan setiap 6 bulan. 
+
+17 
+
+ 
+ 
+ 
+

@@ -1,0 +1,1023 @@
+================================================================================
+TRANSKRIP LENGKAP WAWANCARA UPA TIK ITK (MPD & BCP)
+Narasumber    : Tim UPA TIK ITK (Ibu Dwi Rahayu - IT Support / Penata Kelola STI, Administrasi & Pengadaan)
+Pewawancara   : Ariel Itsbat Nurhaq & Tim Mahasiswa Sistem Informasi ITK Angkatan 2023
+                 (Dzakwan Fatih Fadhilah, Risky Nur Fatimah Bahar)
+Mata Kuliah   : Manajemen Pusat Data (MPD) & Business Continuity Planning (BCP)
+Sumber Audio  : wwc mpd dan bcp.mp3 (dari wwc mpd dan bcp.mp4)
+Durasi Total  : 00:47:24
+Metode & Model: OpenAI Whisper Large-v3 (Sampling INT8, Bahasa Indonesia - Transkripsi Verbatim Tanpa Potongan)
+================================================================================
+
+[00:03.310 -> 00:10.869] Oke baik, mungkin dimulai saja Bu, nanti mungkin dua teman saya yang lain menyusul, apakah bisa dimulai Bu?
+[00:14.800 -> 00:16.039] Silahkan, dimulai.
+[00:16.039 -> 00:24.879] Oke baik, sebelumnya terima kasih banyak untuk Ibu Duwira Hayu Ningsi, semuanya Assalamualaikum Wr. Wb dan selamat pagi.
+[00:24.879 -> 00:27.940] dari kami sendiri
+[00:27.940 -> 00:29.620] yaitu saya khususnya
+[00:29.620 -> 00:31.379] yang akan mungkin akan
+[00:31.379 -> 00:33.520] mewawancarai secara langsung
+[00:33.520 -> 00:35.579] kepada Ibu Ria Hayu
+[00:35.579 -> 00:36.679] itu mengenai
+[00:36.679 -> 00:39.200] mata kuliah kami
+[00:39.200 -> 00:41.479] khususnya untuk mata kuliah
+[00:41.479 -> 00:43.920] manajemen pusat data dan juga
+[00:43.920 -> 00:45.780] bisnis kontinu plan
+[00:45.780 -> 00:47.880] jadi keberlanjutan bisnis
+[00:47.880 -> 00:48.740] dalam
+[00:48.740 -> 00:51.179] satu perusahaan yang dimana
+[00:51.179 -> 00:53.560] nantinya akan kami membuat
+[00:53.560 -> 00:56.240] laporan tugas besar
+[00:56.240 -> 00:57.719] di dua mata kuliah tersebut
+[00:57.719 -> 00:59.299] jadi dua mata kuliah ini berkesan
+[00:59.299 -> 01:00.600] nambungan satu sama lain
+[01:00.600 -> 01:03.759] dan juga untuk outputnya nanti
+[01:03.759 -> 01:06.060] adalah dalam bentuk laporan
+[01:06.060 -> 01:07.560] nah mungkin
+[01:07.560 -> 01:09.840] kemarin cerita sedikit bu
+[01:09.840 -> 01:12.099] dari kami sudah ada melampirkan surat pengantar
+[01:12.099 -> 01:12.519] juga
+[01:12.519 -> 01:15.780] dan kemarin juga saya mendapatkan informasi
+[01:15.780 -> 01:17.000] bahwasannya dari teman saya
+[01:17.000 -> 01:19.540] dari UPITK
+[01:19.540 -> 01:21.319] dari Rizkino Fatimah Bahar
+[01:21.319 -> 01:23.299] menyampaikan dari UPITK bahwasannya
+[01:23.299 -> 01:30.799] bisa untuk dilakukan wawancara dan menerima sebagai mitra untuk 2 mata kuliah ini
+[01:30.799 -> 01:36.000] tetapi dengan ada beberapa data yang sepenuhnya itu tidak dapat diberikan ke kami
+[01:36.000 -> 01:38.299] nah mungkin sebenarnya itu tidak apa-apa bu
+[01:38.299 -> 01:47.620] tetapi izinkan kami untuk bisa melakukan wawancara dan menjadikan UPI ITK itu sebagai mitra untuk 2 mata kuliah kami
+[01:47.620 -> 01:51.379] Nah mungkin sebelum kita mulai
+[01:51.379 -> 01:54.189] Tadi saya sudah perkenalan
+[01:54.189 -> 01:58.370] Oh iya sebelumnya kami dari program studi sis informasi Bu Angkatan 2023
+[01:58.370 -> 02:01.010] Dan saat ini di semester 7
+[02:01.010 -> 02:03.189] Disini ada dua teman saya
+[02:03.189 -> 02:07.329] Disini ada Zakwan Fatifadila dan ada Rizkinur Fatimobahar
+[02:07.329 -> 02:11.990] Nah mungkin dari Bu Dewi Rayu bisa memperkenalkan diri terlebih dahulu
+[02:11.990 -> 02:16.189] Dan untuk jabatannya di UPA ITK itu seperti apa
+[02:16.189 -> 02:22.490] dan saya izin untuk record ya Bu untuk percakapan kita nanti sebagai notulensi juga bagi kami
+[02:22.490 -> 02:24.210] terima kasih banyak sebelumnya Bu
+[02:24.210 -> 02:30.469] oke baik terima kasih
+[02:30.469 -> 02:35.659] perkenalkan nama saya Dwi Rahayu Ningsih dari UPATI IKA
+[02:35.659 -> 02:45.599] untuk jabatannya di UPATI IKA ini jabatannya sebagai penata kelola sistem dan teknologi informasi
+[02:45.599 -> 02:52.599] Tapi yang sekarang saya lakukan di upatai itu sebagai IT support.
+[02:53.479 -> 03:03.659] Jadi masih mengurus administrasi dan juga pengadaan dan keuangan di upatai IKA.
+[03:05.599 -> 03:10.379] Oke baik, berarti di bagian IT support sama juga di administrasi gitu ya Bu ya?
+[03:10.879 -> 03:11.560] Konfirmasi Bu?
+[03:11.879 -> 03:13.280] Iya betul.
+[03:13.280 -> 03:22.919] Nah ini mungkin saya disclaimer di awal bu nanti ini sejujurnya dari kami sebenarnya sudah ngebuat banyak sekali untuk pertanyaan yang akan kita sampaikan bu.
+[03:23.240 -> 03:30.780] Tapi karena nanti mungkin ada terbatas waktu terus juga ini hari Jumat jadi kemungkinan besar nanti tidak terlalu lama untuk wawancaranya.
+[03:30.780 -> 03:32.360] Nanti mungkin karena sudah
+[03:32.360 -> 03:34.560] Kita sudah susun banyak sekali pertanyaan
+[03:34.560 -> 03:36.500] Nanti mungkin ada beberapa pertanyaan yang
+[03:36.500 -> 03:37.879] Mungkin bisa
+[03:37.879 -> 03:40.159] Dijawab sama
+[03:40.159 -> 03:42.400] Ini saya manggilnya Ibu Dwi
+[03:42.400 -> 03:44.460] Atau Ibu Raya
+[03:44.460 -> 03:45.879] Ibu Dwi aja ya Bu
+[03:45.879 -> 03:48.379] Nanti mungkin
+[03:48.379 -> 03:50.360] Nanti kalau misalkan ada beberapa pertanyaan
+[03:50.360 -> 03:52.439] Tidak bisa dijawab dari kami
+[03:52.439 -> 03:54.300] Akan melampirkan pertanyaan
+[03:54.300 -> 03:56.840] Beberapa pertanyaan yang belum terjawab
+[03:56.840 -> 03:58.360] Nanti mungkin dari Ibu Dwi
+[03:58.360 -> 03:59.939] Bisa menjawabnya
+[03:59.939 -> 04:02.139] lewat teks atau by WA juga gak apa-apa
+[04:02.139 -> 04:04.240] jadi saya izin disclaimer di awal dulu
+[04:04.240 -> 04:06.479] mungkin saya izin untuk
+[04:06.479 -> 04:08.340] melanjutkan ke pertanyaan pertama Bu
+[04:08.340 -> 04:11.000] mengenai dari identitas dan sejarah
+[04:11.000 -> 04:12.659] UPA ITK
+[04:12.659 -> 04:14.240] itu sendiri karena sejujurnya
+[04:14.240 -> 04:16.540] bahkan saya sebagai mahasiswa ITK juga
+[04:16.540 -> 04:18.339] alhamdulillah selama ini
+[04:18.339 -> 04:20.459] belum ada terkendala di kursusi bidang teknis
+[04:20.459 -> 04:21.379] karena saya lihat di
+[04:21.379 -> 04:24.439] pelayanan yang ada di UPA ITK itu juga
+[04:24.439 -> 04:26.300] bisa kalau misalnya
+[04:26.300 -> 04:28.240] ada lupa password atau segala macam dan alhamdulillah
+[04:28.240 -> 04:39.500] saat ini dari saya sendiri itu belum ada kelupaan password gitu sedangkan pelayanan dari UPI ITK itu bisa melakukan adanya pergantian password gitu dibantu dengan UPI ITK.
+[04:40.120 -> 04:52.920] Nah mungkin untuk pertanyaan pertama disini saya izin bertanya Bu kapan UPI ITK, TIK ITK ini resmi didirikan sebagai unit tersendiri di lingkungan ITK dan apa sebenarnya melantar belakangi pembentukannya Bu?
+[04:53.019 -> 04:53.819] Mungkin seperti itu Bu.
+[05:24.110 -> 05:25.990] Sebelumnya apakah suara saya terdengar Bu?
+[05:30.680 -> 05:31.600] Terdengar dulu.
+[05:32.040 -> 05:33.689] Oke, oke.
+[05:35.339 -> 05:40.319] Kalau sejarah, ini sejauh yang saya tahu ya.
+[05:40.439 -> 05:45.420] Mungkin karena saya juga waktu mahasiswa nggak terlalu ngikutin sih.
+[05:46.000 -> 05:50.379] Karena baru satu tahun juga saya masuk ke bagian upat IK.
+[05:51.259 -> 05:51.579] Oke.
+[05:52.509 -> 05:57.810] Jadi kalau upat IK itu pasti dari awal kayaknya ya.
+[05:57.810 -> 06:09.930] Nanti tapi kalau misalnya ada dokumen terkait pendirian upatai Ika itu saya coba cari.
+[06:12.399 -> 06:22.740] Kalau upatai Ika itu kalau yang sejauh yang saya tahu itu udah tiga kali kepengurusan si kepalanya berganti.
+[06:22.740 -> 06:31.060] Jadi dari awal itu Pak Samsul, terus kemudian Pak Tegar, dan juga sekarang itu ke Pak Rizka.
+[06:31.839 -> 06:38.540] Jadi udah lumayan lama mungkin dari awal ITK ada, udah ada bagian TIK-nya ya.
+[06:38.720 -> 06:45.100] Tapi mungkin namanya masih belum upah, tapi sebelumnya itu UPT TIK.
+[06:45.500 -> 06:52.040] Oke, baik. Dan kalau boleh tahu Bu, untuk dokumen itu memang sudah ada?
+[06:52.040 -> 06:54.000] atau dari kami sebenarnya bisa mengakses
+[06:54.000 -> 06:55.980] kayak latar belakang visi misi
+[06:55.980 -> 06:57.459] dan sebagainya tuh dari website-nya
+[06:57.459 -> 06:58.399] UPA ITK ya Bu?
+[06:59.500 -> 07:00.740] kalau di website
+[07:00.740 -> 07:04.870] website-nya atau
+[07:04.870 -> 07:06.949] UICT ITK itu?
+[07:08.060 -> 07:09.379] jujur belum tau juga Bu
+[07:09.379 -> 07:27.589] kalau di website-nya sih
+[07:27.589 -> 07:29.209] nggak ada ya kayaknya, tapi
+[07:29.209 -> 07:31.649] coba nanti dibaca tuh
+[07:31.649 -> 07:32.649] terkait
+[07:32.649 -> 07:35.569] struktur dan
+[07:35.569 -> 07:37.569] tata organisasi
+[07:37.569 -> 07:39.610] ITK, SOTK
+[07:39.610 -> 07:41.980] itu biasanya disitu
+[07:41.980 -> 07:43.800] ada kenapa alasannya
+[07:43.800 -> 07:45.620] harus ada upat IK
+[07:45.620 -> 07:47.720] atau unit-unit yang lainnya
+[07:47.720 -> 07:51.670] berarti itu ada di website
+[07:51.670 -> 07:54.850] website ITK
+[07:54.850 -> 07:58.009] atau PPID
+[07:58.009 -> 07:59.029] ITK
+[07:59.029 -> 08:01.290] biasanya yang terkait
+[08:01.290 -> 08:02.490] dokumen-dokumen
+[08:02.490 -> 08:10.550] SOTK, ITK
+[08:10.550 -> 08:17.500] jadi mungkin nanti
+[08:17.500 -> 08:18.860] kalau misalkan dari kami
+[08:18.860 -> 08:22.569] memiliki keseluruhan untuk
+[08:22.569 -> 08:24.949] latar belakang visi misi nanti mungkin dari
+[08:24.949 -> 08:25.910] Ibu Dwi bisa
+[08:25.910 -> 08:28.589] mengampirkan ke kami gitu ya Ibu ya
+[08:28.589 -> 08:29.889] iya boleh-boleh
+[08:29.889 -> 08:32.870] karena sejujurnya untuk dari
+[08:32.870 -> 08:34.610] identitas ini dari kami
+[08:34.610 -> 08:36.950] yang membutuhkan itu
+[08:36.950 -> 08:38.529] visi, misi, dan
+[08:38.529 -> 08:40.870] tujuan strategis, nah mungkin pertanyaan
+[08:40.870 -> 08:41.769] berikutnya itu
+[08:41.769 -> 08:44.789] untuk saat ini strukturalnya juga sudah ada
+[08:44.789 -> 08:45.850] di website ke Ibu atau
+[08:45.850 -> 08:48.190] kalau strukturnya ada
+[08:48.190 -> 08:49.809] ada kepala sama
+[08:49.809 -> 08:52.710] langsung ke staffnya
+[08:52.710 -> 08:54.679] ada di
+[08:54.679 -> 08:56.159] website
+[08:56.159 -> 08:57.860] ada di website yang
+[08:57.860 -> 08:59.919] PPID juga atau di
+[08:59.919 -> 09:02.860] yang website upah
+[09:02.860 -> 09:05.639] iict.itk
+[09:05.639 -> 09:10.419] iict.itk.acid
+[09:10.419 -> 09:16.769] iict.itk.acid
+[09:16.769 -> 09:23.240] di bawah
+[09:23.240 -> 09:28.830] seperti ini gak boh saya izin
+[09:28.830 -> 09:29.789] lampirkan di
+[09:29.789 -> 09:32.870] ya betul
+[09:32.870 -> 09:33.710] ICT
+[09:33.710 -> 09:42.799] baik bu
+[09:42.799 -> 09:45.029] berarti disitu ada
+[09:45.029 -> 09:46.990] struktural ya
+[09:46.990 -> 09:51.000] mungkin saya isi melanjutkan pertanyaan berikutnya
+[09:51.000 -> 09:54.730] untuk dari ruang lingkup layanan sendiri
+[09:54.730 -> 09:56.610] sebenarnya saya juga masih bingung
+[09:56.610 -> 09:58.590] karena dari beberapa
+[09:58.590 -> 10:00.129] yang saya searching di google
+[10:00.129 -> 10:01.990] khususnya di UPI
+[10:01.990 -> 10:04.009] terus apalagi dari saya belum ada pengalaman
+[10:04.009 -> 10:05.169] untuk melakukan
+[10:05.169 -> 10:08.970] apa namanya layanan yang diberikan oleh
+[10:08.970 -> 10:11.470] itu sebenarnya layanan itu apa aja
+[10:11.470 -> 10:13.529] layanan utama yang saat ini dioperasikan
+[10:13.529 -> 10:15.190] dan dikelola oleh
+[10:15.190 -> 10:17.210] UPA TIK gitu atau definisi
+[10:17.210 -> 10:18.990] atau mungkin dari ibu juga bisa
+[10:18.990 -> 10:21.289] mendefinisikan terlebih dahulu UPA itu apa
+[10:21.289 -> 10:23.269] lalu kelayanannya mungkin seperti itu
+[10:23.269 -> 10:24.450] oke
+[10:24.450 -> 10:26.070] jadi kalau
+[10:26.070 -> 10:29.389] di UPA TIK itu ada
+[10:29.389 -> 10:31.879] 4 bagian
+[10:31.879 -> 10:32.919] 4 bidang
+[10:32.919 -> 10:34.399] yang pertama itu
+[10:34.399 -> 10:45.500] yang menengani jaringan atau infrastruktur kayak wifi, wifi tiap gedung itu ada sendiri.
+[10:45.820 -> 10:50.740] Terus yang kedua itu bagian programmer atau yang pengembangan.
+[10:50.740 -> 10:53.000] Nah itu bidang kedua.
+[10:53.379 -> 10:58.580] Kemudian yang ketiga helpdesk kayak misalnya kalau mahasiswa lupa password
+[10:58.580 -> 11:00.539] terus ada
+[11:00.539 -> 11:02.240] butuh
+[11:02.240 -> 11:04.850] layanan bikin email
+[11:04.850 -> 11:07.169] untuk unit atau pegawai baru
+[11:07.169 -> 11:09.470] kemudian yang terakhir itu
+[11:09.470 -> 11:10.409] IT support
+[11:10.409 -> 11:12.629] yang tadi saya
+[11:12.629 -> 11:14.429] jelasin di awal itu
+[11:14.429 -> 11:16.590] administrasi dan juga
+[11:16.590 -> 11:18.759] kalau misalnya ada
+[11:18.759 -> 11:21.320] untuk ngurus keuangan dan juga
+[11:21.320 -> 11:23.299] pengadaan untuk
+[11:23.299 -> 11:24.879] di upat eika
+[11:24.879 -> 11:29.590] oke baik bu
+[11:29.590 -> 11:31.409] berarti itu udah definisinya juga
+[11:31.409 -> 11:33.970] berarti kalau untuk ke mahasiswanya sendiri
+[11:33.970 -> 11:36.009] itu sebenarnya
+[11:36.009 -> 11:37.590] bisa mengajukan ya Bu
+[11:37.590 -> 11:39.730] yang tadi saya bilang lupa password apa segala macam
+[11:39.730 -> 11:41.389] ya bisa
+[11:41.389 -> 11:44.009] kalau misalnya layanan mahasiswa
+[11:44.009 -> 11:44.789] itu biasanya
+[11:44.789 -> 11:47.789] kita udah ada sistem baru namanya
+[11:47.789 -> 11:50.169] helpdesk.itk.acid
+[11:50.169 -> 11:51.750] nah mahasiswa bisa
+[11:51.750 -> 11:53.590] mengajukan layanannya lewat situ
+[11:53.590 -> 11:54.950] disitu juga udah
+[11:54.950 -> 11:57.370] didefinisikan atau
+[11:57.370 -> 12:01.669] disebutkan layanan apa aja yang
+[12:01.669 -> 12:10.070] yang bisa diajukan oleh mahasiswa Oke baik dan ini kan untuk mata kuliah kami itu manajemen
+[12:10.070 -> 12:17.129] pusat data bu jadi singkatnya manajemen data yang kami sejauh ini pahami itu mengenai Bagaimana
+[12:17.129 -> 12:24.210] caranya kita menanggulangi downtime atau misalkan terjadinya error itu untuk dari upayak sendiri itu
+[12:24.210 -> 12:29.970] saat ini untuk hardware nya itu kalau boleh tahu apa aja deh Apakah ada memang ada servernya seperti
+[12:29.970 -> 12:32.470] Iya kalau
+[12:32.470 -> 12:34.129] Kupat TIK
+[12:34.129 -> 12:35.529] Kalau di ITK kan
+[12:35.529 -> 12:38.070] Kayak aplikasi-aplikasi
+[12:38.070 -> 12:39.970] Atau sistem informasi itu
+[12:39.970 -> 12:41.610] Kita yang bikin sendiri ya
+[12:41.610 -> 12:43.210] Kayak misal
+[12:43.210 -> 12:45.580] Kita yang bikin dan juga
+[12:45.580 -> 12:47.460] Yang kelola sendiri
+[12:47.460 -> 12:49.000] Misal kayak
+[12:49.000 -> 12:51.879] LMS itu servernya
+[12:51.879 -> 12:53.620] Di ITK terus
+[12:53.620 -> 12:54.639] Apa ya
+[12:54.639 -> 12:56.980] Yang kalian pakai itu
+[12:56.980 -> 13:00.299] Si Akad ya gerbang itu juga
+[13:00.299 -> 13:03.179] servernya di ITK juga
+[13:03.179 -> 13:03.580] jadi
+[13:03.580 -> 13:06.500] dari programmernya
+[13:06.500 -> 13:08.600] yang ngelola
+[13:08.600 -> 13:11.740] yang ngelola sistemnya
+[13:11.740 -> 13:13.840] tapi yang bagian jaringan
+[13:13.840 -> 13:15.720] atau infrastruktur itu yang ngelola
+[13:15.720 -> 13:16.519] servernya
+[13:16.519 -> 13:20.480] dan kalau boleh tahu bu, sebenarnya
+[13:20.480 -> 13:22.840] kontak servernya di ITK itu dimana ya bu?
+[13:23.480 -> 13:25.000] apakah di dalam OPA ITKnya
+[13:25.000 -> 13:25.899] itu sendiri atau dimana ya?
+[13:26.200 -> 13:28.779] ada ruang sendiri di gedung A
+[13:28.779 -> 13:30.460] oke
+[13:30.460 -> 13:35.840] Dan itu untuk fasilitasnya sendiri memang sudah mumpuni ya Bu
+[13:35.840 -> 13:39.840] Karena terakhir kami dari teman-teman SI itu ada sempat berkunjung ke Indosat
+[13:39.840 -> 13:43.519] Dan itu memang kalau untuk ruang server itu sangat besar dan sangat dingin
+[13:43.519 -> 13:45.639] Dan apakah di UPITK juga seperti itu ya Bu?
+[13:46.360 -> 13:52.629] Ya dingin sih, dingin cuman belum terlalu besar juga
+[13:52.629 -> 13:59.799] Dan kemarin juga ada sih tahun lalu atau awal tahun yaitu mahasiswa SI sih
+[13:59.799 -> 14:02.019] yang kunjungan ke situ
+[14:02.019 -> 14:03.700] yang dosen
+[14:03.700 -> 14:06.059] pengampunya Pak Putu
+[14:06.059 -> 14:07.519] Pak Putu Deni
+[14:07.519 -> 14:10.100] cuman kebetulan kemarin
+[14:10.100 -> 14:11.899] dari kelas, kami kan kelas B Bu
+[14:11.899 -> 14:13.799] jadi yang kemarin kunjungan itu dari kelas A
+[14:13.799 -> 14:15.659] jadi kami dosen pengampunya berbeda
+[14:15.659 -> 14:17.480] jadi belum sama sekali pernah ke sana
+[14:17.480 -> 14:19.740] oke berarti hampir 11-12
+[14:19.740 -> 14:21.600] tapi mungkin ukurannya
+[14:21.600 -> 14:23.080] tidak sebesar yang
+[14:23.080 -> 14:25.240] provider Indosat yang saya bilang tadi
+[14:25.240 -> 14:26.299] iya betul
+[14:26.299 -> 14:29.419] selanjutnya mungkin
+[14:29.419 -> 14:31.879] layanan dari yang disebutkan
+[14:31.879 -> 14:33.559] oleh Bu Nwi tadi itu yang paling
+[14:33.559 -> 14:35.759] kritis nih Bu, kalau misalkan saat terjadinya
+[14:35.759 -> 14:37.340] downtime, itu
+[14:37.340 -> 14:39.759] paling
+[14:39.759 -> 14:41.679] berdampak ke sifitas akademika
+[14:41.679 -> 14:43.120] khususnya mahasiswa ataupun
+[14:43.120 -> 14:45.399] dosen-dosen lain ataupun
+[14:45.399 -> 14:47.340] sifitas akademika yang lain itu apa ya Bu?
+[14:47.860 -> 14:49.519] Layanan mana yang paling kritis gitu Bu?
+[14:50.669 -> 14:52.210] Jaringan sih kalau menurut
+[14:52.210 -> 14:54.899] saya ya, kalau
+[14:54.899 -> 14:56.240] dari upatai IKA
+[14:56.240 -> 14:59.059] kalau misalnya, kan kemarin tuh
+[14:59.059 -> 15:00.860] sering ini ya mati lampu ya
+[15:00.860 -> 15:03.179] ada giliran mati lampu
+[15:03.179 -> 15:05.340] kalau itu kan udah gak bisa diapapain
+[15:05.340 -> 15:06.620] kita
+[15:06.620 -> 15:08.580] plannya
+[15:08.580 -> 15:10.980] pakai baterai, kalau di UPTK
+[15:10.980 -> 15:13.039] juga ada baterai untuk
+[15:13.039 -> 15:15.009] supply cadangan
+[15:15.009 -> 15:17.370] listrik jaringan
+[15:17.370 -> 15:19.110] wifi, cuman itu kan gak bisa
+[15:19.110 -> 15:20.330] dua apa
+[15:20.330 -> 15:23.250] waktunya gak bisa terlalu lama
+[15:23.250 -> 15:25.230] jadi kalau misalnya
+[15:25.230 -> 15:25.950] yang paling
+[15:25.950 -> 15:29.009] kritis mungkin
+[15:29.009 -> 15:37.200] jaringan sih kalau jaringan kan dipakai ke seluruh gedung dan itu kalau misalnya satu mati aja pasti
+[15:37.200 -> 15:46.539] udah ada langsung aduan masuk Oke nah oke berarti secara teknis Ibu ini saya pengen pengen tahu lebih
+[15:46.539 -> 15:56.259] detail lebih tahu detail kalau misalkan terjadi downtime dari LMS itu lagi down gitu ya Nah
+[15:56.259 -> 16:05.830] berarti dari server utamanya upa-itk ini apakah ada backupnya dan apakah ada yang dimaksudkan
+[16:05.830 -> 16:13.690] dengan bunuh kita di baterai itu UPS itu ya Iya kalau server biasanya pakai ke setau saya
+[16:13.690 -> 16:21.909] ya udah pakai baterai itu kalau yang untuk backup Oke dan kalau boleh tahu untuk saat ini servernya
+[16:21.909 -> 16:22.669] totalnya ada berapa ya Bu?
+[16:24.309 -> 16:26.169] Carvernya totalnya ada
+[16:26.169 -> 16:29.840] berapa ya?
+[16:32.649 -> 16:33.429] Oh ya ini nanti
+[16:33.429 -> 16:35.350] wawancaranya selain sama saya, sama
+[16:35.350 -> 16:36.429] siapa lagi?
+[16:37.980 -> 16:40.240] Sebenarnya dari kami itu kemarin
+[16:40.240 -> 16:42.220] apa namanya, rencana itu
+[16:42.220 -> 16:43.679] pengen lebih ke yang
+[16:43.679 -> 16:46.960] yang dimaksudkan itu lebih ke teknis
+[16:46.960 -> 16:48.600] gitu Bu. Tadi kalau misalkan
+[16:48.600 -> 16:50.480] Ibu Dwi tadi ada menyebutkan
+[16:50.480 -> 16:52.600] dari infrastrukturnya mungkin setelah
+[16:52.600 -> 16:54.779] ini dari kami mungkin bisa lebih menanyakan
+[16:54.779 -> 16:56.820] ke bagian infrastrukturnya gitu
+[16:56.820 -> 16:58.340] di visi infrastruktur gitu
+[16:58.340 -> 16:59.639] apakah memungkinkan ya Bu?
+[17:02.389 -> 17:04.130] iya sih karena
+[17:04.130 -> 17:06.210] kalau yang pegang
+[17:06.210 -> 17:08.789] server terus infrastruktur itu
+[17:08.789 -> 17:10.769] ada yang pegang
+[17:10.769 -> 17:13.210] sendiri jadi belum tentu
+[17:13.210 -> 17:14.990] yang lain itu
+[17:14.990 -> 17:17.130] paham dan ngerti
+[17:17.130 -> 17:18.609] secara jelas gitu
+[17:18.609 -> 17:20.569] apalagi saya cuma
+[17:20.569 -> 17:22.609] ngerti umumnya aja
+[17:22.609 -> 17:23.410] ada server
+[17:23.410 -> 17:27.180] berarti apakah memungkinkan Bu
+[17:27.180 -> 17:28.839] kalau misalnya kita setelah ini
+[17:28.839 -> 17:30.980] atau di hari berikutnya itu ada
+[17:30.980 -> 17:33.059] mewawancarai di
+[17:33.059 -> 17:34.140] divisi infrastruktur
+[17:34.140 -> 17:37.910] coba tanyakan ke Pak Rizkanya
+[17:37.910 -> 17:38.349] dulu
+[17:38.349 -> 17:40.390] coba komunikasi
+[17:40.390 -> 17:43.769] mungkin berarti pertanyaan
+[17:43.769 -> 17:44.970] saya izin untuk
+[17:44.970 -> 17:47.210] lebih general gitu Bu ya
+[17:47.210 -> 17:47.769] ke Bu
+[17:47.769 -> 17:51.930] dan mungkin pertanyaan
+[17:51.930 -> 17:53.869] berikutnya Bu untuk UPATIK
+[17:53.869 -> 17:55.509] ini juga mengelola
+[17:55.509 -> 17:57.230] apakah mengelola unit lain seperti
+[17:57.230 -> 18:02.970] diperpustakan atau bahasa Bu ya dan bagaimana itu kalau misalkan terjadinya koordinasi gitu
+[18:02.970 -> 18:15.589] Oh iya kalau aplikasinya ke aplikasi upah bahasa itu kayak sim IAT ya buat tes itu yang kelola
+[18:15.589 -> 18:24.539] upateika aslinya juga dibikin sama tim pengembang di upateika Jadi kalau misalnya ada kendala atau
+[18:24.539 -> 18:26.420] ada error gitu
+[18:26.420 -> 18:29.039] dari upah bahasa langsung hubungin
+[18:29.039 -> 18:30.640] si pengembangnya ini
+[18:30.640 -> 18:33.990] di purpose juga sama
+[18:33.990 -> 18:36.250] purpose pakaan itu
+[18:36.250 -> 18:38.240] biasanya
+[18:38.240 -> 18:39.339] errornya ini sih
+[18:39.339 -> 18:41.589] dari
+[18:41.589 -> 18:44.670] tim upah bahasa yang ngecek
+[18:44.670 -> 18:46.170] sistemnya ya
+[18:46.170 -> 18:48.190] oh ada gengguan, terus nanti
+[18:48.190 -> 18:49.309] dari
+[18:49.309 -> 18:52.089] dari yang ngecek itu
+[18:52.089 -> 18:53.750] biasanya itu sama
+[18:53.750 -> 18:55.960] langsung hubungin
+[18:55.960 -> 18:58.200] upat eika nanti diarahkan ke
+[18:58.200 -> 19:00.359] pengembang atau yang
+[19:00.359 -> 19:02.759] bertanggung jawab lah
+[19:02.759 -> 19:04.539] oke
+[19:04.539 -> 19:06.900] baik bu berarti saya melanjutkan
+[19:06.900 -> 19:08.019] untuk dari
+[19:08.019 -> 19:10.980] berarti upaya
+[19:10.980 -> 19:13.200] perpustakaan dan upaya bahasa
+[19:13.200 -> 19:15.000] ini bisa dikategorikan
+[19:15.000 -> 19:16.980] sebagai mitranya dari upat eika
+[19:16.980 -> 19:19.440] atau partner atau seperti apa ya bu
+[19:19.440 -> 19:20.940] bekerja sama
+[19:20.940 -> 19:22.740] ya unit
+[19:22.740 -> 19:25.140] unit ya saling kerjasama sih
+[19:25.140 -> 19:26.980] oke selain dari
+[19:26.980 -> 19:28.660] dua itu apakah ada lagi Bu?
+[19:30.759 -> 19:33.720] unit lain ya
+[19:33.720 -> 19:35.759] ada unit lain atau tidak Bu?
+[19:40.769 -> 19:42.710] biasanya ini sih kalau
+[19:42.710 -> 19:44.890] unit-unit lain yang misalnya
+[19:44.890 -> 19:46.650] sistemnya emang
+[19:46.650 -> 19:49.309] dikelola sama
+[19:49.309 -> 19:50.789] upat eika
+[19:50.789 -> 19:52.849] di server upat eika
+[19:52.849 -> 19:53.650] itu biasanya
+[19:53.650 -> 19:55.450] koordinasi
+[19:55.450 -> 19:57.950] koordinasinya ke upat eika
+[19:57.950 -> 20:05.960] Oke berarti ada unit lain gitu ya sebenarnya yang bisa meminta gitu ya
+[20:05.960 -> 20:15.529] Kalau persyaratannya sendiri itu apa Bu untuk dari unit-unit ini untuk meminta upatai ikannya buat sistem?
+[20:16.309 -> 20:17.430] Apakah ada atau tidak?
+[20:21.380 -> 20:25.400] Biasanya ada sih kayak pengajuan surat gitu
+[20:25.400 -> 20:31.900] Pengajuan surat misalnya unit ini butuh sistem ini
+[20:31.900 -> 20:34.559] cuma nanti dari surat tersebut
+[20:34.559 -> 20:36.440] akan ditenang lanjutin
+[20:36.440 -> 20:38.539] sama kepala upanya ya
+[20:38.539 -> 20:40.180] bisa
+[20:40.180 -> 20:42.680] diproses
+[20:42.680 -> 20:43.960] atau enggak sistemnya
+[20:43.960 -> 20:44.759] kan ngeliat
+[20:44.759 -> 20:48.440] ini beban kerja
+[20:48.440 -> 20:50.380] programmernya
+[20:50.380 -> 20:52.759] karena programmernya jumlahnya terbatas
+[20:52.759 -> 20:54.259] jadi bisa jadi
+[20:54.259 -> 20:56.920] sistem itu bisa dikerjakan
+[20:56.920 -> 20:57.759] atau enggak atau
+[20:57.759 -> 20:59.319] prioritasnya
+[20:59.319 -> 21:01.309] nanti dulu karena
+[21:01.309 -> 21:03.509] programmer masih menyelesaikan
+[21:03.509 -> 21:05.890] beberapa sistem yang
+[21:05.890 -> 21:08.109] sudah sedang
+[21:08.109 -> 21:09.970] berjalan prosesnya
+[21:09.970 -> 21:12.910] dan
+[21:12.910 -> 21:16.089] melanjutkan untuk yang layanan sendiri
+[21:16.089 -> 21:18.970] untuk saat ini apakah
+[21:18.970 -> 21:20.349] dari budu tau ya bu
+[21:20.349 -> 21:22.690] untuk jumlah pengguna aktif
+[21:22.690 -> 21:24.609] baik itu mahasiswa, dosen atau
+[21:24.609 -> 21:26.289] staff yang saat ini dilayani
+[21:26.289 -> 21:28.349] secara by digital gitu
+[21:28.349 -> 21:30.390] oleh sistem yang dikelola sama UPT
+[21:30.390 -> 21:33.970] IK, ada dashboardnya gitu gak bu?
+[21:34.009 -> 21:35.170] kayak berapa total gitu
+[21:35.170 -> 21:36.950] untuk penggunanya
+[21:36.950 -> 21:39.609] kalau misalnya jaringan
+[21:39.609 -> 21:41.250] itu bisa kelihatan ya
+[21:41.250 -> 21:43.210] kalau misalnya sistem itu
+[21:43.210 -> 21:45.329] karena sistemnya juga banyak
+[21:45.329 -> 21:47.630] yang dikelola
+[21:47.630 -> 21:49.789] UPT IK kayak sim kurikulum
+[21:49.789 -> 21:51.690] LMS
+[21:51.690 -> 21:53.690] gitu, itu kayaknya
+[21:53.690 -> 21:55.410] saya belum bisa kasih
+[21:55.410 -> 21:57.049] berapa gambarannya
+[21:57.049 -> 21:59.170] penggunanya, cuman kalau
+[21:59.170 -> 22:03.410] kalau misalnya pengguna
+[22:03.410 -> 22:05.349] jaringan itu bisa terlihat
+[22:05.349 -> 22:07.440] sama tadi
+[22:07.440 -> 22:09.559] yang betul-betul jawab di bagian
+[22:09.559 -> 22:10.460] infrastruktur
+[22:10.460 -> 22:13.299] atau boleh saya asumsikan Bu
+[22:13.299 -> 22:15.380] karena ini kan lingkupnya
+[22:15.380 -> 22:17.160] sistem dari sistem-sistem yang dibuat oleh
+[22:17.160 -> 22:18.140] WPA ITK itu
+[22:18.140 -> 22:20.140] mungkin
+[22:20.140 -> 22:23.890] mahasiswa, keseluruhan mahasiswa
+[22:23.890 -> 22:24.589] yang aktif
+[22:24.589 -> 22:27.829] terus dari dosen yang aktif juga
+[22:27.829 -> 22:28.470] sama
+[22:28.470 -> 22:31.390] ini staff siritas akademika gitu
+[22:31.390 -> 22:32.829] ya betul
+[22:32.829 -> 22:34.549] semuanya sih karena
+[22:34.549 -> 22:37.529] kalau misalnya layanan email
+[22:37.529 -> 22:39.069] itu kan dari awal
+[22:39.069 -> 22:40.809] mahasiswa masuk tuh mereka
+[22:40.809 -> 22:43.069] mereka dibuatkan email
+[22:43.069 -> 22:45.150] sama upate Ika melalui
+[22:45.150 -> 22:48.670] ketua dosen
+[22:48.670 -> 22:50.910] dosen yang bertanggung jawab gitu atau
+[22:50.910 -> 22:53.430] akademik di bagian akademik
+[22:53.430 -> 22:54.950] nah itu dari awal
+[22:54.950 -> 22:57.240] mereka kan mendapat
+[22:57.240 -> 22:59.359] secara tidak langsung mendapat layanan dari
+[22:59.359 -> 23:00.279] upat eika ya
+[23:00.279 -> 23:03.720] berarti puluhan ribu mungkin
+[23:03.720 -> 23:05.220] kalau misalkan
+[23:05.220 -> 23:07.059] atau bahkan ratusan ribu
+[23:07.059 -> 23:08.279] kalau misalkan
+[23:08.279 -> 23:10.799] tarik beberapa tahun
+[23:10.799 -> 23:12.099] oh
+[23:12.099 -> 23:15.329] kalau yang aktif ribuan kali ya
+[23:15.329 -> 23:18.329] kalau mahasiswa kan
+[23:18.329 -> 23:20.329] kayaknya kalau sekarang tujuh ribuan ya
+[23:20.329 -> 23:22.920] ditambah
+[23:22.920 -> 23:24.579] dosen sama
+[23:24.579 -> 23:26.319] pendek itu sekitar
+[23:26.319 -> 23:27.579] empat ratusan
+[23:27.579 -> 23:34.970] Dan pertanyaan selanjutnya
+[23:34.970 -> 23:37.190] Ini masuk ke layanan helpdesk
+[23:37.190 -> 23:38.470] Yang tadi ibu sampaikan bu
+[23:38.470 -> 23:41.049] Yang selanjutnya itu sistem helpdesk ITK itu
+[23:41.049 -> 23:42.470] Kalau boleh tahu
+[23:42.470 -> 23:44.730] Kapan mulai beroperasi dan
+[23:44.730 -> 23:46.970] Rata-rata tiket atau
+[23:46.970 -> 23:48.789] Laporan gangguan IT yang masuk
+[23:48.789 -> 23:49.990] Per bulan kita let's say
+[23:49.990 -> 23:52.849] Periodenya itu
+[23:52.849 -> 23:53.990] Per bulan itu berapa ya bu
+[23:53.990 -> 23:55.769] Rata-ratanya aja bu
+[23:55.769 -> 23:59.309] Kalau helpdesk ini
+[23:59.309 -> 24:01.990] baru tahun ini
+[24:01.990 -> 24:02.730] ya di
+[24:02.730 -> 24:05.569] launching bulan apa ya
+[24:05.569 -> 24:07.769] kemarin, sekitar bulan
+[24:07.769 -> 24:10.380] help
+[24:10.380 -> 24:19.730] bulan Mei
+[24:19.730 -> 24:21.470] dari bulan Mei itu
+[24:21.470 -> 24:24.069] sistemnya
+[24:24.069 -> 24:26.049] sudah di launching dan
+[24:26.049 -> 24:27.650] bisa digunakan untuk
+[24:27.650 -> 24:30.289] sivitas ya, baik
+[24:30.289 -> 24:32.349] dosen, tendik, sama mahasiswa
+[24:32.349 -> 24:34.049] dan kalau
+[24:34.049 -> 24:36.210] layanan paling banyak
+[24:36.210 -> 24:38.490] dan jumlahnya itu paling banyak sih
+[24:38.490 -> 24:40.130] biasanya dari ini ya
+[24:40.130 -> 24:41.069] mahasiswa
+[24:41.069 -> 24:45.369] biasanya lupa password
+[24:45.369 -> 24:47.470] itu paling banyak
+[24:47.470 -> 24:48.529] terus
+[24:48.529 -> 24:50.789] kalau jumlahnya mungkin
+[24:50.789 -> 24:53.490] berapa ya perbulannya itu
+[24:53.490 -> 24:56.329] mungkin 30an
+[24:56.329 -> 24:58.109] ya karena banyak sih
+[24:58.109 -> 24:59.349] ini apa
+[24:59.349 -> 25:02.589] yang pegang dari
+[25:02.589 -> 25:04.450] upat TIK kan jadi
+[25:04.450 -> 25:06.349] ini ya kayak agennya gitu yang
+[25:06.349 -> 25:08.490] ngelesain laporannya
+[25:08.490 -> 25:11.359] jadi mungkin 30-an
+[25:11.359 -> 25:13.559] jumlahnya bisa jadi
+[25:13.559 -> 25:15.519] satu hari pasti ada
+[25:15.519 -> 25:19.900] pengaduan atau permohonan
+[25:19.900 -> 25:21.660] oke berarti 30 itu
+[25:21.660 -> 25:22.500] per bulan ya Bu?
+[25:22.500 -> 25:24.220] iya
+[25:24.220 -> 25:28.740] dan selanjutnya untuk dari total jumlah
+[25:28.740 -> 25:30.839] SDM sendiri
+[25:30.839 -> 25:32.140] yang bekerja di
+[25:32.140 -> 25:33.599] upah TIK itu
+[25:33.599 -> 25:35.380] kalau boleh tahu ada berapa ya Bu?
+[25:35.380 -> 25:41.000] Tadi kan Ibu sempat ada menyimpulkan bahwasannya sebenarnya untuk programmer ini terbatas ya untuk SDM-nya.
+[25:41.519 -> 25:44.559] Berarti kalau boleh tahu untuk totalnya sendiri ada berapa ya Bu?
+[25:50.410 -> 25:55.490] Kalau jumlah semuanya itu ada 13 termasuk kepala upahnya ya.
+[25:56.150 -> 25:59.630] Kalau programmernya, bentar.
+[25:59.630 -> 26:13.109] Ada 1, 2, 3, 4, 5, 6.
+[26:13.109 -> 26:16.779] 6 yang bisa
+[26:16.779 -> 26:18.160] Programmer
+[26:18.160 -> 26:22.059] 6 itu berarti udah include
+[26:22.059 -> 26:24.119] Di luar 13 atau
+[26:24.119 -> 26:25.380] Di include 13
+[26:25.380 -> 26:29.849] Di dalam 13 itu
+[26:29.849 -> 26:31.970] Nanti bisa dicek di
+[26:31.970 -> 26:33.680] Di
+[26:33.680 -> 26:36.539] Struktur organisasi tadi yang di web
+[26:36.539 -> 26:37.579] Oh gitu
+[26:37.579 -> 26:42.250] Sudah ada keterangannya
+[26:42.250 -> 26:43.230] Sudah keterangannya
+[26:43.230 -> 26:43.710] Oke baik
+[26:43.710 -> 26:47.230] Nanti kami akan mengecek secara detail
+[26:47.230 -> 26:48.009] Kembali
+[26:48.009 -> 27:12.089] Masuk ke bagian kompetensi dan sertifikasi, Izin bertanya Bu, untuk dari staff OPI TIK ini sendiri apakah harus ada ketentuan atau persyarat mengenai kepemilikan sertifikasi teknis profesional di bidang jaringan kamaran cyber atau manajemen data? Apakah ada persyaratan seperti itu atau bagaimana?
+[27:12.089 -> 27:27.920] kalau sertifikasi kayaknya kemarin sih dari kami yang ikut pelatihan gitu dari staf-stafnya ikut pelatihan
+[27:27.920 -> 27:33.160] mungkin sebelum saya masuk saya kan baru masuk tahun lalu 2025
+[27:33.160 -> 27:39.859] teman-teman yang lain kan udah lebih dulu dan mereka juga udah pernah ngikutin pelatihan sih
+[27:39.859 -> 27:43.380] tapi saya kurang tahu pelatihan pelatihannya apa gitu
+[27:43.380 -> 27:55.829] Cuman yang pasti kompetensinya itu yang diambil atau jurusannya kuliahnya itu sistem informasi atau informatika.
+[27:56.029 -> 27:59.759] Oke baik Bu.
+[28:00.180 -> 28:08.599] Berarti tadi saya sebenarnya pertanyaan lanjutannya itu mengenai kompetensi yang dilakukan dari staff dari upaya TIK
+[28:08.599 -> 28:10.200] dan itu memang ternyata ada Bu ya
+[28:10.200 -> 28:12.019] cuma untuk lebih spesifiknya
+[28:12.019 -> 28:17.240] untuk tema atau workshop yang diikuti itu belum tahu gitu Bu ya
+[28:17.240 -> 28:18.519] iya betul
+[28:18.519 -> 28:20.859] berarti selama setahun ini dari Bu Dwi
+[28:20.859 -> 28:23.880] belum ada mengikuti training atau workshop gitu ke Bu?
+[28:25.299 -> 28:29.019] kalau pelatihan sih kemarin sama teman-teman itu
+[28:29.019 -> 28:34.660] pelatihan bikin sistem terkait layanan gitu ya
+[28:34.660 -> 28:37.779] cuma dengan menggunakan tools AI
+[28:37.779 -> 28:40.599] semuanya sih ikut teman-teman yang lain
+[28:40.599 -> 28:42.599] dan itu kalau boleh tahu
+[28:42.599 -> 28:46.279] dari vendor lain
+[28:46.279 -> 28:48.240] atau memang dari UPI ITK
+[28:48.240 -> 28:50.619] yang mencari secara independen gitu Bu?
+[28:52.329 -> 28:54.930] dari kemarin ada ini sih
+[28:54.930 -> 28:57.150] arahan dari
+[28:57.150 -> 28:59.400] arahan dari Wakil Rektor
+[28:59.400 -> 29:01.420] karena ada surat penawaran
+[29:01.420 -> 29:03.400] untuk pelaksanaan pelatihan
+[29:03.400 -> 29:06.730] jadi dari Kepala UPAH
+[29:06.730 -> 29:09.049] disuruh ikut
+[29:09.049 -> 29:13.859] ini mungkin berikutnya mengenai
+[29:13.859 -> 29:15.299] dari jam operasional
+[29:15.299 -> 29:18.039] dari jam operasional ya Bu
+[29:18.039 -> 29:20.079] untuk secara resmi sendiri
+[29:20.079 -> 29:21.980] untuk operasionalnya sendiri dari
+[29:21.980 -> 29:24.000] UPHTIK apakah mengikuti jam
+[29:24.000 -> 29:26.119] perkuliahan dari jam 7 sampai jam 5
+[29:26.119 -> 29:27.680] dan apakah tersedia
+[29:27.680 -> 29:29.740] layanan apa namanya itu
+[29:29.740 -> 29:30.900] telpon Bu atau
+[29:30.900 -> 29:33.740] piket ya kalau yang saya tahu
+[29:33.740 -> 29:35.559] kalau misalkan orang-orang kerja itu
+[29:35.559 -> 29:37.460] di luar jam kerja itu untuk menangani
+[29:37.460 -> 29:39.380] gangguan darurat gitu, apakah
+[29:39.380 -> 29:40.819] seperti itu atau seperti itu?
+[29:42.579 -> 29:45.000] kalau layanan umumnya, iya sih jam
+[29:45.000 -> 29:47.160] seperti jam perkuliahan
+[29:47.160 -> 29:48.779] jam 7 atau jam 5
+[29:48.779 -> 29:51.039] cuman kalau tiket itu kan bisa
+[29:51.039 -> 29:52.339] diakses kapan aja
+[29:52.339 -> 29:55.019] mungkin kalau
+[29:55.019 -> 29:55.940] misalnya ada
+[29:55.940 -> 29:59.619] ada arjen kayak misalnya jaringan
+[29:59.619 -> 30:00.200] atau
+[30:00.200 -> 30:03.359] kabel putus yang nyebabin
+[30:03.359 -> 30:05.519] jaringan putus
+[30:05.519 -> 30:07.559] itu hari minggu juga
+[30:07.559 -> 30:08.700] kemarin
+[30:08.700 -> 30:11.859] Ada laporan dari tim infrastruktur
+[30:11.859 -> 30:13.839] Juga langsung ini sih
+[30:13.839 -> 30:15.359] Langsung turun
+[30:15.359 -> 30:17.269] Untuk menangani
+[30:17.269 -> 30:18.690] Untuk ngecek
+[30:18.690 -> 30:22.079] Oke dan itu berarti di luar jam kerja ya Bu?
+[30:22.829 -> 30:24.069] Iya di luar jam kerja
+[30:24.069 -> 30:25.869] Dan berarti ada tetap
+[30:25.869 -> 30:27.150] Berarti dari UPI
+[30:27.150 -> 30:29.670] ITK juga ada menerapkan
+[30:29.670 -> 30:30.809] Sistem piket ya Bu?
+[30:31.130 -> 30:33.170] Kalau misalkan itu terjadi
+[30:33.170 -> 30:35.430] Di luar jam kerja
+[30:35.430 -> 30:39.039] Nah berikutnya Bu
+[30:39.039 -> 30:40.599] Balik lagi tadi
+[30:40.599 -> 30:42.759] dari seluruh sistem yang dikelola
+[30:42.759 -> 30:44.400] sama UPA, TIK ini
+[30:44.400 -> 30:46.759] yang memiliki tingkat
+[30:46.759 -> 30:48.619] ketergantungan tertinggi dari
+[30:48.619 -> 30:50.119] sisi akademik itu apa ibu?
+[30:50.220 -> 30:52.319] karena kalau bayangan saya itu
+[30:52.319 -> 30:54.180] ada si Akad
+[30:54.180 -> 30:56.559] dan Gerbang sama LMS
+[30:56.559 -> 30:58.480] apakah memang benar keduanya itu
+[30:58.480 -> 31:00.740] yang sangat tinggi
+[31:00.740 -> 31:02.519] urgensinya kalau misalkan terjadi
+[31:02.519 -> 31:07.019] terjadi downtime atau error
+[31:07.019 -> 31:09.200] atau ada sistem lain
+[31:09.200 -> 31:10.480] yang sebenarnya juga krusial
+[31:10.480 -> 31:16.980] menurut saya sih iya sih karena itu
+[31:16.980 -> 31:21.519] dipakainya kan sama mahasiswa
+[31:21.519 -> 31:23.240] sama dosen juga
+[31:23.240 -> 31:26.440] gerbang sama LMS
+[31:26.440 -> 31:28.460] tapi kalau misalnya
+[31:28.460 -> 31:31.259] udah masuk ke penilaian itu
+[31:31.259 -> 31:33.200] kan sekarang simkur ya
+[31:33.200 -> 31:35.579] di simkur untuk penilaian dosen itu juga
+[31:35.579 -> 31:37.519] termasuk yang salah satu
+[31:37.519 -> 31:39.180] masuk krusial sih
+[31:39.180 -> 31:40.900] kalau misalnya udah masuk
+[31:40.900 -> 31:44.240] waktu penilaian
+[31:44.240 -> 31:46.259] kalau misalnya sistemnya down
+[31:46.259 -> 31:48.799] kan juga menghambat penilaian
+[31:48.799 -> 31:51.500] mahasiswa oleh dosen-dosen
+[31:51.500 -> 31:54.759] oke berarti
+[31:54.759 -> 31:56.700] ada tiga sebenarnya Bu
+[31:56.700 -> 31:58.640] yang sangat penting untuk di bagian
+[31:58.640 -> 31:59.859] sisi akademiknya Bu ya
+[31:59.859 -> 32:02.779] si Akad, Simkur, sama LMS Bu ya
+[32:02.779 -> 32:06.019] nah ini mungkin terkait
+[32:06.019 -> 32:08.420] ini Bu boleh dijawab atau tidak
+[32:08.420 -> 32:09.680] ini mengenai
+[32:09.680 -> 32:11.900] apakah ada dokumen resmi
+[32:11.900 -> 32:15.579] mengenai daftar prioritas layanan IT atau service catalog
+[32:15.579 -> 32:20.599] yang mendefinisikan tadi balik lagi tingkat kepentingan layanan secara formal gitu Bu.
+[32:20.660 -> 32:26.680] Jadi apakah tingkat urgensi itu memang sudah didokumentasikan dalam bentuk paper atau dokumen
+[32:26.680 -> 32:28.920] atau sudah ada atau belum ya Bu?
+[32:28.920 -> 32:35.539] Kalau itu kurang tahu ya saya, tapi belum.
+[32:35.539 -> 32:40.960] mungkin pertanyaan berikutnya
+[32:40.960 -> 32:42.579] dari proses
+[32:42.579 -> 32:45.119] bisnis di
+[32:45.119 -> 32:47.339] OPA ITK
+[32:47.339 -> 32:48.900] seperti ujian atau
+[32:48.900 -> 32:51.200] UTS UAS gitu yang mungkin beberapa
+[32:51.200 -> 32:52.700] masih ada yang menggunakan LMS
+[32:52.700 -> 32:54.700] terus juga ada KRSA
+[32:54.700 -> 32:56.960] dan ditambah lagi saya lihat itu ada
+[32:56.960 -> 32:58.579] buat yang wisuda bu ya
+[32:58.579 -> 33:00.579] itu bagaimana
+[33:00.579 -> 33:02.480] probis ketika
+[33:02.480 -> 33:05.569] terjadinya gangguan
+[33:05.569 -> 33:11.569] dan akan berdampak pada tingkat keandalan dari infrastruktur IT UPATK.
+[33:11.890 -> 33:16.490] Jadi kalau misalkan probis yang saya sebutkan tadi, entah itu ujian,
+[33:16.490 -> 33:25.490] itu dampak pada tingkat keandalan dari infrastruktur ITK,
+[33:25.809 -> 33:30.990] apa UPA ITK ini bagaimana? Apakah menurut Ibu sudah sangat dapat diandalkan
+[33:30.990 -> 33:32.890] atau masih beberapa
+[33:32.890 -> 33:34.769] perlu penyesuaian gitu
+[33:34.769 -> 33:36.029] kalau misalnya terjadi gangguan
+[33:36.029 -> 33:39.130] kalau misal
+[33:39.130 -> 33:41.799] KRS atau FRS ya
+[33:41.799 -> 33:42.559] iya bu
+[33:42.559 -> 33:48.740] kalau FRS kemarin sih
+[33:48.740 -> 33:50.319] menurut saya sudah bagus sih
+[33:50.319 -> 33:52.359] gak ada aduan
+[33:52.359 -> 33:55.190] atau aduan
+[33:55.190 -> 33:56.650] apapun ya kayak misalnya
+[33:56.650 -> 33:58.230] lambat internet lambat atau
+[33:58.230 -> 33:59.369] kayak gitu
+[33:59.369 -> 34:02.529] jadi menurut saya udah bagus sih
+[34:02.529 -> 34:03.410] infrastruktur
+[34:03.410 -> 34:05.690] upat IK
+[34:05.690 -> 34:06.950] buat
+[34:06.950 -> 34:12.349] melayani proses-proses
+[34:12.349 -> 34:13.409] bisnis tersebut
+[34:13.409 -> 34:16.670] oke, baik Bu
+[34:16.670 -> 34:19.820] ini saya ingin memastikan Bu
+[34:19.820 -> 34:22.139] kalau misalkan kita menanyakan terkait
+[34:22.139 -> 34:24.780] teknis
+[34:24.780 -> 34:26.760] seperti database itu lebih baik kami ke
+[34:26.760 -> 34:28.760] programmernya langsung ya, atau dari Bu
+[34:28.760 -> 34:30.909] Dwi juga paham ya Bu
+[34:30.909 -> 34:32.889] jujur gak tau saya
+[34:32.889 -> 34:34.610] kalau misalnya database itu
+[34:34.610 -> 34:35.670] masih belum
+[34:35.670 -> 34:38.429] Oke, oke Bu
+[34:38.429 -> 34:42.099] Nah mungkin ini lebih ke gangguannya lagi Bu
+[34:42.099 -> 34:42.699] Baik lagi Bu
+[34:42.699 -> 34:44.099] Karena kan untuk mata kuliah
+[34:44.099 -> 34:45.099] Manajemen Proses Data
+[34:45.099 -> 34:47.420] Dan juga keberlanjutan bisnis
+[34:47.420 -> 34:48.800] Juga ada sambut-pautnya sama
+[34:48.800 -> 34:51.940] Gangguan atau insiden
+[34:51.940 -> 34:53.119] Dan juga disaster Bu ya
+[34:53.119 -> 34:55.219] Dan pertanyaan berikutnya ini
+[34:55.219 -> 34:57.000] Berdasarkan pengalaman operasional
+[34:57.000 -> 34:58.000] UPA, TIK
+[34:58.000 -> 34:59.980] Ancaman atau resiko IT apa
+[34:59.980 -> 35:01.019] Yang paling sering terjadi
+[35:01.019 -> 35:03.219] Dan dianggap paling mengkhawatirkan
+[35:03.219 -> 35:05.900] Tadi saya dengar
+[35:05.900 -> 35:08.440] Ibu Dwi juga ada menipukan mengenai pemandapan listrik
+[35:08.440 -> 35:10.179] Dan apakah itu
+[35:10.179 -> 35:12.159] Yang paling urgensi atau ada hal lainnya
+[35:12.159 -> 35:14.320] Yang dapat jadi ancaman gitu
+[35:14.320 -> 35:18.739] Kalau
+[35:18.739 -> 35:20.719] Disaster itu
+[35:20.719 -> 35:22.840] Berarti bencana alam ya
+[35:22.840 -> 35:25.059] Atau gangguannya
+[35:25.059 -> 35:26.969] Dari luar
+[35:26.969 -> 35:28.110] Iya benar Bu
+[35:28.110 -> 35:31.590] Gak harus dari luar tapi itu mungkin kayak
+[35:31.590 -> 35:34.010] Yang menyebabkan
+[35:34.010 -> 35:35.230] Apa ya
+[35:35.230 -> 35:37.650] Yang menyebabkan gangguan itu bisa terjadi
+[35:37.650 -> 35:40.690] downtime atau terjadi error
+[35:40.690 -> 35:42.070] gak bisa diakses sama sekali
+[35:42.070 -> 35:47.289] mungkin itu aja sih
+[35:47.289 -> 35:48.269] kalau misalnya
+[35:48.269 -> 35:51.230] sejauh
+[35:51.230 -> 35:52.769] yang saya alamin
+[35:52.769 -> 35:54.599] mati lampu itu aja
+[35:54.599 -> 35:56.019] kalau misalnya kebakaran
+[35:56.019 -> 35:58.519] atau misalnya banjir
+[35:58.519 -> 36:00.420] mungkin ada
+[36:00.420 -> 36:04.460] kemungkinannya cuman
+[36:04.460 -> 36:05.780] itu
+[36:05.780 -> 36:08.619] jarang terjadi
+[36:08.619 -> 36:15.400] Oke, kalau misalkan dari kerusakan perangkat sama koneksi internet terputus itu pernah terjadi gak Bu?
+[36:16.360 -> 36:19.710] Kerusakan perangkat itu
+[36:19.710 -> 36:25.400] Dari laptopnya atau dari PC-nya crash atau seperti apa gitu Bu?
+[36:28.329 -> 36:33.610] Belum ada sih, kalau misalnya gangguan mungkin gangguan jaringan
+[36:33.610 -> 36:34.969] kalau di
+[36:34.969 -> 36:37.670] upat TIK itu ada
+[36:37.670 -> 36:37.989] ini
+[36:37.989 -> 36:42.519] teknisi dari telekom
+[36:42.519 -> 36:44.519] yang stay di
+[36:44.519 -> 36:46.340] upat TIK, maksudnya tiap hari
+[36:46.340 -> 36:48.699] setiap hari, setiap jam kerja
+[36:48.699 -> 36:50.639] itu ada satu teknisinya
+[36:50.639 -> 36:52.320] yang stay di upat TIK
+[36:52.320 -> 36:54.199] jadi kalau misalnya ada gangguan itu
+[36:54.199 -> 36:56.500] bisa langsung nanya sih
+[36:56.500 -> 36:58.340] ini gangguannya dari sisi mana
+[36:58.340 -> 36:59.760] dari TIK-nya kah atau
+[36:59.760 -> 37:02.260] memang dari telekomnya yang bermasalah
+[37:02.260 -> 37:04.079] oke
+[37:04.079 -> 37:06.949] Kalau melanjutkan lagi Bu
+[37:06.949 -> 37:09.550] Untuk dari serangan cyber sendiri itu pernah gak Bu
+[37:09.550 -> 37:12.070] Misalkan dapat menerima email
+[37:12.070 -> 37:13.570] Yang gak diketahui terus
+[37:13.570 -> 37:14.789] Tiba-tiba dari mungkin
+[37:14.789 -> 37:16.449] Asumsi saya dari
+[37:16.449 -> 37:19.409] Ada staff dari UPTK
+[37:19.409 -> 37:22.150] Yang mungkin terklik untuk linknya tersebut
+[37:22.150 -> 37:24.210] Sehingga ada beberapa data yang terbocor
+[37:24.210 -> 37:26.170] Apakah pernah terjadi seperti itu
+[37:26.170 -> 37:28.050] Selama setahun kebelakang Bu
+[37:28.050 -> 37:30.469] Biasanya ini si
+[37:30.469 -> 37:31.929] Judol gitu
+[37:31.929 -> 37:33.889] Website-website prodi
+[37:33.889 -> 37:35.050] ada gangguan
+[37:35.050 -> 37:37.030] ada itu serangan
+[37:37.030 -> 37:40.099] biasanya judul itu
+[37:40.099 -> 37:42.409] pernah cuman
+[37:42.409 -> 37:46.019] bisa
+[37:46.019 -> 37:47.099] tertangani sama
+[37:47.099 -> 37:49.039] di upat eika
+[37:49.039 -> 37:53.239] berarti kalau untuk
+[37:53.239 -> 37:55.760] website prodi sendiri itu servernya tetap
+[37:55.760 -> 37:57.659] ditarik ke upat eika ya bu
+[37:57.659 -> 37:59.019] iya betul
+[37:59.019 -> 38:00.639] tapi yang
+[38:00.639 -> 38:02.980] ngelola websitenya dari
+[38:02.980 -> 38:04.219] masing-masing prodi
+[38:04.219 -> 38:07.409] oke berarti kalau boleh saya bilang
+[38:07.409 -> 38:10.070] yang belakangnya ada itk.ac.id
+[38:10.070 -> 38:11.909] itu berarti upaya
+[38:11.909 -> 38:13.789] TIK yang ngelola ya Bu?
+[38:14.489 -> 38:14.829] iya
+[38:14.829 -> 38:16.690] karena kalau misalnya
+[38:16.690 -> 38:19.059] mau
+[38:19.059 -> 38:22.019] sistem yang mau ditanam di
+[38:22.019 -> 38:24.039] pakai server
+[38:24.039 -> 38:25.119] ITK itu harus
+[38:25.119 -> 38:28.019] ngajukan permohonan ke upaya
+[38:28.019 -> 38:28.400] TIK
+[38:28.400 -> 38:33.110] dan tadi merujuk ke
+[38:33.110 -> 38:35.050] salah satu serangan cyber itu tadi kan ada
+[38:35.050 -> 38:36.230] yang dari
+[38:36.230 -> 38:38.849] Eker ini manipulasi
+[38:38.849 -> 38:40.269] Tampilan gitu ya
+[38:40.269 -> 38:40.949] Ada judul
+[38:40.949 -> 38:44.489] Itu kalau boleh tahu dari pengalamannya budak sendiri
+[38:44.489 -> 38:46.369] Penanganannya berapa lama ya Bu?
+[38:49.000 -> 38:51.690] Kalau teman-teman sih
+[38:51.690 -> 38:52.630] Mungkin
+[38:52.630 -> 38:55.230] Sehari ada yang bisa
+[38:55.230 -> 38:56.730] Cuman ada yang
+[38:56.730 -> 38:59.570] Beberapa hari juga mungkin itu yang
+[38:59.570 -> 39:01.489] Lumayan susah ya
+[39:01.489 -> 39:03.250] Saya juga gak tahu gimana
+[39:03.250 -> 39:05.289] Ininya prosesnya
+[39:05.289 -> 39:08.079] Baik Bu
+[39:08.079 -> 39:09.739] Mungkin pertanyaan berikutnya ini
+[39:09.739 -> 39:12.420] apakah terdapat dokumen
+[39:12.420 -> 39:14.380] risk register atau risk assessment
+[39:14.380 -> 39:16.000] formal yang mendokumentasikan
+[39:16.000 -> 39:18.559] ancaman, probability
+[39:18.559 -> 39:20.760] sama impact dari setiap risiko yang ada ya Bu?
+[39:22.769 -> 39:25.539] kalau saya sih belum pernah
+[39:25.539 -> 39:26.820] lihat ya Mas
+[39:26.820 -> 39:49.679] saya ingin memvalidasi dan memastikan lagi Bu
+[39:49.679 -> 39:50.579] untuk dari
+[39:50.579 -> 39:52.820] tadi Bu Dwi sampaikan kan
+[39:52.820 -> 39:55.179] insiden atau gangguan IT yang
+[39:55.179 -> 39:56.800] paling signifikan dan paling
+[39:56.800 -> 39:59.480] berdampak itu terjadi
+[39:59.480 -> 40:01.840] ketika mati lampu
+[40:01.840 -> 40:03.659] atau listriknya mati
+[40:03.659 -> 40:04.599] nah itu
+[40:04.599 -> 40:07.199] dampak yang bisa
+[40:07.199 -> 40:08.519] atau
+[40:08.519 -> 40:11.340] dampak yang terjadi
+[40:11.340 -> 40:12.900] sama UPA ITK itu
+[40:12.900 -> 40:15.300] pertama apa lalu dan
+[40:15.300 -> 40:17.380] biasanya berapa lama itu untuk
+[40:17.380 -> 40:19.219] penanganannya gitu
+[40:19.219 -> 40:24.170] kalau mati lampu
+[40:24.170 -> 40:26.800] udah gak bisa
+[40:26.800 -> 40:27.900] ini sih mas
+[40:27.900 -> 40:30.010] gak bisa
+[40:30.010 -> 40:32.960] Kalau pakai genset
+[40:32.960 -> 40:33.639] Itu kan
+[40:33.639 -> 40:36.889] Mungkin bisa sih
+[40:36.889 -> 40:39.369] ITK kan ada genset
+[40:39.369 -> 40:41.630] Mungkin kalau
+[40:41.630 -> 40:43.829] Mati lampu ya langsung ini sih
+[40:43.829 -> 40:45.710] Dari tim sarprasnya kan
+[40:45.710 -> 40:46.929] Nyalain genset
+[40:46.929 -> 40:48.050] Cuman kalau misalnya
+[40:48.050 -> 40:51.780] Mati lampunya lama ya disesuaikan sama
+[40:51.780 -> 40:53.500] Waktu mati lampunya itu
+[40:53.500 -> 40:57.300] Oke berarti kalau misalkan genset juga
+[40:57.300 -> 40:58.960] Mungkin lama banget
+[40:58.960 -> 41:00.639] Nyalanya dari
+[41:00.639 -> 41:04.110] PLN gitu ya sebagai distributor
+[41:04.110 -> 41:04.909] Utama listrik
+[41:04.909 -> 41:07.530] Dari upaya etika
+[41:07.530 -> 41:09.650] Hanya bisa mengupayakan
+[41:09.650 -> 41:12.980] Komunikasi ke PLN
+[41:12.980 -> 41:14.840] Kapan nyala gitu Bu ya
+[41:14.840 -> 41:15.719] Iya
+[41:15.719 -> 41:18.840] Karena kalau cadangan
+[41:18.840 -> 41:20.239] Baterai kan ya gak bisa
+[41:20.239 -> 41:21.340] Lama
+[41:21.340 -> 41:27.989] Tadi saya juga ada
+[41:27.989 -> 41:30.730] Entah saya lupa tuh seperti apa ya Bu
+[41:30.730 -> 41:33.250] Itu pernah terjadi kegagalan di ini gak Bu
+[41:33.250 -> 41:34.909] Di hardware gak Bu ya seperti server
+[41:34.909 -> 41:36.349] switch core sama UPS yang
+[41:36.349 -> 41:37.630] ada gitu Bu
+[41:37.630 -> 41:40.190] dari pengalamannya selama setahun kebelakang
+[41:40.190 -> 41:42.210] saya kurang paham ya Mas
+[41:42.210 -> 41:47.539] ini mengenai pola sama frekuensi
+[41:47.539 -> 41:49.039] terjadinya aktivitas Bu
+[41:49.039 -> 41:49.679] untuk
+[41:49.679 -> 41:53.239] terjadinya
+[41:53.239 -> 41:56.360] gangguan kayak DLMS
+[41:56.360 -> 41:57.579] atau
+[41:57.579 -> 42:00.039] gerbang itu apakah terdapat
+[42:00.039 -> 42:01.500] periode waktu tertentu
+[42:01.500 -> 42:04.019] dimana frekuensi gangguan ini
+[42:04.019 -> 42:05.760] meningkat secara signifikan Bu
+[42:05.760 -> 42:12.320] Jadi banyak dari sivitas akademika ini banyak mengakses sistem-sistem yang dikelola sama UPA ITK.
+[42:13.880 -> 42:18.519] Kalau gerbang pasti waktu ini ya FRSN itu pasti meningkat.
+[42:18.780 -> 42:29.159] Karena beberapa mahasiswa sehari itu kan secara langsung ya secara serentak akses pasti itu meningkat bebannya.
+[42:30.429 -> 42:31.469] Kalau LMS.
+[42:32.190 -> 42:34.329] Rata-rata di pagi, siang, atau sore?
+[42:34.329 -> 42:40.949] Pasti di jam perkuliahan
+[42:40.949 -> 42:41.449] Kalau
+[42:41.449 -> 42:44.519] Gerbang atau LMS itu
+[42:44.519 -> 42:45.400] Setiap hari
+[42:45.400 -> 42:52.780] Karena kalau dari saya pemikirannya mungkin pas
+[42:52.780 -> 42:54.659] Sesi 3 gitu karena
+[42:54.659 -> 42:56.960] Kayaknya banyak di sesi 3
+[42:56.960 -> 42:59.119] Maksudnya di siang hari
+[42:59.119 -> 43:00.820] Atau pagi sebenarnya juga
+[43:00.820 -> 43:01.440] Ini ya Bu
+[43:01.440 -> 43:06.440] Mungkin bisa jadi
+[43:06.440 -> 43:07.900] Karena gak tau ini
+[43:07.900 -> 43:09.900] Kebanyakan mahasiswa
+[43:09.900 -> 43:10.940] Aktifnya di
+[43:10.940 -> 43:13.440] Di jam berapa
+[43:13.440 -> 43:31.010] Ini sejujurnya Bu
+[43:31.010 -> 43:32.769] Dari pertanyaan-pertanyaan berikutnya
+[43:32.769 -> 43:34.349] Yang sudah kami sampaikan
+[43:34.349 -> 43:36.789] Ini lebih ke teknis Bu
+[43:36.789 -> 43:38.369] Terus dari Ibu Dwi
+[43:38.369 -> 43:40.210] Tadi juga menyampaikan bahwasannya Ibu Dwi
+[43:40.210 -> 43:41.750] Bagian administrasi dan
+[43:41.750 -> 43:44.730] Mungkin hanya tahu di bagian umum-umumnya aja
+[43:44.730 -> 43:46.989] Jadi mungkin selanjutnya dari kami
+[43:46.989 -> 43:50.170] Menghubungi Pak Rizka terlebih dahulu ya Bu
+[43:50.170 -> 43:51.110] Iya betul
+[43:51.110 -> 43:53.530] Menghubungi Pak Rizka terlebih dahulu
+[43:53.530 -> 43:54.329] Mengenai apakah
+[43:54.329 -> 43:56.030] memungkinkan untuk
+[43:56.030 -> 43:57.969] mewawancara dari si programmer
+[43:57.969 -> 43:58.489] ataupun
+[43:58.489 -> 44:02.539] SDM yang ada di infrastruktur gitu Bu ya
+[44:02.539 -> 44:06.280] baik mungkin
+[44:06.280 -> 44:08.619] dari saya sebenarnya cukup
+[44:08.619 -> 44:09.920] atau dari teman-teman yang lain
+[44:09.920 -> 44:11.800] apakah ada yang mau ditanyakan guys
+[44:11.800 -> 44:19.039] silahkan
+[44:19.039 -> 44:19.739] sebentar ya Bu
+[44:19.739 -> 44:24.159] berarti bener ya Bu kantornya itu
+[44:24.159 -> 44:26.260] UPA ITK yang di depan perpus ya Bu ya
+[44:26.260 -> 44:28.820] sama servernya juga disitu ya Bu
+[44:28.820 -> 44:31.099] servernya di ruang sebelahnya
+[44:31.099 -> 44:32.099] oh di ruang sebelahnya
+[44:32.099 -> 44:38.639] kalau boleh tahu Bu
+[44:38.639 -> 44:44.619] Mohon maaf sebelumnya Bu, dari Ibu Dwi sendiri itu dari Sistem Informasi atau Informatika ya Bu?
+[44:45.760 -> 44:46.840] Sistem Informasi.
+[44:47.320 -> 44:49.239] Oh oke, di ITK juga Bu?
+[44:49.980 -> 44:50.199] Iya.
+[44:54.769 -> 44:58.710] Kalian ini dosen pengampunya siapa yang manajemen pusat data?
+[44:59.349 -> 45:04.210] Pak Deni Bu, tapi semester ini Pak Deni baru pertama kali masuk kelas B.
+[45:06.599 -> 45:08.519] Dua-duanya Pak Deni?
+[45:09.239 -> 45:11.940] Iya, kelas B sama A Pak Deni Bu semester ini.
+[45:11.940 -> 45:14.480] yang PKB juga
+[45:14.480 -> 45:16.880] PKB juga Pak Deni
+[45:16.880 -> 45:20.340] jadi sama-sama dosen pengampu
+[45:20.340 -> 45:22.539] jadi makanya dari dua matok oleh ini
+[45:22.539 -> 45:23.880] dari beliau mengatakan
+[45:23.880 -> 45:25.719] di satu mitra yang sama
+[45:25.719 -> 45:27.260] satu mitra aja oke
+[45:27.260 -> 45:31.849] mungkin seperti ini dari
+[45:31.849 -> 45:33.710] teman-teman juga sudah cukup Bu
+[45:33.710 -> 45:35.150] ini pada
+[45:35.150 -> 45:37.849] off mic semua karena mereka
+[45:37.849 -> 45:39.969] mencatat matulensi sebelumnya terima kasih banyak
+[45:39.969 -> 45:40.809] atas waktunya
+[45:40.809 -> 45:43.630] Ibu Dwi karena sudah menyebarkan
+[45:43.630 -> 45:47.650] dan juga tenaganya untuk menjawab pertanyaan-pertanyaan dari kami
+[45:47.650 -> 45:50.530] mungkin selanjutnya akan kami tanyakan ke Mariska
+[45:50.530 -> 45:52.309] mengenai apakah diizinkan
+[45:52.309 -> 45:55.250] kalau misalkan kami mau cari dari tim infrastruktur
+[45:55.250 -> 45:57.269] dan juga dari tim programmer
+[45:57.269 -> 45:59.369] mungkin kami tutup
+[45:59.369 -> 46:01.570] terima kasih banyak sebelumnya Budwi
+[46:01.570 -> 46:03.449] apakah dari Budwi ada yang mau disampaikan dulu Bu
+[46:03.449 -> 46:04.550] atau cukup juga Bu?
+[46:06.130 -> 46:07.050] cukup-cukup
+[46:07.050 -> 46:08.230] oke baik terima kasih
+[46:08.230 -> 46:09.530] mungkin saya tutup
+[46:09.530 -> 46:11.070] Wassalamualaikum Wr. Wb
+[46:11.070 -> 46:12.590] dan selamat pagi Bu
+[46:12.590 -> 46:13.769] terima kasih banyak Budwi
+[46:13.769 -> 46:58.119] Assalamualaikum warahmatullahi wabarakatuh
+[46:58.139 -> 46:59.239] Gak tau angkatan berapa
+[46:59.239 -> 47:01.340] Masa kita panggil kak
+[47:01.340 -> 47:01.860] Enggak gak sih
+[47:01.860 -> 47:03.139] Bukan
+[47:03.139 -> 47:04.199] Udah lah
+[47:04.199 -> 47:05.840] Nah terus selanjut
+[47:05.840 -> 47:06.500] Mana Radit
+[47:06.500 -> 47:07.300] Radit masih disini gak
+[47:07.300 -> 47:08.159] Radit kamu denger gak Radit
+[47:08.159 -> 47:13.409] Nah bro ini kayak
+[47:13.409 -> 47:15.829] Jadi kita cuma tau gambarannya doang
+[47:15.829 -> 47:17.789] Tapi seenggaknya bisa buat materi
+[47:17.789 -> 47:19.510] Di asistensi pertama di hari minggu
+[47:19.510 -> 47:21.389] Gak apa-apa banyak
+[47:21.389 -> 47:22.489] Ini sudah kita dapet nih
+[47:22.489 -> 47:23.010] Sebenernya
+[47:23.010 -> 47:23.610] Nah

@@ -1,0 +1,1103 @@
+--- PAGE 1 ---
+TUGAS  BESAR  
+ 
+PENYUSUNAN  DISASTER  RECOVERY  PLAN  (DRP)  
+PADA
+ 
+UPA
+ 
+TIK
+ 
+INSTITUT
+ 
+TEKNOLOGI
+ 
+KALIMANTAN
+ 
+BERDASARKAN
+ 
+STANDAR
+ 
+PUSAT
+ 
+DATA
+ 
+SNI
+ 
+8799
+ 
+DAN
+ 
+FRAMEWORK
+ 
+NIST
+ 
+SP
+ 
+800-34 
+ 
+Kelompok  4  
+ARIEL  ITSBAT  NURHAQ    10231018  
+DZAKWAN  FATIH  FADILLAH   10231034  
+MUHAMMAD  ARIEL  RAYHAN   10231058  
+RADITYA  YUDIANTO    10231076  
+RISKY  NUR  FATIMAH  BAHAR   10231084  
+ 
+ 
+SISTEM  INFORMASI  
+Jurusan  Teknik  Elektro,  Informatika,  dan  Bisnis  
+Fakultas  Sains  dan  Teknologi  Informasi  
+Institut  Teknologi  Kalimantan  
+Balikpapan,  tahun  2026
+
+--- PAGE 2 ---
+LEMBAR  PENGESAHAN
+
+--- PAGE 3 ---
+DAFTAR  ISI  
+LEMBAR  PENGESAHAN .................................................................................... 2 DAFTAR  ISI ........................................................................................................... 3 DAFTAR  GAMBAR .............................................................................................. 4 DAFTAR  TABEL ................................................................................................... 5 BAB  I ....................................................................................................................... 6 PENDAHULUAN ............................................................................................................... 6 1.1.  Latar  Belakang ............................................................................................ 6 1.2.  Rumusan  Masalah ..................................................................................... 10 1.3.  Tujuan  Penelitian ....................................................................................... 11 1.4.  Kerangka  Penelitian .............................................................................................. 11 BAB  II .................................................................................................................... 11 TINJAUAN  PUSTAKA .................................................................................................... 11 2.1.  Profil  Mitra ................................................................................................ 11 2.2.  Struktur  Mitra ............................................................................................ 13 2.3.  Data  Center ........................................................................................................... 14 2.4.  On  Premise  Data  Center ........................................................................................ 15 2.5.  Avaibility ............................................................................................................... 15 2.6.  Disaster ................................................................................................................. 17 2.7.  Risiko .................................................................................................................... 19 2.8.  Risk  Assessment ................................................................................................... 20 2.9.  Business  Impact  Analysis ..................................................................................... 21 2.10.  Recovery  Time  Objective ................................................................................... 22 2.15.  Business  Impact  Analysis  (BIA) ............................................................. 32 BAB  III .............................................................................................................................. 33 ANALISIS  ASET  KRITIS  DAN  MANAJEMEN  RISIKO .......................................... 33 DAFTAR  PUSTAKA ............................................................................................ 60
+
+--- PAGE 4 ---
+DAFTAR  GAMBAR  Make  sure  to  select  headings  in  the  sidebar  to  see  a  table  of  contents.
+
+--- PAGE 5 ---
+DAFTAR  TABEL  Make  sure  to  select  headings  in  the  sidebar  to  see  a  table  of  contents.
+
+--- PAGE 6 ---
+BAB  I  PENDAHULUAN  1.1.  Latar  Belakang  Transformasi  digital  di  sektor  pendidikan  tinggi  telah  menjadikan  infrastruktur  teknologi  informasi  dan  komunikasi  (TIK)  sebagai  tulang  punggung  operasional  kampus  yang  tak  tergantikan.  Perguruan  tinggi  tidak  lagi  sekadar  memanfaatkan  TIK  sebagai  alat  bantu  administratif,  melainkan  telah  menjadikan  sistem  informasi  sebagai  fondasi  utama  seluruh  proses  tridharma  pendidikan,  penelitian,  dan  pengabdian  masyarakat.  Ketergantungan  yang  sangat  tinggi  pada  ekosistem  digital  ini  menghadirkan  konsekuensi  serius:  setiap  gangguan  atau  kegagalan  sistem,  sekecil  apapun,  berpotensi  melumpuhkan  layanan  akademik,  merusak  data  institusi,  hingga  menghambat  seluruh  operasional  kampus  secara  masif.  Realita  ini  menjadikan  ketersediaan  ( availability ),  ketangguhan  ( resilience ),  dan  kemampuan  pemulihan  ( recoverability )  infrastruktur  TIK  sebagai  kebutuhan  kritis  yang  tidak  dapat  diabaikan  oleh  setiap  institusi  pendidikan  tinggi  modern.  Institut  Teknologi  Kalimantan  (ITK)  merupakan  perguruan  tinggi  negeri  yang  berdiri  sejak  tahun  2014  dan  berlokasi  di  Jalan  Soekarno-Hatta  Km.  15,  Karang  Joang,  Balikpapan  Utara,  Kalimantan  Timur.  Sebagai  satu-satunya  Institut  Teknologi  negeri  di  Kalimantan,  ITK  memikul  peran  strategis  yang  melampaui  fungsi  pendidikan  konvensional  yakni  menjadi  pilar  utama  pengembangan  sumber  daya  manusia  (SDM)  teknologi  dan  inovasi  digital  untuk  mendukung  pembangunan  Ibu  Kota  Nusantara  (IKN) .  Pemerintah  dan  komunitas  akademik  nasional  menempatkan  ITK  sebagai  "laboratorium  hidup"  yang  secara  langsung  berkontribusi  dalam  riset  smart  city ,  pengembangan  infrastruktur  digital,  dan  pencetakan  insinyur  berkualitas  yang  akan  menggerakkan  peradaban  Nusantara.  ITK  telah  menjalin  kolaborasi  strategis  dengan  berbagai  mitra  industri,  termasuk  PT  Telkom  Indonesia,  dalam  rangka  penguatan  infrastruktur  jaringan  dan  pengembangan  solusi  digital  terintegrasi  di  lingkungan  kampus  dan  kawasan  IKN.  Dalam  konteks  ini,  sistem  informasi  dan  pusat  data  ITK  bukan  hanya  aset  kampus  semata,  melainkan  infrastruktur  yang  mendukung  ekosistem  inovasi  nasional.
+
+--- PAGE 7 ---
+Pengelolaan  seluruh  ekosistem  TIK  di  ITK  diemban  oleh  Unit  Penunjang  Akademik  Teknologi  Informasi  dan  Komunikasi  (UPA  TIK)  yang  sebelumnya  bernama  UPT  Teknologi  Informasi  dan  Komunikasi  (UPT  TIK)  dan  telah  mengalami  tiga  kali  pergantian  kepemimpinan.  UPA  TIK  mengorganisasikan  layanannya  ke  dalam  empat  bidang  utama:  (1)  Bidang  Jaringan  dan  Infrastruktur  IT ,  yang  bertanggung  jawab  atas  seluruh  konektivitas  kampus  dan  pengelolaan  pusat  data;  (2)  Bidang  Pengembangan  Sistem ,  yang  menangani  pemrograman  dan  pengembangan  aplikasi  institusional;  (3)  Bidang  Helpdesk ,  yang  memberikan  layanan  teknis  langsung  kepada  civitas  akademika  melalui  sistem  ticketing  terpadu  yang  baru  diluncurkan  pada  Mei  2026;  serta  (4)  Bidang  Administrasi  Keuangan  dan  Pengadaan  IT ,  yang  menangani  tata  kelola  keuangan  dan  pengadaan  perangkat  TIK.  Dalam  menjalankan  fungsinya,  UPA  TIK  melayani  lebih  dari  7.000  mahasiswa  aktif  serta  sekitar  400  dosen  dan  tenaga  kependidikan  melalui  sistem-sistem  informasi  vital  yang  seluruhnya  dikembangkan  dan  dikelola  secara  mandiri,  meliputi:  Gerbang  ITK  (portal  layanan  digital  terpadu),  Sistem  Informasi  Akademik  (SIAKAD),  Learning  Management  System  (LMS),  SIMKUR  (Sistem  Informasi  Kurikulum  dan  Penilaian  Dosen),  sistem  webmail  institusional,  serta  platform  Helpdesk.  Seluruh  infrastruktur  sistem  informasi  tersebut  bergantung  pada  Pusat  Data  ( Data  Center )  UPA  TIK  yang  berlokasi  di  Gedung  A  Kampus  ITK .  Berdasarkan  hasil  wawancara  lapangan  mendalam  bersama  pihak  manajemen  dan  staf  teknis  UPA  TIK  yang  dilaksanakan  pada  tanggal  25  September  2026  bersama  Ibu  Dwi  Rahayu  Ningsih  (IT  Support  &  Administrasi  Keuangan)  dan  pada  tanggal  30  September  2026  bersama  Bapak  Riska  Abdullah  (Kepala  UPA  TIK)  teridentifikasi  gambaran  komprehensif  kondisi  pusat  data  eksisting.  Pusat  data  ini  menempati  ruang  berukuran  ±50  m²  (10  m  ×  5  m)  di  Gedung  A,  menampung  13  unit  server  komputasi  on-premise  enterprise  dengan  kapasitas  daya  rata-rata  750  Watt  per  unit  dan  total  kebutuhan  daya  sekitar  9.750  Watt.  Merujuk  pada  standar  ANSI/TIA-942  dan  SNI  8799,  infrastruktur  ini  dikategorikan  sebagai  Rated  1  (Tier  I    Basic,  Non-Redundant) ,  dengan  tingkat  ketersediaan  ( availability )  riil  yang  diperkirakan  berada  pada  kisaran  98%  hingga  99%,  sehingga
+
+--- PAGE 8 ---
+mengimplikasikan  toleransi  downtime  antara  87  hingga  175  jam  per  tahun.  Jaringan  merupakan  komponen  yang  dinilai  paling  kritis ,  karena  downtime  pada  layanan  konektivitas  berdampak  langsung  dan  instan  terhadap  seluruh  akses  civitas  akademika  ke  sistem  informasi  kampus.  Dalam  operasionalisasinya,  pusat  data  UPA  TIK  menghadapi  sejumlah  kerentanan  lingkungan  dan  teknis  ( Single  Point  of  Failure /SPOF)  yang  sangat  signifikan.  Dari  sisi  infrastruktur  fisik,  pemadaman  listrik  PLN  merupakan  ancaman  dengan  frekuensi  kejadian  tertinggi  di  kawasan  Balikpapan  Utara  meskipun  telah  tersedia  sistem  Uninterruptible  Power  Supply  (UPS)  berkapasitas  cadangan  8  hingga  24  jam  serta  genset  kampus,  jalur  distribusi  daya  ke  ruang  server  masih  bersifat  tunggal  ( single  power  path )  tanpa  redundansi  otomatis.  Pada  aspek  tata  udara,  pendinginan  ruang  server  hanya  mengandalkan  2  unit  AC  Split  konvensional  berkapasitas  2  PK  yang  tidak  dirancang  untuk  lingkungan  data  center ,  tanpa  kontrol  kelembaban  relatif  ( Relative  Humidity /RH)  sesuai  standar  ASHRAE  TC  9.9  (20%–80%  RH)  dan  tanpa  penataan  lorong  panas/dingin  ( hot/cold  aisle  containment ),  sehingga  berpotensi  memicu  akumulasi  panas  berlebih  yang  mengancam  keandalan  perangkat  keras  server  dalam  jangka  panjang.  Lebih  lanjut,  dari  aspek  keselamatan,  ruang  server  belum  dilengkapi  sistem  deteksi  asap  dini  (VESDA)  maupun  pemadam  gas  otomatis  ( clean  agent  FM-200  atau  Novec  1230)  sebagaimana  diamanatkan  standar  NFPA  72  dan  NFPA  75  hanya  tersedia  Alat  Pemadam  Api  Ringan  (APAR)  manual.  Selain  kerentanan  fisik  tersebut,  terdapat  pula  ancaman  pada  dimensi  digital  dan  sumber  daya  manusia.  Insiden  peretasan  dan  defacement  situs  web  program  studi  oleh  konten  judi  online  mengindikasikan  adanya  celah  keamanan  pada  lapisan  aplikasi  maupun  jaringan,  sementara  lonjakan  beban  akses  ( peak  load )  pada  periode  Pengisian  Rencana  Studi  (FRS/KRS)  secara  konsisten  memicu  tekanan  ekstrem  pada  kapasitas  server  yang  beroperasi  mendekati  batas  maksimumnya.  Di  samping  itu,  UPA  TIK  mengoperasikan  seluruh  infrastruktur  kompleks  tersebut  dengan  personil  teknis  yang  sangat  terbatas,  sehingga  memperbesar  risiko  keterlambatan  respons  insiden  dan  ketidaksiapan  penanganan  bencana  yang  terjadi  di  luar  jam  kerja  reguler.
+
+--- PAGE 9 ---
+Meskipun  demikian,  UPA  TIK  telah  membangun  sejumlah  mitigasi  operasional  yang  patut  diapresiasi.  Di  sisi  konektivitas  jaringan,  telah  diterapkan  konfigurasi  dual-route  kabel  serat  optik  (fiber  optic)  dari  PT  Telkom  Indonesia  melalui  dua  jalur  terpisah  (Kilo  13  dan  Kilo  15),  dengan  dukungan  teknisi  Site  Reliability  Engineer  (SRE)  Telkom  yang  berstatus  standby  24  jam.  Sebagai  cadangan  darurat,  tersedia  pula  koneksi  satelit  Starlink.  Pemeliharaan  preventif  baterai  UPS  juga  dilakukan  secara  harian.  Ke  depan,  UPA  TIK  merencanakan  integrasi  bertahap  dengan  infrastruktur  Pusat  Data  Nasional  (PDN)  sebagai  bagian  dari  strategi  pengembangan  jangka  panjang,  sebuah  langkah  yang  sejalan  dengan  kebijakan  transformasi  digital  pemerintah  yang  tertuang  dalam  Peraturan  Presiden  No.  82  Tahun  2023  tentang  Percepatan  Transformasi  Digital.  Terlepas  dari  berbagai  mitigasi  operasional  yang  telah  ada,  terdapat  kesenjangan  tata  kelola  kontinuitas  layanan  ( service  continuity  governance  gap )  yang  sangat  fundamental .  Berdasarkan  hasil  wawancara,  dokumen  formal  Disaster  Recovery  Plan  (DRP)  yang  komprehensif,  terstruktur,  dan  telah  divalidasi  secara  periodik  melalui  pengujian  belum  pernah  disusun  maupun  diimplementasikan  di  UPA  TIK.  Dokumen  Manajemen  Risiko  TI  (MRTI)  dan  Standar  Operasional  Prosedur  (SOP)  penanganan  insiden  masih  berada  pada  tahap  penyusunan  internal  ( in-progress ).  Yang  lebih  krusial,  belum  pernah  sekalipun  diselenggarakan  pengujian  simulasi  pemulihan  bencana  ( DRP  testing )  secara  formal  baik  dalam  format  tabletop  exercise ,  walkthrough  test ,  maupun  parallel  test  yang  hasilnya  dibuktikan  dengan  berita  acara  pengujian  resmi.  Ketiadaan  dokumen  dan  pengujian  DRP  ini  berarti  bahwa  kemampuan  UPA  TIK  dalam  memulihkan  layanan  setelah  bencana  katastropik  seperti  kebakaran  ruang  server,  kegagalan  total  jaringan,  atau  ransomware  attack  belum  pernah  diukur  secara  objektif,  dan  kesiapan  personil  dalam  menghadapi  skenario  tersebut  belum  tervalidasi.  Kondisi  ini  sangat  kontras  dengan  urgensi  yang  ada.  Mengacu  pada  kerangka  NIST  SP  800-34  Rev.  1,  ISO  27031,  dan  ISO  22301,  lembaga  dengan  infrastruktur  TIK  kritikal  wajib  memiliki  rencana  pemulihan  bencana  yang  teruji  sebagai  bagian  dari  manajemen  kelangsungan  bisnis  ( Business  Continuity
+
+--- PAGE 10 ---
+Management /BCM).  Di  tingkat  nasional,  PP  No.  17  Tahun  2019  mewajibkan  pengelola  pusat  data  untuk  memiliki  Disaster  Recovery  Center  (DRC)  di  lokasi  terpisah  dan  prosedur  pemulihan  yang  terdokumentasi.  Sementara  itu,  berbagai  studi  di  perguruan  tinggi  Indonesia  termasuk  di  Universitas  Brawijaya,  BINUS  University,  dan  universitas  lainnya  menunjukkan  bahwa  institusi  yang  belum  memiliki  DRP  formal  menghadapi  risiko  downtime  berkepanjangan  dengan  kerugian  operasional  yang  sangat  besar  saat  bencana  benar-benar  terjadi.  Berdasarkan  seluruh  uraian  kondisi  dan  kesenjangan  di  atas,  penelitian  ini  hadir  untuk  menjawab  kebutuhan  yang  sangat  mendesak:  menyusun,  merancang,  dan  menguji  Disaster  Recovery  Plan  (DRP)  Data  Center  yang  komprehensif  dan  aplikatif  pada  UPA  TIK  Institut  Teknologi  Kalimantan.  Penelitian  ini  bukan  hanya  menghasilkan  dokumen  perencanaan  teknis,  melainkan  juga  memvalidasi  keandalan  rencana  tersebut  melalui  simulasi  Tabletop  Exercise  yang  melibatkan  langsung  para  pemangku  kepentingan  mitra.  Dengan  demikian,  diharapkan  UPA  TIK  akan  memiliki  panduan  operasional  pemulihan  bencana  yang  terstruktur,  personil  yang  terlatih  dan  siap,  serta  bukti  pengujian  formal  yang  dapat  dijadikan  dasar  peningkatan  berkelanjutan  menuju  standar  pengelolaan  pusat  data  kelas  dunia  sebuah  kesiapan  yang  tidak  hanya  melindungi  aset  digital  kampus,  tetapi  juga  menjamin  keberlangsungan  kontribusi  ITK  dalam  ekosistem  pengembangan  Ibu  Kota  Nusantara.  1.2.  Rumusan  Masalah   Rumusan  masalah  dalam  penelitian  ini  adalah:  1.  Bagaimana  kondisi  infrastruktur,  sumber  daya  operasional,  serta  tingkat  kerentanan  pusat  data  (Data  Center)  yang  ada  di  UPA  TIK  ITK  saat  ini?  2.  Bagaimana  menyusun  rancangan  dokumen  Disaster  Recovery  Plan  (DRP)  yang  komprehensif  dan  sesuai  dengan  kebutuhan  operasional  pusat  data  UPA  TIK  ITK?  3.  Bagaimana  hasil  pengujian  kelayakan  dan  efektivitas  terhadap  rancangan  dokumen  Disaster  Recovery  Plan  (DRP)  yang  telah  disusun  sebelum  diimplementasikan  pada  UPA  TIK  ITK?
+
+--- PAGE 11 ---
+1.3.  Tujuan  Penelitian   Tujuan  dari  penelitian  ini  adalah:  1.  Menganalisis  kondisi  infrastruktur  teknologi  informasi,  sumber  daya  yang  tersedia,  serta  potensi  risiko  pada  pusat  data  mitra  UPA  TIK  ITK.  2.  Menyusun  dokumen  rencana  pemulihan  bencana  atau  Disaster  Recovery  Plan  (DRP)  yang  terstruktur  berdasarkan  hasil  Business  Impact  Analysis  (BIA)  dan  kebutuhan  mitra.  3.  Melakukan  pengujian  dokumen  DRP  serta  mengevaluasi  kelayakan  dan  efektivitas  rancangan  tersebut  secara  langsung  kepada  pihak  mitra  UPA  TIK  ITK.  1.4.  Kerangka  Penelitian             
+Gambar  1.1  Kerangka  Penelitian
+
+--- PAGE 12 ---
+BAB  II  TINJAUAN  PUSTAKA  
+2.1.  Profil  Mitra  Institut  Teknologi  Kalimantan  (ITK)  merupakan  perguruan  tinggi  negeri  yang  berlokasi  di  Jalan  Soekarno-Hatta  Km.  15,  Karang  Joang,  Balikpapan  Utara,  Kalimantan  Timur.  ITK  mulai  didirikan  pada  tahun  2012  dan  disahkan  sebagai  perguruan  tinggi  negeri  melalui  Peraturan  Presiden  Nomor  125  Tahun  2014.  Visi  ITK  dalam  statutanya  adalah  menjadi  perguruan  tinggi  yang  unggul  dan  berperan  aktif  dalam  pembangunan  nasional  dengan  memberdayakan  potensi  daerah  Kalimantan  hingga  tahun  2025  (LPPM  ITK,  2019).  Seluruh  kegiatan  akademik  dan  administrasi  ITK  didukung  oleh  layanan  teknologi  informasi  dan  komunikasi  (TIK)  yang  dikelola  oleh  Unit  Penunjang  Akademik  Teknologi  Informasi  dan  Komunikasi  (UPA  TIK).  UPA  TIK  sebelumnya  bernama  Unit  Pelaksana  Teknis  Teknologi  Informasi  dan  Komunikasi  (UPT  TIK)  dan  dicantumkan  pada  situs  resmi  ITK  sebagai  salah  satu  unit  layanan  institusi.  Sejak  berdiri,  unit  ini  telah  dipimpin  oleh  tiga  kepala  secara  berurutan,  yaitu  Bapak  Samsul,  Bapak  Tegar,  dan  Bapak  Riska  Abdullah  Kepala  UPA  TIK  yang  menjabat  saat  ini  adalah  Riska  Kurniyanto  Abdullah,  S.T.,  M.Kom.  UPA  TIK  mengorganisasikan  layanannya  ke  dalam  empat  bidang.  Bidang  Jaringan  dan  Infrastruktur  TI  mengelola  konektivitas  kampus  dan  pusat  data,  Bidang  Pengembangan  Sistem  merancang  dan  mengembangkan  aplikasi  institusi,  Bidang  Helpdesk  menangani  permohonan  layanan  teknis  dari  civitas  akademika,  dan  Bidang  Administrasi  Keuangan  dan  Pengadaan  TI  mengelola  keuangan  serta  pengadaan  perangkat  TIK  unit.  Bagan  struktur  organisasi  unit  ini  dipublikasikan  pada  laman  dokumen  PPID  ITK.  Unit  ini  memiliki  13  personel  termasuk  kepala  unit,  dengan  6  orang  di  antaranya  bertugas  sebagai  programmer.  Latar  belakang  kompetensi  personel  berada  pada  bidang  sistem  informasi  dan  informatika.  Karena  tenaga  ahli  pengembang  terbatas,  permintaan  sistem  baru  dari  unit  lain
+
+--- PAGE 13 ---
+ditindaklanjuti  oleh  kepala  UPA  TIK  dengan  mempertimbangkan  program  kerja  tim  pengembang.  Seluruh  aplikasi  ITK  dikembangkan  dan  dikelola  oleh  UPA  TIK,  meliputi  Gerbang  ITK  sebagai  portal  layanan  digital  terpadu,  Learning  Management  System  (LMS),  SIMKUR  untuk  penilaian  oleh  dosen,  webmail  institusi,  sistem  helpdesk,  Sistem  Informasi  Manajemen  (SIM)  ITK,  dan  sistem  perpustakaan  digital.  Sistem  helpdesk  berbasis  tiket  mulai  diluncurkan  pada  Mei  2026,  dengan  permohonan  terbanyak  dari  mahasiswa  berupa  pemulihan  kata  sandi.  Pengguna  layanan  terdiri  atas  kurang  lebih  7.000  mahasiswa  aktif  serta  sekitar  400  dosen  dan  tenaga  kependidikan.  2.2.  Struktur  Mitra  Struktur  organisasi  UPA  TIK  disusun  untuk  menggambarkan  susunan  jabatan,  pembagian  tugas,  serta  hubungan  koordinasi  antaranggota  dalam  mendukung  pelaksanaan  kegiatan  operasional  teknologi  informasi  dan  komunikasi.  Struktur  ini  menempatkan  Kepala  UPA  TIK  sebagai  pemimpin  yang  bertanggung  jawab  dalam  mengoordinasikan  seluruh  kegiatan  dan  memastikan  setiap  anggota  menjalankan  tugas  sesuai  dengan  bidang  dan  tanggung  jawabnya.  Dengan  adanya  struktur  organisasi,  pembagian  peran  menjadi  lebih  jelas  sehingga  pelaksanaan  pekerjaan  dapat  berjalan  secara  terarah  dan  efektif.
+
+--- PAGE 14 ---
+Gambar  2.1  Struktur  Organisasi  UPA  TIK  ITK   Berdasarkan  struktur  organisasi  tersebut,  Riska  Kurniyanto  Abdullah  menjabat  sebagai  Kepala  UPA  TIK  yang  bertanggung  jawab  mengarahkan  dan  mengoordinasikan  pelaksanaan  tugas  seluruh  personel.  Di  bawahnya  terdapat  personel  yang  menangani  pengelolaan  sistem  informasi,  yaitu  Danu  Fajar  Hendarto  dan  Achmad  Fadhil  Pratama,  serta  bidang  pengembangan  aplikasi  yang  ditangani  oleh  Muhammad  Yudha  dan  M.  Izzah  Ramadhan  sebagai  Mobile  Programmer.  Pembagian  tugas  ini  mendukung  pengelolaan  sistem  informasi  dan  pengembangan  aplikasi  sesuai  dengan  kebutuhan  organisasi.  Setiap  personel  menjalankan  tanggung  jawab  berdasarkan  bidang  pekerjaannya  dengan  tetap  memperhatikan  koordinasi  dalam  pelaksanaan  tugas.  Hubungan  kerja  tersebut  membantu  memastikan  kegiatan  pengelolaan  dan  pengembangan  teknologi  informasi  berjalan  sesuai  dengan  kebutuhan  UPA  TIK.  Terdapat  personel  yang  bertugas  dalam  bidang  dukungan  teknis,  pemrograman,  serta  pengelolaan  jaringan  dan  perangkat.  Hemy  Octantia  bertugas  sebagai  Helpdesk  dan  Programmer,  Satrio  Putra  Wibowo  sebagai  IT  Support  dan  Jaringan,  Wahyudi  Andrian  serta  M.  Iqbal  Al-Haswan  B  sebagai  Programmer.  Sementara  itu,  Muh.  Yunus  bertugas  sebagai  Teknisi,  Barry  sebagai  Pengelola  Internet  dan  Jaringan,  Dwi  Rahayu  Ningsih  sebagai  IT  Support,  dan  Alief  Firdaus  Marsyah  sebagai  Programmer.  Masing-masing  personel  menjalankan  tugas  sesuai  bidangnya,  mulai  dari  penanganan  kendala  teknis,  pemeliharaan  perangkat,  pengelolaan  konektivitas  jaringan,  hingga  pengembangan  program.  Pembagian  tanggung  jawab  tersebut  menjadi  bagian  dari  pelaksanaan  operasional  UPA  TIK  dalam  memenuhi  kebutuhan  layanan  teknologi  informasi  dan  komunikasi.  2.3.  Data  Center  Data  Center  atau  pusat  data  merupakan  elemen  krusial  dalam  ekosistem  teknologi  informasi  modern.  Menurut  Sulaiman  &  Priambodo  (2024),  data  center  diartikan  sebagai  fasilitas  infrastruktur  yang  mengintegrasikan  daya  komputasi  dan  media  penyimpanan  data  guna  memfasilitasi  pemrosesan  serta  pendistribusian  perangkat  lunak  dan  informasi  secara  terpadu,  yang  memegang  peranan  vital
+
+--- PAGE 15 ---
+dalam  menjaga  kelangsungan  aktivitas  operasional  harian  organisasi  maupun  pemenuhan  kebutuhan  pengguna.  Selain  itu,  menurut  Susanto  et  al.  (2023),  data  center  dimanfaatkan  oleh  organisasi  untuk  menyediakan  kemampuan  pemrosesan  data  secara  terpusat  di  seluruh  lini  perusahaan.  Data  center  bertugas  menyimpan  dan  mengelola  sekumpulan  data  yang  bersifat  sangat  vital  ( mission-critical )  bagi  keberlangsungan  bisnis.  Untuk  menjalankan  fungsi  dasarnya  secara  optimal,  sebuah  data  center  ditopang  oleh  lima  elemen  utama:  1.  Aplikasi  ( applications );  2.  Basis  data  ( database );  3.  Perangkat  server  beserta  sistem  operasi  ( server  and  operating  system );  4.  Jaringan  ( networking );  serta  5.  Media  penyimpanan  ( storage ).  2.4.  On  Premise  Data  Center  Dalam  taksonomi  jenis  pusat  data,  On-Premise  Data  Center  dikenal  juga  sebagai  Enterprise  Data  Center .  Menurut  Edge  DC  (2023,  dalam  Sulaiman  &  Priambodo,  2024),  Enterprise  Data  Center  diartikan  sebagai  kategori  pusat  data  yang  digunakan,  disediakan,  dioperasikan,  serta  dirawat  secara  pribadi  dan  mandiri  oleh  internal  organisasi.  Karakteristik  utama  model  ini  menempatkan  seluruh  infrastruktur  pemrosesan,  penyimpanan,  dan  pengelolaan  data  di  dalam  fasilitas  ruangan  fisik  milik  organisasi  itu  sendiri.  Penerapan  server  on-premise  dilakukan  dengan  menempatkan  perangkat  keras  fisik  secara  langsung  di  dalam  lingkungan  bangunan  perusahaan  atau  institusi.  Selain  itu,  menurut  Al-Atsari  dan  Suharjo  (2023),  pengoperasian  database  server  secara  on-premise  menjadi  pilihan  utama  bagi  organisasi  yang  memiliki  kebutuhan  khusus  dalam  menjaga  keamanan  informasi  dan  pemenuhan  audit  data.  Infrastruktur  on-premise  sangat  tepat  diterapkan  untuk  sistem  yang  hanya  diakses  oleh  tim  internal  organisasi,  sehingga  seluruh  sumber  daya  dan  aset  TIK  tidak  perlu  diekspos  secara  langsung  ke  jaringan  internet  publik  yang  berpotensi  meningkatkan  risiko  serangan  siber.
+
+--- PAGE 16 ---
+2.5.  Avaibility  Availability  atau  ketersediaan  merupakan  salah  satu  aspek  utama  keamanan  informasi,  bersama  kerahasiaan  ( confidentiality )  dan  keutuhan  ( integrity ).  Budarsa  dkk.  (2022)  menyebut  ketiga  aspek  tersebut  sebagai  cakupan  keamanan  informasi  pada  data  center,  di  mana  gangguan  terhadap  salah  satu  aspek  dapat  menghambat  pelayanan  yang  bergantung  pada  data  center  tersebut.  Ferdiansyah  (2013)  menegaskan  bahwa  tingkat  ketersediaan  harus  dipenuhi  oleh  penyedia  data  atau  informasi  karena  kebutuhan  pengguna  layanan  TI  harus  senantiasa  terlayani,  sehingga  ketersediaan  menjadi  faktor  penentu  dalam  mencapai  keamanan  informasi  menyeluruh.  Pada  pusat  data,  ketersediaan  menjadi  salah  satu  kriteria  utama  dalam  perancangan.  Budarsa  dkk.  (2022)  menjelaskan  availability  sebagai  kemampuan  data  center  untuk  menjalankan  operasi  secara  berkelanjutan  dan  terus-menerus  dalam  kondisi  apa  pun.  Umardhani  (2024)  menambahkan  bahwa  pusat  data  dirancang  untuk  memberikan  layanan  selama  7×24  jam  dan  harus  siap  dengan  cadangan  untuk  setiap  risiko  yang  mungkin  dihadapi,  sehingga  dirancang  agar  kegagalan  pada  seluruh  komponennya  dapat  ditekan  serendah  mungkin.  Ketersediaan  umumnya  dinyatakan  sebagai  persentase  waktu  layanan  dapat  beroperasi  dalam  suatu  periode  ( uptime ),  sedangkan  waktu  ketika  layanan  tidak  dapat  digunakan  disebut  downtime .  Tingkat  ketersediaan  juga  menjadi  dasar  pengklasifikasian  pusat  data.  Umardhani  (2024)  menjelaskan  bahwa  Uptime  Institute  mengelompokkan  pusat  data  ke  dalam  tingkatan  ( tier )  berdasarkan  ketersediaan  dan  keandalannya,  di  mana  semakin  tinggi  tier  maka  semakin  tinggi  pula  ketersediaan  yang  dijamin.  Di  Indonesia,  klasifikasi  serupa  dituangkan  dalam  SNI  8799  dalam  bentuk  Strata  1  sampai  Strata  4.  Sari  dan  Ramli  (2024)  menjelaskan  bahwa  strata  pusat  data  menunjukkan  tingkat  ketersediaan  fungsi  dan  layanan  pusat  data,  dengan  redundansi  komponen  yang  meningkat  dari  Strata  1  (tanpa  cadangan)  hingga  Strata  4  (redundansi  2N  yang  berfungsi  otomatis).  Dalam  perencanaan  pemulihan,  ketersediaan  menjadi  tujuan  yang  dijaga  melalui  Disaster  Recovery  Plan  (DRP).  Afiansyah  et  al.  (2023)  mencatat  bahwa
+
+--- PAGE 17 ---
+keberlangsungan  kegiatan  perkuliahan,  administrasi,  dan  kemahasiswaan  pada  instansi  yang  diteliti  bergantung  pada  ketersediaan  layanan  TI.  Kegagalan  pusat  data  di  instansi  tersebut  membuat  seluruh  layanan  tidak  dapat  diakses  selama  48  jam.  Sari  dan  Ramli  (2024)  menyusun  daftar  risiko  untuk  mengenali  potensi  risiko  yang  dapat  mengancam  ketersediaan  layanan  pusat  data.  Afiansyah  et  al.  (2023)  kemudian  menggunakan  MTD,  RTO,  RPO,  tingkat  ketersediaan,  dan  waktu  henti  maksimum  dalam  Business  Impact  Analysis  (BIA)  untuk  menentukan  prioritas  pemulihan.  Dalam  konteks  penelitian  ini,  availability  digunakan  sebagai  aspek  utama  dalam  menilai  dampak  gangguan  terhadap  Data  Center  Gedung  A  dan  layanan  TIK  di  Unit  Penunjang  Akademik  Teknologi  Informasi  dan  Komunikasi  (UPA  TIK)  Institut  Teknologi  Kalimantan  (ITK).  Layanan  institusional  seperti  Gerbang  ITK  (SIAKAD),  SIMKUR,  Learning  Management  System  (LMS),  dan  Webmail  sangat  bergantung  pada  ketersediaan  Data  Center,  sehingga  gangguan  pada  infrastruktur  tersebut  berpotensi  menurunkan  ketersediaan  layanan  yang  digunakan  oleh  lebih  dari  7.000  mahasiswa  serta  400  dosen  dan  tenaga  kependidikan.  Pemahaman  tentang  availability  selanjutnya  menjadi  landasan  dalam  Business  Impact  Analysis  (BIA)  untuk  menentukan  prioritas  dan  target  pemulihan  layanan.  2.6.  Disaster  Dalam  ketentuan  hukum  di  Indonesia,  bencana  didefinisikan  sebagai  peristiwa  atau  rangkaian  peristiwa  yang  mengancam  dan  mengganggu  kehidupan  dan  penghidupan  masyarakat.  Penyebabnya  dapat  berupa  faktor  alam,  nonalam,  maupun  faktor  manusia,  dan  dampaknya  meliputi  korban  jiwa,  kerusakan  lingkungan,  kerugian  harta  benda,  serta  dampak  psikologis  (Undang-Undang  Nomor  24  Tahun  2007).  Undang-undang  tersebut  membagi  bencana  menjadi  tiga  jenis:  1.  Bencana  alam ,  yang  diakibatkan  oleh  peristiwa  alam  seperti  gempa  bumi,  tsunami,  banjir,  dan  tanah  longsor.  2.  Bencana  nonalam ,  yang  diakibatkan  oleh  peristiwa  nonalam  seperti  gagal  teknologi,  gagal  modernisasi,  epidemi,  dan  kebakaran  infrastruktur.
+
+--- PAGE 18 ---
+3.  Bencana  sosial ,  yang  diakibatkan  oleh  ulah  manusia  seperti  konflik  sosial  antarkelompok,  teror,  sabotase,  dan  serangan  siber.  Dalam  bidang  teknologi  informasi,  pemulihan  bencana  dipahami  sebagai  bagian  dari  kelangsungan  bisnis  yang  berfokus  pada  sistem  dan  data  TI.  DRP  mencakup  prosedur  menanggapi  keadaan  darurat,  penyediaan  cadangan  operasi  selama  bencana,  serta  pengelolaan  proses  pemulihan  (Afiansyah  et  al.,  2023).  Sari  dan  Ramli  (2024)  menjelaskan  bahwa  DRP  merupakan  rencana  kontingensi  yang  mencakup  persiapan  dan  tanggapan  organisasi  terhadap  bencana,  baik  yang  disebabkan  oleh  alam  maupun  oleh  manusia,  dan  disusun  dengan  mengidentifikasi  jenis  bencana  serta  kondisi  proses  bisnis.  Pada  pusat  data,  bencana  tidak  selalu  berbentuk  peristiwa  alam  berskala  besar.  Penelitian  Sari  dan  Ramli  (2024)  pada  pusat  data  Instansi  XYZ  mengidentifikasi  ancaman  seperti  gempa  bumi,  petir,  banjir,  kebakaran,  gangguan  internet,  dan  kegagalan  instalasi.  Beberapa  di  antaranya,  yaitu  gempa  bumi,  petir,  gangguan  internet,  dan  kegagalan  instalasi,  dinilai  memiliki  tingkat  risiko  sangat  tinggi.  Penelitian  yang  sama  mencatat  bahwa  pemadaman  listrik  selama  belasan  jam  pada  Agustus  2019  membuat  layanan  pusat  data  hampir  tidak  beroperasi  karena  bahan  bakar  generator  menipis.  Afiansyah  et  al.  (2023)  mencatat  kegagalan  pusat  data  Unit  TI  XYZ  yang  membuat  seluruh  layanan  tidak  dapat  diakses  selama  48  jam.  Dampaknya  mencakup  terhentinya  perkuliahan  daring  dan  administrasi  serta  hilangnya  seluruh  data  pada  Drive.  Pada  penelitian  tersebut,  risiko  berkategori  tinggi  adalah  kerusakan  perangkat  karena  usia  dan  pemadaman  listrik  ( blackout ).  Berdasarkan  uraian  tersebut,  bencana  pada  pusat  data  dapat  dikelompokkan  sebagai  berikut:  ●  Bencana  alam:  mencakup  gempa  bumi,  banjir,  tanah  longsor,  dan  sambaran  petir.  ●  Bencana  nonalam:  mencakup  kebakaran  ruang  server,  kegagalan  perangkat  keras  komputasi,  gangguan  catu  daya  kelistrikan  ( blackout ),  kegagalan  pendinginan,  serta  gangguan  kabel  transmisi  jaringan.
+
+--- PAGE 19 ---
+●  Bencana  yang  bersumber  dari  manusia:  mencakup  kesalahan  pengoperasian  ( human  error ),  sabotase  fisik,  pencurian  aset,  dan  serangan  siber  ( malware ,  ransomware ,  atau  defacement ).  Dalam  penelitian  ini,  bencana  dipahami  sebagai  kejadian  atau  gangguan,  baik  yang  bersumber  dari  alam,  nonalam,  maupun  manusia,  yang  menyebabkan  Data  Center  Gedung  A  dan  layanan  TIK  di  UPA  TIK  ITK  tidak  dapat  beroperasi  sebagaimana  mestinya.  Identifikasi  jenis  bencana  tersebut  menjadi  masukan  bagi  Risk  Assessment  pada  tahap  berikutnya,  kemudian  dilanjutkan  dengan  BIA  dan  penyusunan  strategi  pemulihan  dalam  DRP.  2.7.  Risiko  Dalam  pengelolaan  pusat  data,  risiko  menjadi  salah  satu  aspek  yang  perlu  diperhatikan  terkait  gangguan  pada  infrastruktur  dan  layanan  teknologi  informasi  yang  dapat  mempengaruhi  keberlangsungan  operasional  organisasi.  Risiko  pada  pusat  data  dapat  berasal  dari  berbagai  sumber,  seperti  kegagalan  perangkat  keras,  gangguan  jaringan  dan  listrik,  kesalahan  manusia,  serta  bencana  alam.  Risiko  pada  pusat  data  tidak  hanya  berkaitan  dengan  kemungkinan  terjadinya  gangguan,  tetapi  juga  dengan  dampak  yang  dapat  ditimbulkan  terhadap  aset,  layanan,  dan  proses  operasional  yang  bergantung  pada  pusat  data.  Putra  dan  Yazid  (2024)  menunjukkan  bahwa  pengelolaan  risiko  pada  pusat  data  diperlukan  untuk  menjaga  aspek  kerahasiaan  ( confidentiality ),  integritas  ( integrity ),  dan  ketersediaan  ( availability )  informasi.  Ketergantungan  layanan  terhadap  pusat  data  menyebabkan  gangguan  pada  salah  satu  komponen  dapat  mempengaruhi  ketersediaan  layanan  dan  aktivitas  organisasi  yang  menggunakan  layanan  tersebut.  Sumber  risiko  dapat  berasal  dari  faktor  internal  maupun  eksternal:  1.  Faktor  internal:  meliputi  kesalahan  manusia  ( human  error ),  kegagalan  perangkat  keras/server,  kesalahan  konfigurasi  perangkat  jaringan,  dan  kelemahan  prosedur  operasional.  2.  Faktor  eksternal:  meliputi  bencana  alam,  cuaca  ekstrem,  fluktuasi  suplai  daya  listrik  PLN,  putusnya  jalur  serat  optik  utilitas  publik,  serta  serangan  siber  dari  pihak  luar.
+
+--- PAGE 20 ---
+Artie  et  al.  (2025)  menunjukkan  bahwa  risiko  pada  pusat  data  dapat  diidentifikasi  berdasarkan  aset  yang  dimiliki  dan  potensi  ancaman  yang  dapat  mempengaruhi  aset  tersebut.  Identifikasi  tersebut  kemudian  digunakan  untuk  menentukan  tingkat  risiko  dan  penanganan  yang  diperlukan.  Identifikasi  risiko  menjadi  bagian  penting  dalam  perencanaan  pemulihan  karena  memberikan  gambaran  mengenai  gangguan  yang  berpotensi  terjadi  serta  kondisi  yang  perlu  dipersiapkan  ketika  gangguan  tersebut  timbul.  Identifikasi  aset  dan  risiko  dilakukan  sebelum  tahapan  Business  Impact  Analysis  (BIA)  dan  penyusunan  Disaster  Recovery  Plan  (DRP),  sehingga  menjadi  dasar  dalam  memetakan  ancaman  yang  membutuhkan  perhatian  khusus,  menganalisis  dampak  gangguan,  serta  menentukan  kebutuhan  strategi  pemulihan  layanan.  
+2.8.  Risk  Assessment  Risk  Assessment  merupakan  proses  sistematis  yang  digunakan  untuk  mengidentifikasi  dan  menilai  risiko  yang  dapat  mempengaruhi  aset  serta  keberlangsungan  layanan  organisasi.  Pada  pusat  data,  proses  ini  sangat  diperlukan  karena  fasilitas  pusat  data  memiliki  berbagai  aset  komputasi  dan  komponen  pendukung  yang  saling  bergantung,  sehingga  gangguan  pada  salah  satu  komponen  dapat  menimbulkan  efek  domino  terhadap  seluruh  layanan  yang  ditopangnya.  Santoso  dan  Ernawati  (2021)  menunjukkan  bahwa  penilaian  risiko  pada  pusat  data  perlu  memperhatikan  berbagai  risiko  dan  ancaman  yang  dapat  berasal  dari  sistem  perangkat  lunak,  integritas  data,  maupun  lokasi  fisik  pusat  data.  Proses  Risk  Assessment  dilakukan  melalui  tiga  tahapan  utama:  1.  Identifikasi  risiko:  menginventarisasi  seluruh  potensi  ancaman  dan  kerentanan  yang  ada  pada  fasilitas  pusat  data.  2.  Analisis  probabilitas  dan  dampak:  menilai  seberapa  sering  kemungkinan  terjadinya  risiko  ( likelihood )  serta  seberapa  besar  tingkat  keparahan  dampak  ( impact )  yang  ditimbulkan  terhadap  operasional  organisasi.  3.  Evaluasi  dan  penentuan  prioritas:  menetapkan  tingkatan  ( level )  risiko  guna  mengelompokkan  risiko  ke  dalam  kategori  kritis,  tinggi,  sedang,  atau
+
+--- PAGE 21 ---
+rendah,  sehingga  risiko  yang  membutuhkan  tindakan  mitigasi  segera  dapat  diprioritaskan.  Dalam  penelitian  ini,  Risk  Assessment  mengacu  pada  SNI  8799  sebagai  standar  nasional  yang  digunakan  dalam  pengelolaan  pusat  data.  Penilaian  risiko  dilakukan  dengan  mengidentifikasi  risiko  yang  dapat  mempengaruhi  aset  fisik,  sistem  jaringan,  dan  aplikasi  layanan  pusat  data  UPA  TIK  ITK,  kemudian  menilai  kemungkinan  serta  dampaknya  untuk  menentukan  tingkat  prioritas  risiko.  Hasil  Risk  Assessment  selanjutnya  menjadi  dasar  untuk  menentukan  risiko  yang  memerlukan  pengendalian  pencegahan  ( preventive  controls )  dan  menjadi  masukan  penting  bagi  pelaksanaan  Business  Impact  Analysis  (BIA)  serta  perumusan  skenario  pemulihan  dalam  Disaster  Recovery  Plan  (DRP).  
+2.9.  Business  Impact  Analysis  Business  Impact  Analysis  (BIA)  atau  analisis  dampak  bisnis  merupakan  proses  analitis  dan  terstruktur  yang  digunakan  untuk  mengidentifikasi  dan  menganalisis  dampak  kualitatif  maupun  kuantitatif  yang  timbul  apabila  suatu  proses  bisnis  atau  layanan  institusi  mengalami  gangguan  atau  henti  operasional.  BIA  membantu  organisasi  dalam  memetakan  fungsi  atau  layanan  yang  memiliki  tingkat  kepentingan  kritis  ( critical  business  functions )  serta  menentukan  prioritas  pemulihan  berdasarkan  besarnya  konsekuensi  disrupsi  terhadap  kelangsungan  aktivitas  organisasi.  Dalam  pengelolaan  Data  Center  dan  layanan  TIK,  BIA  dilaksanakan  dengan  menganalisis  hubungan  ketergantungan  antara  proses  operasional  institusi,  aplikasi  layanan  pengguna,  dan  sumber  daya  infrastruktur  TIK  yang  menopangnya.  Apabila  terjadi  kegagalan  sistem,  analisis  dilakukan  untuk  mengetahui  konsekuensi  negatif  yang  timbul  terhadap  kelancaran  tridharma  perguruan  tinggi,  kepuasan  civitas  akademika,  integritas  data  transaksi,  potensi  kerugian  finansial,  hingga  implikasi  hukum  dan  regulasi.  Melalui  BIA,  organisasi  dapat  memahami  secara  objektif  layanan  mana  yang  bersifat  mission-critical  dan  membutuhkan  pemulihan  darurat  dalam  waktu  tercepat.  Penelitian  Febriyanto  et  al.  (2021)  menunjukkan  bahwa  penerapan  BIA  merupakan  pilar  fundamental
+
+--- PAGE 22 ---
+dalam  perencanaan  keberlangsungan  organisasi  guna  memitigasi  dampak  gangguan  operasional  secara  terukur.  BIA  juga  berperan  penting  dalam  menetapkan  batas  toleransi  waktu  henti  dan  kebutuhan  pemulihan  data  bagi  setiap  sistem.  Analisis  dilakukan  dengan  mengidentifikasi  layanan  terdampak,  mengevaluasi  konsekuensi  gangguan  seiring  berjalannya  durasi  outage ,  menetapkan  skala  kekritisan,  serta  merumuskan  metrik  pemulihan  kuantitatif.  Hasil  pelaksanaan  BIA  selanjutnya  menjadi  acuan  utama  dalam  penetapan  nilai  Recovery  Time  Objective  (RTO),  Recovery  Point  Objective  (RPO),  dan  Maximum  Tolerable  Downtime  (MTD),  yang  menjadi  fondasi  penentuan  strategi  teknis  dan  arsitektur  pemulihan  dalam  Disaster  Recovery  Plan  (DRP).  2.10.  Recovery  Time  Objective  Recovery  Time  Objective  (RTO)  merupakan  target  batas  durasi  waktu  maksimum  yang  ditetapkan  untuk  memulihkan  suatu  sistem,  aplikasi,  atau  infrastruktur  layanan  TIK  setelah  terjadi  insiden  gangguan  agar  dapat  kembali  berfungsi  normal  sesuai  kebutuhan  organisasi.  RTO  digunakan  untuk  menentukan  seberapa  cepat  proses  pemulihan  teknis  atau  pengalihan  beban  kerja  ( failover )  harus  diselesaikan  sebelum  organisasi  mengalami  kerugian  fatal  yang  tidak  dapat  ditoleransi.  Sari  dan  Ramli  (2024)  menggunakan  RTO  dalam  analisis  dampak  bisnis  sebagai  pertimbangan  mendasar  dalam  menentukan  target  waktu  dan  prioritas  pemulihan  layanan  pada  perancangan  Disaster  Recovery  Plan  (DRP).  
+Penentuan  besaran  RTO  sangat  bergantung  pada  tingkat  kritikalitas  fungsi  layanan  terhadap  aktivitas  operasional  institusi.  Semakin  vital  peran  suatu  sistem  dalam  rantai  proses  kerja  organisasi,  semakin  ketat  dan  singkat  target  waktu  pemulihan  (RTO)  yang  ditetapkan.  Akbar  dkk.  (2024)  menerapkan  metrik  RTO  dalam  perencanaan  Disaster  Recovery  untuk  menetapkan  batas  waktu  pemulihan  sistem  secara  bertingkat  berdasarkan  klasifikasi  beban  kerja.  
+Dalam  penelitian  ini,  RTO  digunakan  untuk  menentukan  target  batas  waktu  pemulihan  Data  Center  Gedung  A  dan  layanan  TIK  di  UPA  TIK  ITK  (seperti  Gerbang  ITK/SIAKAD,  SIMKUR,  LMS,  dan  konektivitas  jaringan).
+
+--- PAGE 23 ---
+Penentuan  RTO  dilakukan  dengan  mempertimbangkan  tingkat  kritikalitas  layanan  serta  dampak  disrupsi  terhadap  operasional  akademik  dan  administrasi  kampus.  Hasil  penentuan  RTO  selanjutnya  digunakan  sebagai  dasar  dalam  menentukan  strategi  teknis  pemulihan,  konfigurasi  failover  perangkat  keras,  dan  prosedur  tanggap  darurat  pada  dokumen  Disaster  Recovery  Plan  (DRP).  
+2.11.   Recovery  Point  Objective  Recovery  Point  Objective  (RPO)  merupakan  batas  toleransi  kehilangan  data  maksimum  yang  masih  dapat  diterima  oleh  organisasi  setelah  terjadinya  gangguan  atau  bencana,  yang  diukur  dalam  satuan  waktu  ke  belakang  dari  saat  insiden  terjadi  hingga  titik  pencadangan  data  terakhir  yang  berhasil  diselamatkan.  RPO  menentukan  batas  usia  data  cadangan  ( data  loss  tolerance )  yang  harus  tersedia  agar  integritas  proses  bisnis  dapat  dipulihkan  tanpa  menimbulkan  kesenjangan  data  transaksi  yang  fatal.  Sari  dan  Ramli  (2024)  menggunakan  RPO  sebagai  parameter  utama  dalam  analisis  dampak  bisnis  guna  menetapkan  kebutuhan  integritas  data  dan  strategi  perlindungan  informasi  pada  penyusunan  Disaster  Recovery  Plan  (DRP).  
+Besaran  nilai  RPO  berkaitan  langsung  dengan  penentuan  skema,  metode,  dan  frekuensi  pencadangan  data  ( backup  frequency )  serta  teknologi  replikasi  yang  harus  diterapkan  oleh  organisasi.  Sistem  dengan  nilai  RPO  yang  sangat  ketat  (misalnya  kurang  dari  1  jam)  mensyaratkan  mekanisme  replikasi  data  real-time  atau  sinkron,  sedangkan  sistem  dengan  toleransi  RPO  yang  lebih  longgar  dapat  menggunakan  skema  pencadangan  harian  berkala  ( periodic  asynchronous  backup ).  Akbar  dkk.  (2024)  menerapkan  konsep  RPO  dalam  perancangan  Disaster  Recovery  untuk  menentukan  batas  toleransi  kehilangan  data  dan  memilih  arsitektur  pencadangan  yang  optimal.  
+Dalam  penelitian  ini,  RPO  digunakan  untuk  menentukan  batas  toleransi  kehilangan  data  transaksi  yang  masih  dapat  diterima  pada  Data  Center  Gedung  A  dan  layanan  TIK  UPA  TIK  ITK.  Penentuan  RPO  mempertimbangkan  frekuensi  pembaruan  data  akademik  (seperti  nilai  mahasiswa,  registrasi  KRS,  dan  presensi
+
+--- PAGE 24 ---
+perkuliahan)  serta  dampak  risiko  hukum  apabila  data  hilang  secara  permanen.  Hasil  penentuan  RPO  menjadi  rujukan  utama  dalam  menetapkan  kebijakan  jadwal  backup  otomatis,  frekuensi  snapshot  mesin  virtual,  serta  prosedur  sinkronisasi  basis  data  pada  dokumen  Disaster  Recovery  Plan  (DRP).  
+2.12.  Maximum  Tolerable  Downtime  Maximum  Tolerable  Downtime  (MTD),  yang  kerap  disebut  juga  sebagai  Maximum  Allowable  Outage  (MAO),  merupakan  batas  waktu  maksimum  mutlak  suatu  proses  bisnis  atau  layanan  sistem  informasi  dapat  terhenti  atau  tidak  beroperasi  sebelum  organisasi  mengalami  dampak  kerugian  katastropik  yang  mengancam  kelangsungan  hidupnya.  MTD  merepresentasikan  ambang  batas  toleransi  tertinggi  manajemen  terhadap  durasi  kelumpuhan  layanan.  Putra  dkk.  (2024)  menguraikan  bahwa  penggunaan  MTD  dalam  Business  Impact  Analysis  (BIA)  berfungsi  sebagai  parameter  pembatas  batas  atas  ( upper  bound )  dalam  menilai  seberapa  lama  suatu  proses  bisnis  mampu  bertahan  menghadapi  kondisi  henti  sistem  sebelum  menimbulkan  kegagalan  fatal.  
+Penentuan  MTD  dilakukan  dengan  mengevaluasi  eskalasi  dampak  negatif  seiring  berjalannya  durasi  gangguan.  Putra  dkk.  (2024)  mengelompokkan  kriteria  waktu  MTD  ke  dalam  rentang  bertingkat  mulai  dari  hitungan  jam  (0–4  jam),  harian  (1–3  hari),  hingga  mingguan  sebagai  dasar  penilaian  klasifikasi  kekritisan  fungsi  operasional.  Secara  matematis  dan  konseptual  kontinjensi,  nilai  MTD  selalu  merupakan  batas  atas  dari  akumulasi  RTO  dan  waktu  verifikasi  operasional  atau  Work  Recovery  Time  (WRT),  sebagaimana  dinyatakan  dalam  rumus:  
+MTD≥RTO+WRT  
+Dalam  penelitian  ini,  MTD  digunakan  untuk  menentukan  batas  waktu  henti  maksimum  yang  masih  dapat  ditoleransi  terhadap  Data  Center  Gedung  A  dan  layanan  TIK  UPA  TIK  ITK  sebelum  menimbulkan  kekacauan  kalender  akademik,  pembatalan  perkuliahan  semesteran,  penalti  regulasi  pelaporan  PDDikti  ke  kementerian,  maupun  kerusakan  reputasi  institusi.  Nilai  MTD  yang  dihasilkan
+
+--- PAGE 25 ---
+melalui  proses  BIA  menjadi  acuan  tertinggi  dalam  menentukan  klasifikasi  hierarki  prioritas  sistem  (Tier  1  Mission  Critical,  Tier  2  Business  Critical,  dan  Tier  3  Supporting)  serta  menyusun  strategi  kontinuitas  layanan  pada  dokumen  Disaster  Recovery  Plan  (DRP).  
+2.13.  Disaster  Recovery  Plan  Disaster  Recovery  Plan  (DRP)  merupakan  suatu  dokumen  perencanaan  komprehensif  dan  terstruktur  yang  memuat  serangkaian  kebijakan,  prosedur  operasional  terstandar,  dan  instruksi  kerja  teknis  yang  dirancang  untuk  memulihkan  dan  melindungi  infrastruktur  teknologi  informasi,  sistem  komputasi,  jaringan,  serta  data  organisasi  ketika  terjadi  bencana  atau  gangguan  katastropik  (Gregory,  2008).  Supriyanto  et  al.  (2019)  menjelaskan  bahwa  DRP  merupakan  salah  satu  jenis  rencana  kontingensi  yang  mencakup  persiapan,  respons,  dan  tindakan  tanggap  darurat  organisasi  ketika  terjadi  bencana,  dengan  tujuan  utama  meminimalkan  kerugian  serta  memulihkan  ketersediaan  layanan  TIK  secepat  mungkin.  
+DRP  tidak  hanya  memuat  langkah  teknis  setelah  bencana  terjadi  (reaktif),  melainkan  juga  mencakup  langkah  pencegahan  (preventif),  struktur  komando  tanggap  darurat,  hierarki  komunikasi  krisis,  serta  alur  koordinasi  antar-tim  teknis.  Supriyanto  et  al.  (2019)  menegaskan  bahwa  dokumen  DRP  memuat  aktivitas  dan  prosedur  terperinci  yang  diperlukan  untuk  mempertahankan  kelangsungan  layanan  kritis  organisasi  setelah  terjadinya  disrupsi  besar.  Penyusunan  DRP  dibangun  atas  hasil  integrasi  inventarisasi  aset  TIK,  penilaian  risiko  ( Risk  Assessment ),  serta  hasil  Business  Impact  Analysis  (BIA)  yang  memuat  target  parameter  kuantitatif  pemulihan  (MTD,  RTO,  dan  RPO).  
+Dalam  penelitian  Sari  dan  Ramli  (2024),  penyusunan  DRP  pada  pusat  data  dirancang  untuk  menghadapi  gangguan  operasional  yang  bersumber  dari  berbagai  potensi  ancaman,  baik  faktor  bencana  alam  maupun  kegagalan  sistem  internal.  Tahapan  penyusunan  dilakukan  melalui  proses  sistematis  yang  mencakup:  analisis  proses  bisnis,  identifikasi  aset  TIK,  Risk  Assessment ,  Business  Impact  Analysis ,
+
+--- PAGE 26 ---
+evaluasi  kendali  pencegahan,  serta  penulisan  prosedur  operasional  DRP.  Rencana  pemulihan  yang  efektif  harus  bersifat  aplikatif  dan  disesuaikan  secara  presisi  dengan  kondisi  arsitektur  infrastruktur,  ketersediaan  sumber  daya  manusia,  dan  karakteristik  beban  operasional  institusi  mitra.  
+ 
+2.13.1.  Recovery  Phase  Inti  operasional  pelaksanaan  DRP  mengadopsi  tiga  tahapan  siklus  hidup  penanganan  kedaruratan  sistem  berdasarkan  NIST  SP  800-34  Revisi  1.  Hubungan  alur  logika  antar-tahap  disajikan  dalam  bentuk  flowchart  pada  Gambar  2.1  berikut:  
+                 Gambar  2.2  Diagram  Alur  Tiga  Fase  Prosedur  Pemulihan  Bencana  Berdasarkan  NIST  SP  800-34  Rev.  1
+
+--- PAGE 27 ---
+1.  Aktivasi  dan  Notifikasi  ( Activation  and  Notification  Phase )  Fase  ini  diawali  dengan  pendeteksian  anomali  sistem  (melalui  sistem  pemantauan  otomatis  atau  aduan  teknis  pengguna),  dilanjutkan  dengan  asesmen  cepat  tingkat  kerusakan  ( outage  and  damage  assessment ).  Apabila  hasil  asesmen  menunjukkan  skala  gangguan  melampaui  kriteria  darurat,  koordinator  tim  mengaktifkan  struktur  DRP,  menjalankan  protokol  pohon  panggilan  ( call  tree ),  dan  mengumumkan  deklarasi  bencana  secara  resmi  kepada  pemangku  kepentingan  terkait.  2.  Eksekusi  Pemulihan  ( Recovery  Phase  /  Failover )  Fase  ini  merupakan  tahap  intervensi  teknis  aktif  untuk  mengembalikan  fungsi  komputasi  dan  transmisi  data.  Langkah-langkah  operasional  mencakup  stabilisasi  pasokan  daya  alternatif,  pengalihan  gerbang  komunikasi  data  ke  jalur  transmisi  cadangan  ( redundant  network  link ),  serta  peluncuran  kembali  mesin  virtual  atau  sistem  operasi  dari  media  pencadangan  ke  peladen  pengganti  ( standby  server )  di  fasilitas  pemulihan.  3.  Rekonstitusi  dan  Normalisasi  ( Reconstitution  Phase  /  Failback )  Fase  ini  berfokus  pada  pengembalian  sistem  dari  kondisi  darurat  ke  lingkungan  produksi  utama  ( primary  site )  setelah  fasilitas  selesai  diperbaiki  dan  dinyatakan  aman  secara  operasional.  Prosedur  mencakup  sinkronisasi  data  transaksi  yang  tercatat  selama  masa  darurat,  uji  validasi  integritas  menyeluruh  bersama  pengguna  akhir,  penutupan  resmi  status  bencana,  serta  pelaksanaan  evaluasi  pasca-insiden  ( post-incident  review )  untuk  memperbarui  dokumen  DRP  di  masa  depan.  
+Dengan  demikian,  DRP  menjadi  pedoman  operasional  baku  bagi  UPA  TIK  ITK  dalam  menghilangkan  ketergantungan  individu  staf,  menetapkan  pembagian  peran  komando  darurat  yang  jelas,  serta  memastikan  pemulihan  layanan  digital  kampus  dapat  dieksekusi  secara  cepat,  tepat,  dan  terarah.  
+2.14.  SNI  8799  Standar  Nasional  Indonesia  (SNI)  8799  adalah  standar  resmi  yang  diterbitkan  oleh  Badan  Standardisasi  Nasional  (BSN)  yang  mengatur  persyaratan
+
+--- PAGE 28 ---
+teknis,  tata  kelola  manajemen,  dan  tata  cara  audit  fasilitas  pusat  data  di  Indonesia  (Jatmiko,  2021).  Standar  ini  dirumuskan  oleh  Komite  Teknis  BSN  bersama  Kementerian  Komunikasi  dan  Informatika  Republik  Indonesia  dengan  mengadopsi  dan  menyelaraskan  berbagai  standar  internasional  terkemuka,  seperti  ISO/IEC,  ANSI/TIA-942,  dan  kaidah  keandalan  Uptime  Institute,  guna  menjamin  ketahanan,  keamanan,  dan  ketersediaan  infrastruktur  pusat  data  nasional  (Umardhani,  2024).  
+Standar  SNI  8799  terdiri  atas  tiga  bagian  dokumen  yang  saling  melengkapi  (BSN,  2022):  
+●  SNI  8799-1  (Spesifikasi  Teknis  Pusat  Data):  memuat  persyaratan  teknis  dan  arsitektur  fasilitas  fisik  pusat  data,  yang  mencakup  tujuh  aspek  utama:  spesifikasi  gedung  dan  tata  ruang,  sistem  kelistrikan  (catu  daya  utama,  UPS,  dan  generator  set),  sistem  tata  udara  dan  pendinginan  (HVAC/ precision  cooling ),  sistem  jaringan  data  dan  pengkabelan  terstruktur,  sistem  proteksi  dan  pemadam  kebakaran,  sistem  pemantauan  fasilitas  lingkungan  ( environment  monitoring  system ),  serta  sistem  keamanan  akses  fisik  (Sari  &  Ramli,  2024).  ●  SNI  8799-2  (Manajemen  Pusat  Data):  mengatur  kerangka  kerja  tata  kelola  dan  sistem  manajemen  operasional  pusat  data,  yang  meliputi  kepemimpinan  manajemen,  perencanaan  operasional,  manajemen  kapasitas  dan  aset,  manajemen  perubahan,  manajemen  risiko  keamanan  informasi,  serta  kepatuhan  kelangsungan  operasional  (Umardhani,  2024).  ●  SNI  8799-3  (Panduan  Audit  Pusat  Data):  memberikan  pedoman  metodologi  audit,  instrumen  evaluasi  kesesuaian,  serta  kriteria  verifikasi  kepatuhan  fasilitas  dan  manajemen  pusat  data  terhadap  ketentuan  Bagian  1  dan  Bagian  2  (BSN,  2022).  
+Salah  satu  karakteristik  fundamental  dari  SNI  8799  adalah  pengklasifikasian  tingkat  keandalan  dan  ketersediaan  fasilitas  pusat  data  ke  dalam  empat  strata  berjenjang,  sebagaimana  dirangkum  pada  Tabel  2.1  berikut:
+
+--- PAGE 29 ---
+Tabel  2.1  Pengelompokan  Strata  Pusat  Data  Berdasarkan  Standar  SNI  8799  
+Strata  Lokasi  dan  Karakteristik  Gedung  
+Redundansi  Komponen  Sistem  
+Tingkat  Ketersediaan  &  Toleransi  Gangguan  
+Strata  1  Berbagi  fungsi  ( shared  space )  dengan  area  lain  di  dalam  gedung.  
+Sistem  fungsi  utama  tunggal  tanpa  cadangan  (komponen  dasar  non-redundant ).  
+Ketersediaan  dasar;  rentan  terhadap  gangguan  terencana  maupun  tidak  terencana;  sistem  harus  padam  saat  pemeliharaan.  
+Strata  2  Berbagi  fungsi  dengan  area  lain  di  dalam  gedung.  
+Sistem  fungsi  utama  telah  dilengkapi  komponen  cadangan  aktif  (N+1  pada  subsistem  tertentu),  jalur  distribusi  tunggal.  
+Ketersediaan  lebih  baik;  komponen  cadangan  dapat  menopang  saat  satu  komponen  gagal,  namun  pemeliharaan  jalur  distribusi  memerlukan  penghentian  layanan.  
+Strata  3  Menempati  gedung  khusus  pusat  data  ( dedicated  
+Komponen  fungsi  utama  memiliki  cadangan  terpasang  (N+1)  
+Ketersediaan  tinggi;  pemeliharaan  rutin  pada  subsistem  mana  pun  dapat  dilakukan  tanpa
+
+--- PAGE 30 ---
+data  center  building ).  
+dengan  multi  jalur  distribusi  daya  dan  pendingin  ( concurrently  maintainable ).  
+menghentikan  operasional  pusat  data.  
+Strata  4  Menempati  gedung  khusus  pusat  data  ( dedicated  building ).  
+Redundansi  penuh  (2N)  pada  seluruh  komponen  dan  sistem  dengan  jalur  distribusi  ganda  aktif  ( fault  tolerant ).  
+Ketersediaan  tertinggi;  tahan  terhadap  satu  kegagalan  katastropik  terberat  tanpa  mengalami  downtime  layanan  ( fully  automated  failover ).  
+Pada  pengelompokan  tersebut,  notasi   N  merepresentasikan  jumlah  kapasitas  komponen  dasar  yang  dibutuhkan  untuk  menopang  beban  operasi  penuh,  N +1  menunjukkan  penambahan  satu  komponen  cadangan  independen  berkapasitas  setara,  sedangkan  2 N  menunjukkan  duplikasi  sistem  penuh  secara  terisolasi  (Umardhani,  2024).  Suatu  pusat  data  hanya  dapat  diklasifikasikan  pada  strata  tertentu  apabila  seluruh  parameter  sub-aspek  yang  disyaratkan  pada  strata  tersebut  terpenuhi  tanpa  pengecualian.  
+Dalam  praktiknya,  SNI  8799  telah  banyak  diaplikasikan  dalam  penelitian  perancangan  pusat  data  dan  DRP.  Afiansyah  et  al.  (2023)  menerapkan  SNI  8799-1  bersama  NIST  SP  800-34  Rev.  1  sebagai  acuan  penilaian  kondisi  pusat  data  perguruan  tinggi,  di  mana  gap  analysis  terhadap  parameter  Strata  2  berhasil  mengidentifikasi  12  parameter  teknis  yang  belum  terpenuhi  dan  menghasilkan  rekomendasi  perbaikan  terukur.  Sari  dan  Ramli  (2024)  juga  menggunakan  SNI  8799-1  edisi  2023  untuk  mengevaluasi  kendali  pencegahan  fisik  pusat  data  guna  memperkuat  dokumen  DRP.  Di  samping  itu,  pemerintah  Indonesia  melalui
+
+--- PAGE 31 ---
+Kementerian  Komunikasi  dan  Informatika  secara  konsisten  mendorong  adopsi  SNI  8799  sebagai  pedoman  wajib  dalam  memitigasi  risiko  kegagalan  infrastruktur  digital  dan  insiden  keselamatan  kebakaran  pada  pusat  data  publik  maupun  swasta  (Jatmiko,  2021).  Dalam  penelitian  ini,  SNI  8799  diposisikan  sebagai  tolok  ukur  acuan  teknis  dalam  mengevaluasi  kondisi  eksisting  Pusat  Data  Gedung  A  UPA  TIK  ITK  serta  merumuskan  rekomendasi  mitigasi  infrastruktur  pada  dokumen  DRP.  
+2.15.  Business  Impact  Analysis  (BIA)  Business  Impact  Analysis  (BIA)  atau  Analisis  Dampak  Bisnis  merupakan  proses  analitis  dan  sistematis  untuk  mengidentifikasi  fungsi-fungsi  esensial  organisasi,  mengevaluasi  potensi  dampak  kualitatif  maupun  kuantitatif  yang  timbul  akibat  gangguan  operasional  atau  bencana,  serta  menetapkan  batas  ambang  pemulihan  minimum  yang  diperlukan  agar  organisasi  dapat  mempertahankan  kelangsungan  hidupnya  (Swanson  et  al.,  2010;  ISO  22301:2019).  Dalam  kerangka  standar  internasional  ISO/TS  22317:2021  ( Guidelines  for  business  impact  analysis ),  BIA  diposisikan  sebagai  pilar  fundamental  dari  seluruh  siklus  Manajemen  Kelangsungan  Bisnis  ( Business  Continuity  Management /BCM)  dan  Rencana  Pemulihan  Bencana  ( Disaster  Recovery  Plan /DRP).  Melalui  BIA,  organisasi  tidak  hanya  memandang  infrastruktur  teknologi  dari  sudut  pandang  teknis  perangkat  keras  semata,  melainkan  mengaitkan  secara  langsung  setiap  aset  komputasi,  perangkat  jaringan,  basis  data,  dan  aplikasi  terhadap  fungsi  proses  bisnis  tridharma  perguruan  tinggi  yang  ditopangnya.
+
+--- PAGE 32 ---
+BAB  III  ANALISIS  ASET  KRITIS  DAN  MANAJEMEN  RISIKO  
+3.1.  Inventaris  Aset  Infrastruktur  TIK   Inventarisasi  aset  infrastruktur  Teknologi  Informasi  dan  Komunikasi  (TIK)  dilakukan  untuk  mengidentifikasi  dan  mendokumentasikan  seluruh  aset  yang  mendukung  operasional  sistem  informasi.  Proses  ini  mencakup  identifikasi  jenis  aset,  fungsi,  serta  keterkaitan  antar-aset  dalam  menunjang  ketersediaan  dan  keberlangsungan  layanan.  Hasil  inventarisasi  digunakan  sebagai  dasar  untuk  menentukan  aset  kritis  yang  memerlukan  perhatian  khusus  dalam  pengelolaan  risiko  dan  penerapan  strategi  pengamanan.  
+3.1.1.  Identifikasi  dan  Klasifikasi  Aset  Identifikasi  dan  klasifikasi  aset  infrastruktur  TIK  dilakukan  untuk  mengetahui  jenis,  karakteristik,  serta  fungsi  setiap  aset  yang  digunakan  dalam  mendukung  operasional  sistem  informasi.  Aset  dikelompokkan  berdasarkan  kategori  perangkat  dan  peranannya  dalam  infrastruktur  TIK  agar  proses  pendataan  lebih  terstruktur.  Klasifikasinya  adalah  sebagai  berikut:  
+Tabel  3.1  Klasifikasi  Aset  Infrastruktur  
+Kategori  Jumlah  Asset  
+Sistem  teknologi  informasi  13  
+Sistem  informasi  dan  data  14  
+Gedung  dan  ruang  server  1  
+Sistem  kelistrikan  3  
+Sistem  pendinginan  1  
+Sistem  jaringan  data  3  
+Sistem  pemadam  kebakaran  1  
+Sistem  pemonitoran  1
+
+--- PAGE 33 ---
+Keamanan  akses  fisik  2  
+Sumber  daya  manusia  2  
+ Tabel  3.2  Klasifikasi  Sistem  Teknologi  Infromasi  
+Aset  Fungsi  
+Server  on-premise  Menjalankan  seluruh  aplikasi  yang  dibuat  dan  dikelola  UPA  TIK,  termasuk  server  LMS  dan  Gerbang  
+Server  NAS  Penyimpanan  backup  data  internal  otomatis  pukul  02.00  dengan  rotasi  10  sampai  20  salinan  
+Rak  server  Menampung  server  dan  perangkat  jaringan  kabel  power  dan  non-power  (UTP,  fiber)  dipisah  
+Tabel  3.3  Klasifikasi  Sistem  Informasi  
+Aset  Fungsi  
+Gerbang  ITK  Portal  layanan  terpadu,  termasuk  pengisian  KRS/FRS  dan  input  nilai  
+LMS  Pembelajaran  daring  
+SIMKUR  Sistem  informasi  kurikulum  dan  penilaian  dosen  
+SIAKAD  Sistem  informasi  akademik  
+SIM  IAET  Layanan  tes  IAET  
+SIM  Perpustakaan  Layanan  perpustakaan  
+Website  program  studi  Informasi  program  studi  
+Helpdesk  (helpdesk.itk.ac.id)  Layanan  teknis  dan  kanal  pelaporan  insiden  
+Email  institusional  Surel  civitas  akademika  
+Dashboard  monitoring  internal  Pemantauan  kondisi  layanan  
+Sistem  basis  data  Penyimpanan  data  seluruh  aplikasi
+
+--- PAGE 34 ---
+Tabel  3.4  Klasifikasi  Data  dan  Informasi  
+Aset  Fungsi  
+Data  akademik  KRS/FRS,  nilai,  kurikulum,  dan  penilaian  dosen  
+Data  akun  dan  email  civitas  Akun  dan  surel  mahasiswa,  dosen,  dan  tenaga  kependidikan  
+Data  tiket  Helpdesk  Riwayat  permohonan  layanan  dan  laporan  insiden  
+Salinan  backup  Hasil  backup  otomatis  pada  NAS  
+ Tabel  3.5  Klasifikasi  Fasilitas  Pendukung  Per-subsistem  
+Aset  Kondisi  
+Ruang  server  Ruang  A101B  lantai  dasar  Gedung  A,  10  m  x  5  m  (sekitar  50  m2),  akses  melalui  A101A,  dinding  partisi,  raised  floor,  zona  steril  dari  barang  non-IT  
+Kontrol  akses  fisik  Pintu  biasa  (belum  biometrik),  hanya  pegawai  UPA  TIK  yang  boleh  masuk,  orang  lain  wajib  didampingi,  pegawai  berjaga  di  depan  ruangan  
+CCTV  2  titik  di  ruang  A101A  dan  A101B,  beroperasi  24  jam  
+UPS  Cadangan  listrik  dengan  waktu  transisi  200-500  milidetik,  dirawat  setiap  hari.   
+Genset  gedung  Dikelola  unit  Sarpras,  kadang  menyala,  kadang  tidak,  perpindahan  di  Gedung  A  belum  otomatis  
+Sistem  pendingin  2  unit  AC  split  biasa  (belum  Precision  AC)  
+Proteksi  kebakaran  APAR  tabung  manual
+
+--- PAGE 35 ---
+Kabel  dan  tray  Kabel  power  dan  non-power  
+Tabel  3.6  Klasifikasi  Sistem  Jaringan  Data  
+Aset  Kondisi  
+Fiber  optik  Telkom  dual-route  Dua  jalur  fisik  melalui  Kilo  13  dan  Kilo  15  
+Starlink  Koneksi  satelit  khusus  cadangan  
+Jaringan  kampus  Dikelola  Bidang  Jaringan  dan  Infrastruktur  IT  
+Tabel  3.7  Klasifikasi  Aset  Inventaris  Sumber  Daya  Manusia  
+Aset  Kondisi  
+Tim  teknis  UPA  TIK  13  personil  termasuk  Kepala  UPA  TIK,  6  di  antaranya  programmer;  empat  bidang,  Jaringan  dan  Infrastruktur  IT,  Pengembangan  Sistem,  Helpdesk,  serta  IT  Support  untuk  administrasi  keuangan  dan  pengadaan;  penambahan  SDM  disebut  sebagai  tantangan  
+Teknisi  SRE  Telkom  Pegawai  Telkom  yang  ditempatkan  di  ITK  untuk  memastikan  ketersediaan  layanan  jaringan  
+3.1.2.  Fungsi  dan  Ketergantungan  Antar  Aset  Analisis  fungsi  dan  ketergantungan  antar-aset  dilakukan  untuk  memahami  peran  setiap  aset  infrastruktur  TIK  serta  hubungan  fungsional  yang  terbentuk  dalam  mendukung  operasional  sistem  informasi.  Ketergantungan  antar-aset  perlu  diperhatikan  karena  gangguan  pada  satu  aset  dapat  memengaruhi  kinerja  atau  ketersediaan  aset  lainnya.  Hasil  analisis  ini  digunakan  untuk  memahami  keterkaitan  infrastruktur  dan  mengidentifikasi  aset  yang  berpotensi  menimbulkan  dampak  signifikan  apabila  mengalami  gangguan.
+
+--- PAGE 36 ---
+Tabel  3.8  Fungsi  dan  ketergantungan  aset  utama  
+Aset  Bergantung  pada  Dampak  
+Gerbang  ITK  Server  on-premise,  sistem  basis  data,  fiber  Telkom,  jaringan  kampus,  UPS,  AC  split  
+Pengisian  KRS/FRS  dan  input  nilai  terhenti,  sistem  pengganti  masih  dikembangkan  
+LMS  Server  on-premise,  sistem  basis  data,  jaringan,  listrik  
+Perkuliahan  daring  terganggu,  terutama  pada  jam  kuliah  
+SIMKUR  Server  on-premise,  sistem  basis  data,  jaringan  
+Penilaian  dosen  dan  input  nilai  terhambat  
+Helpdesk  Server,  jaringan  Kanal  pelaporan  insiden  dan  permohonan  layanan  mahasiswa  tidak  tersedia  
+Sistem  basis  data  Server  on-premise,  UPS,  AC  split,  NAS  
+Seluruh  aplikasi  yang  membaca  dan  menulis  data  tidak  berfungsi  
+Server  on-premise  Ruang  server,  UPS  lalu  genset,  AC  split,  tim  UPA  TIK  
+Seluruh  layanan  akademik  dan  administrasi  berhenti  
+NAS  dan  salinan  backup  
+Listrik,  jaringan,  jadwal  otomatis  02.00  
+Pemulihan  data  tidak  dapat  dilakukan,  backup  off-site  belum  terkonfirmasi  
+Jaringan  data  (fiber  Telkom,  Starlink,  jaringan  kampus)  
+Perangkat  jaringan,  UPS,  SRE  Telkom  
+Seluruh  akses  civitas  ke  sistem  kampus  terputus  seketika,  dinilai  paling  kritis  
+Ruang  server  Kontrol  akses,  AC  split,  proteksi  kebakaran,  kabel  dan  tray  
+Gangguan  fisik  (suhu,  kebakaran,  akses)  berdampak  ke  seluruh  perangkat  di  dalamnya  
+Tim  UPA  TIK  Jumlah  dan  keahlian  Penanganan  insiden
+
+--- PAGE 37 ---
+personil  tertunda,  tiket  urgent  pada  hari  libur  tetap  dikerjakan  
+3.2.  Identifikasi  Ancaman  dan  Kerentanan  Identifikasi  ancaman  ( threats )  dan  kerentanan  ( vulnerabilities )  merupakan  tahapan  fundamental  dalam  manajemen  risiko  pusat  data  sebelum  dilakukan  penilaian  probabilitas  dan  dampak  pada  Sub-bab  3.3.  Mengacu  pada  pedoman  NIST  SP  800-30  Revisi  1  ( Guide  for  Conducting  Risk  Assessments ),  ancaman  didefinisikan  sebagai  setiap  peristiwa  atau  kondisi  potensial  yang  dapat  mengeksploitasi  kelemahan  sistem  dan  menimbulkan  kerugian  terhadap  kerahasiaan,  integritas,  maupun  ketersediaan  aset  TIK.  Sementara  itu,  kerentanan  adalah  kelemahan  internal  pada  sistem  keamanan,  prosedur  operasional,  desain  infrastruktur  fisik,  maupun  kontrol  internal  yang  memungkinkan  ancaman  tersebut  terjadi.  Data  ancaman  dan  kerentanan  pada  pusat  data  UPA  TIK  ITK  ini  diidentifikasi  melalui  data  primer  hasil  wawancara  bersama  Kepala  UPA  TIK  (Bapak  Riska  Abdullah)  dan  staf  IT  Support  &  Administrasi  (Ibu  Dwi  Rahayu  Ningsih),  serta  identifikasi  terhadap  Standar  Nasional  Indonesia  untuk  Pusat  Data  (SNI  8799-1:2023).   
+3.2.1.  Identifikasi  Ancaman  Terhadap  Infrastruktur  Mengacu  pada  NIST  SP  800-30  Revisi  1  ( Guide  for  Conducting  Risk  Assessments ),  potensi  ancaman  yang  dihadapi  oleh  pusat  data  UPA  TIK  ITK  dikelompokkan  ke  dalam  empat  kategori  utama:  
+1.  Ancaman  Mekanikal  dan  Kelistrikan  (MEP  Threats )  
+a)  Pemadaman  Listrik  Massal  PLN  dan  Kegagalan  Pasokan  Generator  Set  Kampus:  Gangguan  pasokan  daya  listrik  utama  dari  jaringan  transmisi  PLN  dengan  frekuensi  tinggi  di  wilayah  Balikpapan  Utara,  disertai  risiko  keterlambatan  penyalaan  genset  darurat  kampus  yang  berada  di  bawah
+
+--- PAGE 38 ---
+kendali  teknis  Bagian  Sarpras  ITK,  ketiadaan  sakelar  transfer  otomatis  ( Automatic  Transfer  Switch  /  ATS  ganda),  serta  keterbatasan  pasokan  bahan  bakar  saat  pemadaman  berlangsung  melebihi  kapasitas  cadangan  baterai  UPS.  b)  Akumulasi  Panas  dan  Kegagalan  Tata  Udara  Ruang  Server  ( Cooling  Failure ):  Malfungsi  pada  salah  satu  atau  kedua  unit  pendingin  AC  split  rumahan  yang  menyebabkan  lonjakan  suhu  ruang  server  secara  drastis,  sehingga  memicu  thermal  shutdown  otomatis  pada  prosesor  server  guna  mencegah  kerusakan  sirkuit  permanen.  
+2.  Ancaman  Perlindungan  Data  dan  Media  Penyimpanan  ( Data  &  Storage  Threats )  
+a)  Kehilangan  Data  Permanen  Akibat  Ketiadaan  Salinan  Cadangan  Eksternal  ( Off-Site  Backup )  dan  DRC:  Ancaman  kerusakan  logis  atau  fisik  pada  media  penyimpanan  lokal  saat  seluruh  pencadangan  data  otomatis  harian  masih  terpusat  di  Server  NAS  dalam  ruangan  yang  sama  tanpa  adanya  replikasi  data  ke  lokasi  geografis  terpisah  ( Disaster  Recovery  Center ).  b)  Kerusakan  Perangkat  Keras  Komputasi  ( Hardware  Failure ):  Risiko  kerusakan  komponen  fisik  server  komputasi  (prosesor,  memori,  pengontrol  penyimpanan)  akibat  beban  kerja  tanpa  henti  24/7,  serta  potensi  corrupt  struktur  data  akibat  pengelolaan  berbagai  basis  data  yang  berbeda  (MSSQL,  MySQL,  MariaDB)  pada  lingkungan  yang  sama.  
+3.  Ancaman  Sumber  Daya  Manusia  dan  Tata  Kelola  Operasional  ( Governance  &  Operational  Threats )
+
+--- PAGE 39 ---
+a)  Keterlambatan  Respon  Insiden  di  Luar  Jam  Kerja  dan  Ketiadaan  Dokumen  DRP  Teruji:  Keterbatasan  alokasi  personel  teknis  infrastruktur,  ketiadaan  jadwal  pemantauan  bergilir  24/7,  pemusatan  keahlian  operasional  hanya  pada  segelintir  personel  ( single  point  of  knowledge ),  serta  ketiadaan  SOP  dan  dokumen  DRP  formal  yang  telah  diuji  melalui  simulasi  tanggap  darurat.  b)  Ketiadaan  Log  Pencatatan  Pemeliharaan  Fasilitas  dan  Baseline  Metrik  SLA:  Ketiadaan  pencatatan  log  pemeliharaan  preventif  resmi  secara  berkala  terhadap  kondisi  baterai  UPS,  fluktuasi  pendingin,  dan  densitas  perangkat,  serta  belum  adanya  baseline  pengukuran  uptime  SLA  yang  terstandarisasi.  
+4.  Ancaman  Kapasitas  Beban  dan  Keamanan  Siber  ( Cyber  &  System  Load  Threats )  
+a)  .Lonjakan  Trafik  ( Traffic  Congestion  /  Peak  Load ):  Lonjakan  akses  pengguna  secara  akumlatif  oleh  ribuan  mahasiswa  saat  periode  Formulir  Rencana  Studi  (FRS/KRS),  yang  membebani  kapasitas  pemrosesan  server  aplikasi  web  Gerbang  ITK  dan  SIAKAD  hingga  sistem  tidak  responsif  atau  mengalami  service  outage .  b)  Serangan  Siber  dan  Peretasan  Web  ( Cyber  Attacks  /  Defacement ):  Eksploitasi  celah  keamanan  aplikasi  web  oleh  pihak  luar,  seperti  riwayat  insiden  penyusupan  tautan  dan  konten  situs  judi  daring  ( judol )  pada  subdomain  website  program  studi.  
+5.  Ancaman  Jaringan  dan  Transmisi  Data  ( Network  Infrastructure  Threats )
+
+--- PAGE 40 ---
+a)  Terputusnya  Kabel  Optik  Utama  dan  Limitasi  Kapasitas  Jalur  Cadangan  Starlink:  Terputusnya  kabel  transmisi  serat  optik  utama  Telkom  (jalur  Kilo  13  dan  Kilo  15)  akibat  aktivitas  galian  proyek  pembangunan  jalan,  di  mana  sambungan  cadangan  darurat  berbasis  satelit  Starlink  memiliki  keterbatasan  lebar  pita  ( bandwidth )  yang  hanya  mampu  menopang  komunikasi  teks  esensial.  
+6.  Ancaman  Fasilitas  Fisik  dan  Bencana  Lingkungan  ( Physical  &  Environmental  Threats )  
+a)  Bahaya  Kebakaran  Ruang  Server  ( Fire  Hazard ):  Hubungan  arus  pendek  ( korsleting )  kelistrikan  pada  panel  daya  atau  rak  server  di  dalam  ruang  server  berukuran  10  ×  5  meter  yang  belum  dilengkapi  sistem  pemadam  api  gas  otomatis  ramah  sirkuit.  b)  Akses  Fisik  Tanpa  Otorisasi  dan  Kesalahan  Operasional  Manusia  ( Physical  Security  Breach ):  Risiko  masuknya  pihak  tidak  berwenang  atau  kelalaian  teknis  operasional  di  dalam  ruang  server  A101B  karena  pintu  akses  masih  menggunakan  kunci  konvensional  tanpa  sistem  otentikasi  biometrik  atau  kartu  pintar  berlog  otomatis.  c)  Dampak  Bencana  Alam  Skala  Makro  ( Natural  Disasters ):  Gangguan  fisik  berskala  luas  akibat  bencana  alam  (sambaran  petir  berkekuatan  ekstrem,  pergerakan  tanah  atau  gempa,  rembesan  cuaca  ekstrem)  yang  berpotensi  melumpuhkan  utilitas  fisik  Gedung  A  secara  keseluruhan.
+
+--- PAGE 41 ---
+3.2.2.  Identifikasi  Kerentanan  Infrastruktur  Berdasarkan  hasil  analisis  terhadap  kondisi  operasional  aktual  ruang  server  UPA  TIK,  ditemukan  sejumlah  kerentanan  internal  yang  signifikan,  antara  lain:  1.  Jalur  Pasokan  Daya  ( Single-Fed  Electrical  Path ):  Mengacu  pada  SNI  8799-1:2023,  ruang  server  UPA  TIK  masih  berada  pada  level  Strata  1  (fasilitas  dasar  tanpa  komponen  redundan).  Sistem  kelistrikan  belum  memiliki  jalur  ganda  independen  (jalur  A  dan  B)  dan  belum  terhubung  dengan  sakelar  transfer  otomatis  ( Automatic  Transfer  Switch  /  ATS  ganda),  sehingga  panel  distribusi  utama  menjadi  titik  kegagalan  tunggal  ( Single  Point  of  Failure  /  SPOF).  2.  Ketiadaan  Salinan  Cadangan  di  Luar  Lokasi  ( Off-Site  Storage )  dan  DRC:  Seluruh  pencadangan  basis  data  dan  mesin  virtual  tersimpan  secara  terpusat  di  Server  NAS  pada  ruang  server  fisik  yang  sama  tanpa  adanya  replikasi  data  ke  fasilitas  luar  kampus  atau  komputasi  awan.  Kerusakan  fisik  pada  Ruang  A101B  berisiko  menghapus  data  produksi  sekaligus  data  cadangan.  3.  Penggunaan  Sistem  Pendingin  Non-Presisi  (AC  Split  Konvensional):  Ruang  server  hanya  mengandalkan  dua  unit  pendingin  AC  split  rumahan  ( comfort  cooling )  tanpa  kemampuan  regulasi  kelembaban  relatif  ( Relative  Humidity )  otomatis  sesuai  standar  ASHRAE  TC  9.9,  belum  menerapkan  zonasi  lorong  panas  dan  dingin  ( hot/cold  aisle  containment ),  serta  kepadatan  isi  kabel  pada  tray  telah  melampaui  batas  ideal.   4.  Keterbatasan  Jumlah  Personel  Teknis:  UPA  TIK  diperkuat  oleh  total  13  personel  untuk  melayani  kebutuhan  komputasi  seluruh  civitas  akademika.  Dengan  alokasi  tim  programmer  sebanyak  6  orang  dan  staf  jaringan  terbatas,  belum
+
+--- PAGE 42 ---
+tersedia  jadwal  piket  pemantauan  sistem  secara  bergilir  selama  24  jam  sehari  dan  7  hari  seminggu  (24/7),  di  mana  pengetahuan  arsitektur  server  terpusat  pada  satu  atau  dua  staf  senior  ( single  point  of  knowledge ).  5.  Keterbatasan  Kapasitas  Komputasi  pada  Jam  Beban  Kerja  yang  tinggi:  Infrastruktur  server  web  belum  menerapkan  mekanisme  penyeimbang  beban  ( load  balancer )  yang  fleksibel,  sehingga  rawan  mengalami  penurunan  performa  drastis  saat  terjadi  akses  serentak  pada  periode  FRS/KRS.  6.  Celah  Keamanan  Aplikasi  Web  dan  Ketiadaan  WAF:  Pengelolaan  portal  web  yang  tersebar  pada  subdomain  program  studi  belum  sepenuhnya  terlindungi  oleh  Web  Application  Firewall  (WAF),  membuka  celah  injeksi  kode  berbahaya  dan  defacement .  7.  Proteksi  Kebakaran  Masih  Manual  Menggunakan  Tabung  APAR:  Ruang  server  belum  memiliki  sensor  pendeteksi  asap  presisi  tinggi  ( Very  Early  Smoke  Detection  Apparatus  /  VESDA)  dan  sistem  pemadam  api  gas  bersih  otomatis  ( clean  agent  seperti  FM-200  atau  Novec  1230).  Proteksi  yang  tersedia  hanya  berupa  tabung  APAR  manual  berbasis  serbuk  kimia  kering  yang  justru  berpotensi  merusak  perangkat  elektronik  jika  disemprotkan.  8.  Ketergantungan  Jalur  Transmisi  Serat  Optik  pada  Satu  Operator:  Meskipun  memiliki  dua  rute  fisik  (Kilo  13  dan  Kilo  15),  kedua  jalur  transmisi  kabel  serat  optik  tersebut  dikelola  oleh  satu  penyedia  layanan  yang  sama  (PT  Telkom)  dan  berada  di  tepi  jalan  raya  yang  rentan  terputus  akibat  pekerjaan  galian  konstruksi.  9.  Beban  Operasional  Komputasi:  13  server  fisik  beroperasi  secara  berkelanjutan  tanpa  jadwal  pemeliharaan  berkala  yang  terisolasi,  di  mana  berbagai  mesin  basis  data  berbeda  berjalan  berdampingan  bersamaan.
+
+--- PAGE 43 ---
+10.  Ketiadaan  Prosedur  Pencatatan  Log  Pemeliharaan  Fasilitas  Rutin:  Pemeriksaan  fisik  harian  terhadap  kesehatan  baterai  UPS,  suhu  ruang,  dan  pemakaian  sumber  daya  masih  dilakukan  secara  visual  tanpa  adanya  dokumentasi  formulir  log  pemeliharaan  berkala  terstandarisasi.  11.  Sistem  Pintu  Ruang  Server  Tanpa  Pengamanan  Biometrik:  Akses  masuk  ke  Ruang  A101B  masih  menggunakan  pintu  berengsel  dengan  kunci  fisik  biasa  tanpa  integrasi  pembaca  kartu  RFID  atau  sidik  jari,  sehingga  tidak  terdapat  rekaman  log  digital  mengenai  siapa  personel  yang  mengakses  ruangan  tersebut  secara  real-time .  12.  Ketiadaan  Dokumen  DRP  Formal  dan  Belum  Pernah  Dilakukan  Pengujian:  Belum  disahkannya  dokumen  DRP  operasional  dan  belum  pernah  diselenggarakannya  simulasi  uji  pemulihan  ( disaster  recovery  exercise )  secara  periodik,  sehingga  kesiapan  institusi  dalam  merespons  bencana  skala  luas  belum  teruji  secara  objektif.  
+3.2.3.  Analisis  Skenario  Insiden  dan  Dampak   Untuk  memberikan  gambaran  yang  terstruktur  bagi  tahapan  penilaian  risiko  pada  Sub-bab  3.3,  hubungan  antara  sumber  ancaman,  kerentanan  yang  dieksploitasi,  aset  TIK  yang  terdampak,  serta  bukti  sumber  temuan  disajikan  dalam  Tabel  3.1  berikut:  
+Tabel  3.9  Matriks  Pemetaan  Ancaman,  Kerentanan,  dan  Aset  Kritis  UPA  TIK  ITK  
+Kode  Ancaman
+ 
+Kategori  Ancaman
+ 
+Threat
+ 
+Vulnerability
+ 
+Aset  Terdampak
+ 
+T-01
+ 
+Kelistrikan  &  MEP
+ 
+Pemadaman  listrik  mendadak  PLN  disertai  kegagalan  
+Pasokan  daya  tunggal  ( single-fed  power ),  UPS  terbatas,  dan  
+13  unit  server  fisik,  switch  core ,  sistem  pendingin
+
+--- PAGE 44 ---
+genset  kampus
+ 
+genset  manual  Sarpras
+ 
+T-02
+ 
+Data  &  Storage
+ 
+Kehilangan  data  permanen  akibat  kerusakan  media  penyimpanan
+ 
+Salinan  backup  hanya  tersimpan  di  NAS  lokal  tanpa  replikasi  off-site  atau  DRC
+ 
+Server  NAS,  basis  data  akademik,  v irtual  machine
+ 
+T-03
+ 
+Pendingin  &  MEP
+ 
+Suhu  ruang  server  berlebih  ( overheating )  akibat  kegagalan  pendingin
+ 
+Menggunakan  2  unit  AC  split  rumahan  tanpa  kontrol  kelembaban  otomatis  &  tray  kabel  padat
+ 
+Perangkat  keras  prosesor  dan  media  penyimpanan  server
+ 
+T-04
+ 
+SDM  &  Kelola
+ 
+Keterlambatan  waktu  respon  darurat  pada  malam  hari  atau  akhir  pekan
+ 
+Keterbatasan  jumlah  staf  teknis,  tidak  ada  shift  24/7,  dan  belum  ada  DRP  teruji
+ 
+Kelangsungan  seluruh  sistem  layanan  civitas  akademika
+ 
+T-05
+ 
+Aplikasi  &  Komputasi
+ 
+Trafik  yang  ekstrem  saat  masa  pengisian  rencana  studi  (FRS/KRS)
+ 
+Keterbatasan  kapasitas  pemrosesan  server  aplikasi  web  saat  peak  hour
+ 
+Layanan  Gerbang  ITK,  SIAKAD,  basis  data  akademik
+ 
+T-06
+ 
+Keamanan  Siber
+ 
+Code  Injection  dan  peretasan  web  judi  online
+ 
+Celah  keamanan  pada  aplikasi  web  prodi  dan  belum  adanya  WAF  
+ 
+Subdomain  portal  web  program  studi
+
+--- PAGE 45 ---
+T-07
+ 
+Fisik  &  Lingkungan
+ 
+Kebakaran  fisik  internal  akibat  hubungan  arus  pendek  kelistrikan
+ 
+Belum  tersedianya  deteksi  asap  dini  VESDA  dan  sistem  pemadam  gas  bersih  otomatis
+ 
+Ruang  server  Gedung  A,  13  rak  server,  perangkat  jaringan
+ 
+T-08
+ 
+Jaringan  &  Transmisi
+ 
+Terputusnya  kabel  serat  optik  utama  (jalur  Kilo  13  /  Kilo  15)
+ 
+Jalur  kabel  berada  di  tepi  jalan  raya  galian  dan  kapasitas  Starlink  terbatas
+ 
+Konektivitas  internet  seluruh  kampus  dan  akses  publik
+ 
+T-09
+ 
+Infrastruktur  Server
+ 
+Kerusakan  perangkat  keras  komputasi  ( hardware  failure )  non-stop
+ 
+Pengoperasian  server  24/7  terus  menerus  dan  kompleksitas  multi-database
+ 
+Seluruh  aplikasi  basis  data  (LMS,  SIAKAD,  SIMKUR)
+ 
+T-10
+ 
+Tata  Kelola  Fasilitas
+ 
+Penurunan  performa  komponen  fisik  tanpa  terdeteksi  sejak  dini
+ 
+Ketiadaan  pencatatan  log  pemeliharaan  preventif  resmi  
+ 
+Baterai  UPS,  unit  pendingin  udara,  kapasitas  storage
+ 
+T-11
+ 
+Keamanan  Akses  Fisik
+ 
+Akses  fisik  tanpa  izin  atau  kesalahan  operasional  manusia
+ 
+Pintu  ruang  server  menggunakan  kunci  konvensional  tanpa  kontrol  biometrik/RFID
+ 
+Ruang  Server  A101B  dan  perangkat  komputasi  di  rak
+ 
+T-12
+ 
+Bencana  Makro
+ 
+Dampak  bencana  alam  skala  besar  
+Ketiadaan  fasilitas  pemulihan  
+Keseluruhan  fasilitas  data  center  Gedung
+
+--- PAGE 46 ---
+pada  struktur  fisik  bangunan
+ 
+alternatif  di  lokasi  terpisah  geografis
+ 
+A  ITK
+ 
+ Tabel  pemetaan  ancaman  dan  kerentanan  di  atas  selanjutnya  menjadi  masukan  utama  dalam  penyusunan  Matriks  Penilaian  Risiko  ( Risk  Assessment  Matrix )  pada  Sub-bab  3.3  guna  menentukan  nilai  tingkat  kemungkinan  ( likelihood )  dan  tingkat  dampak  ( impact )  dari  setiap  risiko  yang  teridentifikasi.   
+3.3.  Penilaian  Risiko  
+Penilaian  risiko  ( Risk  Assessment )  dilakukan  secara  sistematis  untuk  mengidentifikasi,  menganalisis,  dan  mengevaluasi  tingkat  potensi  risiko  yang  mengancam  aspek  kerahasiaan  ( Confidentiality ),  integritas  ( integrity ),  serta  ketersediaan  ( availability )  pada  Pusat  Data  Gedung  A  dan  layanan  sistem  informasi  UPA  TIK  ITK.  Mengacu  pada  standar  pengelolaan  pusat  data  SNI  8799,  proses  penilaian  ini  dilakukan  dengan  memetakan  keterkaitan  antara  aset  kritis  yang  telah  diinventarisasi  serta  hasil  identifikasi  ancaman  dan  kerentanan  infrastruktur  untuk  diukur  tingkat  probabilitas  dan  dampaknya.  Hasil  penilaian  risiko  ini  selanjutnya  menjadi  dasar  untuk  menentukan  risiko  yang  memerlukan  pengendalian  pencegahan  ( preventive  controls )  serta  menjadi  masukan  bagi  pelaksanaan  Business  Impact  Analysis  (BIA)  dan  perumusan  skenario  pemulihan  dalam  Disaster  Recovery  Plan  (DRP).  
+3.3.1.  Penentuan  Kriteria  Penilaian  Risiko  
+Untuk  menghasilkan  evaluasi  risiko  yang  terukur  dan  objektif,  ditetapkan  parameter  penilaian  yang  terdiri  atas  kriteria  kemungkinan  terjadinya  risiko  ( Likelihood ),  kriteria  tingkat  keparahan  dampak  ( Impact ),  serta  matriks  kategori  tingkat  risiko.  
+1.  Kriteria  Kemungkinan  ( Likelihood )
+
+--- PAGE 47 ---
+Kriteria  kemungkinan  mengukur  estimasi  probabilitas  atau  frekuensi  terjadinya  suatu  insiden  gangguan  pada  fasilitas  Pusat  Data  dan  operasional  UPA  TIK  ITK  berdasarkan  kondisi  kerentanan  eksisting,  kriteria  kemungkinannya  sebagai  berikut:   Tabel  3.x  Kriteria  Kemungkinan  ( Likelihood )  
+Nilai  Kategori  Kemungkinan  
+Deskripsi  Kriteria  Estimasi  Frekuensi  Kejadian  
+1  Sangat  Jarang  Hampir  tidak  pernah  terjadi;  hanya  berpeluang  muncul  pada  kondisi  bencana  alam  ekstrim.  
+>5  tahun  sekali  
+2  Jarang  Kemungkinan  terjadi  rendah  karena  sudah  terdapat  kontrol  mitigasi  dasar  atau  riwayat  kejadian  sangat  minim.  
+2  -  5  tahun  sekali  
+3  Mungkin  Memiliki  peluang  sedang  untuk  terjadi  akibat  kerentanan  infrastruktur  atau  prosedur  yang  belum  terdokumentasi  penuh.  
+1  tahun  sekali  
+4  Sering  Sering  terjadi  secara  berulang  pada  siklus  operasional,  kalender  akademik,  atau  gangguan  diluar  jam  kerja  reguler.  
+Beberapa  kali  dalam  setahun  
+5  Sangat  Sering  Hampir  pasti  terjadi  secara  rutin  akibat  faktor  lingkungan  eksternal  maupun  ketiadaan  redundansi  otomatis  pada  fasilitas  pendukung.  
+Bulanan  atau  mingguan  
+2.  Kriteria  Dampak  ( Impact )  Kriteria  dampak  mengukur  tingkat  keparahan  konsekuensi  disrupsi  terhadap  ketersediaan  layanan  TIK  bagi  lebih  dari  7.000  mahasiswa  dan  400  dosen/tenaga  kependidikan,  kerusakan
+
+--- PAGE 48 ---
+perangkat  keras  pada  13  server  on-premise ,  kehilangan  data  transaksi,  serta  kelancaran  operasional  tridharma  perguruan  tinggi  di  ITK,  berikut  kriteria  dampaknya:   Tabel  3.x  Kriteria  Dampak( Impact )  
+Nilai  Kategori  Dampak  
+Deskripsi  Dampak  Operasional  dan  Layanan  TIK  
+1  Sangat  Rendah  Gangguan  minor  yang  tidak  berdampak  pada  ketersediaan  layanan  pengguna  dan  langsung  teratasi  oleh  staf  teknis  pada  jam  kerja  ( downtime  <15  menit).  
+2  Rendah  Penurunan  performa  ( degraded  performance )  pada  layanan  pendukung  non-kritis;  tidak  ada  kehilangan  data;  dapat  diselesaikan  dalam  target  waktu  respons  normal  hari  kerja  (<1  jam).  
+3  Sedang  Penghentian  sementara  pada  satu  atau  beberapa  aplikasi  layanan;  menghambat  proses  perkuliahan  daring  atau  administrasi;  penanganan  tertunda  apabila  terjadi  diluar  jam  kerja/akhir  pekan  ( downtime  2  -  8  jam).  
+4  Tinggi  Kelumpuhan  mayoritas  sistem  informasi  utama  kampus  (Gerbang  ITK,  SIAKAD,  LMS,  SIMKUR,  Helpdesk);  berpotensi  merusak  perangkat  keras  server  atau  menghambat  jadwal  akademik  krusial  ( downtime  8  -  24  jam).  
+5  Sangat  Tinggi  Kelumpuhan  total  seluruh  fasilitas  Pusat  Data  gedung  A;  kerusakan  fisik  permanen  pada  server  dan  NAS;  hilangnya  data  institusi  secara  masif  karena  belum  tersedianya  backup  eksternal  ( off-site )/DRC;  layanan  lumpuh  >  24  jam  hingga  mengancam  reputasi  institusi   3.  Perhitungan  Skor  dan  Kategori  Tingkat  Risiko  Nilai  tingkat  risiko  dihitung  melalui  perkalian  antara  skor  kemungkinan  ( Likelihood )  dan  skor  dampak  ( Impact )  dengan  rumus:    𝑆𝑘𝑜𝑟𝑅𝑖𝑠𝑖𝑘𝑜 = 𝐾𝑒𝑚𝑢𝑛𝑔𝑘𝑖𝑛𝑎𝑛 ( 𝐿 ) × 𝐷𝑎𝑚𝑝𝑎𝑘 ( 𝐼 )
+
+--- PAGE 49 ---
+Berdasarkan  rentang  skor  1  hingga  25,  tingkat  risiko  diklasifikasikan  kedalam  empat  kategori  prioritas  sebagai  berikut:   Tabel  3.x  Kategori  Tingkat  Risiko  
+Rentang  Skor  
+Tingkat  Risiko  Tindakan  Penanganan  yang  Diperlukan  
+16  -  25  Kritis  Risiko  tidak  dapat  ditoleransi;  wajib  menjadi  prioritas  utama  dalam  skenario  pemulihan  darurat  DRP  dan  memerlukan  intervensi  mitigasi  infrastruktur/tata  kelola  segera.  
+10  -  15  Tinggi  Memerlukan  perhatian  manajemen  UPA  TIK,  penyusunan  prosedur  operasi  standar  (SOP)  pemulihan  spesifik,  serta  penguatan  kontrol  teknis  jangka  pendek.  
+5  -  9  Sedang  Memerlukan  pemantauan  berkala,  pencatatan  log  pemeliharaan  preventif,  serta  prosedur  penanganan  insiden  rutin.  
+1  -  4  Rendah  Risiko  dapat  diterima  ( acceptable  risk );cukup  dikelola  melalui  pengawasan,  operasional  harian  yang  telah  berjalan.   
+3.3.2.  Analisis  Kemungkinan  dan  Dampak  Risiko  
+Berdasarkan  hasil  pemetaan  aset  kritis  serta  identifikasi  ancaman  dan  kerentanan  pada  Pusat  Data  Gedung  A  (Ruang  A101B),  diperoleh  12  peristiwa  risiko  utama  yang  mencakup  aspek  fasilitas  fisik,  kelistrikan,  tata  udara,  perangkat  komputasi,  jaringan,  keamanan  siber,  dan  tata  kelola  operasional.  Analisis  nilai  kemungkinan  ( ),  dampak  ( ),  dan  skor  untuk  setiap  risiko  dijabarkan  pada  Tabel  3.12  berikut:   𝐿 𝐼
+
+--- PAGE 50 ---
+Tabel  3.x  Analisis  Kemungkinan  dan  Dampak  Risiko  Pusat  Data  UPA  TIK  ITK    
+Kode  Risiko  
+Aset  Terdampak  
+Peristiwa  Risiko  &  Kerentanan  Eksisting  
+Analisis  Dampak  Operasional  
+  𝐿   𝐼 Skor  ()   𝐿 × 𝐼
+R01  Sistem  Kelistrikan,  UPS,  Genset  &  Server  On-Premise  
+P emadaman  listrik  PLN  berkepanjangan  pada  akhir  pekan  ( weekend )  disertai  kegagalan  UPS/Genset.  Frekuensi  padam  listrik  di  Balikpapan  Utara  tinggi  dan  jalur  distribusi  daya  masih  tunggal  ( SPOF ).  Meskipun  UPS  memiliki  waktu  transisi  200–500  ms  dan  daya  tahan  24–48  jam,  risiko  kegagalan  meningkat  saat  weekend  ketika  tidak  ada  staf  yang  memonitor  di  lokasi,  sementara  genset  Gedung  A  (dikelola  unit  Sarpras)  belum  otomatis  ( manual )  dan  terkadang  gagal  menyala.  
+Seluruh  13  unit  server  on-promise ,  perangkat  jaringan,  dan  AC  di  Gedung  A  mati  total,  mengakibatkan  kelumpuhan  seluruh  layanan  akademik  dan  administrasi  kampus  hingga  listrik/genset  berhasil  dinyalakan  secara  manual.  
+5  4  20
+
+--- PAGE 51 ---
+R02  Server  NAS,  Salinan  Backup  &  Sistem  Basis  Data  
+Kehilangan  data  permanen  akibat  ketiadaan  backup  eksternal  ( off-site )  dan  DRC.  Seluruh  pencadangan  data  otomatis  harian  (pukul  02.00  WITA  dengan  rotasi  10–20  salinan)  masih  tersimpan  secara  internal  di  Server  NAS  pada  ruang  server  yang  sama,  belum  dikunci  permanen  ( immutable ),  dan  penyediaan  fasilitas  DRC  dengan  PDN/Telkom  masih  berada  pada  tahap  perencanaan.  
+Jika  terjadi  kerusakan  fisik  katastropik  pada  Ruang  A101B  atau  serangan  siber  yang  mengenkripsi  penyimpanan  lokal,  baik  data  produksi  maupun  seluruh  salinan  backup  di  NAS  akan  hilang  bersamaan  sehingga  pemulihan  data  tidak  dapat  dilakukan.  
+4  5  20  
+R03  Sistem  Pendinginan,  Rak/Tray  Kabel  &  Server  On-Premise  
+Kegagalan  pendinginan  dan  overheating  ruang  server.  Gedung  A  hanya  mengandalkan  2  unit  AC  Split  biasa  (belum  Precision  Air  Conditioning /PAC)  pada  suhu  ±20°C  dan  
+Sirkulasi  udara  terhambat  dan  apabila  salah  satu  AC  Split  mengalami  gangguan,  akumulasi  panas  dari  13  server  (total  beban  ± 9 . 750 𝑊𝑎𝑡𝑡)  akan  memicu  
+4  4  16
+
+--- PAGE 52 ---
+±40%   kelembaban  tanpa  sistem  kontrol  kelembaban  otomatis  maupun  hot/cold  aisle  containment ,  ditambah  kepadatan  isi  tray /rak  kabel  telah  mencapai  90%–95%  (melebihi  batas  ideal  40%)   
+thermal  shutdown  serta  mempercepat  kerusakan  komponen  perangkat  keras  server.  
+R04  Tim  Teknis  UPA  TIK  &  Organisasi  Tanggap  Darurat  
+Keterlambatan  respons  insiden  di  luar  jam  kerja  ( weekend ),  keterbatasan  SDM,  dan  ketiadaan  DRP  teruji.  Jumlah  SDM  terbatas  (13  personel,  6  diantaranya  programmer ),  pengetahuan  teknis  server  terpusat  pada  1–2  orang  ( Single  Point  of  Knowledge ),  dan  jadwal  kerja  mengikuti  jam  kerja  PNS  reguler  (bukan  shift  24/7).  Selain  itu,  staf  belum  pernah  mendapat  pelatihan  
+Insiden  krisis  yang  terjadi  pada  Jumat  malam  atau  hari  libur  tidak  dapat  direspons  seketika  karena  harus  menunggu  staf  yang  bersedia  on-call  menuju  ke  lokasi  ( site ),  sehingga  memperpanjang  durasi  downtime  layanan  kampus.  
+4  4  16
+
+--- PAGE 53 ---
+spesifik  tanggap  darurat  bencana,  serta  belum  tersedia  dokumen  DRP  teruji  maupun  unit  Audit  TI/Manajemen  Risiko.  
+R05  Server  On-Premise  &  Aplikasi  Akademik  (Gerbang  ITK/SIAKAD)  
+Lonjakan  beban  akses  ekstrem  ( overload )  pada  periode  akademik  krusial  (FRS/KRS  &  input  nilai).  Kapasitas  komputasi  server  beroperasi  mendekati  batas  maksimum  saat  peak  load  serentak  oleh   > 7 . 000mahasiswa  dan  400  dosen,  sementara  sistem  pengganti  masih  dalam  tahap  pengembangan.  
+Portal  Gerbang  ITK,  SIAKAD,  dan  SIMKUR  mengalami  bottleneck  atau  down ,  sehingga  menghambat  proses  pengisian  KRS  mahasiswa  serta  penginputan  nilai  akhir  semester  oleh  dosen.  
+4  4  16  
+R06  Aplikasi  Web,  Sistem  Basis  Data  &  Jaringan  
+Serangan  siber  ( ransomware ,  malware ,  data  breach ,  atau  web  defacement ).  Terdapat  riwayat  insiden  peretasan/ defacement  situs  web  
+Terganggunya  integritas  data  dan  ketersediaan  layanan  informasi  kampus,  risiko  kebocoran  data  
+4  4  16
+
+--- PAGE 54 ---
+program  studi  oleh  konten  judi  online,  sementara  penggunaan  outsource  security  pihak  ketiga  terkendala  kebijakan  privasi  data  sensitif  dan  penanganan  security  breach  bergantung  pada  koordinasi  dengan  BSSN.  
+akun/akademik  civitas,  serta  turunnya  reputasi  institusi.  
+R07  Ruang  Server  (A101B)  &  Seluruh  Perangkat  TIK  
+Kebakaran  fisik  di  dalam  ruang  server.  Ruang  server  Gedung  A  belum  dilengkapi  detektor  asap  dini  ( smoke  detector  /  VESDA)  maupun  sistem  pemadam  gas  bersih  otomatis  ( FM-200  /  Novec  1230 ),  melainkan  hanya  mengandalkan  tabung  APAR  manual  dan  berada  di  lantai  dasar  tanpa  akses  pintu  darurat  khusus.  
+Api  yang  muncul  akibat  korsleting  arus  pendek  di  luar  jam  kerja  tidak  dapat  terdeteksi  sejak  dini  maupun  dipadamkan  secara  otomatis,  sehingga  berisiko  menghanguskan  seluruh  13  server  dan  perangkat  NAS.  
+3  5  15  
+R08  Sistem  Jaringan  
+Kegagalan  serentak  jalur  
+Apabila  kedua  jalur  fiber  
+3  4  12
+
+--- PAGE 55 ---
+Data  (Fiber  Optik  Telkom  &  Starlink)  
+utama  ISP  dan  keterbatasan  kapasitas  bandwidth  failover  Starlink.  Jaringan  dinilai  sebagai  komponen  paling  kritis  karena  memutus  seluruh  akses  civitas  seketika.  Walaupun  telah  tersedia  dual-route  fiber  optik  dari  satu  vendor  ISP  (PT  Telkom  melalui  jalur  Kilo  13  &  Kilo  15),  teknisi  SRE  standby  (respon   ± 1jam),  dan  failover  otomatis  ke  Starlink  saat  ISP  utama  down ,  kapasitas  satelit  Starlink  sangat  terbatas  dan  hanya  mampu  menangani  komunikasi  dasar  (seperti  WhatsApp).  
+optik  Telkom  mengalami  gangguan  bersamaan,  koneksi  cadangan  Starlink  tidak  sanggup  menopang  trafik  akses  ke  Gerbang  ITK,  LMS,  dan  SIAKAD,  sehingga  layanan  sistem  informasi  tetap  tidak  dapat  diakses  pengguna.  
+R09  Server  On-Premise  &  Sistem  Basis  Data  
+Kegagalan  perangkat  keras  ( hardware  failure )  dan  kompleksitas  multi-basis  data.  Risiko  
+Seluruh  aplikasi  yang  bergantung  pada  basis  data  (LMS,  SIAKAD,  SIMKUR,  Helpdesk)  
+3  4  12
+
+--- PAGE 56 ---
+kerusakan  komponen  fisik  server  karena  beban  kerja  berkelanjutan  serta  banyaknya  jenis  database  berbeda  yang  dikelola  di  atas  server  on-premise .  
+berhenti  beroperasi  hingga  perbaikan  perangkat  atau  proses  restore  data  selesai  dilakukan.  
+R10  Dokumentasi  Tata  Kelola  &  Pemeliharaan  Fasilitas  
+Ketiadaan  catatan/log  pemeliharaan  rutin  dan  metrik  baseline  SLA.  Pemeriksaan  pemeliharaan  perangkat  harian/bulanan  hanya  dilakukan  secara  visual  tanpa  pencatatan  dokumen  log  resmi,  keberadaan  dokumen  As-Built  Drawing  belum  terkonfirmasi,  dan  pengukuran  uptime  SLA  baru  dimulai  sebagai  penetapan  baseline .  
+Gejala  penurunan  performa  komponen  (seperti  kesehatan  baterai  UPS,  fluktuasi  suhu,  atau  kapasitas  storage )  tidak  terlacak  secara  historis,  sehingga  meningkatkan  potensi  kegagalan  perangkat  secara  mendadak.  
+4  3  12  
+R11  Keamanan  Akses  Fisik  Ruang  Server  (A101B)  
+Akses  fisik  tanpa  izin  atau  kesalahan  manusia  ( human  error )  di  ruang  
+Tidak  adanya  rekam  jejak  log  akses  pintu  digital  secara  otomatis  serta  
+2  4  8
+
+--- PAGE 57 ---
+server.  Pintu  Ruang  A101B  masih  menggunakan  pintu  biasa  (belum  menggunakan  kontrol  akses  biometrik/kartu  pintar),  meskipun  akses  masuk  harus  melewati  Ruang  A101A  yang  dijaga  staf  UPA  TIK  dan  dipantau  2  unit  CCTV  24  jam.  
+potensi  gangguan  fisik  apabila  pengawasan  manual  lengah.  
+R12  Gedung  A  &  Infrastruktur  Fisik  Kampus  
+Bencana  alam  (gempa  bumi,  banjir,  atau  sambaran  petir).  Gedung  A  telah  dirancang  tahan  banjir  dan  dilengkapi  penangkal  petir,  namun  mekanisme  switching/failover  server  otomatis  untuk  mengantisipasi  dampak  gempa  bumi  belum  diimplementasikan.  
+Gangguan  fisik  berskala  besar  pada  struktur  gedung  atau  fasilitas  utilitas  kampus  yang  menghentikan  operasional  pusat  data.  
+1  5  5  
+ 
+3.3.3.  Penentuan  Tingkat  dan  Prioritas  Risiko  
+Berdasarkan  hasil  perhitungan  skor  risiko  pada  tabel  3.x,  dilakukan  pemeringkatan  dari  nilai  risiko  tertinggi  hingga  terendah  untuk  menetapkan  urutan
+
+--- PAGE 58 ---
+prioritas  penangan  risiko  pada  Pusat  Data  UPA  TIK  ITK.  Berikut  urutan  prioritas  risiko:  Tabel  3.x  Penentuan  Tingkat  dan  Urutan  Prioritas  Risiko  
+Prioritas  Kode  Risiko  
+Peristiwa  Skor  Risiko  
+Tingkat  Risiko  
+1  R01  Pemadaman  listrik  PLN  berkepanjangan  saat  weekend  disertai  kegagalan  UPS  dan  genset  Gedung  A  yang  belum  otomatis  
+20  Kritis  ( Critical )  
+2  R02  Kehilangan  data  permanen  akibat  seluruh  backup  masih  berada  di  NAS  internal  tanpa  backup  eksternal  ( off-site )/DRC  
+20  Kritis  ( Critical )  
+3  R03  Kegagalan  pendinginan  (AC  Split  biasa  tanpa  kontrol  RH  otomatis)  dan  kepadatan  tray  kabel  mencapai  90%–95%  
+16  Kritis  ( Critical )   
+4  R04  Keterlambatan  respons  insiden  di  luar  jam  kerja  (jam  kerja  PNS),  keterbatasan  SDM,  dan  belum  adanya  pelatihan/dokumen  DRP  teruji  
+16  Kritis  ( Critical )  
+5  R05  Lonjakan  beban  akses  ekstrem  ( overload  kapasitas  server)  saat  periode  akademik  FRS/KRS  dan  input  nilai  
+16  Kritis  ( Critical )  
+6  R06  Serangan  siber  ( ransomware ,  data  breach ,  atau  defacement  situs  web)  dan  belum  adanya  tim  security  khusus  
+16  Kritis  ( Critical )  
+7  R07  Kebakaran  ruang  server  akibat  ketiadaan  smoke  detector  (VESDA)  dan  pemadam  gas  bersih  otomatis  (hanya  APAR  manual)  
+15  Tinggi  ( High )  
+8  R08  Kegagalan  serentak  jalur  fiber  12  Tinggi
+
+--- PAGE 59 ---
+optik  utama  dan  keterbatasan  kapasitas  bandwidth  cadangan  Starlink  (hanya  cukup  untuk  komunikasi  dasar)  
+( High )  
+9  R09  Kegagalan  perangkat  keras  ( hardware  failure )  server  on-premise  dan  kompleksitas  pengelolaan  multi-basis  data  
+12  Tinggi  ( High )   
+10  R10  Ketiadaan  dokumen  catatan/log  pemeliharaan  rutin  (harian/bulanan)  dan  belum  ditetapkannya  angka  target  uptime  SLA  
+12  Tinggi  ( High )  
+11  R11  Keamanan  akses  fisik  Ruang  A101B  yang  masih  menggunakan  pintu  konvensional  (belum  biometrik)  
+8  Sedang  ( Medium )  
+12  R12  Bencana  alam  (gempa  bumi)  di  mana  mekanisme  switching/failover  server  antar-lokasi  belum  terimplementasi  
+5  Sedang  ( Medium )  
+Berdasarkan  Tabel  3.x,  terdapat  6  risiko  kategori  Kritis  ( R01,  R02,  R03,  R04,  R05,  R06 )  dan  4  risiko  kategori  Tinggi  ( R07,  R08,  R09,  R10 )  yang  menjadi  fokus  utama  dalam  penyusunan  strategi  mitigasi  serta  prosedur  tanggap  darurat  pada  dokumen  DRP  UPA  TIK  ITK.  
+3.3.4.  Matriks  Penilaian  Risiko  
+Pemetaan  visual  antara  tingkat  Kemungkinan  ( Likelihood )  dan  tingkat  Dampak  ( Impact )  untuk  ke-12  risiko  Pusat  Data  UPA  TIK  ITK  disajikan  dalam  Matriks  Penilaian  Risiko  5  x  5  pada  tabel  berikut:
+
+--- PAGE 60 ---
+Gambar  3.x  Matriks  Penilaian  Risiko  ( Risk  Assessment  MatriX )  Pusat  Data  UPA  TIK  ITK  Berdasarkan  pemetaan  pada  Gambar  3.x,  terlihat  bahwa  profil  risiko  Pusat  Data  Gedung  A  UPA  TIK  ITK  terkonsentrasi  pada  aspek  ketiadaan  redundansi  eksternal  dan  kesiapan  operasional  di  luar  jam  kerja.  Risiko  R01  (kelistrikan  dan  genset  manual  saat  weekend )  serta  R02  ( backup  NAS  yang  masih  bersifat  internal  tanpa  DRC  eksternal)  menempati  skor  tertinggi  ( 20  -  Kritis ),  disusul  oleh  risiko  R03  (tata  udara  AC  Split  dan  kepadatan  tray  kabel  90%–95%),  R04  (jam  kerja  PNS,  keterbatasan  SDM,  dan  belum  adanya  pelatihan  DRP),  R05  ( overload  saat  periode  akademik),  serta  R06  (ancaman  keamanan  siber)  dengan  skor  16  (Kritis) .  Seluruh  temuan  pada  matriks  ini  menjadi  acuan  langsung  bagi  perumusan  strategi  mitigasi  pada  Subbab  3.4  serta  perancangan  prosedur  pemulihan  pada  dokumen  Disaster  Recovery  Plan  (DRP).  
+3.4.  Strategi  Mitigasi  dan  Pengamanan  Risiko
+
+--- PAGE 61 ---
+Berdasarkan  hasil  analisis  pemeringkatan  risiko  pada  Sub-bab  3.3  (khususnya  Sub-bab  3.3.2  dan  3.3.3),  teridentifikasi  bahwa  Pusat  Data  Gedung  A  UPA  TIK  ITK  memiliki  enam  risiko  berkategori  Kritis  (R01,  R02,  R03,  R04,  R05,  R06) ,  empat  risiko  berkategori  Tinggi  (R07,  R08,  R09,  R10) ,  dan  dua  risiko  berkategori  Sedang  (R11,  R12) .  Tingginya  tingkat  risiko  ini  dipicu  oleh  akumulasi  kerentanan  pada  fasilitas  fisik  penunjang  ( single  point  of  failure  pada  kelistrikan  dan  pendinginan),  keterbatasan  personel  teknis  operasional  di  luar  jam  kerja  reguler,  ketiadaan  fasilitas  Disaster  Recovery  Center  (DRC)  eksternal,  ketergantungan  transmisi  pada  satu  penyedia  jaringan,  serta  ketiadaan  dokumen  formal  tata  kelola  kontinuitas  layanan  yang  telah  tervalidasi  melalui  pengujian  berkala.  Kondisi  ini  menuntut  perumusan  strategi  mitigasi  risiko  yang  komprehensif,  tidak  hanya  berfokus  pada  penanganan  insidental  saat  gangguan  telah  terjadi  ( reaktif ),  melainkan  mencakup  penguatan  ketahanan  menyeluruh  secara  terencana  ( proaktif ).  
+Mengacu  pada  pedoman  standar  NIST  SP  800-34  Revision  1  ( Contingency  Planning  Guide  for  Federal  Information  Systems )  dan  prinsip  manajemen  risiko  SNI  8799  (serta  kerangka  kerja  manajemen  risiko  ISO  31000:2018 ),  perancangan  strategi  penanganan  risiko  pusat  data  diimplementasikan  melalui  pendekatan  pertahanan  berlapis  ( defense-in-depth ).  Strategi  ini  dibagi  ke  dalam  dua  pilar  utama  yang  saling  melengkapi:  
+1.  Pengamanan  Preventif  ( Preventive  Controls ) :  Berfokus  pada  upaya  proaktif  guna  mengeliminasi  kerentanan  internal,  memperkuat  keandalan  infrastruktur  fisik/MEP,  serta  meminimalkan  kemungkinan  terjadinya  kegagalan  sistem  ( reducing  likelihood ).  2.  Strategi  Pemulihan  dan  Keberlangsungan  ( Corrective  and  Recovery  Controls ) :  Berfokus  pada  perancangan  mekanisme  tanggap  darurat  yang  cepat,  tangguh,  dan  teruji  guna  membatasi  eskalasi  dampak  kerugian  ( reducing  impact )  serta  mengembalikan  layanan  kritis  kampus  ke  kondisi  normal  dalam  batas  toleransi  waktu  yang  telah  ditetapkan  ( Recovery  Time
+
+--- PAGE 62 ---
+Objective  dan  Recovery  Point  Objective )  melalui  dokumen  Disaster  Recovery  Plan  (DRP).  
+3.4.1.  Strategi  Pengamanan  Infrastruktur  mekanikal,  elektrikal,  dan  tata  ruang  fisik  ( Mechanical,  Electrical,  and  Plumbing  /  MEP)  merupakan  fondasi  utama  penentu  tingkat  ketersediaan  ( availability )  suatu  fasilitas  pusat  data.  Mengacu  pada  hasil  evaluasi  berbasis  standar  SNI  8799-1:2023,  kondisi  eksisting  fasilitas  Pusat  Data  Gedung  A  ITK  saat  ini  masih  berada  pada  level  Strata  1  (Basic,  Non-Redundant),  di  mana  seluruh  peralatan  server  bergantung  pada  jalur  distribusi  daya  tunggal,  pendinginan  AC  split  rumahan,  dan  ketiadaan  sistem  pemadam  api  otomatis.  Oleh  karena  itu,  pengamanan  preventif  difokuskan  pada  penguatan  aspek  MEP  secara  bertahap  menuju  kesesuaian  parameter  Strata  2  (Redundant  Components)  guna  memitigasi  risiko  kelistrikan  dan  kegagalan  genset  (R01),  kegagalan  termal  dan  kepadatan  tray  kabel  (R03),  bahaya  kebakaran  fisik  ruang  server  (R07),  serta  keamanan  akses  fisik  pintu  server  (R11).  
+Langkah-langkah  strategis  pengamanan  preventif  dijabarkan  sebagai  berikut:  
+1.  Penguatan  Pasokan  Kelistrikan  Menuju  Strata  2  SNI  8799  :  
+●  Pengadaan  Panel  ATS  Ganda  Mandiri :  Pemadaman  listrik  PLN  merupakan  ancaman  dengan  frekuensi  tertinggi  di  kawasan  Balikpapan  Utara.  Sebagai  langkah  pencegahan  terhadap  hard  shutdown  pada  13  server  enterprise,  direkomendasikan  pengadaan  panel  Automatic  Transfer  Switch  (ATS)  ganda  mandiri  khusus  untuk  ruang  server  Gedung  A.  Keberadaan  ATS  mandiri  memungkinkan  pengalihan  suplai  daya  dari  PLN  ke  sumber  cadangan  secara  instan  tanpa  jeda  transmisi  ( seamless  transfer ),  sehingga  meminimalkan  ketergantungan  manual  terhadap  petugas
+
+--- PAGE 63 ---
+Bagian  Sarpras  ITK  terutama  saat  terjadi  pemadaman  di  akhir  pekan  atau  luar  jam  kerja  reguler.  ●  Sistem  Pemantauan  Daya  IoT  Real-Time :  Pemasangan  sistem  pemantauan  daya  listrik  digital  berbasis  IoT  yang  terhubung  secara  otomatis  ke  saluran  pesan  singkat  (bot  Telegram/WhatsApp)  seluruh  anggota  tim  teknis  UPA  TIK.  Sistem  ini  berfungsi  sebagai  instrumen  peringatan  dini  ( early  warning  system )  yang  mengabarkan  status  pemadaman  PLN  serta  sisa  estimasi  kapasitas  baterai  UPS  secara  real-time .  
+2.  Penguatan  Tata  Udara,  Pengendalian  Termal,  dan  Sirkulasi  Udara  :  
+●  Penyekatan  Lorong  Dingin  ( Cold  Aisle  Containment ) :  Beban  termal  kumulatif  dari  13  unit  peladen  komputasi  yang  beroperasi  terus-menerus  di  dalam  ruangan  berdimensi  ±50  m²  menghasilkan  panas  tinggi  yang  tidak  mampu  distabilkan  secara  presisi  oleh  AC  split  domestik  biasa.  Menerapkan  penataan  koridor  lorong  dingin  ( cold  aisle  containment )  sederhana  menggunakan  tirai  termal  PVC  transparan  untuk  mengisolasi  pasokan  udara  dingin  ke  bagian  depan  rak  server  ( front  intake ),  sehingga  mencegah  percampuran  udara  panas  ( thermal  mixing )  dan  menekan  suhu  prosesor  server.  ●  Pengadaan  Bertahap  Precision  Air  Conditioning  (PAC) :  Menjadwalkan  pengadaan  unit  Precision  Air  Conditioning  (PAC)  secara  bertahap  yang  mampu  mengontrol  suhu  ruang  secara  presisi  (20 ∘ C ±2  dan  kelembaban  relatif  (40%−60% R )  sesuai  parameter  standar  ASHRAE  TC  9.9  dan  SNI  8799-1  guna  mencegah  kondensasi  air  maupun  lonjakan  listrik  statis.  ●  Manajemen  dan  Perapian  Tray  Kabel  ( Cable  Restructuring ) :  Melakukan  perapian  dan  penataan  ulang  jalur  pengkabelan  bawah  lantai  ( raised  floor )  serta  rak  server  untuk  menurunkan  densitas  volume  kabel  dari  kondisi  eksisting  90%–95%  menuju  batas
+
+--- PAGE 64 ---
+maksimal  standar  industri   ≤40%,  guna  melancarkan  distribusi  aliran  udara  dingin  dari  bawah  lantai.  
+3.  Peningkatan  Proteksi  Kebakaran  dan  Keamanan  Akses  Fisik  :  
+●  Penggantian  Tabung  APAR  Bersih  ( Clean  Agent  Gas ) :  Tabung  APAR  manual  berbahan  serbuk  kimia  kering  ( dry  chemical  powder )  yang  tersedia  saat  ini  berpotensi  merusak  sirkuit  elektronik  server  saat  disemprotkan.  Direkomendasikan  penggantian  bertahap  menuju  tabung  APAR  portabel  berbahan  gas  pemadam  ramah  elektronik  ( Clean  Agent  Novec  1230  atau  FM-200)  yang  tidak  meninggalkan  residu  korosif.  ●  Instalasi  Detektor  Asap  Dini  Presisi  Tinggi  (VESDA) :  Pemasangan  sensor  pendeteksi  asap  presisi  tinggi  ( optical  smoke  detector  /  Very  Early  Smoke  Detection  Apparatus )  yang  terintegrasi  dengan  sirine  lokal  dan  notifikasi  pesan  ke  ponsel  personel  UPA  TIK  agar  penanganan  dapat  dilakukan  pada  tahap  awal  ( incipient  fire ).  ●  Penguatan  Keamanan  Akses  Fisik  Biometrik  /  RFID :  Mengganti  kunci  pintu  manual  konvensional  Ruang  Server  A101B  menggunakan  mekanisme  kunci  pintar  elektronik  ( smart  lock )  berbasis  kartu  akses  RFID  terdaftar  atau  pemindai  biometrik  ( fingerprint ),  yang  secara  otomatis  merekam  histori  log  akses  personel  secara  digital  ( audit  trail )  guna  mencegah  akses  tanpa  otorisasi  dan  kelalaian  operasional  manusia.  
+3.4.2.  Strategi  Pemulihan  dan  Keberlangsungan  Operasional  Pengamanan  fisik  dan  kontrol  preventif  MEP  merupakan  benteng  pertahanan  lini  pertama,  namun  tidak  dapat  memberikan  jaminan  mutlak  100%  terhadap  potensi  disrupsi  berskala  katastropik—seperti  kebakaran  gedung,  kerusakan  infrastruktur  regional,  putusnya  dua  rute  serat  optik  Telkom  secara  bersamaan,  maupun  serangan  siber  tingkat  tinggi.  Oleh
+
+--- PAGE 65 ---
+sebab  itu,  UPA  TIK  ITK  membutuhkan  pilar  kedua  berupa  strategi  pemulihan  dan  kelangsungan  operasional  ( recovery  and  business  continuity  strategy ).  Strategi  ini  secara  spesifik  dirancang  untuk  mengatasi  kerentanan  ketiadaan  dokumen  DRP  formal  (T-09)  dan  keterbatasan  jumlah  sumber  daya  manusia  teknis  (T-08),  sehingga  proses  pemulihan  dapat  dieksekusi  secara  terkoordinasi  dan  terukur.  
+Rincian  strategi  pemulihan  dan  keberlangsungan  operasional  dijabarkan  sebagai  berikut:  
+1)  Penerapan  Kebijakan  Pencadangan  Data  3-2-1  dan  Replikasi  Eksternal :  a)  Seluruh  data  transaksi  akademik,  nilai  mahasiswa,  dan  akun  civitas  akademika  wajib  dilindungi  menggunakan  arsitektur  pencadangan  berstandar  industri  Aturan  3-2-1 :  i)  3  Salinan  Data :  Menyimpan  minimal  satu  data  produksi  aktif  dan  dua  salinan  cadangan  ( backup  copies ).  ii)  2  Media  Berbeda :  Menyimpan  data  cadangan  pada  dua  tipe  media  fisik  yang  terpisah  (media  penyimpanan  array  disk  server  lokal  dan  media  penyimpanan  Network  Attached  Storage  /  NAS  internal  UPA  TIK).  iii)  1  Salinan  di  Luar  Lokasi  ( 1  Off-Site  Backup ) :  Mengatasi  ketiadaan  fasilitas  Disaster  Recovery  Center  (DRC)  fisik  terpisah  saat  ini  dengan  mengirimkan  salinan  snapshot  basis  data  terenkripsi  secara  otomatis  ke  fasilitas  off-site  di  luar  Gedung  A.  Hal  ini  diwujudkan  melalui  replikasi  data  ke  server  mitra  atau  persiapan  integrasi  sinkronisasi  komputasi  awan  menuju  Pusat  Data  Nasional  (PDN)  Kementerian  Komunikasi  dan  Digital  RI
+
+--- PAGE 66 ---
+sebagaimana  diamanatkan  dalam  Perpres  No.  82  Tahun  2023 .  Skema  ini  menjamin  bahwa  apabila  terjadi  kehancuran  fisik  total  pada  Gedung  A,  seluruh  data  akademik  tetap  aman  dan  dapat  dipulihkan  ( recoverable ).  2)  Formalisasi  Struktur  Komando  Darurat  (DRP  Team)  dan  Penyusunan  Runbook  Teknis :  a)  Menerbitkan  Surat  Keputusan  (SK)  Tim  Tanggap  Darurat  Bencana  DRP  yang  disahkan  oleh  pimpinan  institut  guna  memberikan  wewenang  hukum  yang  jelas  dalam  situasi  krisis.  Struktur  komando  membagi  tugas  ke  dalam  empat  peran  spesifik:  i)  Incident  Commander  (Kepala  UPA  TIK):  Bertanggung  jawab  atas  deklarasi  status  bencana,  koordinasi  lintas  pimpinan  kampus,  dan  otorisasi  anggaran  darurat.  ii)  Infrastructure  &  Network  Lead  (Staf  Jaringan  &  SRE  Telkom):  Bertanggung  jawab  atas  stabilisasi  kelistrikan  darurat,  perutean  jalur  transmisi  ( network  failover ),  dan  koneksi  internet  cadangan.  iii)  System  &  Database  Recovery  Lead  (Tim  Programmer  &  DBA):  Bertanggung  jawab  atas  pemulihan  sistem  operasi  peladen,  restorasi  file  basis  data  dari  cadangan  NAS/cloud,  serta  verifikasi  integritas  data  transaksi.  iv)  Helpdesk  &  User  Communications  Lead  (Tim  Helpdesk):  Bertanggung  jawab  atas  diseminasi  informasi  resmi  status  layanan  kepada  civitas  akademika  serta  pengelolaan  kanal  aduan  darurat.  b)  Menyusun  dokumen  Instruksi  Kerja  Pemulihan  ( Disaster  Recovery  Runbook )  teknis  langkah  demi  langkah
+
+--- PAGE 67 ---
+( step-by-step )  untuk  setiap  aplikasi  kritis.  Dokumen  Runbook  ini  memuat  panduan  rinci  konfigurasi  failover  IP,  urutan  penyalaan  server  ( booting  sequence ),  skrip  pemulihan  database,  hingga  daftar  kontak  darurat  pihak  eksternal  (PLN,  Telkom,  vendor  UPS,  dan  tim  pemadam  kebakaran).  Dokumen  ini  bertujuan  menghilangkan  ketergantungan  operasional  pada  individu  staf  tertentu,  sehingga  pemulihan  dapat  dijalankan  oleh  staf  teknis  mana  pun  yang  sedang  bertugas.  3)  Penyelenggaraan  Simulasi  Pengujian  DRP  Berkala  (Drill  &  Testing) :  a)  Dokumen  DRP  yang  telah  disusun  wajib  diuji  kelayakannya  secara  periodik  agar  tidak  menjadi  dokumen  administratif  pasif.  Melakukan  uji  coba  restorasi  berkala  terhadap  file  cadangan  NAS  ke  lingkungan  server  pengujian  ( staging/sandbox  environment )  minimal  satu  kali  per  semester  (atau  setiap  3  bulan  sekali)  untuk  memastikan  berkas  cadangan  valid,  tidak  korup,  serta  dapat  dipulihkan  dalam  batas  Recovery  Time  Objective  (RTO)  dan  Recovery  Point  Objective  (RPO)  yang  telah  ditetapkan.   b)  Melaksanakan  simulasi  uji  skenario  pemulihan  bencana  berbasis  simulasi  meja  ( tabletop  exercise )  minimal  1  (satu)  kali  setiap  tahun  sebelum  masa-masa  kritis  kalender  akademik  (seperti  menjelang  pekan  pengisian  FRS/KRS  atau  input  nilai  akhir),  guna  melatih  kecepatan  respons,  pengaktifan  rantai  komunikasi  darurat  ( call  tree ),  dan  kesiapsiagaan  seluruh  anggota  tim  DRP.   4)   Penguatan  Keamanan  Siber,  Manajemen  Beban,  dan  Pemeliharaan  Proaktif:  a)  Hardening  Web  Application  Firewall  (WAF)  &  Segmentasi  VLAN :  Melindungi  seluruh  subdomain  situs
+
+--- PAGE 68 ---
+web  institusi  dari  ancaman  injeksi  kode  berbahaya,  peretasan  situs  judi  daring  ( judol ),  dan  kebocoran  data  melalui  WAF  terpusat  serta  isolasi  zona  jaringan  (VLAN)  antara  server  publik  dan  basis  data  inti,  didukung  koordinasi  penanganan  insiden  darurat  bersama  CSIRT  BSSN.  b)  Mekanisme  Batching  Access  Schedule  &  Load  Balancing  :  Mengantisipasi  lonjakan  beban  akses  ekstrem  saat  masa  FRS/KRS  dan  penginputan  nilai  dengan  menerapkan  penjadwalan  akses  per  angkatan/program  studi  secara  bertahap  serta  penambahan  lapisan  penyeimbang  beban  ( load  balancer )  pada  klaster  server  aplikasi  web.  c)  Kebijakan  Bandwidth  QoS  Manajemen  pada  Failover  Starlink  :  Menerapkan  aturan  alokasi  lebar  pita  ( Quality  of  Service  /  QoS)  otomatis  pada  link  satelit  Starlink  saat  kedua  jalur  FO  Telkom  terputus  bersamaan,  dengan  memprioritaskan  paket  data  transaksi  akademik  esensial  dan  memblokir  sementara  lalu  lintas  non-kritis  (streaming  video  dan  hiburan).  d)  Standarisasi  Klaster  Virtualisasi  High  Availability  (HA)  (Mitigasi  R09) :  Mengonfigurasi  klaster  virtualisasi  dengan  kemampuan  automated  failover  antar-host  fisik  peladen  untuk  mengantisipasi  kerusakan  perangkat  keras  server  individual  secara  mendadak,  disertai  harmonisasi  berkala  mesin  basis  data  (MySQL,  MSSQL,  MariaDB).  e)  Digital  Maintenance  Checklist  &  Logbook  Berkala  :  Menegakkan  formulir  pencatatan  pemeliharaan  preventif  digital  harian  dan  mingguan  untuk  memantau  indikator  kesehatan  baterai  UPS,  fluktuasi  pendingin,  dan  sisa  kapasitas  penyimpanan,  sekaligus  menetapkan  target  metrik  baseline  uptime  SLA  ketersediaan  layanan  ≥99%.
+
+--- PAGE 69 ---
+3.4.3.  Rekomendasi  Penanganan  Risiko  Prioritas  Pengalokasian  anggaran,  pengadaan  perangkat  fisik,  serta  penyesuaian  tata  kelola  di  lingkungan  perguruan  tinggi  negeri  memiliki  batasan  waktu  dan  prosedur  administratif  tersendiri.  Oleh  karena  itu,  seluruh  strategi  mitigasi  yang  telah  dirumuskan  ditransformasikan  ke  dalam  peta  jalan  perbaikan  ( improvement  roadmap )  bertahap  berbasis  skala  prioritas  risiko.  Peta  jalan  ini  membagi  rencana  aksi  ke  dalam  tiga  horizon  implementasi:  
+1.  Jangka  Pendek  (1  –  3  Bulan) :  Berfokus  pada  perbaikan  tata  kelola  non-biaya  atau  berbiaya  rendah  ( low-cost  high-impact ),  seperti  pengesahan  dokumen  DRP,  pembentukan  tim  tanggap  darurat,  dan  pengujian  simulasi  tabletop  exercise .  2.  Jangka  Menengah  (3  –  6  Bulan) :  Berfokus  pada  penguatan  fasilitas  fisik  dan  utilitas  MEP  yang  memerlukan  pengadaan  barang,  seperti  pemasangan  panel  ATS  mandiri,  sensor  lingkungan  IoT,  penataan  cold  aisle ,  dan  APAR  gas  bersih.  3.  Jangka  Panjang  (6  –  12  Bulan) :  Berfokus  pada  peremajaan  arsitektural  berskala  besar  menuju  pencapaian  standar  Strata  2/3  SNI  8799,  pengadaan  pendingin  presisi  (PAC),  serta  pembentukan  fasilitas  Disaster  Recovery  Center  (DRC)  atau  integrasi  komputasi  awan  Pusat  Data  Nasional  (PDN).  
+Matriks  rencana  aksi  dan  rekomendasi  penanganan  risiko  disajikan  secara  komprehensif  pada  Tabel  3.14  berikut:  
+Tabel  3.14  Matriks  Rencana  Aksi  dan  Rekomendasi  Perbaikan  Berdasarkan  Standar  SNI  8799  &  NIST  SP  800-34
+
+--- PAGE 70 ---
+No  Ruang  Lingkup   
+Rekomendasi  Tindakan  Teknis  &  Tata  Kelola  
+Target  Waktu  Implementasi  
+Standar  Acuan  Penanggung  Jawab  
+1  Tata  Kelola  DRP  
+Pengesahan  Dokumen  DRP  resmi,  penerbitan  SK  Tim  Tanggap  Darurat,  penyusunan  Runbook  pemulihan,  dan  pelaksanaan  simulasi  Tabletop  Exercise  perdana.  
+Jangka  Pendek  (1–3  Bulan)  
+NIST  SP  800-34  Rev.  1  &  SNI  8799-2  
+Kepala  UPA  TIK  &  Tim  DRP  
+2  Pencadangan  Data  
+Konfigurasi  replikasi  pencadangan  off-site  otomatis  terenkripsi  harian  untuk  basis  data  MySQL/MSSQL  ke  media  penyimpanan  di  luar  Gedung  A.  
+Jangka  Pendek  (1–3  Bulan)  
+NIST  SP  800-34  Rev.  1  (Klausul  3.4)  
+Tim  Programmer  &  DBA  
+3  Kelistrikan  &  Daya  
+Integrasi  panel  ATS  ganda  mandiri  pada  ruang  server  Gedung  A,  instalasi  sensor  monitoring  daya  IoT,  dan  penyusunan  
+Jangka  Menengah  (3–6  Bulan)  
+SNI  8799-1  (Kelistrikan  Strata  2)  
+Tim  Jaringan  &  Bagian  Sarpras
+
+--- PAGE 71 ---
+SOP  koordinasi  bahan  bakar  genset  Sarpras.  
+4  Tata  Udara  &  Panas  
+Penataan  lorong  dingin  ( cold  aisle  containment )  dengan  tirai  termal  PVC  serta  pemasangan  sensor  pemantau  suhu  dan  kelembaban  udara  berbasis  IoT.  
+Jangka  Menengah  (3–6  Bulan)  
+SNI  8799-1  (Tata  Udara  Strata  2)  
+Tim  Jaringan  &  Teknisi  UPA  
+5  Proteksi  Kebakaran  
+Penggantian  APAR  kimia  serbuk  kering  dengan  APAR  gas  bersih  ( Clean  Agent )  ramah  elektronik  dan  pemasangan  sensor  asap  terintegrasi  sirine  alarm.  
+Jangka  Menengah  (3–6  Bulan)  
+SNI  8799-1  (Proteksi  Kebakaran)  
+Kepala  UPA  TIK  &  K3  Kampus  
+6  Arsitektur  Pemulihan  
+Pengadaan  unit  Precision  Air  Conditioning  (PAC)  secara  bertahap  serta  replikasi  sistem  komputasi  terdistribusi  ke  Pusat  Data  Nasional  (PDN)  atau  DRC  eksternal.  
+Jangka  Panjang  (6–12  Bulan)  
+NIST  SP  800-34  &  SNI  8799-1  
+Rektorat  &  Kepala  UPA  TIK
+
+--- PAGE 72 ---
+Melalui  penerapan  rencana  aksi  bertahap  tersebut,  Pusat  Data  Gedung  A  UPA  TIK  ITK  diharapkan  dapat  bertransformasi  secara  bertahap  dari  klasifikasi  fasilitas  dasar  (Strata  1)  menuju  fasilitas  pusat  data  yang  memiliki  ketahanan  tinggi  ( high  resilience )  dan  redundansi  komponen  memadai  (Strata  2).  Kesiapan  ini  tidak  hanya  meminimalkan  potensi  kerugian  akibat  disrupsi  layanan  akademik  harian,  tetapi  juga  memberikan  jaminan  kepatuhan  regulasi  terhadap  amanat  Peraturan  Pemerintah  No.  17  Tahun  2019  dan  Perpres  No.  82  Tahun  2023 ,  sekaligus  memperkokoh  kesiapan  Institut  Teknologi  Kalimantan  sebagai  pusat  keunggulan  teknologi  pendukung  pembangunan  Ibu  Kota  Nusantara.
+
+--- PAGE 73 ---
+BAB  IV  ANALISIS  DAMPAK  BISNIS  4.1.  Identifikasi  Layanan  &  Proses  Bisnis  Kritikal  Organisasi  Identifikasi  layanan  dan  proses  bisnis  kritikal  merupakan  tahapan  awal  yang  krusial  dalam  pelaksanaan  Business  Impact  Analysis  (BIA)  sebelum  dilakukan  penilaian  dampak  gangguan  dan  penetapan  metrik  waktu  pemulihan.  Mengacu  pada  kerangka  kerja  NIST  SP  800-34  Revisi  1  ( Contingency  Planning  Guide  for  Federal  Information  Systems ),  ISO/TS  22317:2021  ( Guidelines  for  Business  Impact  Analysis ),  serta  standar  pengelolaan  pusat  data  SNI  8799-2 ,  tahapan  ini  bertujuan  untuk  memetakan  fungsi  operasional  esensial  organisasi  serta  mengaitkan  ketergantungan  setiap  proses  bisnis  terhadap  aset  komputasi,  perangkat  jaringan,  basis  data,  dan  aplikasi  yang  beroperasi  di  dalam  Pusat  Data.  Melalui  pemetaan  yang  terstruktur,  organisasi  dapat  mengenali  layanan  mana  yang  menopang  aktivitas  utama  institusi  dan  membutuhkan  prioritas  perlindungan  tertinggi  ketika  terjadi  bencana  atau  kegagalan  sistem.  
+ Dampak  konteks  operasional  Institut  Teknologi  Kalimantan  (ITK),  seluruh  proses  bisnis  tridharma  perguruan  tinggi  yang  meliputi  pendidikan  dan  pengajaran,  penelitian,  serta  pengabdian  kepada  masyarakat  beserta  layanan  administrasi  kelembagaan  sangat  bergantung  pada  ketersediaan  ekosistem  teknologi  informasi  yang  dikelola  oleh  Unit  Penunjang  Akademik  Teknologi  Informasi  dan  Komunikasi  (UPA  TIK).  Seluruh  aplikasi  dan  layanan  digital  tersebut  dioperasikan  secara  mandiri  di  atas  infrastruktur  Pusat  Data  On-Premise  yang  berlokasi  di  Ruang  A101B  lantai  dasar  Gedung  A  Kampus  ITK  guna  melayani  lebih  dari  7.000  mahasiswa  aktif  serta  sekitar  400  dosen  dan  tenaga  kependidikan.  Oleh  karena  itu,  identifikasi  layanan  dan  proses  bisnis  kritikal  dilakukan  dengan  menganalisis  peran  dari  keempat  bidang  operasional  UPA  TIK,  memetakan  hubungan  ketergantungan  aset  infrastruktur  pada  Bab  III,  serta  mengklasifikasikan  tingkat  kekritisan  setiap  layanan  terhadap  kelangsungan  operasional  kampus.    4.1.1  Pemetaan  Proses  Bisnis  Utama  dan  Layanan  TIK  Pendukung
+
+--- PAGE 74 ---
+Berdasarkan  struktur  tata  kelola  operasionalnya,  UPA  TIK  ITK  menyelenggarakan  dukungan  layanan  teknologi  informasi  melalui  empat  bidang  utama,  yaitu  Bidang  Jaringan  dan  Infrastruktur  TI,  Bidang  Pengembangan  Sistem,  Bidang  Helpdesk,  serta  Bidang  Administrasi  Keuangan  dan  Pengadaan  TI.  Keempat  bidang  ini  berkolaborasi  dalam  menopang  lima  proses  bisnis  utama  di  lingkungan  ITK  yang  berkaitan  langsung  dengan  operasional  Pusat  Data  Gedung  A,  yaitu:  1.  Proses  Bisnis  Administrasi  Akademik  dan  Registrasi  Terpadu  Proses  bisnis  ini  mencakup  seluruh  siklus  administrasi  akademik  mahasiswa  dan  dosen  dari  awal  hingga  akhir  semester,  meliputi  autentikasi  akses  portal  tunggal  ( Single  Sign-On ),  pengisian  Formulir  Rencana  Studi  atau  Kartu  Rencana  Studi  (FRS/KRS),  pengelolaan  jadwal  perkuliahan,  pencatatan  presensi,  hingga  penginputan  nilai  akhir  mahasiswa  serta  pelaporan  data  akademik  ke  Pangkalan  Data  Pendidikan  Tinggi  (PDDikti).  Proses  ini  ditopang  secara  langsung  oleh  aplikasi  Gerbang  ITK ,  Sistem  Informasi  Akademik  (SIAKAD) ,  dan  SIMKUR  (Sistem  Informasi  Kurikulum  dan  Penilaian  Dosen)  yang  membaca  dan  menulis  data  secara  terus-menerus  ke  Sistem  Basis  Data  Terpusat .   2.  Proses  Bisnis  Pembelajaran  Daring  dan  Evaluasi  Perkuliahan  Proses  bisnis  ini  memfasilitasi  kegiatan  belajar-mengajar  digital  antara  dosen  dan  mahasiswa,  yang  mencakup  pendistribusian  materi  perkuliahan,  pengumpulan  tugas  terstruktur,  penyelenggaraan  kuis  atau  ujian  berbasis  komputer,  serta  forum  diskusi  akademik.  Aktivitas  ini  dijalankan  melalui  platform  Learning  Management
+
+--- PAGE 75 ---
+System  (LMS)  serta  didukung  oleh  SIMKUR  untuk  penyelarasan  kurikulum  dan  capaian  pembelajaran.   3.  Proses  Bisnis  Penyediaan  Konektivitas  Jaringan  dan  Infrastruktur  Komputasi  Proses  bisnis  ini  merupakan  fondasi  teknis  yang  memastikan  seluruh  aplikasi  internal  maupun  akses  internet  civitas  akademika  dapat  berjalan  tanpa  henti.  Operasional  ini  mencakup  pengelolaan  distribusi  trafik  jaringan  lokal  kampus  (LAN/WLAN),  pengelolaan  jalur  transmisi  internet  utama  dual-route  fiber  optik  PT  Telkom  Indonesia  (jalur  Kilo  13  dan  Kilo  15),  penyediaan  jalur  cadangan  satelit  Starlink ,  pengoperasian  13  unit  Server  On-Premise  Enterprise ,  serta  pelaksanaan  pencadangan  data  harian  otomatis  pada  Server  NAS .   4.  Proses  Bisnis  Layanan  Dukungan  Teknis  ( IT  Support ),  Penangan  Insiden,  dan  Komunikasi  Institusional  Proses  bisnis  ini  menangani  interaksi  pelayanan  teknis  langsung  kepada  pengguna  akhir  serta  koordinasi  pemeliharaan  sistem  internal.  Cakupannya  meliputi  penerimaan  tiket  kendala  teknis  civitas  akademika  (seperti  pemulihan  kata  sandi  akun  mahasiswa/dosen  dan  pelaporan  gangguan  jaringan)  melalui  sistem  Helpdesk  Terpadu  (helpdesk.itk.ac.id) ,  pengelolaan  komunikasi  surat  elektronik  resmi  melalui  Email  Institusional  (Webmail  ITK) ,  serta  pemantauan  kesehatan  infrastruktur  melalui  Dashboard  Monitoring  Internal .   5.  Proses  Bisnis  Layanan  Penunjang  Akademik,  Administrasi  Kelembagaan,  dan  Publikasi  Informasi
+
+--- PAGE 76 ---
+Proses  bisnis  ini  mendukung  kegiatan  administratif  dan  layanan  penunjang  spesifik  di  luar  transaksi  perkuliahan  inti  harian.  Cakupannya  meliputi  pengelolaan  administrasi  kepegawaian  dan  manajemen  internal  melalui  Sistem  Informasi  Manajemen  (SIM)  ITK ,  penyelenggaraan  uji  kemahiran  bahasa  Inggris  melalui  SIM  IAET ,  pengelolaan  katalog  dan  sirkulasi  bahan  pustaka  melalui  SIM  Perpustakaan ,  serta  penyebaran  informasi  akademik  publik  melalui  Website  Program  Studi .   Pemetaan  keterkaitan  antara  proses  bisnis  organisasi,  bidang  penanggung  jawab  di  UPA  TIK,  layanan  sistem  informasi  yang  menopang,  serta  kelompok  pengguna  layanan  disajikan  secara  terstruktur  pada  Tabel  4.1  berikut:  Tabel  4.1  Pemetaan  Proses  Bisnis  Utama  dan  Keterkaitan  Layanan  TIK  pada  UPA  TIK  ITK   
+Kode  Proses  
+Proses  Bisnis  Utama  Organisasi  
+Bidang  Penanggung  Jawab  
+Layanan  TIK  /  Sistem  Informasi  Pendukung  
+Pengguna  Utama  Layanan  
+Deskripsi  Fungsi  Operasional  
+PB-01  Administrasi  Akademik  &  Registrasi  Terpadu   
+Bidang  Pengembangan  Sistem  &  Bidang  Jaringan/Infrastruktur   
+Gerbang  ITK,  SIAKAD,  SIMKUR,  Sistem  Basis  Data   
+>7.000  Mahasiswa,  ±400  Dosen  &  Tendik,  Akademik   
+Mengelola  akses  portal  terpadu,  registrasi  FRS/KRS,  kurikulum,  jadwal  kuliah,  penilaian  dosen,  dan  input  nilai  semester.  
+PB-02  Pembelajaran  Daring  &  Evaluasi  
+Bidang  Pengembangan  Sistem   
+Learning  Management  System  (LMS),  
+>7.000  Mahasiswa  &  
+Memfasilitasi  perkuliahan
+
+--- PAGE 77 ---
+Akademik   SIMKUR   ±400  Dosen   
+daring,  unduh  materi  ajar,  pengumpulan  tugas,  serta  pelaksanaan  ujian/evaluasi  akademik.   
+PB-03  Konektivitas  Jaringan,  Komputasi  &  Pencadangan  Data   
+Bidang  Jaringan  dan  Infrastruktur  IT  (bersama  SRE  Telkom)   
+Jaringan  Kampus,  FO  Telkom  Dual-Route,  Starlink,  13  Server  On-Premise,  Server  NAS   
+Seluruh  Civitas  Akademika  &  Sistem  Internal   
+Menyediakan  konektivitas  jaringan  kampus,  daya  komputasi  13  server  fisik,  serta  pencadangan  otomatis  harian  pukul  02.00  WITA.   
+PB-04  Dukungan  Teknis  ( IT  Support ),  Pelaporan  Insiden  &  Komunikasi   
+Bidang  Helpdesk  &  Bidang  Jaringan/Infrastruktur   
+Helpdesk  (helpdesk.itk.ac.id),  Email  Institusional,  Dashboard  Monitoring  
+Mahasiswa,  Dosen,  Tendik,  &  Tim  Teknis  UPA  TIK   
+Menangani  tiket  permohonan  layanan  (reset  sandi/akun),  pelaporan  insiden  gangguan,  komunikasi  surel  resmi,  dan  pantauan  server.   
+PB-05  Layanan  Penunjang  Akademik,  Manajemen  &  
+Bidang  Pengembangan  Sistem  &  Bidang  Administra
+SIM  ITK,  SIM  IAET,  SIM  Perpustakaan,  Website  Program  Studi   
+Mahasiswa,  Dosen,  Tendik,  &  
+Mendukung  tata  kelola  administrasi  institusi,
+
+--- PAGE 78 ---
+Informasi  Publik   
+si/IT  Support   
+Masyarakat  Umum   
+pelaksanaan  tes  IAET,  layanan  perpustakaan  digital,  serta  publikasi  profil  prodi.   4.1.2.  Analisis  Ketergantungan  Layanan  dan  Siklus  Waktu  Operasional  Kritis   Dalam  operasional  pusat  data  on-premise ,  tingkat  kritikalitas  suatu  layanan  tidak  hanya  ditentukan  oleh  jumlah  pengguna  yang  mengaksesnya,  melainkan  juga  oleh  rantai  ketergantungan  infrastruktur  ( infrastructure  dependency  chain )  serta  waktu  terjadinya  beban  kerja  puncak  ( peak  operational  periods ).  Berdasarkan  hasil  inventarisasi  aset  dan  pemetaan  risiko  pada  Bab  III,  seluruh  layanan  aplikasi  UPA  TIK  ITK  memiliki  ketergantungan  berjenjang  terhadap  lapisan  infrastruktur  dasar  di  Ruang  Server  A101B  Gedung  A:  1.  Ketergantungan  Lapisan  Jaringan  dan  Transmisi  Data  (Komponen  Paling  Kritis)  Berdasarkan  hasil  wawancara  bersama  manajemen  UPA  TIK,  konektivitas  jaringan  dinilai  sebagai  komponen  dengan  tingkat  kekritisan  tertinggi  karena  kegagalan  pada  perangkat  jaringan  utama  ( core  switch /router)  atau  terputusnya  kedua  jalur  serat  optik  PT  Telkom  (Kilo  13  dan  Kilo  15)  akan  memutus  akses  seluruh  civitas  akademika  ke  semua  sistem  informasi  kampus  secara  seketika.  Meskipun  tersedia  koneksi  satelit  Starlink  sebagai  failover  darurat,  kapasitas  bandwidth  yang  dimiliki  hanya  sanggup  melayani  komunikasi  teks  esensial  dan  belum  mampu  menopang  beban  trafik  akses  ke  Gerbang  ITK,  SIAKAD,  maupun  LMS.
+
+--- PAGE 79 ---
+2.  Ketergantungan  Lapisan  Komputasi,  Basis  Data,  dan  Penyimpanan  Seluruh  aplikasi  layanan  dijalankan  di  atas  13  unit  server  on-premise  dan  bergantung  pada  ketersediaan  sistem  basis  data  terpusat  (MySQL,  MSSQL,  dan  MariaDB).  Apabila  terjadi  kegagalan  pada  host  server  fisik  atau  kerusakan  struktur  basis  data,  maka  aplikasi  yang  bergantung  di  atasnya  akan  langsung  berhenti  beroperasi  hingga  proses  restorasi  dari  salinan  cadangan  di  Server  NAS  selesai  dieksekusi.  3.  Ketergantungan  Lapisan  Fasilitas  Fisik  dan  Utilitas  MEP  ( Mechanical,  Electrical,  and  Plumbing )  Keberlangsungan  operasional  ke-13  server  komputasi  dan  perangkat  jaringan  di  Ruang  A101B  bergantung  sepenuhnya  pada  pasokan  listrik  tunggal  ( single-fed  power  path )  dari  PLN  yang  didukung  oleh  UPS  (waktu  transisi  200–500  milidetik)  dan  genset  Gedung  A  yang  masih  dioperasikan  secara  manual  oleh  unit  Sarpras,  serta  sistem  pendinginan  yang  hanya  mengandalkan  2  unit  AC  Split  2  PK  konvensional.  Kegagalan  pada  catu  daya  listrik  saat  akhir  pekan  ( weekend )  atau  terjadinya  overheating  akibat  malfungsi  AC  Split  akan  memicu  penghentian  paksa  ( hard/thermal  shutdown )  pada  seluruh  server  fisik  secara  serentak.  Selain  ketergantungan  teknis  tersebut,  tingkat  sensitivitas  layanan  TIK  di  lingkungan  ITK  sangat  dipengaruhi  oleh  siklus  kalender  akademik  dan  jadwal  operasional  harian.  Pemetaan  ketergantungan  komponen  infrastruktur  serta  siklus  periode  operasional  kritis  untuk  setiap  layanan  utama  dijabarkan  pada  Tabel  4.2  berikut:  Tabel  4.2  Pemetaan  Ketergantungan  Infrastruktur  dan  Periode  Operasional  Kritis  Layanan  TIK
+
+--- PAGE 80 ---
+Layanan  TIK/Sistem  
+Ketergantungan  Komponen  Infrastruktur  Utama   
+Siklus  Periode  Operasional  Kritis  ( Peak  Period )   
+Karakteristik  Beban  &  Sensitivitas  Gangguan   
+Jaringan  Kampus  &  Link  Internet  (FO  Telkom)   
+Router/Switch  Core,  FO  Kilo  13  &  Kilo  15,  Starlink,  UPS,  Genset,  Teknisi  SRE   
+Sepanjang  waktu  operasional  (24/7),  krusial  pada  jam  kerja  dan  perkuliahan  (07.30–17.00  WITA)   
+Sangat  sensitif;  terputusnya  jaringan  langsung  mengisolasi  seluruh  server  on-premise  dari  akses  pengguna  internal  maupun  publik.   
+Sistem  Basis  Data  Terpusat  (MySQL,  MSSQL,  MariaDB)   
+Server  On-Premise,  Server  NAS,  UPS,  AC  Split,  Jaringan  Internal   
+Sepanjang  waktu  ( ),  terutama  24/7saat  periode  transaksi  akademik  tinggi  dan  jadwal  backup   
+Menopang  integritas  data  seluruh  aplikasi;  kegagalan  basis  data  melumpuhkan  pembacaan  dan  penulisan  transaksi  di  semua  portal.   
+Gerbang  ITK  &  SIAKAD   
+Server  On-Premise,  Basis  Data,  Jaringan  Kampus  &  FO,  UPS,  AC  Split   
+Awal  semester  (masa  pengisian  FRS/KRS),  masa  perubahan  KRS,  dan  akhir  semester  (input  nilai  &  pelaporan)   
+Mengalami  lonjakan  trafik  serentak  ( peak  load )  oleh  >7.000  mahasiswa  dan  400  dosen  hingga  mendekati  batas  kapasitas  maksimum  server.   
+SIMKUR   Server  On-Premise,  Basis  Data,  Gerbang  ITK,  Jaringan,  UPS   
+Awal  semester  (pemetaan  kurikulum)  serta  pekan  ujian  
+Sangat  krusial  bagi  dosen  saat  batas  waktu  ( deadline )
+
+--- PAGE 81 ---
+tengah/akhir  semester  (input  nilai  dosen)   
+penginputan  nilai  akademik  dan  evaluasi  kurikulum  semesteran.   
+Learning  Management  System  (LMS)   
+Server  On-Premise,  Basis  Data,  Jaringan  Kampus  &  FO,  UPS,  AC  Split   
+Jam  perkuliahan  aktif  Senin–Jumat  (07.30–17.00  WITA)  serta  pekan  pelaksanaan  UTS  dan  UAS   
+Sensitif  terhadap  downtime  pada  jam  kuliah  aktif  karena  menghambat  akses  materi,  presensi,  dan  ujian  daring  mahasiswa.   
+Server  NAS  &  Sistem  Pencadangan  ( Backup )   
+Perangkat  NAS,  Jaringan  Internal,  Listrik/UPS,  Penjadwalan  Otomatis   
+Dini  hari  setiap  pukul  02.00  WITA  (pencadangan  otomatis  harian  dengan  rotasi  10–20  salinan)   
+Krusial  sebagai  titik  penyelamatan  data  terakhir  ( recovery  point );  kegagalan  proses  backup  memperbesar  risiko  kehilangan  data.   
+Helpdesk  (helpdesk.itk.ac.id)  &  Dashboard  Monitoring  
+Server  On-Premise,  Basis  Data,  Jaringan,  Tim  Teknis  UPA  TIK   
+Jam  kerja  operasional  dan  saat  terjadinya  insiden  gangguan  layanan  TIK  atau  masa  orientasi/KRS   
+Menjadi  kanal  utama  pelaporan  insiden  dan  pemulihan  kata  sandi  mahasiswa;  dibutuhkan  saat  layanan  lain  mengalami  kendala.   
+Email  Institusional  (Webmail  ITK)   
+Server/Layanan  Mail,  Jaringan  Internet,  Sistem  Autentikasi  Akun   
+Jam  kerja  administrasi  harian  (08.00–16.00  WITA)   
+Mendukung  korespondensi  resmi  institusi,  pengiriman  notifikasi
+
+--- PAGE 82 ---
+sistem,  dan  verifikasi  akun  civitas  akademika.   
+SIM  ITK,  SIM  IAET,  SIM  Perpustakaan  &  Web  Prodi   
+Server  On-Premise,  Basis  Data,  Jaringan,  WAF/Keamanan  Web   
+Jam  kerja  reguler,  jadwal  tes  bahasa  Inggris  (SIM  IAET),  serta  periode  akreditasi/kunjungan  publik   
+Beban  akses  cenderung  moderat  dan  terjadwal;  pada  Website  Prodi  sensitif  terhadap  risiko  keamanan  siber  ( web  defacement ).    4.1.3.  Klasifikasi  Tingkat  Kritikalitas  Layanan  ( Service  Criticality  Tiering )  Sebagai  landasan  penentuan  prioritas  pemulihan  pada  tahapan  Business  Impact  Analysis  (Sub-bab  4.2)  dan  penetapan  metrik  kuantitatif  Recovery  Time  Objective  (RTO),  Recovery  Point  Objective  (RPO),  serta  Maximum  Tolerable  Downtime  (MTD)  (Sub-bab  4.3),  seluruh  layanan  dan  sistem  informasi  UPA  TIK  ITK  dikelompokkan  ke  dalam  tiga  tingkatan  hierarki  prioritas  sebagaimana  dirumuskan  pada  Sub-bab  2.12:  1.  Tier  1  -  Mission  Critical  (Sangat  Kritis  /  Prioritas  Pemulihan  Utama)  Kategori  ini  mencakup  infrastruktur  inti  dan  sistem  informasi  utama  yang  menjadi  tulang  punggung  operasional  kampus.  Gangguan  pada  layanan  Tier  1  menyebabkan  penghentian  total  terhadap  seluruh  aktivitas  akademik  dan  administrasi  secara  langsung,  berdampak  masif  pada  lebih  dari  7.000  mahasiswa  dan  400  dosen/tendik,  serta  tidak  memiliki  prosedur  kerja  manual  pengganti  ( workaround )  yang  memadai.  Layanan  yang  masuk  dalam  kategori  Tier  1  wajib  dipulihkan  pada  urutan  pertama.  2.  Tier  2  -  Business  Critical  (Kritis  /  Prioritas  Pemulihan  Menengah)
+
+--- PAGE 83 ---
+Kategori  ini  mencakup  layanan  pembelajaran  daring,  sistem  penilaian,  sistem  pencadangan,  serta  dukungan  operasional  teknis  yang  memiliki  peran  penting  dalam  kelancaran  kegiatan  harian  kampus.  Gangguan  pada  layanan  Tier  2  akan  menghambat  proses  perkuliahan  atau  pelayanan  teknis  secara  signifikan  apabila  berlangsung  melewati  beberapa  jam  kerja,  namun  dalam  jangka  waktu  sangat  singkat  masih  dapat  ditoleransi  atau  dialihkan  sementara  sambil  menunggu  pemulihan  layanan  Tier  1  selesai  dilakukan.  3.  Tier  3  -  Supporting  /  Operational  (Pendukung  /  Prioritas  Pemulihan  Dasar)  Kategori  ini  mencakup  sistem  informasi  penunjang  spesifik,  administrasi  internal  non-harian,  serta  portal  informasi  publik.  Gangguan  pada  layanan  Tier  3  tidak  menghentikan  kegiatan  tridharma  perguruan  tinggi  secara  langsung  dan  memiliki  batas  toleransi  waktu  henti  yang  lebih  longgar  (hitungan  hari),  sehingga  proses  pemulihannya  dijadwalkan  setelah  seluruh  layanan  Tier  1  dan  Tier  2  kembali  beroperasi  normal.   Pengelompokan  hierarki  tingkat  kritikalitas  untuk  ke-14  aset  sistem  informasi  dan  layanan  infrastruktur  pada  Pusat  Data  UPA  TIK  ITK  dirangkum  pada  Tabel  4.3  berikut:  Tabel  4.3  Klasifikasi  Tingkat  Kritikalitas  Layanan  ( Service  Tiering )  UPA  TIK  ITK  
+Tier  Prioritas  
+Kategori  Kritikalitas  
+Daftar  Layanan  &  Infrastruktur  TIK  
+Justifikasi  Kritikalitas  Operasional   
+Urutan  Prioritas  Pemulihan   
+Tier  1   Mission  Critical  (Sangat  Kritis)   
+1.  Jaringan  Data  &  Internet  Kampus  (FO  Telkom  &  Core  Network)  
+2.  Server  
+Merupakan  fondasi  utama  seluruh  layanan  digital  kampus.  Kegagalan  pada  salah  satu  komponen  ini  langsung  
+Prioritas  1  (Seketika  /  Darurat  Utama)
+
+--- PAGE 84 ---
+On-Premise  Utama  &  Virtualisasi  
+3.  Sistem  Basis  Data  Terpusat  
+4.  Portal  Gerbang  ITK  
+5.  SIAKAD  (Sistem  Informasi  Akademik)  
+melumpuhkan  akses  masuk  ( login ),  transaksi  akademik  (FRS/KRS),  dan  ketersediaan  seluruh  aplikasi  di  atasnya.   
+Tier  2   Business  Critical  (Kritis)   
+6.  Learning  Management  System  (LMS)  
+7.  SIMKUR  (Kurikulum  &  Penilaian  Dosen)  
+8.  Server  NAS  &  Sistem  Backup  Otomatis  
+9.  Sistem  Helpdesk  (helpdesk.itk.ac.id)  
+10.  Dashboard  Monitoring  Internal  
+11.  Email  Institusional  (Webmail  ITK)  
+Menopang  pelaksanaan  perkuliahan  daring  harian,  input  nilai  dosen,  pengamanan  salinan  data  cadangan,  serta  kanal  pelaporan  insiden  civitas  akademika.  Harus  segera  dipulihkan  begitu  infrastruktur  Tier  1  stabil.  
+Prioritas  2  (Menengah  /  Segera  Setelah  Tier  1)   
+Tier  3   Supporting  /  Operational  (Pendukung)   
+12.  Sistem  Informasi  Manajemen  (SIM)  ITK  
+Berfungsi  sebagai  layanan  penunjang  spesifik,  administrasi  internal,  dan  
+Prioritas  3  (Normalisasi  Tahap  Akhir)
+
+--- PAGE 85 ---
+13.  SIM  IAET  (Layanan  Tes  Bahasa  Inggris)  
+14.  SIM  Perpustakaan  (Perpustakaan  Digital)  
+15.  Website  Program  Studi  
+publikasi  profil  akademik  yang  penghentian  sementaranya  tidak  melumpuhkan  proses  perkuliahan  utama  kampus.  
+ Hasil  identifikasi  proses  bisnis,  pemetaan  ketergantungan  infrastruktur,  serta  klasifikasi  hierarki  Service  Tiering  (Tier  1,  Tier  2,  dan  Tier  3)  pada  Sub-bab  4.1  ini  selanjutnya  menjadi  acuan  langsung  dalam  mengevaluasi  tingkat  keparahan  dampak  disrupsi  finansial  maupun  non-finansial  pada  tahapan  Analisis  Dampak  Bisnis  ( Business  Impact  Analysis  -  BIA)  di  Sub-bab  4.2,  serta  menjadi  dasar  perhitungan  target  RTO,  RPO,  dan  MTD  pada  Sub-bab  4.3.   4.2.  Analisis  Dampak  Bisnis  ( Business  Impact  Analysis  -  BIA )  Setelah  seluruh  layanan  dan  proses  bisnis  kritikal  teridentifikasi  serta  dikelompokkan  berdasarkan  tingkat  ketergantungannya  pada  Sub-bab  4.1,  tahapan  selanjutnya  dalam  kerangka  kerja  NIST  SP  800-34  Revisi  1  dan  ISO/TS  22317:2021  adalah  melakukan  Business  Impact  Analysis  (BIA).  Tahapan  ini  bertujuan  untuk  mengukur  tingkat  keparahan  konsekuensi  yang  ditimbulkan  apabila  suatu  layanan  TIK  atau  infrastruktur  Pusat  Data  UPA  TIK  ITK  mengalami  kegagalan  operasional  ( downtime )  maupun  kehilangan  integritas  data.  
+Dalam  konteks  Institut  Teknologi  Kalimantan  (ITK)  sebagai  Perguruan  Tinggi  Negeri  (PTN)  yang  beroperasi  dengan  dukungan  infrastruktur  on-premise  terpusat  di  Ruang  A101B  Gedung  A  bagi  lebih  dari  7.000  mahasiswa  aktif  serta  sekitar  400  dosen  dan  tenaga  kependidikan,  dampak  disrupsi  tidak  dapat  diukur  dari  satu  sudut  pandang  saja.  Oleh  karena  itu,  evaluasi  dampak  bisnis  dilakukan  secara  multidimensional  mencakup  aspek  operasional,  aspek  finansial,  aspek  hukum  dan  kepatuhan  regulasi,  serta  aspek  reputasi  kelembagaan .
+
+--- PAGE 86 ---
+4.2.1.  Kriteria  dan  Skala  Penilaian  Dampak  Disrupsi  Untuk  menjaga  objektivitas  penilaian  terhadap  ke-15  layanan  dan  aset  TIK  yang  telah  dipetakan  pada  Sub-bab  4.1,  ditetapkan  skala  penilaian  dampak  berjenjang  dari  tingkat  1  (Rendah)  hingga  4  (Kritis)  pada  empat  dimensi  utama.  Kriteria  pengklasifikasian  dampak  tersebut  dijabarkan  pada  Tabel  4.4  berikut:  
+Tabel  4.4  Kriteria  dan  Skala  Penilaian  Dampak  Disrupsi  Layanan  TIK  UPA  TIK  ITK  
+Skala  /  Tingkat  Dampak  
+Dampak  Operasional  Dampak  Finansial  
+Dampak  Hukum  &  Kepatuhan  Regulasi  
+Dampak  Reputasi   
+1  –  Rendah  ( Low )  
+Gangguan  hanya  berdampak  pada  <  5%  pengguna  atau  satu  unit  internal  kecil;  proses  bisnis  masih  dapat  berjalan  menggunakan  prosedur  alternatif  
+Kerugian  finansial  atau  biaya  pemulihan  insiden  bersifat  minimal  (<  Rp  5  juta),  dapat  ditangani  oleh  tim  internal  pada  jam  kerja  reguler  tanpa  biaya  lembur  atau  pengadaan  darurat.  
+Tidak  menimbulkan  pelanggaran  terhadap  regulasi  nasional  maupun  kontrak  layanan;  tidak  ada  keterlambatan  pelaporan  eksternal  yang  bersifat  wajib.  
+Keluhan  terbatas  pada  lingkup  internal  tim  teknis  atau  unit  kerja  tertentu;  tidak  terekspos  ke  publik  maupun  media  sosial.
+
+--- PAGE 87 ---
+manual  ( workaround )  tanpa  hambatan  berarti.  
+2  –  Sedang  ( Moderate )  
+Gangguan  berdampak  pada  5%  –  30%  civitas  akademika  (misalnya  mahasiswa  peserta  tes  tertentu  atau  layanan  pustaka);  aktivitas  harian  terhambat  namun  perkuliahan  inti  tetap  berlangsung.  
+Memicu  biaya  penanganan  dan  pemulihan  insiden  berkisar  Rp  5  juta  –  Rp  25  juta  (termasuk  jam  kerja  lembur  di  hari  libur,  dukungan  teknisi  vendor,  atau  perbaikan  komponen  minor).  
+Berpotensi  menunda  pemenuhan  jadwal  administratif  internal  atau  tata  kelola  layanan,  namun  belum  memicu  sanksi  hukum  atau  pelanggaran  pelaporan  kementerian.  
+Timbul  keluhan  pengguna  secara  terpusat  melalui  kanal  Helpdesk  (helpdesk.itk.ac.id)  atau  grup  komunikasi  internal  dosen  dan  tenaga  kependidikan.
+
+--- PAGE 88 ---
+3  –  Tinggi  ( High )  
+Gangguan  berdampak  pada  30%  –  75%  civitas  akademika  (sebagian  besar  kelas  perkuliahan  daring  atau  layanan  administrasi  harian);  prosedur  manual  tidak  lagi  efektif  jika  berlangsung  >  6  jam.  
+Menimbulkan  beban  biaya  pemulihan  langsung  dan  kerugian  tidak  langsung  berkisar  Rp  25  juta  –  Rp  100  juta  (penggantian  komponen  server/storage  mendesak,  eskalasi  persuratan  teknis,  atau  hilangnya  produktivitas  jam  kerja  massal).  
+Mengancam  ketepatan  waktu  pelaporan  akademik  resmi  ke  PDDikti  atau  melanggar  kewajiban  standar  tata  kelola  sistem  elektronik  (PP  No.  71  Tahun  2019).  
+Menimbulkan  keresahan  luas  di  kalangan  mahasiswa  dan  dosen,  memicu  keluhan  terbuka  di  media  sosial,  atau  menurunkan  citra  profesionalitas  tata  kelola  ITK.
+
+--- PAGE 89 ---
+4  –  Kritis  ( Critical )  
+Gangguan  melumpuhkan  >  75%  hingga  100%  aktivitas  tridharma  kampus  (>7.000  mahasiswa  dan  ±400  dosen/tendik  terhenti  total);  tidak  tersedia  prosedur  manual  pengganti  yang  memadai.  
+Kerugian  finansial  dan  biaya  pemulihan  sangat  besar  (>  Rp  100  juta),  mencakup  kerusakan  permanen  aset  perangkat  keras  13  server/perangkat  inti,  pembengkakan  anggaran  pengadaan  darurat,  serta  hilangnya  nilai  operasional  harian  kampus.  
+Pelanggaran  serius  terhadap  regulasi  pemerintah  (kegagalan  pelaporan  PDDikti,  pelanggaran  UU  PDP  No.  27  Tahun  2022  akibat  kebocoran/hilangnya  data  civitas,  atau  ketidakpatuhan  Perpres  No.  82  Tahun  2023  &  SNI  8799 ).  
+Krisis  kepercayaan  publik  dan  sivitas  akademika  berskala  institusional,  pemberitaan  negatif  media  massa  (misal  insiden  web  defacement  atau  lumpuhnya  registrasi  KRS  nasional),  serta  sorotan  langsung  Kementerian  dan  pemangku  kepentingan  IKN.
+
+--- PAGE 90 ---
+4.2.2.  Evaluasi  Dampak  Gangguan  Berdasarkan  Periode  Kritis  Berdasarkan  hasil  wawancara  lapangan  dengan  manajemen  UPA  TIK  ITK  (25  dan  30  September  2026),  tingkat  keparahan  dampak  gangguan  tidak  bersifat  statis,  melainkan  dipengaruhi  oleh  faktor  durasi  waktu  henti  ( downtime  duration )  serta  periode  kalender  akademik  ( peak  vs  normal  period ):  
+1.  Eskalasi  Dampak  Berdasarkan  Durasi  Gangguan:  ○  Durasi   ≤1  Jam:  Gangguan  singkat  (misalnya  fluktuasi  listrik  PLN  sebelum  atau  saat  perpindahan  ke  UPS  dengan  waktu  transisi  200–500  milidetik,  atau  failover  otomatis  kabel  FO  Telkom  dari  rute  Kilo  13  ke  Kilo  15).  Dampak  masih  dapat  diserap  oleh  pengguna  apabila  pemulihan  otomatis  berjalan  baik.  ○  Durasi  1  s.d.  8  Jam:  Merupakan  ambang  batas  kritis  ketahanan  catu  daya  eksisting.  Baterai  UPS  di  Ruang  A101B  hanya  sanggup  menopang  beban  operasional  penuh  selama  8  jam.  Jika  pemadaman  listrik  PLN  berlangsung  melampaui  8  jam  dan  Genset  Gedung  A  (yang  pengoperasiannya  bergantung  pada  unit  Sarpras)  gagal  dinyalakan  tepat  waktu,  seluruh  13  unit  server  dan  layanan  kampus  akan  mengalami  shutdown  paksa.  Pada  rentang  6–12  jam,  antrean  tiket  gangguan  pada  helpdesk.itk.ac.id  (rata-rata  30  tiket/hari)  akan  melonjak  drastis.  ○  Durasi   >24  Jam  s.d.  7  Hari:  Melampaui  batas  toleransi  target  Recovery  Time  Objective  (RTO)  UPA  TIK  (≤24  jam).  Pada  skenario  insiden  berat  yang  memerlukan  pengadaan  suku  cadang  atau  persuratan  lintas  unit—sebagaimana  riwayat  gangguan  7  hari  pada  infrastruktur  Laboratorium  Terpadu  (Labter)—aktivitas  perkuliahan,  evaluasi  nilai,  dan  administrasi  akademik  mengalami  kelumpuhan  berkepanjangan.  
+ 
+2.  Sensitivitas  Periode  Puncak  ( Peak  Operational  Period )  vs  Periode  Normal:
+
+--- PAGE 91 ---
+○  Masa  Pengisian  FRS/KRS  (Awal  Semester):  Portal  Gerbang  ITK  dan  SIAKAD  mengalami  lonjakan  trafik  serentak  dari  >7.000  mahasiswa.  Meskipun  UPA  TIK  telah  menerapkan  penjadwalan  bertahap  ( batching  schedule )  per  angkatan  dan  pembatasan  bandwidth ,  kegagalan  server  atau  jaringan  pada  fase  ini  langsung  menghentikan  proses  registrasi  akademik  satu  angkatan/fakultas  sekaligus  dan  memicu  kekacauan  jadwal  perkuliahan.  ○  Jam  Perkuliahan  Aktif  &  Pekan  UTS/UAS:  LMS  ITK  (kuliah.itk.ac.id)  dan  SIMKUR  menjadi  tumpuan  utama.  Gangguan  pada  jam  07.30–17.00  WITA  menyebabkan  materi  perkuliahan  tidak  dapat  diakses,  kuis/ujian  daring  tertunda,  dan  dosen  gagal  menginput  nilai  tepat  waktu  sebelum  batas  pelaporan  akademik.  ○  Masa  Insiden  Keamanan  Siber  &  Akhir  Pekan:  Pada  hari  libur/akhir  pekan,  Ruang  Server  A101B  tidak  selalu  diawasi  penuh  di  lokasi,  sementara  ketiadaan  sensor  asap/api  otomatis  dan  ketergantungan  pada  APAR  manual  meningkatkan  risiko  keterlambatan  deteksi  apabila  terjadi  korsleting  akibat  overheating  (mengingat  pendinginan  hanya  mengandalkan  2  AC  Split  konvensional).  Di  sisi  siber,  celah  keamanan  pada  aplikasi  publik  pernah  memicu  insiden  web  defacement  bermuatan  konten  ilegal  (judi  online)  pada  Website  Program  Studi  yang  membutuhkan  waktu  penanganan   ≥1  hari  dan  berisiko  merusak  reputasi  institusi  secara  langsung.
+
+--- PAGE 92 ---
+4.2.3.  Matriks  Analisis  Dampak  Bisnis  per  Layanan  TIK  Dengan  mengacu  pada  kriteria  pada  Tabel  4.4  dan  mengikatkan  secara  langsung  ke-15  aset/layanan  TIK  pada  Sub-bab  4.1  (Tabel  4.3) ,  hasil  penilaian  dampak  bisnis  disajikan  secara  terperinci  pada  Tabel  4.5  berikut:  
+Tabel  4.5  Matriks  Penilaian  Analisis  Dampak  Bisnis  ( Business  Impact  Analysis )  Layanan  TIK  UPA  TIK  ITK  
+No  
+Layanan  TIK  /  Aset  Kritis   
+Kode  Proses   
+Dampak  Operasional   
+Dampak  Finansial   
+Dampak  Hukum  Regulasi   
+Dampak  Reputasi   
+Tingkat  Dampak  Gabungan  
+Dampak  Spesifik  &  Justifikasi  Lapangan  
+1  
+Jaringan  Data  &  Internet  Kampus  (Core  Network,  FO  Telkom  
+PB-03  
+(Tier  1)  
+4  4  3  4  Kritis  (3,75)  
+Berdasarkan  wawancara,  jaringan  adalah  titik  paling  rentan  ( single  point  of  failure  akses).  Kegagalan  core  switch  atau  terputusnya  kedua  jalur  FO  Telkom  mengisolasi  seluruh  13  server
+
+--- PAGE 93 ---
+Kilo  13  &  15,  Starlink)  
+on-premise ,  melumpuhkan  kerja  >7.000  mahasiswa  &  ±400  dosen/tendik;  cadangan  Starlink  hanya  sanggup  menopang  trafik  teks  esensial.  
+2  
+Server  On-Premise  Utama  &  Virtualisasi  (13  Unit  Server  Ruang  A101B)  
+PB-03  
+(Tier  1)  
+4  4  4  4  Kritis  (4,00)  
+Menjadi  wadah  komputasi  seluruh  aplikasi  kampus.  Kerusakan  fisik  akibat  mati  listrik  >8  jam  (melebihi  kapasitas  UPS),  overheating  AC  Split,  atau  kebakaran  tanpa  deteksi  dini  dapat  merusak  perangkat  keras  bernilai  ratusan  juta  rupiah  dan  menghentikan  total  operasional  TI  ITK.
+
+--- PAGE 94 ---
+3  
+Sistem  Basis  Data  Terpusat  (MSSQL,  MySQL,  MariaDB)  
+PB-01  
+(Tier  1)  
+4  4  4  4  Kritis  (4,00)  
+Menyimpan  seluruh  rekam  jejak  akademik,  nilai  mahasiswa,  kurikulum,  dan  data  pribadi  civitas.  Korupsi  atau  kehilangan  data  melanggar  UU  PDP  No.  27  Tahun  2022  serta  menggagalkan  integritas  pelaporan  data  ke  PDDikti.  
+4  
+Portal  Gerbang  ITK  (SSO  /  Autentikasi  Terpadu)  
+PB-01  
+(Tier  1)  
+4  3  3  4  Kritis  (3,50)  
+Berfungsi  sebagai  gerbang  masuk  tunggal  ( Single  Sign-On ).  Jika  Gerbang  ITK  tumbang—terutama  pada  periode  peak  load  FRS/KRS—civitas  akademika  otomatis  terkunci  dan  tidak  dapat  mengakses  SIAKAD,
+
+--- PAGE 95 ---
+SIMKUR,  maupun  layanan  terintegrasi  lainnya.  
+5  
+SIAKAD  (Sistem  Informasi  Akademik)  
+PB-01  
+(Tier  1)  
+4  3  4  4  Kritis  (3,75)  
+Menopang  siklus  registrasi  mahasiswa,  perwalian,  KRS/FRS,  KHS,  hingga  pelaporan  ke  PDDikti.  Gangguan  pada  masa  registrasi  awal  semester  atau  yudisium  memicu  penundaan  kalender  akademik  dan  potensi  sanksi  administratif  pelaporan  pendidikan  tinggi.
+
+--- PAGE 96 ---
+6  
+Learning  Management  System  (LMS  ITK)  
+PB-02  
+(Tier  2)  
+3  2  2  3  Tinggi  (2,50)  
+Gangguan  pada  jam  perkuliahan  aktif  (07.30–17.00  WITA)  atau  pekan  UTS/UAS  langsung  menghentikan  penyampaian  materi,  pengumpulan  tugas,  dan  ujian  daring.  Masih  terdapat  alternatif  penyampaian  materi  sementara  via  grup  kelas/surel  untuk  durasi  singkat.  
+7  
+SIMKUR  (Sistem  Informasi  Kurikulum  &  Penilaian  Dosen)  
+PB-01  &  PB-02  
+(Tier  2)  
+3  2  3  3  Tinggi  (2,75)  
+Sangat  krusial  bagi  ±400  dosen  pada  periode  pengisian  nilai  akhir  semester  dan  evaluasi  kurikulum  CPL.  Keterlambatan  akses  melampaui  batas  waktu
+
+--- PAGE 97 ---
+berpotensi  menunda  penerbitan  KHS  dan  sinkronisasi  data  kelulusan.  
+8  
+Server  NAS  &  Sistem  Backup  Otomatis  (Jadwal  02.00  WITA)  
+PB-03  
+(Tier  2)  
+3  3  4  3  Tinggi  (3,25)  
+Tidak  langsung  menghentikan  layanan  produksi  saat  kejadian,  namun  kegagalan  backup  harian  pada  pukul  02.00  WITA  menghilangkan  titik  pemulihan  ( recovery  point )  terbaru.  Jika  terjadi  bencana  susulan  sebelum  DRC  PDN  aktif,  risiko  kehilangan  data  transaksi  harian  menjadi  absolut.
+
+--- PAGE 98 ---
+9  
+Sistem  Helpdesk  (helpdesk.itk.ac.id)  
+PB-04  
+(Tier  2)  
+2  2  1  3  Sedang  (2,00)  
+Menangani  rata-rata  ±30  tiket/hari  (mayoritas  reset  password  mahasiswa).  Jika  lumpuh  saat  krisis  layanan  lain  terjadi,  UPA  TIK  kehilangan  kanal  pencatatan  tiket  terstruktur  dan  pelaporan  insiden  beralih  manual  ke  pesan  WhatsApp/langsung.  
+10  
+Dashboard  Monitoring  Internal  
+PB-04  
+(Tier  2)  
+2  2  1  2  Sedang  (1,75)  
+Menghilangkan  visibilitas  real-time  tim  teknis  terhadap  kondisi  kesehatan  13  server,  utilisasi  CPU/RAM,  dan  status  tautan  jaringan  sehingga  memperlambat  waktu
+
+--- PAGE 99 ---
+deteksi  dini  insiden  ( Mean  Time  to  Detect ).  
+11  
+Email  Institusional  (Webmail  @itk.ac.id)  
+PB-04  
+(Tier  2)  
+2  2  2  3  Sedang  (2,25)  
+Menghambat  korespondensi  kedinasan,  verifikasi  akun  sistem  eksternal,  serta  komunikasi  penelitian  bagi  7.000  mahasiswa  dan  400  dosen/tendik;  untuk  pengumuman  mendesak  sementara  dapat  disiarkan  melalui  grup  WhatsApp  dosen/karyawan.  
+12  
+Sistem  Informasi  Manajemen  (SIM)  ITK  
+PB-05  
+(Tier  3)  
+2  2  2  2  Sedang  (2,00)  
+Mendukung  tata  kelola  administrasi  kepegawaian  dan  manajemen  internal.  Penundaan  akses  dalam  rentang  1–2  hari  masih
+
+--- PAGE 100 ---
+dapat  ditoleransi  tanpa  mengganggu  jalannya  perkuliahan  harian.  
+13  
+SIM  IAET  (Layanan  Tes  Bahasa  Inggris)  
+PB-05  
+(Tier  3)  
+2  2  1  2  Sedang  (1,75)  
+Berdampak  terbatas  pada  peserta  uji  kemahiran  bahasa  Inggris  sesuai  jadwal  sesi  tertentu;  apabila  terjadi  kendala  teknis,  jadwal  ujian  dapat  dijadwalkan  ulang  ( reschedule )  oleh  unit  pelaksana.  
+14  
+SIM  Perpustakaan  (Perpustakaan  Digital)  
+PB-05  
+(Tier  3)  
+1  1  1  2  
+Rendah  (1,25)  
+Penghentian  sementara  layanan  katalog  dan  sirkulasi  digital  tidak  melumpuhkan  proses  pembelajaran  inti;  layanan  peminjaman  fisik  masih
+
+--- PAGE 101 ---
+dapat  dicatat  secara  manual.  
+15  
+Website  Program  Studi  
+PB-05  
+(Tier  3)  
+1  2  2  4  
+Tinggi  (Reputasi)  (2,25)  
+Dampak  operasional  harian  rendah,  namun  memiliki  eksposur  publik  tertinggi.  Berdasarkan  riwayat  insiden  serangan  web  defacement  judi  online  (judol)  yang  memakan  waktu  penanganan   
+≥1  
+≥1  hari,  kerentanan  pada  web  prodi  berdampak  langsung  pada  reputasi  institusi  dan  kepatuhan  keamanan  siber.
+
+--- PAGE 102 ---
+4.3.  Penetapan  Metrik  Pemulihan  Kritis  Hasil  penilaian  dampak  pada  Sub-bab  4.2  menjadi  dasar  kuantitatif  dalam  menetapkan  metrik  pemulihan  bencana  untuk  setiap  aset  dan  layanan  TIK  UPA  TIK  ITK.  Mengacu  pada  NIST  SP  800-34  Revisi  1 ,  ISO  22301:2019 ,  dan  SNI  8799-2 ,  penetapan  metrik  pemulihan  bertujuan  memastikan  bahwa  arsitektur  teknis  Pusat  Data  yang  dirancang  pada  Bab  V  mampu  memulihkan  layanan  sebelum  kerugian  organisasi  mencapai  batas  yang  tidak  dapat  ditoleransi.   
+4.3.1.  Formulasi  Parameter  dan  Keterkaitan  dengan  Kondisi  Eksisting  
+Terdapat  empat  parameter  kuantitatif  utama  serta  satu  tujuan  layanan  minimum  yang  ditetapkan  dalam  dokumen  DRP  ini:  
+1.  Maximum  Tolerable  Downtime  (MTD)  /  Maximum  Tolerable  Period  of  Disruption  (MTPD):  Batas  waktu  maksimal  yang  dapat  ditoleransi  organisasi  sebelum  gangguan  suatu  layanan  menimbulkan  kerugian  permanen,  pelanggaran  hukum,  atau  kegagalan  fungsi  tridharma.  2.  Recovery  Time  Objective  (RTO) :  Target  batas  waktu  maksimal  yang  ditetapkan  untuk  memulihkan  kembali  infrastruktur  dan  aplikasi  TIK  agar  kembali  beroperasi  pasca-terjadinya  gangguan.  3.  Work  Recovery  Time  (WRT) :  Waktu  tambahan  yang  dibutuhkan  oleh  tim  teknis  dan  pemilik  proses  bisnis  untuk  melakukan  verifikasi  integritas  data,  sinkronisasi  transaksi  tertunda  (misalnya  validasi  data  KRS  antara  Gerbang  ITK  dan  LMS),  serta  pengujian  fungsional  sebelum  layanan  dibuka  kembali  untuk  civitas  akademika.  Hubungan  ketiga  metrik  waktu  tersebut  harus  memenuhi  kaidah  matematis  kontinjensi:  
+MTD  ≥  RTO  +  WRT  
+4.  Recovery  Point  Objective  (RPO) :  Batas  maksimal  toleransi  kehilangan  data  transaksi  (diukur  dalam  satuan  waktu  mundur  dari  titik  terjadinya  insiden  hingga  titik  pencadangan  terakhir  yang  valid).
+
+--- PAGE 103 ---
+5.  Minimum  Business  Continuity  Objective  (MBCO) :  Tingkat  kapasitas  layanan  minimum  yang  harus  tetap  tersedia  selama  masa  darurat/pemulihan  agar  fungsi  inti  organisasi  tetap  berjalan.  
+Kalibrasi  dengan  Kondisi  Eksisting  UPA  TIK  ITK :  Berdasarkan  wawancara  Kepala  UPA  TIK  (Bapak  Riska  Abdullah,  30  September  2026):  
+●  Kondisi  Eksisting  Uptime  &  RTO :  Pusat  Data  Gedung  A  beroperasi  pada  tingkat  ketersediaan  98%–99%  ( Basic  Data  Center  /  Strata  1)  dengan  target  RTO  umum  eksisting  sebesar  ≤24  jam.  Pada  insiden  operasional  normal,  rata-rata  waktu  penyelesaian  berkisar  6–12  jam ,  sedangkan  insiden  perangkat  keras  berat  pernah  memakan  waktu  hingga  7  hari .  Angka  RTO  eksisting  24  jam  tersebut  belum  memadai  bagi  layanan  Tier  1  (Mission  Critical)  saat  periode  puncak  FRS/KRS  atau  pemadaman  PLN  di  atas  kapasitas  baterai  UPS  (8  jam  operasional).  Oleh  karena  itu,  dalam  rancangan  DRP  ini  ditetapkan  penurunan  target  RTO  secara  berjenjang  (misal  ≤1–4  jam  untuk  Tier  1)  guna  menyelaraskan  dengan  kebutuhan  bisnis  kritis.  ●  Kondisi  Eksisting  RPO :  Jadwal  pencadangan  otomatis  ( automated  backup )  pada  Server  NAS  saat  ini  dieksekusi  1  kali  sehari  setiap  pukul  02.00  WITA  (dengan  rotasi  10–20  salinan).  Hal  ini  berarti  pada  kondisi  eksisting,  RPO  efektif  seluruh  sistem  adalah  24  jam —apabila  kegagalan  storage  terjadi  pukul  23.00  WITA,  transaksi  KRS,  unggahan  tugas  LMS,  atau  input  nilai  SIMKUR  selama  21  jam  terakhir  berisiko  hilang.  Oleh  karena  itu,  DRP  menetapkan  target  RPO  yang  jauh  lebih  ketat  untuk  layanan  Tier  1  dan  Tier  2  melalui  replikasi  log  transaksi  basis  data  secara  berkala  dan  rencana  sinkronisasi  off-site  menuju  Pusat  Data  Nasional  (PDN).  
+4.3.2.  Matriks  Penetapan  Metrik  Pemulihan  Kritis  (MTD,  RTO,  WRT,  RPO,  &  MBCO)  Berdasarkan  hasil  klasifikasi  tingkat  kritikalitas  layanan  (Service  Tiering)  dan  evaluasi  dampak  bisnis  pada  sub-bab  sebelumnya,  penetapan  metrik  pemulihan  dirancang  secara  berjenjang  untuk
+
+--- PAGE 104 ---
+menjamin  bahwa  pemulihan  layanan  dilakukan  sebelum  kerugian  institusi  mencapai  batas  yang  tidak  dapat  ditoleransi.  Mengacu  pada  formula  kontinuitas  ()  dan  kebutuhan  operasional  UPA  TIK  ITK,  berikut  adalah  Matriks  Penetapan  Metrik  Pemulihan  Kritis  yang  mengikat  target  pemulihan  dengan  kondisi  eksisting  dan  rencana  peningkatan:
+
+--- PAGE 105 ---
+Tabel  4.6  Matriks  Penetapan  Metrik  Pemulihan  Kritis  (MTD,  RTO,  WRT,  RPO,  &  MBCO)  UPA  TIK  ITK  
+Kategori  &  Layanan  Terdampak  
+MTD  (Maximum  Tolerable  Downtime)  
+RTO  (Recovery  Time  Objective)  
+WRT  (Work  Recovery  Time)  
+RPO  (Recovery  Point  Objective)  
+MBCO  (Minimum  Business  Continuity  Objective)  
+Tier  1  (Mission  Critical)  
+Jaringan  (FO/Starlink),  Server  Utama,  Basis  Data  Terpusat,  Gerbang  ITK,  SIAKAD  
+≤  8  Jam  (Saat  FRS/KRS)  dan  ≤  24  Jam  (Normal)  
+≤  1  -  4  Jam   ≤  2  Jam   ≤  1  -  4  Jam   Akses  dasar  konektivitas  minimal  via  Starlink,  fungsi  login  gerbang  ITK,  dan  layanan  operasional  KRS/SIAKAD  utama  beroperasi  secara  stabil.  
+Tier  2  (Business  Critical)  
+LMS,  SIMKUR,  Server  NAS,  Helpdesk,  Email  Institusional  
+≤  48  Jam  (2  Hari)  
+≤  8  -  12  Jam  ≤  4  Jam   ≤  12  Jam   Akses  materi  perkuliahan  read-only  pada  LMS,  berjalannya  fungsionalitas  input  nilai  SIMKUR,  dan
+
+--- PAGE 106 ---
+tersedianya  kanal  tiket  pelaporan  insiden.  
+Tier  3  (Supporting)  
+SIM  ITK,  SIM  IAET,  SIM  Perpustakaan,  Web  Program  Studi  
+≤  7  Hari  ≤  3  -  5  Hari  ≤  1  Hari  ≤  24  Jam   Berfungsinya  halaman  profil  publik/informasi  akademik  dasar,  pemulihan  antarmuka  web  dari  insiden  siber  ( defacement ),  dan  akses  basis  data  administrasi  internal.  
+ Penetapan  nilai-nilai  metrik  di  atas  menggeser  kapabilitas  pemulihan  UPA  TIK  dari  yang  sebelumnya  bergantung  sepenuhnya  pada  jadwal  backup  tunggal  harian  pukul  02.00  WITA  (RPO  eksisting  24  jam)  dan  penanganan  insiden  yang  tidak  terstandarisasi,  menuju  pendekatan  proaktif.  Untuk  Tier  1,  pencapaian  RTO  ≤  1  -  4  Jam  mensyaratkan  ketersediaan  skenario  peralihan  otomatis  ( failover )  yang  terencana  serta  ketersediaan  sistem  penyedia  cadangan  independen.
+
+--- PAGE 107 ---
+4.3.3.  Urutan  Prioritas  dan  Skenario  Pemulihan  Bertahap  ( Recovery  Sequence )  Mengacu  pada  tiga  fase  kedaruratan  berdasarkan  NIST  SP  800-34  Rev.  1  (Aktivasi,  Eksekusi  Pemulihan,  dan  Rekonstitusi),  eksekusi  pemulihan  teknis  pada  fasilitas  Pusat  Data  Gedung  A  harus  dilaksanakan  dalam  tahapan  berjenjang  (Recovery  Sequence)  yang  ketat.  Eksekusi  pemulihan  tidak  dilakukan  secara  serentak  terhadap  13  server  dan  seluruh  layanan,  melainkan  diprioritaskan  berdasarkan  fondasi  infrastruktur  dan  Service  Tiering .  Berikut  adalah  urutan  prioritas  skenario  pemulihan  bertahap  pada  UPA  TIK  ITK:  ●  Tahap  1  -  Stabilisasi  Utilitas  (MEP)  dan  Ketersediaan  Jaringan  1.  Pemulihan  Kelistrikan  dan  Pendingin;  Tim  teknis  melakukan  stabilisasi  pasokan  daya  utama  (perpindahan  ke  genset/UPS  dengan  waktu  transisi  200-500  milidetik)  dan  mengembalikan  fungsi  pendingin  udara  ( AC  Split )  di  ruang  A101B  agar  suhu  server  tidak  memicu  penghentian  paksa  ( thermal  shutdown ).  2.  Pemulihan  Konektivitas  Data;  Tim  jaringan,  berkoordinasi  dengan  teknisi  SRE  Telkom  (standby  24  jam),  memastikan  keaktifan  jalur  ganda  kabel  serat  optik  (Kilo  13  &  Kilo  15).  Jika  kegagalan  serat  optik  bersifat  fisik  dan  meluas,  aktivasi  cadangan  satelit  Starlink  segera  dialokasikan  menggunakan  kebijakan  manajemen  bandwidth  (QoS)  yang  difokuskan  khusus  pada  paket  transaksi  akademik  esensial.  ●  Tahap  2  -  Restorasi  Layanan  Tier  1  1.  Pemulihan  Server  On-Premise  Utama  &  Basis  Data;  Setelah  utilitas  MEP  dan  infrastruktur  jaringan  dipastikan  stabil,  peluncuran  ulang  lingkungan  virtualisasi  dan  sistem  operasi  peladen  utama  dieksekusi.  Tim  Programmer  dan  DBA  melakukan  pemeriksaan  serta  restorasi  Basis  Data  Terpusat  (MSSQL,  MySQL,  MariaDB)  memastikan  tidak  ada  corrupt  pada  rekam  jejak  struktur  data  akademik.
+
+--- PAGE 108 ---
+2.  Aktivasi  SSO  &  Sistem  Akademik  Pokok;  Aplikasi  Gerbang  ITK  dan  SIAKAD  dipulihkan  untuk  memberikan  akses  masuk  kembali  kepada  >7.000  mahasiswa  dan  ±400  dosen.  Langkah  ini  menjadi  prioritas  mutlak  terutama  saat  disrupsi  bertepatan  dengan  masa  puncak  peak  load  pengisian  FRS/KRS.   ●  Tahap  3  -  Pemulihan  Layanan  Tier  2  1.  Restorasi  LMS  dan  SIMKUR;  Mengaktifkan  kembali  layanan  e-learning  dan  sistem  kurikulum  agar  kegiatan  belajar  mengajar  daring,  pelaksanaan  ujian,  serta  penginputan  nilai  dosen  dapat  segera  dilanjutkan.  2.  Aktivasi  Ekosistem  Dukungan;  Menghidupkan  kembali  Server  NAS  pencadangan,  Dashboard  Monitoring  Internal,  layanan  tiket  bantuan  (helpdesk.itk.ac.id),  serta  Webmail  ITK  untuk  menangani  eskalasi  komunikasi  insiden  dari  pengguna.   ●  Tahap  4  -  Normalisasi  Layanan  Tier  3  1.  Restorasi  Sistem  Penunjang;  Memulihkan  aplikasi  khusus  kelembagaan  seperti  SIM  ITK,  SIM  IAET,  SIM  Perpustakaan,  serta  memulihkan  layanan  situs  web  program  studi  dari  backup  teraman  apabila  terjadi  serangan  siber  ( defacement ).  2.  Rekonstitusi  &  Validasi;  Tim  UPA  TIK  memvalidasi  integritas  data  secara  menyeluruh  bersama  pengguna  akhir,  memindahkan  seluruh  operasional  yang  mungkin  berjalan  secara  darurat  kembali  ke  beban  kerja  on-premise  optimal,  dan  mendeklarasikan  selesainya  masa  tanggap  darurat  secara  resmi.
+
+--- PAGE 109 ---
+BAB  V  PERANCANGAN  INFRASTRUKTUR  DAN  STRATEGI  PEMULIHAN  BENCANA   5.1.  Klasifikasi  Strata/Tier  Data  Center  Melalui  penerapan  rencana  aksi  bertahap  tersebut,  Pusat  Data  Gedung  A  UPA  TIK  ITK  diharapkan  dapat  bertransformasi  secara  bertahap  dari  klasifikasi  fasilitas  dasar  (Strata  1)  menuju  fasilitas  pusat  data  yang  memiliki  ketahanan  tinggi  ( high  resilience )  dan  redundansi  komponen  memadai  (Strata  2).  Kesiapan  ini  tidak  hanya  meminimalkan  potensi  kerugian  akibat  disrupsi  layanan  akademik  harian,  tetapi  juga  memberikan  jaminan  kepatuhan  regulasi  terhadap  amanat  Peraturan  Pemerintah  No.  17  Tahun  2019  dan  Perpres  No.  82  Tahun  2023 ,  sekaligus  memperkokoh  kesiapan  Institut  Teknologi  Kalimantan  sebagai  pusat  keunggulan  teknologi  pendukung  pembangunan  Ibu  Kota  Nusantara.  
+5.2.  Perancangan  Fasilitas  Fisik  dan  Utilitas  Mekanikal  &  Elektrikal  (MEP)  Melalui  penerapan  rencana  aksi  bertahap  tersebut,  Pusat  Data  Gedung  A  UPA  TIK  ITK  diharapkan  dapat  bertransformasi  secara  bertahap  dari  klasifikasi  fasilitas  dasar  (Strata  1)  menuju  fasilitas  pusat  data  yang  memiliki  ketahanan  tinggi  ( high  resilience )  dan  redundansi  komponen  memadai  (Strata  2).  Kesiapan  ini  tidak  hanya  meminimalkan  potensi  kerugian  akibat  disrupsi  layanan  akademik  harian,  tetapi  juga  memberikan  jaminan  kepatuhan  regulasi  terhadap  amanat  Peraturan  Pemerintah  No.  17  Tahun  2019  dan  Perpres  No.  82  Tahun  2023 ,  sekaligus  memperkokoh  kesiapan  Institut  Teknologi  Kalimantan  sebagai  pusat  keunggulan  teknologi  pendukung  pembangunan  Ibu  Kota  Nusantara.  
+5.2.1.  Capacity  Planning  Daya  Listrik  dan  Skema  Redundansi  Ganda  Perancangan  sistem  kelistrikan  merupakan  salah  satu  aspek  penting  dalam  meningkatkan  keandalan  operasional  pusat  data  karena  seluruh  perangkat  komputasi,  jaringan,  penyimpanan  data,  dan  sistem  pendukung  membutuhkan  pasokan  listrik  yang  berkelanjutan.  Gangguan  pada  sistem  kelistrikan  dapat  mengakibatkan  terhentinya  layanan  teknologi  informasi,  kerusakan  perangkat
+
+--- PAGE 110 ---
+keras,  serta  hilangnya  data  akibat  proses  penghentian  sistem  yang  tidak  terencana.  Oleh  karena  itu,  diperlukan  perencanaan  kapasitas  daya  listrik  ( capacity  planning )  yang  mempertimbangkan  kebutuhan  operasional  saat  ini,  pertumbuhan  beban  pada  masa  mendatang,  serta  ketersediaan  sumber  daya  cadangan.  Perencanaan  tersebut  juga  perlu  dilengkapi  dengan  skema  redundansi  untuk  mengurangi  ketergantungan  terhadap  satu  komponen  atau  jalur  distribusi  listrik  yang  berpotensi  menjadi  Single  Point  of  Failure  (SPOF).  Berdasarkan  hasil  identifikasi  infrastruktur  dan  penilaian  risiko  pada  BAB  III,  Pusat  Data  UPA  TIK  Institut  Teknologi  Kalimantan  masih  menggunakan  sistem  distribusi  daya  utama  yang  bersifat  tunggal.  Meskipun  telah  tersedia  Uninterruptible  Power  Supply  (UPS)  dan  genset  kampus  sebagai  sumber  daya  cadangan,  mekanisme  perpindahan  sumber  listrik  di  Gedung  A  belum  sepenuhnya  otomatis.  Kondisi  tersebut  menjadi  salah  satu  penyebab  tingginya  risiko  gangguan  kelistrikan  yang  diidentifikasi  sebagai  R01  dengan  skor  risiko  20  dan  termasuk  kategori  kritis.  Untuk  mengurangi  risiko  tersebut,  perancangan  kelistrikan  diarahkan  pada  penguatan  kapasitas  sumber  daya,  pengoperasian  UPS  yang  memadai,  integrasi  Automatic  Transfer  Switch  (ATS),  serta  pengembangan  jalur  distribusi  daya  alternatif.  Perancangan  ini  menggunakan  SNI  8799-1:2023  sebagai  acuan  spesifikasi  teknis  pusat  data  dan  NIST  SP  800-34  Rev.  1  sebagai  pedoman  penyusunan  strategi  kontinuitas  dan  pemulihan  layanan.  Penerapan  standar  tersebut  dilakukan  dengan  mempertimbangkan  kondisi  aktual  infrastruktur,  kebutuhan  layanan  kritis,  serta  kemampuan  pengembangan  fasilitas  secara  bertahap.  Dengan  demikian,  hasil  perancangan  diharapkan  dapat  menjadi  dasar  rekomendasi  peningkatan  keandalan  sistem  kelistrikan  Pusat  Data  UPA  TIK  ITK  dari  kondisi  fasilitas  dasar  menuju  infrastruktur  yang  memiliki  komponen  cadangan  lebih  memadai.  
+1.  Analisis  Kondisi  Eksisting  Sistem  Kelistrikan   Pusat  Data  UPA  TIK  ITK  berlokasi  di  Ruang  A101B,  Gedung  A,  dengan  luas  sekitar  50  m²  dan  menampung  13  unit  server  on-premise.  Berdasarkan  hasil  wawancara  yang  telah  diuraikan  dalam  BAB  I,  masing-masing  server  memiliki  kebutuhan  daya  rata-rata  sebesar  750  Watt  sehingga  total  kebutuhan  daya  server  diperkirakan  mencapai  9.750  Watt.  Seluruh  perangkat  tersebut
+
+--- PAGE 111 ---
+memperoleh  pasokan  listrik  dari  jaringan  PLN  melalui  sistem  distribusi  kelistrikan  Gedung  A.  Sistem  UPS  telah  digunakan  sebagai  cadangan  sementara,  sedangkan  genset  kampus  berfungsi  sebagai  sumber  listrik  alternatif  apabila  pasokan  PLN  mengalami  gangguan.  Permasalahan  utama  pada  kondisi  eksisting  terletak  pada  belum  tersedianya  jalur  distribusi  listrik  ganda  yang  independen  serta  sistem  perpindahan  sumber  daya  otomatis  yang  memadai.  Genset  kampus  masih  berada  dalam  pengelolaan  Bagian  Sarana  dan  Prasarana  (Sarpras),  sehingga  proses  pengoperasiannya  membutuhkan  koordinasi  dengan  unit  pengelola  fasilitas.  Ketergantungan  tersebut  dapat  memperpanjang  waktu  pemulihan  apabila  terjadi  pemadaman  listrik  di  luar  jam  kerja  reguler  atau  pada  akhir  pekan.  Selain  itu,  belum  tersedia  data  teknis  lengkap  mengenai  kapasitas  terpasang  UPS,  kapasitas  baterai,  kapasitas  genset,  dan  beban  listrik  aktual  masing-masing  perangkat  yang  dapat  digunakan  untuk  memverifikasi  kecukupan  sistem  cadangan  secara  menyeluruh.   Berdasarkan  Tabel  5.x,  sistem  kelistrikan  Pusat  Data  UPA  TIK  ITK  telah  memiliki  komponen  dasar  untuk  mendukung  kontinuitas  operasional,  tetapi  masih  memerlukan  peningkatan  pada  aspek  redundansi  dan  otomatisasi.  Ketersediaan  UPS  tidak  secara  langsung  menjamin  keberlangsungan  layanan  apabila  kapasitas  baterai  tidak  mencukupi  atau  proses  perpindahan  ke  sumber  cadangan  mengalami  keterlambatan.  Demikian  pula,  keberadaan  genset  belum  sepenuhnya  menghilangkan  risiko  pemadaman  apabila  jalur  distribusi  dan  sistem  perpindahan  daya  masih  menjadi  titik  kegagalan  tunggal.  Kondisi  ini  menunjukkan  perlunya  rancangan  kelistrikan  yang  memperhatikan  seluruh  rangkaian  distribusi,  mulai  dari  sumber  listrik  utama  hingga  perangkat  server  sebagai  beban  akhir.  
+2.  Perhitungan  Kebutuhan  Daya  Listrik  ( Power  Capacity  Planning )  Perhitungan  kebutuhan  daya  listrik  dilakukan  untuk  memperoleh  estimasi  kapasitas  minimum  yang  diperlukan  dalam  mendukung  operasional  pusat  data.  Tahap  awal  perhitungan  menggunakan  jumlah  server  dan  rata-rata  konsumsi  daya  yang  diperoleh  dari  hasil  identifikasi  infrastruktur  UPA  TIK  ITK.
+
+--- PAGE 112 ---
+Perhitungan  selanjutnya  memperhitungkan  estimasi  perangkat  pendukung  dan  cadangan  kapasitas  guna  mengantisipasi  pertumbuhan  kebutuhan  komputasi.  Hasil  perhitungan  digunakan  sebagai  dasar  awal  dalam  menentukan  kapasitas  UPS,  distribusi  kelistrikan,  serta  kebutuhan  dukungan  genset.  a.  Perhitungan  Kebutuhan  Daya  Server  b.  Estimasi  Beban  Listrik  Perangkat  Kritis  c.  Penentuan  Cadangan  Kapasitas  Daya  
+3.  Perancangan  Kapasitas  dan  Sistem  UPS  Uninterruptible  Power  Supply  (UPS)  berfungsi  menyediakan  pasokan  listrik  sementara  ketika  sumber  utama  mengalami  pemadaman  atau  perubahan  kualitas  tegangan.  UPS  juga  memberikan  kesempatan  bagi  sistem  untuk  tetap  beroperasi  selama  proses  perpindahan  ke  genset  berlangsung  atau  untuk  melakukan  penghentian  server  secara  terkontrol  apabila  sumber  cadangan  tidak  tersedia.  Penentuan  kapasitas  UPS  perlu  mempertimbangkan  daya  aktif  dalam  satuan  kilowatt  (kW),  daya  semu  dalam  satuan  kilovolt-ampere  (kVA),  serta  durasi  cadangan  baterai  yang  diperlukan.  Panduan  perencanaan  UPS  dari  Eaton  menjelaskan  bahwa  kecukupan  kapasitas  dan  waktu  cadangan  merupakan  dua  parameter  yang  harus  dianalisis  secara  terpisah  (Eaton,  tanpa  tahun).  
+4.  Perancangan  Sistem  Genset  sebagai  Sumber  Daya  Cadangan  
+Genset  berfungsi  menyediakan  pasokan  listrik  alternatif  apabila  terjadi  pemadaman  PLN  yang  berlangsung  melebihi  durasi  kemampuan  baterai  UPS.  Dalam  pengoperasian  pusat  data,  genset  perlu  mendukung  bukan  hanya  beban  server,  tetapi  juga  sistem  kelistrikan  pendukung  dan  pendinginan  yang  diperlukan  agar  perangkat  komputasi  dapat  beroperasi  secara  aman.  Oleh  karena  itu,  kebutuhan  kapasitas  genset  harus  dihitung  berdasarkan  total  beban  fasilitas  yang  tetap  harus  beroperasi  ketika  terjadi  gangguan  sumber  daya  utama.  Perancangan  ini  juga  mempertimbangkan  kemungkinan  lonjakan  arus  awal  perangkat  pendinginan  serta  keterbatasan  operasional  genset  yang  telah  tersedia  di  lingkungan  kampus.
+
+--- PAGE 113 ---
+Sebagai  simulasi  perancangan,  kapasitas  pendinginan  aktif  diperkirakan  sebesar  18  kW  termal.  Dengan  asumsi  Coefficient  of  Performance  (COP)  sebesar  3,0,  kebutuhan  daya  listrik  unit  pendingin  aktif  diperkirakan  sebesar  6  kW.  Nilai  ini  hanya  digunakan  untuk  simulasi  kapasitas  karena  konsumsi  listrik  aktual  akan  bergantung  pada  efisiensi  dan  spesifikasi  PAC  yang  dipilih.  Perhitungan  genset  juga  memperhitungkan  rugi-rugi  konversi  UPS  dan  sebagian  beban  fasilitas  pendukung  yang  tetap  diperlukan  selama  keadaan  darurat.  
+5.  Perancangan  Skema  Redundansi  Ganda  Kelistrikan  
+6.  Mekanisme  Perpindahan  Sumber  Listrik  Menggunakan  ATS  
+7.  Sistem  Monitoring  dan  Pengendalian  Kelistrikan  
+8.  Tahapan  Implementasi  dan  Pengujian  Sistem  Kelistrikkan  5.3.  Strategi  Fasilitas  Pemulihan  &  Strategi  Replikasi  Data  Melalui  penerapan  rencana  aksi  bertahap  tersebut,  Pusat  Data  Gedung  A  UPA  TIK  ITK  diharapkan  dapat  bertransformasi  secara  bertahap  dari  klasifikasi  fasilitas  dasar  (Strata  1)  menuju  fasilitas  pusat  data  yang  memiliki  ketahanan  tinggi  ( high  resilience )  dan  redundansi  komponen  memadai  (Strata  2).  Kesiapan  ini  tidak  hanya  meminimalkan  potensi  kerugian  akibat  disrupsi  layanan  akademik  harian,  tetapi  juga  memberikan  jaminan  kepatuhan  regulasi  terhadap  amanat  Peraturan  Pemerintah  No.  17  Tahun  2019  dan  Perpres  No.  82  Tahun  2023 ,  sekaligus  memperkokoh  kesiapan  Institut  Teknologi  Kalimantan  sebagai  pusat  keunggulan  teknologi  pendukung  pembangunan  Ibu  Kota  Nusantara.
+
+--- PAGE 114 ---
+DAFTAR  PUSTAKA
+

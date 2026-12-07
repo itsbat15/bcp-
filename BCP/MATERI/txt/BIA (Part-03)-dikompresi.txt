@@ -1,0 +1,163 @@
+--- PAGE 1 ---
+BUSINESS IMPACT ANALYSIS
+(BIA)
+Penyusun:
+•Ir. I Putu Deny Arthawan Sugih Prabowo, M.Eng.
+• Praktisi.
+LINKEDIN: www.linkedin.com/in/ir-i-putu-deny-a-951430177
+
+
+--- PAGE 2 ---
+DUA KISAH KONTRAS
+Sistem menyala,belumtentusehat
+Dua kasus nyata yang menunjukkan pentingnya ketahanan sistem.
+PEOPLE 
+TECHNOLOGY 
+RESILIENCE
+FOR A STRONGER 
+TOMORROW
+KNIGHT CAPITAL • 1 AGUSTUS 2012
+Menyala, tapi bekerja salah
+NETFLIX - CHAOS MONKEY
+Sengaja merusak 
+agar kuat
+US$440 juta
+Ketahanan sistem dibangun dari pengalaman, bukan keberuntungan.
+→
+
+
+--- PAGE 3 ---
+MONITORING
+Pantau kebenaran kerja,
+bukan hanya status hidup
+Monitoring yang tepat membantu keputusan lebih cepat dan risiko lebih terkendali.
+PEOPLE 
+TECHNOLOGY 
+RESILIENCE
+FOR A STRONGER
+TOMORROW
+Dashboard teknis
+Melihat kondisi infrastruktur secara real-time
+Suhu dan kelembapan per rack
+Pantau kondisi fisik data center
+Beban listrik dan kapasitas UPS
+Pastikan daya tetap stabil
+Dashboard pimpinan
+Melihat layanan, risiko, dan dampak bisnis
+Availability layanan
+Layanan kritis tetap tersedia
+MTTR: lama pemulihan
+Ukur kecepatan respon dan pemulihan
+Status link dan latensi jaringan
+Deteksi gangguan lebih awal
+Hasil uji DRP dan tren risiko
+Pastikan kesiapan menghadapi gangguan
+Monitoring yang bermakna, untuk ketahanan yang lebih kuat.
+Data yang tepat, keputusan yang lebih cepat, layanan yang lebih andal.
+
+
+--- PAGE 4 ---
+BUDAYA BELAJAR
+Near-missadalahhadiah
+Setiap kejadian yang hampir gagal adalah kekempatan untuk belajar dan menjadi lebih kuat.
+Catatyanghampirgagal
+Kejadian “hampir gagal” wajib dicatat dan dibahas, 
+bukan disyukuri lalu dilupakan.
+Blamelesspost-incident review
+Perbaiki sistemnya, bukan cari kambing hitam.
+Amati
+Kejadian
+Analisis
+Akar masalah
+Jikaorangtakut 
+dihukum,dihukum, 
+insiden akan 
+disembunyikan.
+Bangun lingkungan yang aman 
+untuk melaporkan dan belajar 
+dari kesalahan.
+Perbaiki
+Sistem & proses
+
+
+--- PAGE 5 ---
+LINGKARAN RESILIENSI
+PEOPLE 
+TECHNOLOGY 
+RESILIENCE
+FOR A STRONGER 
+TOMORROW
+Empat pertanyaan 
+menjadi satu siklus
+AIsebagai alat bantu
+Keputusan pada sistemkritis
+01
+Kenali
+02
+Siapkan
+03
+Pulihkan
+04
+Pelajari
+Temuan monitoring memperbarui risk register
+
+
+--- PAGE 6 ---
+POLA YANG SAMA
+Hampir semuanya bisa dikelola
+Dari berbagai kasus, polanya serupa dan dapat dikelola dengan pendekatan yang tepat.
+PEOPLE 
+TECHNOLOGY 
+RESILIENCE FOR 
+A STRONGER 
+TOMORROW
+Apa yang bisa gagal?
+Facebook • CrowdStrike • 
+London
+Apa cadangannya?
+Bagaimana kita pulih?
+Bursa Tokyo
+Maersk • PDNS 2 • 
+OVHcloud
+L E A RN T O D A Y 
+B U ILD A M O RE 
+R E SILIE N T
+T O M O RRO W
+Bagaimana kita tahu?
+Knight Capital • Netflix
+Hampir tidak ada penyebab yang murni bencana alam.
+Mayoritas adalah keputusan, proses, dan ketergantungan.
+Kalau bisa dikelola, 
+dari mana kita mulai?
+
+
+--- PAGE 7 ---
+
+
+--- PAGE 8 ---
+Satu aksi untuk Senin depan
+Langkah kecil hari ini, dampak besar untuk ketahanan data center kita.
+CIO / IT Director
+Tanyakan kapan terakhir DRP diuji; wajibkan kajian dampak infrastruktur pada setiap
+proyek AI.
+DC Manager / 
+Infrastruktur
+Uji satu failover atau restore yang belum diuji dalam 6 bulan terakhir.
+Network Engineer
+Pastikan jalur kritis punya alternatif yang terpisah fisik.
+Risk / BCP Planner
+Validasi RTO/RPO satu layanan kritis bersama pemilik bisnis.
+Praktisi keandalan layanan
+Catat dan bahas satu near-miss bulan ini.
+Tindakan nyata hari ini,
+membangun ketahanan yang lebih kuat esok.
+PERAN
+AKSI
+
+
+--- PAGE 9 ---
+THANK YOU
+GRACIAS
+Obrigado
+
+

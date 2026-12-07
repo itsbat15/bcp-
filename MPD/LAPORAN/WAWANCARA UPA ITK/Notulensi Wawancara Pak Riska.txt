@@ -1,0 +1,17 @@
+*Notulensi WWC 30 September 2026 - Pak Riska Abdullah*
+
+- dokumen mrti ato mlti, baru mau dibuat dan masih di progres yaitu kebijakan keamanan dan manajemen risiko. dokumen drp punya kak yesi sama rektor katanya
+- rto untuk sistem layanan, untuk recovery time ga kurang dari 24 jam (antara 99 ato 98. apanya?). sop juga masih dalam proses pembuatan, sementara dokumen itu masih dalam proses pembuatan
+- insiden, dilaporkan ke helpdesk dan ruang lingkup diberikan ke masing2 pic ato unit lain. kemungkinan kejadian paling lama 6-12 jam. menggunakan surat jika kendala lebih lama selama 7 hari (pernah kejadiannya di labter yg terkendala seperti itu)
+- tantangan, penambahan sdm. ukuran ruangan 10x5, dan standar tertentu belum ada. kemungkinan di tahun depan baru menerapkan standar dari iso yg sesuai.
+- unit hardware, ups bisa backup 24 jam, operasional 8 jam, klo lebih dari itu menggunakan genset.
+- untuk sistem pendingin ruangan, sesuai dari acuan iso masih belum dan hanya menggunakan ac split windows? kan dit?. ada 2 ac split.
+- alat jika terjadi bencana di ruang server (kebakaran paling mungkin), apar ada cuman klo sensor asap dan api gda.
+- yg diperbolehkan masuk ke ruang server hanya pegawai upa tik, jika ada orng lain wajib didampingi dari pihak upa tik.
+- itk menjadi pelanggan prioritas telkom dan terdapat pegawai telkom yg menjadi karyawan di itk (site reability engineer), yg tugasnya memastikan dari layanan nya available
+- ada 2 jalur selain telkom, yaitu starlink tapi hanya untuk cadangan jika terjadi sesuatu aja. jalur fisik nya lewat kilo 13 dan 15
+- maintanance ups dilakukan setiap hari
+- jumlah server di itk mencapai 13, untuk pihak ketiga keperluan operasional tidak ada. dan ingin menggunakan PDN (pusat data nasional) untuk backup saja, kemungkinan di akhir tahun
+- traffic tinggi pada lms ato gerbang dilakukan pembatasan bandwidth, mereka fokus dengan fitur baru untuk sim. jdi sistem2 yg lama masih dihiraukan dan blm bisa difokuskan ke situ. sim baru yg lagi dalam proses pembuatan untuk mengganti fungsional gerbang, untuk menghindari traffic tinggi itu (contoh pengisian nilai menggunakan simkur yg baru itu)
+- database menggunakan MiscrosoftSQL, MySQL, dan MariaDB. Alasannya karna bawaan software itu microsoft jadi menggunakan itu, trs laravel nya apa? dan mariadb untuk percobaan2 (kelinci percobaan?)
+- dokumen drp nya ada sama pak deny katanya, mau buat apa dit?
