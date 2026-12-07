@@ -1,27 +1,41 @@
 # Log presentasi Canva BCP UPA TIK ITK
 
-Desain yang digunakan: [Copy of BCP - Presentation](https://canva.link/d0ghaqwn2klir1p) (`DAHdEGx6ZNs`). Desain lama (`DAHYbAUv8kc`) tidak digunakan kembali. Perubahan lama diurungkan dan teks asli pada halaman yang terdampak diperiksa kembali, termasuk “About UPA TIK ITK”, “Trafik yang tinggi”, “Tenaga Ahli: 6 orang”, “Thank you”, dan “For your attention”.
+Desain: [Copy of BCP](https://canva.link/d0ghaqwn2klir1p) (`DAHdEGx6ZNs`). Desain sebelumnya (`DAHYbAUv8kc`) tidak digunakan kembali. Perubahan sebelumnya diurungkan dan teks asli di halaman terdampak diperiksa kembali, antara lain “About UPA TIK ITK”, “Trafik yang tinggi”, dan “Thank you”.
 
-## Isi dan sumber per slide
+## Outline dan materi per slide
 
-| Slide | Teks dan isi visual | Sumber laporan BCP |
-|---|---|---|
-| 1. Judul | Perencanaan Keberlangsungan Bisnis dan Integrasi IT Disaster Recovery Plan pada Pusat Data UPA TIK Institut Teknologi Kalimantan Berbasis ISO 22301:2019; Kelompok 4 dan identitas anggota. | Sampul. |
-| 2. Pembahasan | Profil, lingkup layanan, dan tata kelola; risiko dan prioritas pemulihan; pengujian, audit, dan pemeliharaan. | Susunan Bab I–V. |
-| 3. Profil UPA TIK ITK | 7.000+ mahasiswa; 400 dosen dan tenaga kependidikan; 13 personel; 13 server fisik di A101B; jalur Telkom Kilo 13 dan 15. Visual: `profil`. | §1.1, §1.3 dan §4.3.1. |
-| 4. Lingkup dan Sasaran BCP | Pusat Data Gedung A (A101B) dan sembilan layanan vital; akses akademik, konektivitas, dan perlindungan data; rancangan redundansi daya, jaringan, dan pencadangan. | §1.2, §1.3, Tabel 3.2A, §4.1. |
-| 5. Alokasi Anggaran | Rencana CapEx Rp91.000.000; rencana OpEx Rp101.000.000, terdiri dari Rp22.000.000 biaya awal dan Rp79.000.000 pos berulang. Visual: `anggaran`. | §1.4, Tabel 1.1A–1.1B. |
-| 6. Struktur Komando BCP | CMT/Rektorat, Kepala UPA TIK sebagai komandan insiden, Koordinator BCP, tim jaringan/infrastruktur, dan tim sistem informasi/operasi layanan. Visual: `komando`. | Bab II, Tabel 2.1 dan 2.3. |
-| 7. Situs Pemulihan IT | Situs utama A101B, 13 server Proxmox, NAS dan basis data; PDN/Cloud DR merupakan rancangan. Dua rute Telkom; Starlink untuk komunikasi posko. Visual: `gambar_4_1_topologi_dc_drc`. | §4.3.1–§4.3.2, Tabel 4.3–4.4 dan RV-032. |
-| 8. Pencadangan 3-2-1-1-0 | Tiga salinan, dua media, satu salinan di luar lokasi, satu WORM dengan retensi minimal 30 hari, nol galat sebagai kriteria uji, bukan hasil aktual. Visual: `gambar_4_2_backup_32110`. | §4.3.3 dan RV-033/RV-034. |
-| 9. Prioritas Risiko | R-01 pasokan listrik: 20 Kritis; R-02 kehilangan data: 20 Kritis; R-07 kerusakan saat pemadaman api: 15 Tinggi. Visual: `risiko`. | §3.1.1, Tabel 3.1. |
-| 10. Pengalihan dan Pemulihan Layanan | Alihkan jaringan; otorisasi dan siapkan lingkungan; pulihkan data dan alihkan layanan; rekonsiliasi dan buka layanan; siapkan situs utama dengan pembekuan penulisan 15–30 menit; alihkan kembali DNS dan pantau 1×24 jam; tutup dan evaluasi. Visual: `alih_pemulihan`. | §4.3.4, Tabel 4.5. |
-| 11. Komunikasi Krisis | Menit 0–15 verifikasi gangguan; menit 15–30 klasifikasi dan aktivasi rantai kontak; notifikasi awal memakai batas yang lebih awal antara 60 menit sejak deteksi dan 30 menit sejak deklarasi, jika darurat dideklarasikan. Visual: `komunikasi`. | §5.1 dan §4.2.3. |
-| 12. RTO dan RPO dalam Jam | RTO/RPO: jaringan inti 1/0; Gerbang ITK 3/≤2; LMS 4/≤4; SIMKUR 6/≤4; surel 6/≤8; Helpdesk 6/≤12; E-Office dan SIM IAET 12/≤24; web prodi 24/≤24. Visual: `bia`. | Tabel 3.2B dan 4.3; RPO ETS VBF-05–08. |
-| 13. Jadwal Pengujian BCP | Telaah dokumen tiap tiga bulan, simulasi diskusi dua kali setahun, uji fungsional tahunan, serta uji interupsi penuh tiap 2–3 tahun. Visual: `pengujian`. | §5.3, Tabel 5.2. |
-| 14. Audit dan Pemeliharaan | Siklus perencanaan, penerapan, pemeriksaan dan tindak lanjut: tinjau risiko/target, jalankan latihan, tinjau uji dan audit, perbarui dokumen dan kontrol. Visual: `pdca`. | §5.4. |
-| 15. Penutup | Terima kasih; atas perhatian Anda; Institut Teknologi Kalimantan dan Kelompok 4. | Identitas sampul; penutup presentasi. |
+Slide 2 memuat empat bagian: konteks dan sasaran, tata kelola dan prioritas pemulihan, strategi dan respons, serta latihan dan evaluasi.
 
-Setiap nama visual di atas merujuk pada pasangan berkas `.drawio` dan `.png` di [PPT/](PPT/). Diagram Gambar 4.1 dan 4.2 digunakan di Canva, bukan disisipkan ke Google Docs.
+| # | Slide | Teks dan materi visual | Sumber laporan |
+|---:|---|---|---|
+| 1 | Perencanaan Keberlangsungan Bisnis | Integrasi *IT Disaster Recovery Plan* untuk Pusat Data UPA TIK Institut Teknologi Kalimantan, berbasis ISO 22301:2019. Kelompok 4. | Sampul |
+| 2 | *Outline* | Pendahuluan, profil, sasaran, dan anggaran; tata kelola, risiko, dan target pemulihan; strategi, pencadangan, dan respons krisis; pelatihan, pengujian, audit, dan kesimpulan. | Susunan Bab I–V |
+| 3 | Pendahuluan | Akses akademik bergantung pada konektivitas, layanan pusat data, dan perlindungan transaksi. BCP menetapkan prioritas dan cara menjaga fungsi minimum ketika layanan terganggu. | §1.1–1.2 |
+| 4 | Profil UPA TIK ITK | Sebanyak 13 personel mengelola layanan TIK. Ruang A101B menampung 13 server fisik; jalur Telkom Kilo 13 dan Kilo 15 masih berasal dari operator yang sama. | §1.1, §4.3.1 |
+| 5 | Tujuan dan Sasaran | Rencana mencakup sembilan fungsi vital. Target waktu dan kehilangan data ditetapkan per layanan dan harus dibuktikan lewat pengujian. | §1.2–1.3, Tabel 3.2A |
+| 6 | Anggaran Rancangan | Belanja modal memperkuat fasilitas fisik. Anggaran operasional mencakup biaya awal dan pos berulang. Tabel: CapEx Rp91 juta, OpEx Rp101 juta, terdiri dari Rp22 juta biaya awal dan Rp79 juta pos berulang. | §1.4, Tabel 1.1A–1.1B |
+| 7 | Tata Kelola dan Komando | CMT/Rektorat memegang otoritas strategis. Kepala UPA TIK memimpin respons insiden, dibantu Koordinator BCP dan tim teknis. Diagram: `komando.png`. | Bab II, Tabel 2.1 dan 2.3 |
+| 8 | Lima Risiko Prioritas | Skor adalah perkalian kemungkinan dan dampak. Tabel: R-01 (5 × 4, 20) dan R-02 (4 × 5, 20); R-03, R-04, dan R-05 (4 × 4, 16). Kelima risiko berstatus Kritis. R-06 juga mendapat skor 16; lima baris ditampilkan dengan urutan ID untuk skor seri. | §3.1.1, Tabel 3.1 |
+| 9 | BIA dan Fungsi Vital | BIA membandingkan dampak operasional, reputasi, dan kepatuhan pada sembilan fungsi vital. Angkanya adalah estimasi skenario yang perlu divalidasi, bukan kerugian aktual. | §3.2–3.3, Tabel 3.2A dan 3.3 |
+| 10 | RTO dan RPO dalam Jam | RTO membatasi waktu pemulihan. RPO membatasi kehilangan data yang dapat ditoleransi. Tabel per tingkat, dalam jam: jaringan inti 1/0; Gerbang ITK 3/≤2; LMS 4/≤4; SIMKUR 6/≤4; surel 6/≤8; layanan bantuan 6/≤12; E-Office dan Sistem Uji Bahasa 12/≤24; Web Prodi 24/≤24. | Tabel 3.2B dan 4.3 |
+| 11 | Strategi Proaktif dan Reaktif | Kurangi titik kegagalan tunggal melalui rancangan penguatan daya, jaringan, dan pencadangan. Saat gangguan, jalankan SOP manual, catat transaksi, lalu rekonsiliasi setelah pemulihan. | §4.1–4.2, Tabel 4.1–4.2 |
+| 12 | Situs Pemulihan | A101B merupakan situs utama. PDN dan pemulihan berbasis awan masih kandidat yang harus lulus uji; Starlink dibatasi untuk komunikasi posko. Diagram: `gambar_4_1_topologi_dc_drc.png`. | §4.3.1–4.3.2, Tabel 4.4 |
+| 13 | Pencadangan 3-2-1-1-0 | Targetkan tiga salinan pada dua media, satu salinan di luar lokasi, dan satu salinan WORM dengan retensi minimal 30 hari. Nol galat adalah kriteria uji, bukan hasil aktual. Diagram: `gambar_4_2_backup_32110.png`. | §4.3.3 |
+| 14 | Pengalihan dan Pemulihan Balik | Pembekuan penulisan hanya 15–30 menit. Setelah DNS kembali, pantau layanan 1×24 jam sebelum penutupan. Tabel: alihkan jaringan; otorisasi dan siapkan lingkungan; pulihkan data dan alihkan layanan; rekonsiliasi dan buka layanan; siapkan situs utama dan bekukan penulisan; alihkan kembali DNS dan pantau; tutup insiden dan evaluasi. | §4.3.4, Tabel 4.5 |
+| 15 | Komunikasi Krisis | Menit 0–15: verifikasi. Menit 15–30: klasifikasi dan aktifkan rantai kontak. Notifikasi awal mengikuti batas yang lebih awal: 60 menit sejak deteksi atau 30 menit sejak deklarasi, jika berlaku. | §4.2.3, §5.1 |
+| 16 | Pelatihan dan Pengujian | Staf mendapat pengarahan; latihan menguji prosedur dan kesiapan pemulihan. Uji interupsi penuh memerlukan persetujuan dan rencana pemulihan balik. Tabel: telaah dokumen tiap tiga bulan, simulasi diskusi dua kali setahun, uji fungsional setiap tahun, uji interupsi penuh setiap 2–3 tahun. | §5.2–5.3, Tabel 5.2 |
+| 17 | Audit dan Pemeliharaan | Siklus PDCA menggunakan hasil latihan dan audit untuk mengoreksi kontrol serta memperbarui dokumen. Kaji ulang manajemen dilakukan terpisah dari audit. | §5.4 |
+| 18 | Kesimpulan | Prioritaskan layanan vital, latih respons, dan validasi target pemulihan sebelum mengklaim kesiapan. Terima kasih. | §1.3, Bab IV–V |
 
-Pemeriksaan tampilan: 15 slide tersimpan di desain baru. Slide 9 dan 12 diperiksa pada ukuran lebih besar setelah pembaruan label R-07 dan angka RPO. Bukti: `/home/ubuntu/screenshots/p35_final/canva_15_slides.jpg`, `/home/ubuntu/screenshots/bcp_canva_slide_09.jpg`, dan `/home/ubuntu/screenshots/bcp_canva_slide_12.jpg`. Tidak ada em dash pada teks editor yang diekstrak. Format miring semua istilah di dalam diagram PNG tidak diperiksa sebagai format teks Canva karena teksnya menyatu dengan gambar.
+## Tata letak dan aset
+
+- Judul memakai Noto Serif Display dari desain awal; narasi memakai Open Sans. Ukuran Canva: 36 pt untuk judul dan 18 pt untuk narasi. Sebagian gaya miring tema terbawa ke narasi Indonesia, sementara judul *Outline* masih tampil tegak.
+- Diagram memakai tiga PNG dari [PPT/](PPT/), dengan berkas sumber Draw.io di folder yang sama. Teks diagram adalah bagian dari PNG, bukan teks yang dapat diedit di Canva.
+- Tabel anggaran, risiko, RTO/RPO, pengalihan layanan, dan jadwal pengujian menggunakan objek tabel Canva. Baris, kolom, dan sel tetap dapat diedit.
+- Visual lain dibangun dari bentuk Canva dan label yang dapat diedit. Tidak menggunakan gambar buatan AI.
+
+## Pemeriksaan tampilan
+
+Canva menampilkan status tersimpan untuk 18 slide. Objek tabel terverifikasi pada slide 6, 8, 10, 14, dan 16. Pemeriksaan teks editor tidak menemukan em dash. Tidak ada objek yang melampaui batas slide; pada slide 14 ada garis dekoratif dari desain sebelumnya yang masih tampak di belakang tabel, tetapi tidak menutup isi sel. Posisi dan ukuran tiga diagram sudah diperiksa ulang setelah pemotongan visual diperbaiki.
+
+Bukti: `/home/ubuntu/screenshots/p39/canva/slide_01.png` sampai `slide_18.png`. Lembar kontak: `kontak_01_06.jpg`, `kontak_07_12.jpg`, dan `kontak_13_18.jpg` di folder yang sama.
