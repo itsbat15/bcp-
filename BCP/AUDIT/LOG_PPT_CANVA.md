@@ -29,13 +29,13 @@ Slide 2 memuat empat bagian: konteks dan sasaran, tata kelola dan prioritas pemu
 
 ## Tata letak dan aset
 
-- Judul memakai Noto Serif Display dari desain awal; narasi memakai Open Sans. Ukuran Canva: 36 pt untuk judul dan 18 pt untuk narasi. Sebagian gaya miring tema terbawa ke narasi Indonesia, sementara judul *Outline* masih tampil tegak.
+- Judul memakai Noto Serif Display dari desain awal; narasi memakai Open Sans. Ukuran Canva: 36 pt untuk judul dan 18 pt untuk narasi. Judul dan narasi Indonesia memakai huruf tegak; *Outline*, *IT Disaster Recovery Plan*, *server*, dan *Helpdesk* tampil miring pada teks yang dapat diedit.
 - Diagram memakai tiga PNG dari [PPT/](PPT/), dengan berkas sumber Draw.io di folder yang sama. Teks diagram adalah bagian dari PNG, bukan teks yang dapat diedit di Canva.
 - Tabel anggaran, risiko, RTO/RPO, pengalihan layanan, dan jadwal pengujian menggunakan objek tabel Canva. Baris, kolom, dan sel tetap dapat diedit.
 - Visual lain dibangun dari bentuk Canva dan label yang dapat diedit. Tidak menggunakan gambar buatan AI.
 
 ## Pemeriksaan tampilan
 
-Canva menampilkan status tersimpan untuk 18 slide. Objek tabel terverifikasi pada slide 6, 8, 10, 14, dan 16. Pemeriksaan teks editor tidak menemukan em dash. Tidak ada objek yang melampaui batas slide; pada slide 14 ada garis dekoratif dari desain sebelumnya yang masih tampak di belakang tabel, tetapi tidak menutup isi sel. Posisi dan ukuran tiga diagram sudah diperiksa ulang setelah pemotongan visual diperbaiki.
+Canva menampilkan status tersimpan untuk 18 slide. Objek tabel terverifikasi pada slide 6, 8, 10, 14, dan 16. Pemeriksaan teks editor tidak menemukan em dash atau objek yang melampaui batas slide. Gambar latar bergaris di belakang tabel slide 14 dihapus; tabel tujuh tahap dan garis pemisah di atas narasi tetap ada. Posisi dan ukuran tiga diagram sudah diperiksa ulang setelah pemotongan visual diperbaiki.
 
 Bukti: `/home/ubuntu/screenshots/p39/canva/slide_01.png` sampai `slide_18.png`. Lembar kontak: `kontak_01_06.jpg`, `kontak_07_12.jpg`, dan `kontak_13_18.jpg` di folder yang sama.
