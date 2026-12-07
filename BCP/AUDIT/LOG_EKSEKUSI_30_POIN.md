@@ -1,6 +1,6 @@
 # Log eksekusi 30 poin revisi laporan BCP
 
-**Belum final: 30 dari 64 entri Daftar Isi tidak memiliki tujuan tautan di ekspor DOCX dan PDF. Visual Gambar 4.1, 4.2, 5.1, dan 5.2 belum disisipkan; data pengesahan dan bukti operasional masih perlu dilengkapi.** Penomoran poin merujuk pada lampiran TXT pengguna, bukan nomor RV pada rencana awal. Perubahan dilakukan di Google Docs dengan akun Ariel Itsbat Nurhaq dan mode Pengeditan. Versi sebelum pengeditan: **Sebelum eksekusi 30 poin**.
+**Belum final: nomor halaman otomatis Daftar Isi bawaan Google Docs masih berbeda dari halaman fisik PDF. Sesuai arahan terbaru, gaya asli dikembalikan, tanpa penanda tautan manual. Visual Gambar 4.1, 4.2, 5.1, dan 5.2 belum disisipkan; data pengesahan dan bukti operasional masih perlu dilengkapi.** Penomoran poin merujuk pada lampiran TXT pengguna, bukan nomor RV pada rencana awal. Perubahan dilakukan di Google Docs dengan akun Ariel Itsbat Nurhaq dan mode Pengeditan. Versi sebelum pengeditan: **Sebelum eksekusi 30 poin**.
 
 | No. | Lokasi | Tindakan dan hasil | Batas atau tindak lanjut |
 |---|---|---|---|
@@ -33,7 +33,7 @@
 | 27 | §5.4, Gambar 5.2, Tabel 5.3 | Ditambah/diedit: Rp5 juta/tahun, independensi, kaji ulang manajemen terpisah, caption dan kolom `Status dokumen`. Ver 1.1 kini berbunyi `Revisi setelah wawancara UPA TIK ITK`. | Aset visual tersedia, tetapi belum disisipkan di laporan. |
 | 28 | Daftar Pustaka | Diedit/ditambah: Gregory dan Rothstein, SNI 8799-2/3, ANSI/TIA, notulensi dan transkrip. Sebanyak 25 entri pustaka menggunakan format APA 7 tanpa nomor, urutan alfabetis, dan inden gantung 0,5 inci. | Tidak ada. |
 | 29 | Lampiran Pendukung, A–C | Ditambah: judul, narasi bukti, dan tabel *logbook* kosong tanpa placeholder. Header Tabel C.1 ditebalkan dan diwarnai `#D9E2F3`. | Bukti riil Lampiran A–C belum tersedia. |
-| 30 | Daftar Isi, Daftar Tabel, Daftar Gambar | Daftar Isi bawaan disegarkan dan dialihkan ke gaya tautan tanpa nomor halaman. Daftar Tabel dan Daftar Gambar juga tanpa nomor halaman; semua 20 tautan tabel dan 7 tautan gambar menuju caption yang cocok pada ekspor PDF. Tidak ada heading kosong. | 30 dari 64 entri Daftar Isi tidak memiliki tujuan tautan di DOCX dan tidak muncul sebagai tautan di PDF. |
+| 30 | Daftar Isi, Daftar Tabel, Daftar Gambar | Daftar Isi berasal dari heading, memakai gaya asli: teks hitam, titik pemandu, dan nomor halaman otomatis. Daftar Tabel dan Gambar kembali berupa teks hitam tanpa tautan manual; urutan dan teks 20 entri tabel serta 7 entri gambar cocok dengan caption. Ketiga daftar memakai Times New Roman 12 pt. Tidak ada heading kosong. | Nomor otomatis tidak selalu cocok dengan halaman fisik PDF; Tabel C.1 tercantum di 170, tetapi caption berada di halaman PDF 153. |
 
 ## File visual yang masih diperlukan
 
@@ -51,16 +51,16 @@
 
 ## Pemeriksaan akhir pada ekspor tersimpan
 
-- **TXT dan struktur DOCX:** 0 em dash, 0 kurung siku, 0 rujukan `Tabel 3.4`, dan 0 heading kosong; 77 en dash dan 425 tanda hubung. Teks header/footer dan nilai margin tetap sama. DOCX memuat 22 tabel, termasuk 20 tabel bercaption, tabel sampul, dan tabel pengesahan. Header Tabel 2.3, 3.2A, dan C.1 tebal dengan warna `#D9E2F3`. Caption Tabel 2.3 memakai Heading 5 dan tetap berada setelah catatan Tabel 2.2; elemen di antaranya adalah penanda tautan, bukan paragraf.
+- **TXT dan struktur DOCX:** 0 em dash, 0 kurung siku, 0 rujukan `Tabel 3.4`, dan 0 heading kosong; 77 en dash dan 425 tanda hubung. Teks header/footer dan nilai margin tetap sama. DOCX memuat 22 tabel, termasuk 20 tabel bercaption, tabel sampul, dan tabel pengesahan. Header Tabel 2.3, 3.2A, dan C.1 tebal dengan warna `#D9E2F3`. Caption Tabel 2.3 memakai Heading 5 dan tetap berada tepat setelah catatan Tabel 2.2.
 - **Isi dan konsistensi:** Tabel 2.2, 3.1, dan 5.2 diperiksa silang dengan narasi terkait sebagaimana dicatat pada poin 13, 15, dan 26. Tabel 4.3 mengikuti urutan VBF-01 hingga VBF-09; MTD, RTO, RPO, dan WRT cocok dengan Tabel 3.2B per layanan. RPO ETS untuk VBF-05–08 tetap ≤8, ≤12, ≤24, dan ≤24 jam. Teks `13 rak` tidak ditemukan. Tabel 4.5 berisi tujuh tahap, termasuk pengalihan kembali DNS, *hypercare* 1×24 jam, dan penutupan; pembekuan penulisan berlangsung 15–30 menit, bukan sepanjang jendela 22.00–04.00 WITA. Tabel 5.3 mencatat Ver 1.1 sebagai “Revisi setelah wawancara UPA TIK ITK”.
 - **Daftar Pustaka:** 25 entri tanpa nomor dengan format APA 7, urut alfabetis menurut penulis dan kronologis untuk penulis yang sama. Judul diformat miring sesuai jenis sumber dan inden gantung seragam 0,5 inci; isi entri dipertahankan pada tahap penyeragaman format.
 - **PDF dan tata letak:** 153 halaman, tanpa halaman kosong atau glif di luar batas halaman. Lembar Pengesahan berada di halaman 2, Kata Pengantar di halaman 3, dan Daftar Isi mulai di halaman 4. Kepala tabel muncul pada seluruh 86 pasangan tabel–halaman yang diperiksa di 17 tabel multihalaman. Caption, kepala, dan PB-01 Tabel 4.2 berada di halaman 114; kepala tabel berulang pada halaman 115–118. Lembar kontak hasil pemindaian: `/home/ubuntu/screenshots/p38_final/`.
 - **Font, huruf miring, dan paragraf:** teks yang terlihat di PDF, termasuk penanda daftar, hanya memakai Times New Roman. Pemindaian DOCX menghasilkan `jobs 0 terms 0 []` untuk daftar istilah yang diperiksa; cakupan ini tidak mencakup tulisan yang menyatu dengan gambar atau istilah di luar daftar. Audit 105 paragraf prosa tidak mendeteksi tab literal atau penyimpangan inden, perataan, atau spasi menurut kriteria audit.
 - **Penyimpanan:** akun Ariel dalam mode Pengeditan, tanpa peringatan keluar, dan status `Saved to Drive`. TXT/PDF sumber di repo dan desain Canva tidak diubah pada tahap verifikasi ini.
 
-## Verifikasi navigasi tanpa nomor halaman
+## Verifikasi pemulihan gaya navigasi
 
-Daftar Isi disegarkan setelah perubahan tersimpan. Perbandingan sebelum pengalihan gaya menemukan delapan selisih dalam sepuluh sampel:
+Perbandingan sebelum percobaan gaya tautan biru menemukan delapan selisih dalam sepuluh sampel:
 
 | Entri | Nomor dari Docs | Halaman fisik PDF |
 |---|---:|---:|
@@ -76,6 +76,6 @@ Daftar Isi disegarkan setelah perubahan tersimpan. Perbandingan sebelum pengalih
 | Tabel C.1 | 170 | 153 |
 
 - Pemeriksaan tidak menemukan teks atau bidang penomoran pada footer DOCX, maupun label halaman alternatif pada PDF. DOCX hanya mencatat satu pengaturan awal penomoran, yaitu 1. Tidak ada bukti bahwa angka Romawi atau penomoran ulang pada bagian lain menjelaskan selisih.
-- Daftar Isi memakai gaya bawaan Google Docs dengan tautan biru tanpa nomor halaman. DOCX akhir memuat 64 entri tanpa tab nomor halaman atau titik pemandu. Dari 64 entri, 34 memiliki tujuan tautan terisi; 30 tujuan kosong pada DOCX dan tidak muncul sebagai tautan dalam PDF. Keterbatasan ini sudah ada pada ekspor sebelum pergantian gaya. Tabel 2.3 dan Tabel C.1 termasuk entri yang memiliki tujuan.
-- Daftar Tabel dan Daftar Gambar tidak memuat nomor halaman. Seluruh 20 tautan tabel dan 7 tautan gambar diverifikasi menuju halaman PDF yang memuat caption masing-masing. Isi dan urutan entri tetap sama.
-- Teks paragraf di luar Daftar Isi tidak berubah saat gaya navigasi dialihkan.
+- Gaya pembanding berasal dari ekspor sebelum eksekusi 30 poin. Daftar Isi kembali memakai format titik pemandu dan nomor otomatis dari heading, bukan nomor yang diketik manual. DOCX akhir memuat 64 entri dengan titik pemandu. Selisih Tabel C.1 tetap terkonfirmasi setelah pemulihan gaya.
+- Seluruh 27 tautan manual pada Daftar Tabel dan Daftar Gambar serta 27 penanda manual pada caption dihapus. DOCX akhir memuat nol penanda manual dan nol tautan pada kedua daftar. Tidak ada teks biru atau garis bawah pada ketiga daftar. Rujukan internal bawaan Daftar Isi tetap berasal dari heading.
+- Times New Roman diterapkan kembali melalui pemilih font Google Docs; DOCX mengonfirmasi Times New Roman 12 pt pada ketiga daftar. PDF hanya menampilkan varian Times New Roman. DOCX masih mencatat font substitusi Gungsuh pada sejumlah run yang mengandung simbol perbandingan, tetapi font itu tidak muncul pada PDF.
