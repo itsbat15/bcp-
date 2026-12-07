@@ -2,11 +2,11 @@
 
 **Belum diterapkan.** Naskah sumber tetap `BCP/REVISI UTS/LAPORAN BCP.txt` dan PDF pasangannya. Rencana ini menampilkan teks pengganti, tambahan, dan perubahan tata letak untuk diverifikasi manual sebelum dikerjakan. Acuan audit: [AUDIT_LAPORAN_BCP_FINAL.md](AUDIT_LAPORAN_BCP_FINAL.md), Bagian 1–4 dan putaran kedua.
 
-**Ringkasan: 48 perubahan.** Tambah 21, Ganti 26, Hapus 1, Pindah 0. Per bagian: Depan 4, Bab I 7, Bab II 6, Bab III 6, Bab IV 12, Bab V 9, Belakang 4. Status: 27 Siap, 21 Perlu konfirmasi kelompok/mitra.
+**Ringkasan: 48 perubahan.** Tambah 20, Ganti 27, Hapus 1, Pindah 0. Per bagian: Depan 4, Bab I 7, Bab II 6, Bab III 6, Bab IV 12, Bab V 9, Belakang 4. Status: 26 Siap, 22 Perlu konfirmasi kelompok/mitra.
 
 **Peta pemeriksaan audit:** Bagian 1 → RV-018, RV-019–022, RV-034–035; Bagian 2 → RV-005–017, RV-019–021 dan RV-024–048; Bagian 3 → RV-004, RV-007–010, RV-012–019, RV-022–037 dan RV-039–048; Bagian 4 → RV-002, RV-004, RV-011, RV-018–021, RV-028–044 dan RV-046–048. Butir putaran kedua: **N-01** RV-023; **N-02** RV-039; **N-03** RV-004; **N-04** RV-032/034/036/043; **N-05** RV-006; **N-06** RV-040; **N-07** RV-038; **N-08** RV-039/042.
 
-**Cara baca.** Halaman adalah halaman fisik PDF saat ini. Baris menunjuk TXT saat ini; untuk blok panjang, kutipan lama adalah jangkar verbatim dan rentang lokasi menentukan lingkup. Kutipan kolom kontak memakai judul tabel/kalimat pengantar agar nomor yang belum terverifikasi tidak diterbitkan ulang. “Siap” berarti redaksi bisa diperiksa sekarang, bukan pelaksanaan terbukti. “Perlu konfirmasi kelompok/mitra” berarti rancangan bisa diperiksa tetapi klaim, nilai, persetujuan atau bukti yang belum tersedia tidak boleh dijadikan fakta. Teks dalam kurung siku pada formulir adalah ruang isi, bukan fakta. Teks bertanda *Penerapan* adalah instruksi Word/PDF, tidak ditempel sebagai isi laporan.
+**Cara baca.** Halaman adalah halaman fisik PDF saat ini. Baris menunjuk TXT saat ini; untuk blok panjang, kutipan lama adalah jangkar verbatim dan rentang lokasi menentukan lingkup. Kutipan kolom kontak memakai judul tabel/kalimat pengantar agar nomor yang belum terverifikasi tidak diterbitkan ulang. “Siap” berarti redaksi bisa diperiksa sekarang, bukan pelaksanaan terbukti. “Perlu konfirmasi kelompok/mitra” berarti rancangan bisa diperiksa tetapi klaim, nilai, persetujuan atau bukti yang belum tersedia tidak boleh dijadikan fakta. Teks dalam kurung siku pada formulir adalah ruang isi, bukan fakta. **Catatan verifikasi** berisi rujukan pemeriksaan, keputusan terbuka dan instruksi penerapan; tidak ditempel ke laporan. Jika hanya beberapa sel berubah, terapkan sel yang disebut, bukan mengganti tabel utuh.
 
 **Singkatan sumber:** BCP = `BCP/REVISI UTS/LAPORAN BCP.txt` (atau PDF jika disebut); ETS = `BCP/REVISI UTS/Document from Itsbat.markdown`; MPD = `MPD/LAPORAN/MPD_DRP_4.txt` (atau PDF untuk visual/tata letak); Desain Itsbat = `MPD/REVISI MPD/BAB_5_BAGIAN_ITSBAT_5.2.4_DAN_5.3.md`; ISO PDF = `BCP/Referensi/ISO_22301-2019.pdf`; Template DOCX = `BCP/Template_Laporan_Final_Project_BCP.docx`; Panduan Final/ETS = `BCP/Panduan/txt/Panduan FINAL PROJECT.txt` / `BCP/Panduan/txt/Panduan Penilaian ETS.txt`. Notulensi gabungan/Pak Riska/Bu Dwi berturut-turut adalah `Notulensi_Hasil_Wawancara_UPA_TIK_ITK.md`, `Notulensi Wawancara Pak Riska.txt`, dan `Notulensi Wawancara Bu Dwi Rahayu.txt` dalam `MPD/LAPORAN/WAWANCARA UPA ITK/`; transkrip Riska = `BCP/WAWANCARA/txt/WAWANCARA PAK RISKA.txt`.
 
@@ -47,7 +47,9 @@ Laporan Final Project Perencanaan Keberlangsungan Bisnis Kelompok 4 Kelas B, ber
 |---|---|---|
 | [nama sesuai penugasan] | [tanggal penandatanganan] | [tanda tangan asli] |
 
-*Catatan penerapan: duplikasi baris untuk setiap fasilitator sebenarnya; jangan mengekspor draf bertanda kurung sebagai bukti pengesahan.*
+**Catatan verifikasi:**
+
+duplikasi baris untuk setiap fasilitator sebenarnya; jangan mengekspor draf bertanda kurung sebagai bukti pengesahan.
 
 ### RV-003 — Depan · sebelum hlm. 2, b. 37 · Kata Pengantar
 
@@ -63,7 +65,7 @@ Laporan Final Project Perencanaan Keberlangsungan Bisnis Kelompok 4 Kelas B, ber
 
 # KATA PENGANTAR
 
-Laporan ini menyajikan rancangan keberlangsungan bisnis untuk Pusat Data UPA TIK Institut Teknologi Kalimantan. Isinya meliputi tata kelola, penilaian risiko dan dampak bisnis, strategi keberlangsungan dan pemulihan TI, serta komunikasi, latihan, audit, dan pemeliharaan rencana. Rancangan yang belum diuji atau disahkan dibedakan dari kondisi yang didukung sumber.
+Laporan ini menyajikan rancangan keberlangsungan bisnis untuk Pusat Data UPA TIK Institut Teknologi Kalimantan. Isinya meliputi tata kelola, penilaian risiko dan dampak bisnis, strategi keberlangsungan dan pemulihan TI, serta komunikasi, latihan, audit, dan pemeliharaan rencana.
 
 Kelompok 4 menyampaikan terima kasih kepada narasumber UPA TIK dan fasilitator mata kuliah atas masukan yang digunakan dalam penyusunan laporan ini.
 
@@ -148,13 +150,51 @@ Gambar 3.1 Hubungan Parameter Pemulihan (MTTR, WRT, RTO, MTD)
 
 **Teks baru:**
 
+LEMBAR PENGESAHAN
+
+KATA PENGANTAR
+
+2.1.1 Struktur Kedinasan UPA TIK
+
+3.1.1 Landasan Empiris Penentuan L dan C
+
+3.3 Analisis Dampak Bisnis Kualitatif dan Kuantitatif
+
+3.4 Matriks Parameter Pemulihan Kritis
+
+4.3.4 Skenario Failover dan Failback Layanan TI Kritis
+
+LAMPIRAN PENDUKUNG
+
+Tabel 2.3 Matriks Transformasi Peran Kedinasan Normal Menuju Peran Komando BCP
+
+Tabel 3.2A Pemetaan Vital Business Functions dan Klasifikasi Proses Bisnis
+
+Tabel 3.2B Matriks Parameter Pemulihan dan Dependensi Infrastruktur
+
+Tabel C.1 Logbook Catatan Asistensi Resmi Kelompok BCP
+
+Gambar 2.1 Struktur Komando Insiden BCP
+
+Gambar 3.1 Hubungan Parameter Pemulihan (RPO, RTO, WRT, MTD)
+
+Gambar 4.1 Topologi Integrasi Data Center Utama dan Alternate Site DRC (Rancangan)
+
+Gambar 4.2 Skema Kebijakan Backup 3-2-1-1-0 (Rancangan)
+
+Gambar 5.1 Alur Komunikasi Krisis dan Protokol Pelaporan Golden Hour
+
+Gambar 5.2 Siklus Pemeliharaan Dokumen Berkelanjutan (PDCA ISO 22301)
+
+**Catatan verifikasi:**
+
 **Daftar Isi:** pertahankan tiga judul daftar dan semua subbab yang tetap dipakai. Tambahkan entri **LEMBAR PENGESAHAN**, **KATA PENGANTAR**, **2.1.1 Struktur Kedinasan UPA TIK**, **3.1.1 Landasan Empiris Penentuan L dan C**, **3.3 Analisis Dampak Bisnis Kualitatif dan Kuantitatif**, dan **LAMPIRAN PENDUKUNG**. Ganti judul entri 3.4 dengan **Matriks Parameter Pemulihan Kritis** dan 4.3.4 dengan **Skenario Failover dan Failback Layanan TI Kritis**.
 
 **Daftar Tabel:** pertahankan caption tabel yang tidak diganti, gunakan caption badan terbaru (Tabel 1.1A berakhir dengan **Pusat Data Gedung A**), tambahkan **Tabel 2.3 Matriks Transformasi Peran Kedinasan Normal Menuju Peran Komando BCP**, ganti entri Tabel 3.2 dengan **Tabel 3.2A Pemetaan Vital Business Functions dan Klasifikasi Proses Bisnis** dan **Tabel 3.2B Matriks Parameter Pemulihan dan Dependensi Infrastruktur**, hapus entri Tabel 3.4 yang isinya digantikan Tabel 3.2B, pertahankan nomor Tabel 4.1–4.5, dan tambahkan **Tabel C.1 Logbook Catatan Asistensi Resmi Kelompok BCP**.
 
 **Daftar Gambar:** pertahankan Gambar 1.1; gunakan caption baru Gambar 2.1, 3.1, 4.1, 4.2, 5.1 dan 5.2 persis seperti pada RV-014, RV-023, RV-032, RV-034, RV-036, dan RV-043.
 
-*Penerapan Word, bukan teks laporan: jadikan judul bab Heading 1, subbab Heading 2 dan turunannya Heading 3; gunakan field daftar isi dan daftar caption dengan nomor halaman. Perbarui semua field setelah paginasi, buang heading kosong, dan periksa tautan PDF serta header tabel berulang dan kata yang terpotong. Nomor halaman akhir tidak bisa diprakunci sebelum layout; contoh halaman lama yang benar secara fisik: Bab I–V 5/37/49/82/125, §3.3 64, Tabel 1.1A/4.5/5.3 20/122/133, dan Gambar 1.1/2.1/3.1 13/38/77.*
+jadikan judul bab Heading 1, subbab Heading 2 dan turunannya Heading 3; gunakan field daftar isi dan daftar caption dengan nomor halaman. Perbarui semua field setelah paginasi, buang heading kosong, dan periksa tautan PDF serta header tabel berulang dan kata yang terpotong. Nomor halaman akhir tidak bisa diprakunci sebelum layout; contoh halaman lama yang benar secara fisik: Bab I–V 5/37/49/82/125, §3.3 64, Tabel 1.1A/4.5/5.3 20/122/133, dan Gambar 1.1/2.1/3.1 13/38/77.*
 
 ### RV-005 — Bab I · hlm. 11–12, b. 309–373 · §1.1.3, sebelum fishbone
 
@@ -197,7 +237,9 @@ Pengukuran      : inspeksi visual; baseline, log dan gambar teknis belum tervali
                   → risiko disrupsi operasional dan ketidaksiapan pemulihan
 ```
 
-*Penerapan gambar: tata ulang enam cabang ini dalam diagram vektor selebar halaman; tampilkan pada halaman lanskap bila label masih kecil. Jangan menambah angka ke label.*
+**Catatan verifikasi:**
+
+tata ulang enam cabang ini dalam diagram vektor selebar halaman; tampilkan pada halaman lanskap bila label masih kecil. Jangan menambah angka ke label.
 
 ### RV-007 — Bab I · hlm. 13–16, b. 382–459 · baseline SDM, fasilitas, jaringan
 
@@ -286,9 +328,13 @@ ITK (dimensi rancangan 10 m × 5 m; wawancara menyebut 13 unit server fisik, buk
 
 **Teks baru:**
 
-Ganti label subtotal b. 1275–1287 dengan **Total rencana OpEx — Rp101.000.000 (biaya awal dan pos berulang)**. Setelah tabel:
+**Total rencana OpEx — Rp101.000.000 (biaya awal dan pos berulang)**
 
 CapEx yang direncanakan adalah Rp91.000.000. Total rencana OpEx sebesar Rp101.000.000 mencakup Rp22.000.000 untuk item 1–5 (biaya awal) dan Rp79.000.000 untuk item 6–10 (pos berulang). Jika biaya awal tidak berulang, Rp79.000.000 merupakan asumsi tahun berikutnya, bukan pagu yang ditetapkan. Paket pelatihan Rp22.000.000 per tahun, dua tabletop Rp10.000.000 per tahun, dan audit Rp5.000.000 per tahun termasuk pos berulang. Rp36.000.000 per tahun adalah rencana penyimpanan luar lokasi; compute/egress darurat belum dicakup. Standar biaya dan penawaran pengadaan perlu ditelusuri sebelum angka rancangan disebut harga pasar atau biaya aktual.
+
+**Catatan verifikasi:**
+
+Ganti label subtotal b. 1275–1287 dan letakkan paragraf penjelas setelah tabel.
 
 ### RV-011 — Bab I · hlm. 34–36, b. 1297–1469 · §1.5 sesudah Tabel 1.2
 
@@ -361,7 +407,9 @@ CMT/Rektorat (otorisasi strategis dan darurat institusional)
 Dukungan eksternal: Sarpras dan Dedicated SRE Telkom; rilis resmi: Humas ITK.
 ```
 
-*Penerapan gambar: buat bagan ICS dari alur ini; letakkan bagan kedinasan yang terpisah pada §2.1.1.*
+**Catatan verifikasi:**
+
+buat bagan ICS dari alur ini; letakkan bagan kedinasan yang terpisah pada §2.1.1.
 
 ### RV-015 — Bab II · hlm. 40, b. 1582 · volume Helpdesk
 
@@ -395,11 +443,15 @@ Tabel 2.2 Daftar Kontak Darurat (Emergency Call Tree)
 
 Nama kolom: **Kanal kontak (daftar terkendali)**
 
-Isi untuk setiap baris: **Nomor belum terverifikasi; gunakan daftar kontak yang disahkan dan disimpan oleh BC Coordinator.**
+**Nomor belum terverifikasi; gunakan daftar kontak yang disahkan dan disimpan oleh BC Coordinator.**
 
-Koreksi label b. 2034–2035 menjadi **4. PLN & Damkar Balikpapan**.
+**4. PLN & Damkar Balikpapan**.
 
 Catatan di bawah tabel: **Koordinator memvalidasi nomor bersama masing-masing penanggung jawab dan menguji jalur utama serta jalur pengganti saat walkthrough. Daftar lengkap hanya dibagikan kepada personel berwenang.**
+
+**Catatan verifikasi:**
+
+Terapkan kalimat pertama pada sel nomor yang belum terverifikasi. Koreksi label pada b. 2034–2035.
 
 ### RV-017 — Bab II · hlm. 48, b. 2078 · setelah Tabel 2.2
 
@@ -414,16 +466,16 @@ Catatan di bawah tabel: **Koordinator memvalidasi nomor bersama masing-masing pe
 **Teks baru:**
 
 **Tabel 2.3 Matriks Transformasi Peran Kedinasan Normal Menuju Peran Komando BCP**\
-Pemetaan berikut adalah rancangan berdasarkan revisi ETS, bukan penetapan jabatan darurat; konfirmasi semua pasangan peran dan pelapis dengan mitra.
+Tabel 2.3 menyajikan rancangan pembagian peran kedinasan dan tanggung jawab komando insiden.
 
-| No. | Nama dalam rancangan ETS | Jabatan Kedinasan Harian (Normal) | Posisi Komando BCP (Incident Command System) | Peran & Tanggung Jawab Kritis Saat Terjadi Disrupsi Bencana |
+| No. | Nama personel | Jabatan Kedinasan Harian (Normal) | Posisi Komando BCP (Incident Command System) | Peran & Tanggung Jawab Kritis Saat Terjadi Disrupsi Bencana |
 | :---: | :--- | :--- | :--- | :--- |
 | 1. | **Riska Kurniyanto Abdullah, S.Kom., M.Kom.** | Kepala UPA TIK ITK | **Incident Commander (Ketua Tim Penanggulangan Bencana BCP)** | Memimpin komando taktis darurat, mengotorisasi aktivasi operasional (deklarasi institusional oleh CMT/Rektorat), otorisasi tindakan isolasi server/jaringan, pelaporan berkala ke Rektorat, dan menyatakan pengembalian sistem (*failback*). |
 | 2. | **Danu Fajar Hendarto, S.Kom.** | Pengelola Sistem Informasi / Pranata Komputer | **Business Continuity (BC) Coordinator** | Mengoordinasikan pelaksanaan pemulihan lintas divisi, memantau batas kepatuhan parameter RTO/RPO/MTD, mencatat log kronologis krisis (*incident log*), dan menyusun *After-Action Report*. |
 | 3. | **Achmad Fadhil Pratama, S.Tr.Kom.** | Pengelola Sistem Informasi / Pranata Komputer | **Deputy BC Coordinator & Planning Specialist** | Membantu koordinasi dokumen rencana darurat, memverifikasi prosedur pemulihan proses akademik, dan menyiapkan kebutuhan logistik data pemulihan. |
 | 4. | **Barry** | Pengelola Internet dan Jaringan | **Unit Leader Pemulihan Jaringan & Telekomunikasi** | Bertanggung jawab atas ketersediaan gateway internet, koordinasi penanganan kabel FO bersama SRE Telkom (SLA 1 jam), dan rekonfigurasi rute router inti kampus. |
 | 5. | **Satrio Putra Wibowo** | IT Support dan Jaringan | **Network Recovery Engineer & Starlink Specialist** | Mengeksekusi prosedur *failover* darurat ke koneksi satelit Starlink saat seluruh fiber optik putus, mengatur pembatasan *bandwidth*, dan memverifikasi switch distribusi. |
-| 6. | **Muh. Yunus** | Teknisi Hardware, UPS & MEP | **Unit Leader Pemulihan Daya & Fasilitas Fisik Data Center** | Memantau kapasitas cadangan baterai UPS (8–24 jam), mengoordinasikan aktivasi manual genset kampus bersama Bagian Sarpras ITK, mitigasi suhu AC, dan eksekusi APAR gas bersih. |
+| 6. | **Muh. Yunus** | Teknisi Hardware, UPS & MEP | **Unit Leader Pemulihan Daya & Fasilitas Fisik Data Center** | Memantau durasi cadangan baterai UPS berdasarkan beban aktual, mengoordinasikan aktivasi manual genset kampus bersama Bagian Sarpras ITK, mitigasi suhu AC, dan eksekusi APAR gas bersih. |
 | 7. | **Wahyudi Andrian** | Programmer (Lead Database & Web) | **Unit Leader Pemulihan Basis Data & Server Virtual** | Mengeksekusi prosedur restorasi darurat basis data relasional (MSSQL dan MySQL) dari Server NAS lokal atau cloud, validasi integritas tabel nilai, dan pengawasan RPO $\le 2$ jam. |
 | 8. | **M. Iqbal Al-Haswan B** | Programmer (Backend & Virtualization) | **Database & Systems Recovery Specialist** | Membantu rekonstruksi mesin virtual (*virtual machine restore*), penyiapan container aplikasi darurat, dan pembersihan infeksi script berbahaya. |
 | 9. | **Alief Firdaus Marsyah** | Programmer (Core Academic Systems) | **Unit Leader Pemulihan Aplikasi Akademik Kritis** | Memulihkan sistem informasi kurikulum dan nilai (SIMKUR), modul OBE, verifikasi keterhubungan sinkronisasi PDDikti kementerian, dan validasi fungsional aplikasi. |
@@ -432,11 +484,15 @@ Pemetaan berikut adalah rancangan berdasarkan revisi ETS, bukan penetapan jabata
 | 12. | **Hemy Octantia, S.Kom.** | Helpdesk dan Programmer | **Public Information & Liaison Officer (User Helpdesk Lead)** | Mengaktifkan posko pengaduan darurat tiket `helpdesk.itk.ac.id`, menangani lonjakan permohonan reset password, dan menyusun buletin informasi status gangguan untuk Humas ITK. |
 | 13. | **Dwi Rahayu Ningsih** | IT Support dan Administrasi Keuangan | **Safety, Admin & Finance Officer (Logistics Lead)** | Menjamin keselamatan personel di ruang server, mengamankan dokumen tata usaha vital, memfasilitasi kebutuhan dana darurat operasional, dan pendampingan uji fungsi (*sanity check*). |
 | *Ext-1* | **Dedicated SRE PT Telkom On-Site** | Vendor Telekomunikasi Mitra Kampus | **External Infrastructure Support (Backbone FO)** | Penanganan terminasi fisik sambungan fiber optik Kilo 13 & 15 di lapangan dengan komitmen waktu tanggap darurat (*SLA response time*) $\le 1$ jam. |
-| *Ext-2* | **Bagian Sarana & Prasarana (Sarpras ITK)** | Unit Pengelola Fasilitas Gedung Kampus | **External Power Support (Genset Gedung A)** | Pengoperasian fisik generator set kampus, suplai bahan bakar solar darurat (stok 200 liter), dan penanganan gardu panel listrik tegangan menengah kampus. |
+| *Ext-2* | **Bagian Sarana & Prasarana (Sarpras ITK)** | Unit Pengelola Fasilitas Gedung Kampus | **External Power Support (Genset Gedung A)** | Pengoperasian fisik generator set kampus, koordinasi ketersediaan bahan bakar darurat (sasaran perencanaan 200 liter), dan penanganan gardu panel listrik tegangan menengah kampus. |
 
 CMT/Rektorat dan Humas berada di luar hitungan 13 staf; SRE Telkom dan Sarpras adalah dukungan eksternal. Pelapis tidak dicatat sebagai aktif sebelum tersedia roster yang disahkan.
 
-### RV-018 — Bab III · hlm. 49–59, b. 2081–2766 · ganti §3.1 dan Tabel 3.1 utuh
+**Catatan verifikasi:**
+
+Nama dalam ETS b. 127–167 bukan penetapan ICS; judul “Nama Personel Definitif” belum didukung. Konfirmasi peran, pelapis, durasi UPS dan stok solar.
+
+### RV-018 — Bab III · hlm. 49–59, b. 2081–2766 · metode §3.1, §3.1.1 dan sel Tabel 3.1
 
 - **Aksi:** Ganti
 - **Status:** Perlu konfirmasi kelompok/mitra
@@ -455,45 +511,51 @@ Tabel 3.1 Mini Risk Register Organisasi
 
 Penilaian risiko gangguan Pusat Data Gedung A UPA TIK ITK mengacu pada ISO 22301:2019 Klausul 8.2.3. Tim mengidentifikasi ancaman dan kerentanan terhadap layanan prioritas, menilai dampak, dan menentukan risiko yang memerlukan perlakuan. Taksonomi yang digunakan dalam penilaian ini ialah **Technological Hazard** (kegagalan perangkat, listrik, pendinginan, penyimpanan atau transmisi), **Human-Caused Hazard** (tindakan sengaja, kesalahan atau kelemahan tata kelola manusia), dan **Natural Hazard** (kejadian alam seperti petir dan gempa). Kategori mengikuti penyebab atau mekanisme utama skenario yang dinilai.
 
-Likelihood (L) dan Consequence (C) diberi skala ordinal 1–5. L meningkat dari kejadian sangat jarang (1) sampai sangat sering (5); C meningkat dari gangguan singkat dengan dampak terbatas (1) sampai kehilangan data berat atau layanan lumpuh berkepanjangan (5). Skor = L × C: Rendah 1–3, Sedang 4–9, Tinggi 10–14 dan Kritis 15–25 (ambang revisi ETS; perlu pengesahan sebelum diberlakukan). Risk Mitigation mengurangi kemungkinan atau dampak sebelum kejadian; Risk Contingency mengatur respons ketika kejadian berlangsung atau setelahnya. Kontrol yang direncanakan bukan fasilitas yang sudah tersedia.
+Likelihood (L) dan Consequence (C) diberi skala ordinal 1–5. L meningkat dari kejadian sangat jarang (1) sampai sangat sering (5); C meningkat dari gangguan singkat dengan dampak terbatas (1) sampai kehilangan data berat atau layanan lumpuh berkepanjangan (5). Skor = L × C: Rendah 1–4, Sedang 5–9, Tinggi 10–15, dan Kritis 16–25. Risk Mitigation mengurangi kemungkinan atau dampak sebelum kejadian; Risk Contingency mengatur respons ketika kejadian berlangsung atau setelahnya. Kontrol yang direncanakan bukan fasilitas yang sudah tersedia.
 
 #### 3.1.1 Landasan Empiris Penentuan L dan C
 
-Revisi ETS menggunakan konteks September 2026. Nilai di bawah adalah penilaian ordinal tim berdasarkan wawancara Riska Kurniyanto Abdullah dan Dwi Rahayu Ningsih, kondisi terdokumentasi, dan skenario dampak; belum tersedia log insiden September yang membuktikan seluruh frekuensi. Transkrip Riska berlabel berkas 17 Oktober 2026; jangan menyebutnya bukti tanggal setiap kejadian. Kalibrasikan skor dengan log insiden dan pemilik proses sebelum pengesahan.
+Skor risiko merupakan penilaian ordinal berdasarkan wawancara dengan Riska Kurniyanto Abdullah dan Dwi Rahayu Ningsih, kondisi yang teridentifikasi, serta skenario dampak. Kalibrasi skor menggunakan log insiden, apabila tersedia, dan penelaahan pemilik proses.
 
 | Risiko | Alasan L | Alasan C dan batas bukti |
 |---|---|---|
-| R-01 | 5: listrik disebut gangguan paling sering (Notulensi Bu Dwi b. 5, 16; Notulensi Pak Riska b. 7) | 4: sumber daya tunggal dan operasi genset Gedung A manual memperpanjang gangguan jika UPS habis (transkrip Riska b. 1026–1030). |
-| R-02 | 4: salinan NAS hanya di lokasi yang sama (transkrip Riska b. 1036) | 5: kehilangan lokasi dapat menghilangkan data produksi dan cadangan sekaligus; ini skenario, bukan insiden historis (transkrip Riska b. 948–952). |
-| R-03 | 4: dua AC split non-presisi dan keterbatasan tata udara (BCP hlm. 53) | 4: beberapa layanan berbagi ruang dan dapat memerlukan penghentian beban; tidak ada log suhu insiden yang dilampirkan (ETS b. 189). |
-| R-04 | 4: tidak ada shift 24/7, ketergantungan pengetahuan (transkrip Riska b. 974, 1020; ETS b. 147, 190) | 4: keterlambatan eskalasi dapat memperpanjang gangguan beberapa layanan. |
-| R-05 | 4: beban Gerbang naik saat FRS (Notulensi Bu Dwi b. 21) | 4: penundaan registrasi atau nilai berdampak akademik; tidak diasumsikan semua pengguna akses serentak (BCP Tabel 3.3). |
-| R-06 | 4: ada riwayat defacement (Notulensi gabungan b. 30–33, 166) | 4: gangguan autentikasi/data dapat meluas; ransomware adalah skenario, bukan kejadian terkonfirmasi. |
-| R-07 | 3: estimasi untuk kerusakan sekunder saat pemadaman api; kejadian kebakaran disebut jarang (Notulensi Bu Dwi b. 16) | 5: satu ruang menampung perangkat produksi/NAS dan hanya APAR manual terdokumentasi; komposisi APAR perlu inventaris (Notulensi Pak Riska b. 9, 14; ETS b. 193). |
-| R-08 | 3: dua rute Telkom masih satu vendor dan ada riwayat kabel putus (transkrip Riska b. 204–205; Notulensi gabungan b. 168–175) | 4: Starlink terutama untuk koordinasi dasar, bukan trafik akademik penuh (MPD hlm. 134–135). |
-| R-09 | 3: tiga engine dan perangkat on-premise menambah kerentanan operasional (ETS b. 195; BCP hlm. 58) | 4: restore aplikasi/data tidak seragam dan dapat memanjangkan gangguan. |
-| R-10 | 4: pemeriksaan visual belum didukung log resmi menurut asesmen tim (BCP hlm. 58; ETS b. 196) | 3: degradasi bisa terlambat terlihat; validasi dengan logbook dan gambar terpasang. |
-| R-11 | 2: jejak akses digital belum terkonfirmasi; ada pengawasan lokal (BCP hlm. 59; ETS b. 197) | 4: akses salah dapat mengganggu beberapa sistem; tidak mengasumsikan insiden penyusupan tercatat. |
-| R-12 | 3: asumsi ETS untuk risiko residu petir/gempa, bukan frekuensi terukur (ETS b. 198; transkrip Riska b. 948) | 4: kerusakan komponen dapat memerlukan pemindahan beban; proteksi petir/banjir gedung dilaporkan, tetapi tidak membuktikan kelaikan setiap panel. |
+| R-01 | 5: listrik disebut gangguan paling sering | 4: sumber daya tunggal dan operasi genset Gedung A manual memperpanjang gangguan jika UPS habis. |
+| R-02 | 4: salinan NAS hanya di lokasi yang sama | 5: kehilangan lokasi dapat menghilangkan data produksi dan cadangan sekaligus; ini skenario, bukan insiden historis. |
+| R-03 | 4: dua AC split non-presisi dan keterbatasan tata udara | 4: beberapa layanan berbagi ruang dan dapat memerlukan penghentian beban; tidak ada log suhu insiden yang dilampirkan. |
+| R-04 | 4: tidak ada shift 24/7, ketergantungan pengetahuan | 4: keterlambatan eskalasi dapat memperpanjang gangguan beberapa layanan. |
+| R-05 | 4: beban Gerbang naik saat FRS | 4: penundaan registrasi atau nilai berdampak akademik; tidak diasumsikan semua pengguna akses serentak. |
+| R-06 | 4: ada riwayat defacement | 4: gangguan autentikasi/data dapat meluas; ransomware adalah skenario, bukan kejadian terkonfirmasi. |
+| R-07 | 3: estimasi untuk kerusakan sekunder saat pemadaman api; kejadian kebakaran disebut jarang | 5: satu ruang menampung perangkat produksi/NAS dan hanya APAR manual terdokumentasi; komposisi APAR perlu inventaris. |
+| R-08 | 3: dua rute Telkom masih satu vendor dan ada riwayat kabel putus | 4: Starlink terutama untuk koordinasi dasar, bukan trafik akademik penuh. |
+| R-09 | 3: tiga engine dan perangkat on-premise menambah kerentanan operasional | 4: restore aplikasi/data tidak seragam dan dapat memanjangkan gangguan. |
+| R-10 | 4: pemeriksaan visual belum didukung log resmi menurut asesmen tim | 3: degradasi bisa terlambat terlihat; validasi dengan logbook dan gambar terpasang. |
+| R-11 | 2: jejak akses digital belum terkonfirmasi; ada pengawasan lokal | 4: akses salah dapat mengganggu beberapa sistem; tidak mengasumsikan insiden penyusupan tercatat. |
+| R-12 | 3: estimasi ordinal untuk risiko residu petir atau gempa | 4: kerusakan komponen dapat memerlukan pemindahan beban; proteksi petir/banjir gedung tidak menjamin kelaikan setiap panel. |
 
-PIC dalam tabel adalah usulan penugasan, bukan roster yang telah disahkan. R-07 mengikuti skenario kerusakan sekunder ETS; skor 15 diklasifikasikan Kritis agar konsisten dengan ambang ETS. R-12 memakai 3 × 4 = 12 sebagai penilaian ordinal, bukan frekuensi kejadian terukur.
+Tabel 3.1 memuat rancangan penugasan dan kontrol risiko. R-07 menilai kerusakan sekunder akibat respons pemadaman api, sedangkan R-12 menilai risiko residu petir atau gempa.
 
 **Tabel 3.1 Mini Risk Register Organisasi UPA TIK ITK**
 
 | ID | Kategori bahaya | Skenario | Kerentanan | L | C | Skor | Tingkat | PIC | Tipe respons | Rencana kontrol |
 |---|---|---|---|---:|---:|---:|---|---|---|---|
-| R-01 | Technological Hazard | Listrik padam; genset terlambat | Jalur tunggal, genset manual | 5 | 4 | 20 | Kritis | Muh. Yunus; Sarpras ITK (eksternal) | Risk Mitigation & Risk Contingency | Mitigasi: target Dual ATS 100 A dan monitor daya. Kontinjensi: ukur sisa UPS, hubungi Sarpras, mulai genset bila aman atau pindahkan beban sesuai 4.3.4. |
-| R-02 | Technological Hazard | Produksi dan cadangan hilang | NAS di lokasi sama | 4 | 5 | 20 | Kritis | Danu Fajar Hendarto, Wahyudi Andrian | Risk Mitigation & Risk Contingency | Mitigasi: cadangan off-site terenkripsi/immutable dan uji restore (4.3.3). Kontinjensi: pilih titik pulih bersih, lakukan PITR dan ukur kehilangan data. |
-| R-03 | Technological Hazard | Pendinginan gagal | Dua AC split tanpa tata udara presisi | 4 | 4 | 16 | Kritis | Muh. Yunus | Risk Mitigation & Risk Contingency | Mitigasi: tata aliran udara, pemantauan suhu/kelembapan. Kontinjensi: hentikan beban non-prioritas secara terkendali dan alihkan layanan bila ruang tidak aman. |
+| R-01 | Technological Hazard | Listrik padam; genset terlambat | Jalur tunggal, genset manual | 5 | 4 | 20 | Kritis | Muh. Yunus; Sarpras ITK (eksternal) | Risk Mitigation & Risk Contingency | Mitigasi: rencana Dual ATS 100 A dan pemantauan daya berbasis IoT dengan notifikasi Telegram. Kontinjensi: ukur sisa UPS, hubungi Sarpras, mulai genset bila aman atau pindahkan beban sesuai 4.3.4. |
+| R-02 | Technological Hazard | Produksi dan cadangan hilang | NAS di lokasi sama | 4 | 5 | 20 | Kritis | Danu Fajar Hendarto, Wahyudi Andrian | Risk Mitigation & Risk Contingency | Mitigasi: cadangan luar lokasi terenkripsi, NAS sekunder 24 TB sebagai sasaran penyimpanan cadangan immutable terisolasi, dan uji restore (4.3.3). Kontinjensi: pilih titik pulih bersih, lakukan PITR dan ukur kehilangan data. |
+| R-03 | Technological Hazard | Pendinginan gagal | Dua AC split tanpa tata udara presisi | 4 | 4 | 16 | Kritis | Muh. Yunus | Risk Mitigation & Risk Contingency | Mitigasi: tirai termal PVC untuk lorong dingin dan sensor IoT suhu/kelembapan dengan ambang alarm rancangan 27 °C. Kontinjensi: hentikan beban non-prioritas secara terkendali dan alihkan layanan bila ruang tidak aman. |
 | R-04 | Human-Caused Hazard | Respons luar jam kerja terlambat | 13 staf non-shift, pengetahuan terpusat | 4 | 4 | 16 | Kritis | Riska Kurniyanto Abdullah; Danu Fajar Hendarto | Risk Mitigation & Risk Contingency | Mitigasi: BCPO, runbook, dan penugasan on-call untuk disahkan. Kontinjensi: aktifkan Call Tree dan VPN darurat yang telah disetujui. |
 | R-05 | Technological Hazard | Overload FRS/KRS/nilai | Kapasitas tertekan saat puncak | 4 | 4 | 16 | Kritis | Danu Fajar Hendarto, Wahyudi Andrian, Alief Firdaus Marsyah | Risk Mitigation & Risk Contingency | Mitigasi: uji kapasitas dan pembagian jadwal. Kontinjensi: pembatasan trafik dan antrean jika tersedia; aktifkan prosedur manual bila target terancam. |
 | R-06 | Human-Caused Hazard | Serangan siber/penyalahgunaan akun | SSO terpusat; ada riwayat defacement | 4 | 4 | 16 | Kritis | Barry, Wahyudi Andrian, Alief Firdaus Marsyah | Risk Mitigation & Risk Contingency | Mitigasi: WAF, patching, segmentasi dan jalur eskalasi. Kontinjensi: isolasi sistem terdampak, amankan bukti, aktifkan kanal alternatif atau read-only dari lingkungan bersih yang tervalidasi. |
-| R-07 | Human-Caused Hazard | Kerusakan sekunder saat respons kebakaran | APAR manual; jenis media belum diverifikasi | 3 | 5 | 15 | Kritis | Muh. Yunus | Risk Mitigation & Risk Contingency | Mitigasi: verifikasi media, usulkan clean agent/deteksi asap dan latih evakuasi. Kontinjensi: evakuasi, laporkan, isolasi area; hanya personel berwenang boleh menangani api bila aman. |
+| R-07 | Human-Caused Hazard | Kerusakan sekunder saat respons kebakaran | APAR manual; jenis media belum diverifikasi | 3 | 5 | 15 | Tinggi | Muh. Yunus | Risk Mitigation & Risk Contingency | Mitigasi: inventarisasi APAR dan rencanakan clean agent portabel (Novec 1230 atau FM-200), deteksi asap optik, serta sirene. Kontinjensi: evakuasi, isolasi bila aman, dan penanganan titik api oleh petugas berwenang. |
 | R-08 | Technological Hazard | Dua FO putus; kapasitas satelit terbatas | Satu vendor dan daya tampung Starlink rendah | 3 | 4 | 12 | Tinggi | Barry, Satrio Putra Wibowo; Dedicated SRE Telkom (eksternal) | Risk Mitigation & Risk Contingency | Mitigasi: uji jalur dan QoS. Kontinjensi: alihkan jalur, eskalasi ke SRE dan prioritaskan Starlink untuk posko. |
 | R-09 | Technological Hazard | Server rusak; restore multi-DBMS | Beban on-premise dan tiga engine | 3 | 4 | 12 | Tinggi | Danu Fajar Hendarto, Achmad Fadhil Pratama, Wahyudi Andrian | Risk Mitigation & Risk Contingency | Mitigasi: uji cadangan setiap engine dan siapkan komponen/host standby. Kontinjensi: rekonstruksi di host sehat, uji titik pulih dan layanan sesuai tenggat VBF. |
 | R-10 | Human-Caused Hazard | Degradasi tak terdeteksi | Pemeriksaan visual; log dan baseline perlu pembuktian | 4 | 3 | 12 | Tinggi | Dwi Rahayu Ningsih, Muh. Yunus | Risk Mitigation | Mitigasi: checklist, logbook UPS/suhu/penyimpanan, evaluasi tren dan baseline layanan. |
 | R-11 | Human-Caused Hazard | Akses tidak sah atau kelalaian | Kunci mekanik dan jejak akses manual | 2 | 4 | 8 | Sedang | Dwi Rahayu Ningsih, Barry | Risk Mitigation | Mitigasi: pendampingan tamu, log akses, tinjau CCTV, usulkan akses elektronik dengan audit trail. |
-| R-12 | Natural Hazard | Petir atau gempa merusak perangkat | Proteksi gedung dilaporkan; proteksi per panel dan pemulihan off-site belum teruji | 3 | 4 | 12 | Tinggi | Muh. Yunus, Barry | Risk Mitigation & Risk Contingency | Mitigasi: inspeksi proteksi lonjakan/pembumian oleh petugas berwenang. Kontinjensi: verifikasi keselamatan, ganti komponen jika aman atau aktifkan salinan off-site. |
+| R-12 | Natural Hazard | Petir atau gempa merusak perangkat | Proteksi gedung dilaporkan; proteksi per panel dan pemulihan off-site belum teruji | 3 | 4 | 12 | Tinggi | Muh. Yunus, Barry | Risk Mitigation & Risk Contingency | Mitigasi: rencana SPD Kelas I dan II pada panel sesuai kajian kelistrikan, dengan sasaran tahanan pembumian <1 Ω dan pengukuran oleh petugas berwenang. Kontinjensi: verifikasi keselamatan, ganti komponen jika aman atau aktifkan salinan off-site. |
+
+**Catatan verifikasi:**
+
+Pertahankan 12 ID risiko dan gunakan rincian teknis ETS b. 46–51, 206–217 sebagai rancangan yang terhubung ke Tabel 1.1A. Revisi ambang ETS b. 186 bertentangan dengan label R-07 pada b. 212; default memakai ambang BCP b. 2121–2124 seperti audit Bagian 1, sambil menunggu persetujuan kelompok/mitra. BCP hlm. 57 dan ETS b. 212 sama-sama mencatat 3 × 5 = 15 (Tinggi), meski menilai skenario berbeda.
+
+Rujukan per skor: R-01: Notulensi Bu Dwi b. 5, 16; Notulensi Pak Riska b. 7; transkrip Riska b. 1026–1030 · R-02: transkrip Riska b. 1036; transkrip Riska b. 948–952 · R-03: BCP hlm. 53; ETS b. 189 · R-04: transkrip Riska b. 974, 1020; ETS b. 147, 190 · R-05: Notulensi Bu Dwi b. 21; BCP Tabel 3.3 · R-06: Notulensi gabungan b. 30–33, 166 · R-07: Notulensi Bu Dwi b. 16; Notulensi Pak Riska b. 9, 14; ETS b. 193 · R-08: transkrip Riska b. 204–205; Notulensi gabungan b. 168–175; MPD hlm. 134–135 · R-09: ETS b. 195; BCP hlm. 58 · R-10: BCP hlm. 58; ETS b. 196 · R-11: BCP hlm. 59; ETS b. 197 · R-12: ETS b. 198; transkrip Riska b. 948. Transkrip Riska berlabel 17 Oktober 2026 bukan bukti tanggal kejadian atau frekuensi bulanan. Validasi PIC, skor R-12, log insiden, media APAR dan spesifikasi pengadaan bersama mitra.
 
 ### RV-019 — Bab III · hlm. 60–63, b. 2768–2941 · §3.2 dan Tabel 3.2
 
@@ -530,7 +592,7 @@ Kode VBF menghubungkan proses bisnis, pemilik fungsi, dependensi teknis dan targ
 
 **Tabel 3.2B Matriks Parameter Pemulihan dan Dependensi Infrastruktur**
 
-| VBF | Tier | MTD | RTO | RPO | WRT | MTTR estimasi desain ETS | Sistem dan dependensi yang diperiksa |
+| VBF | Tier | MTD | RTO | RPO | WRT | Estimasi MTTR rancangan | Sistem dan dependensi yang diperiksa |
 |---|---:|---:|---:|---:|---:|---:|---|
 | 01 | 1 | 4 | 1 | 0* | 1 | 0,5 | FO Telkom/Starlink, router/switch/firewall, daya dan inti jaringan |
 | 02 | 1 | 8 | 3 | ≤2 | 2 | 1,5 | Gerbang/SSO, basis data, virtualisasi, NAS dan UPS |
@@ -542,7 +604,11 @@ Kode VBF menghubungkan proses bisnis, pemilik fungsi, dependensi teknis dan targ
 | 08 | 3 | 48 | 12 | ≤24 | 3 | 3 | Portal SIM IAET, bank soal, basis data skor dan jaringan lab |
 | 09 | 4 | 72 | 24 | ≤24 | 4 | 6 | Situs publik/prodi, penyimpanan konten dan DNS |
 
-Semua angka waktu dalam jam. *RPO 0 untuk VBF-01 berarti memulihkan konfigurasi terakhir yang disahkan, bukan kehilangan paket nol. Angka mengikuti ETS sebagai default, termasuk RPO VBF-05–08 ≤8/12/24/24 jam dan SIMKUR ≤4 jam. Angka ≤6/6/12/12 jam yang muncul dalam audit adalah alternatif penguatan, bukan keputusan. RPO dan RTO mengukur hal berbeda; empat target tersebut melampaui RTO dan harus ditinjau jika kelompok mempertahankan aturan internal RPO ≤ RTO. Tidak ada klaim bahwa target telah tercapai. Nama SIM IAET mengikuti ETS; validasi inventaris, penyedia email dan penetapan pemilik sebelum implementasi.
+Semua angka waktu dinyatakan dalam jam. RPO 0 untuk VBF-01 berarti pemulihan ke konfigurasi jaringan terakhir yang disahkan. Estimasi MTTR dan target pemulihan adalah parameter perencanaan; hasil pengukuran dicatat secara terpisah.
+
+**Catatan verifikasi:**
+
+Default mengikuti ETS b. 267–275: RPO VBF-05–08 ≤8/≤12/≤24/≤24 jam (RTO 6/6/12/12 jam), dan SIMKUR ≤4 jam. Kelompok dan pemilik layanan perlu memilih: mempertahankan ETS dengan merevisi aturan internal RPO ≤ RTO, atau mempertahankan aturan itu dan menguji opsi Antigravity ≤6/≤6/≤12/≤12 jam. Opsi terakhir bukan nilai repo yang disahkan. Terapkan keputusan seragam pada Tabel 3.2B dan §§3.4, 4.3.1, 4.3.3, 4.3.4.
 
 ### RV-020 — Bab III · hlm. 64–75, b. 2943–3615 · §3.3/Tabel 3.3, penafsiran dampak
 
@@ -582,9 +648,13 @@ MTTR)
 
 Tabel 3.2B merupakan sumber tunggal target VBF. Tier 1 memprioritaskan konektivitas dan akses akademik inti; Tier 2 fungsi penting pembelajaran, kurikulum dan email; Tier 3 layanan administrasi dan dukungan; Tier 4 publikasi. Tier tidak mengubah tenggat spesifik.
 
-RTO diukur sejak awal gangguan sampai kemampuan minimum tervalidasi. WRT berjalan setelah kesiapan teknis hingga operasi penuh dan rekonsiliasi selesai. MTD merupakan batas toleransi gangguan dan RPO adalah umur titik data yang dapat dipulihkan. MTTR adalah rata-rata terukur dari insiden atau uji dengan metode dan sampel yang dicatat; angka estimasi ETS tidak dilaporkan sebagai hasil ukur.
+RTO diukur sejak awal gangguan sampai kemampuan minimum tervalidasi. WRT berjalan setelah kesiapan teknis hingga operasi penuh dan rekonsiliasi selesai. MTD merupakan batas toleransi gangguan dan RPO adalah umur titik data yang dapat dipulihkan. MTTR adalah rata-rata terukur dari insiden atau uji dengan metode dan sampel yang dicatat; angka estimasi rancangan tidak dilaporkan sebagai hasil ukur.
 
-Periksa RTO < MTD dan RTO + WRT ≤ MTD pada tiap VBF. RPO ≤ RTO merupakan aturan desain internal draf lama, bukan kewajiban ISO. Pada nilai ETS sementara, VBF-05–08 merupakan pengecualian yang belum disahkan; pemilik proses harus mengesahkan target atau perubahan aturan internal. Target bisnis dan capaian teknis dilaporkan terpisah.
+RTO harus lebih kecil daripada MTD dan jumlah RTO serta WRT tidak boleh melebihi MTD. RPO mengukur batas kehilangan data, sedangkan RTO mengukur waktu pemulihan layanan. Target bisnis dan hasil uji teknis dilaporkan secara terpisah.
+
+**Catatan verifikasi:**
+
+BCP lama hlm. 77 mencantumkan RPO ≤ RTO sebagai aturan internal, bukan kewajiban ISO. Keputusan kelompok atas aturan dan nilai VBF-05–08 mengikuti RV-019.
 
 ### RV-022 — Bab III · hlm. 77–81, b. 3675–3979 · tabel duplikat dan rujukan
 
@@ -600,6 +670,10 @@ MTTR)
 ```
 
 **Teks baru:**
+
+Matriks parameter pemulihan kritis disajikan pada Tabel 3.2B.
+
+**Catatan verifikasi:**
 
 Hapus kalimat pengantar Tabel 3.4 lama beserta tabelnya; angka hanya dimuat di Tabel 3.2B. Di seluruh naskah, rujukan **Tabel 3.4** yang menunjuk angka lama diganti menjadi **Tabel 3.2B** (termasuk b. 4314, 4370, 5294 dan Daftar Tabel). Jangan menghapus subbab §3.4.
 
@@ -619,6 +693,10 @@ Gambar 3.1 Hubungan Parameter Pemulihan (MTTR, WRT, RTO, MTD)
 
 **Gambar 3.1 Hubungan Parameter Pemulihan (RPO, RTO, WRT, MTD)**
 
+**Catatan verifikasi:**
+
+Diagram pada BCP PDF hlm. 77 sudah menampilkan RPO, RTO, WRT dan MTD; ilustrasi tidak perlu diubah. Samakan caption di badan dan Daftar Gambar.
+
 ### RV-024 — Bab IV · hlm. 81–84, b. 4005–4080 · akhir Bab III dan §4.1.1
 
 - **Aksi:** Ganti
@@ -634,7 +712,15 @@ Perumusan strategi mengacu pada SNI ISO 22301:2019. Klausul 8.2
 
 **Teks baru:**
 
-Di seluruh naskah gunakan **SIM IAET** untuk sistem tes bahasa; ganti ejaan “SIM IAT” dan “IAT/IAET”, termasuk b. 3907, 4005, 5043, 5049, 5080, 5305, 5583 dan 5873 bila segmen tidak diganti utuh. Jika naskah menunjuk referensi repo, gunakan **ISO 22301:2019** (termasuk b. 575, 909, 949, 993, 1195, 1224, 1272 dan 4024); jangan menyebutnya salinan SNI. Dasar prioritas teknis: **Strategi diprioritaskan dari risiko pada Tabel 3.1 dan target VBF pada Tabel 3.2B. Target pemulihan per VBF berlaku untuk penilaian uji dan eskalasi, bukan estimasi tier atau tingkat disrupsi.**
+**SIM IAET**
+
+**ISO 22301:2019**
+
+Strategi diprioritaskan berdasarkan risiko pada Tabel 3.1 dan target VBF pada Tabel 3.2B. Penilaian uji dan eskalasi menggunakan target pemulihan masing-masing VBF.
+
+**Catatan verifikasi:**
+
+Di seluruh naskah gunakan **SIM IAET** untuk sistem tes bahasa; ganti ejaan “SIM IAT” dan “IAT/IAET”, termasuk b. 3907, 4005, 5043, 5049, 5080, 5305, 5583 dan 5873 bila segmen tidak diganti utuh. Jika naskah menunjuk referensi repo, gunakan **ISO 22301:2019** (termasuk b. 575, 909, 949, 993, 1195, 1224, 1272 dan 4024); jangan menyebutnya salinan SNI.
 
 ### RV-025 — Bab IV · hlm. 85–92, b. 4081–4536 · §4.1.2/Tabel 4.1, setelah tabel
 
@@ -667,23 +753,45 @@ dua belas jam mengikuti Tabel 3.4. Selama periode krusial, perlindungan transaks
 
 **Teks baru:**
 
-Ganti paragraf b. 4553–4558: **Untuk SIMKUR, tim memeriksa kemampuan menyimpan dan membaca kembali nilai. RPO LMS dan SIMKUR masing-masing paling lama empat jam menurut Tabel 3.2B. Target masa puncak yang lebih ketat hanya berlaku setelah disetujui terpisah dan diuji.**
+Untuk SIMKUR, tim memeriksa kemampuan menyimpan dan membaca kembali nilai. RPO LMS dan SIMKUR masing-masing paling lama empat jam menurut Tabel 3.2B. Target masa puncak yang lebih ketat hanya berlaku setelah disetujui terpisah dan diuji.
 
-Ganti kalimat anggaran b. 4619–4624 sebelum “Pengembangan jangka panjang”: **Dukungan operasional mengikuti total rencana OpEx Rp101.000.000 pada Tabel 1.1B, yang mencakup biaya awal dan pos berulang. Pos berulang untuk strategi proaktif mencakup Rp36.000.000 per tahun untuk penyimpanan cadangan luar lokasi, Rp6.000.000 per tahun untuk pemeliharaan preventif bersama Sarpras, Rp22.000.000 per tahun untuk pelatihan dan sertifikasi sesuai cakupan, serta Rp10.000.000 per tahun untuk dua tabletop.**
+Dukungan operasional mengikuti total rencana OpEx Rp101.000.000 pada Tabel 1.1B, yang mencakup biaya awal dan pos berulang. Pos berulang untuk strategi proaktif mencakup Rp36.000.000 per tahun untuk penyimpanan cadangan luar lokasi, Rp6.000.000 per tahun untuk pemeliharaan preventif bersama Sarpras, Rp22.000.000 per tahun untuk pelatihan dan sertifikasi sesuai cakupan, serta Rp10.000.000 per tahun untuk dua tabletop.
 
-Tambahkan pada akhir §4.1.5: **Angka RTO dan RPO strategi proaktif mengikuti Tabel 3.2B. Snapshot NAS setempat bukan jaminan titik pulih pada lokasi alternatif. Latihan mencakup call-back, verifikasi dua orang dan pengujian instruksi palsu. Gunakan jadwal verifikasi §4.3.3: checksum setiap backup, dry-run akhir pekan bila otomatisasi tervalidasi, restore bulanan, serta drill terstruktur minimal triwulanan. Anggaran Rp22 juta untuk pelatihan/sertifikasi sesuai cakupan Tabel 1.1B dan Rp10 juta per tahun untuk dua tabletop; biaya ini tidak membuktikan kegiatan sudah dilaksanakan.**
+Angka RTO dan RPO strategi proaktif mengikuti Tabel 3.2B. Snapshot NAS setempat bukan jaminan titik pulih pada lokasi alternatif. Latihan mencakup call-back, verifikasi dua orang dan pengujian instruksi palsu. Gunakan jadwal verifikasi §4.3.3: checksum setiap backup, dry-run akhir pekan bila otomatisasi tervalidasi, restore bulanan, serta drill terstruktur minimal triwulanan. Anggaran Rp22 juta untuk pelatihan/sertifikasi sesuai cakupan Tabel 1.1B dan Rp10 juta per tahun untuk dua tabletop; biaya ini tidak membuktikan kegiatan sudah dilaksanakan.
 
-### RV-027 — Bab IV · hlm. 95–105, b. 4694–5119 · §4.2.1/Tabel 4.2, setelah tabel
+**Catatan verifikasi:**
 
-- **Aksi:** Tambah
+Ganti paragraf b. 4553–4558.
+
+Ganti kalimat anggaran b. 4619–4624 sebelum “Pengembangan jangka panjang”.
+
+Tambahkan pada akhir §4.1.5.
+
+### RV-027 — Bab IV · hlm. 95–105, b. 4694–5119 · §4.2.1/Tabel 4.2, baris PB-04/PB-05 dan persilangan
+
+- **Aksi:** Ganti
 - **Status:** Siap
 - **Sumber repo:** MPD Tabel 4.1 b. 3445–3610, hlm. 76–79; BCP b. 4694–5119, 5286–5369; ETS b. 247–275.
 
 **Teks lama:**
 
-—
+```text
+PB-04
+(Helpdesk
+PB-05
+(Email
+@itk.ac.id,
+E-Office, SIM
+IAT/IAET,
+Website Prodi)
+```
 
 **Teks baru:**
+
+| Kode Proses Bisnis & Layanan Terdampak | Pemicu Aktivasi | SOP Prosedur Kerja Manual Sementara | Media Kerja Darurat & Pengendali Data | PIC Pelaksana |
+|---|---|---|---|---|
+| PB-04 Dukungan Teknis, Pelaporan Insiden dan Komunikasi (Helpdesk dan Email Institusional) | Portal tiket tidak dapat diakses lebih dari satu jam atau surel kedinasan terganggu lebih dari empat jam. RTO kedua layanan 6 jam, MTD 24 jam. | Alihkan tiket ke kanal posko resmi dan catat pada Log Tiket Darurat. Verifikasi identitas melalui kanal resmi sebelum pemulihan akun. Alihkan korespondensi mendesak ke akun surel cadangan resmi yang didaftarkan pimpinan unit; arsipkan dan rekonsiliasi pesan setelah layanan kembali. | Kanal posko resmi, Log Tiket Darurat dan akun surel cadangan resmi. | Tim Business Ops, Helpdesk dan Infrastruktur Server. |
+| PB-05 Layanan Penunjang Kelembagaan (E-Office, SIM IAET dan Website Prodi) | Gangguan lebih dari empat jam; RTO E-Office dan SIM IAET 12 jam, Website Prodi 24 jam. | Gunakan nota dinas bertanda tangan basah dan buku agenda Tata Usaha. Jadwalkan ulang tes bahasa tanpa penalti melalui UPA Bahasa. Sampaikan informasi penting prodi melalui kanal publik resmi ITK. | Buku agenda surat dan kanal publik resmi. | Tim Business Ops, IT Support, Tata Usaha, UPA Bahasa dan pengelola web. |
 
 **Pemetaan proses, layanan, workaround dan rekonsiliasi**
 
@@ -696,6 +804,10 @@ Tambahkan pada akhir §4.1.5: **Angka RTO dan RPO strategi proaktif mengikuti Ta
 | PB-05 Penunjang/administrasi/publikasi | 07, 08, 09 | Nota manual, penjadwalan ulang tes, kanal publik resmi; sinkronkan dokumen, sesi/hasil dan konten; WRT 4/3/4 jam. |
 
 Gunakan formulir daring hanya jika aksesnya independen dari SSO terdampak dan disetujui; jika tidak tersedia, gunakan formulir luring bernomor. Grup WhatsApp hanya untuk instruksi dan status, bukan pengiriman nilai atau data pribadi.
+
+**Catatan verifikasi:**
+
+Ganti hanya baris PB-04/PB-05 (b. 4958–5117); pindahkan surel beserta pemicu, prosedur dan sumber dayanya. Pertahankan PB-01–03. Letakkan persilangan setelah tabel. MPD Tabel 4.1 b. 3586–3606 dan Tabel 4.3 (RV-031) konsisten dengan pemetaan ini.
 
 ### RV-028 — Bab IV · hlm. 106–108, b. 5120–5210 · §4.2.2, akhir uraian WAR
 
@@ -747,7 +859,7 @@ Setiap formulir dan log memuat ID unik, waktu, VBF, pencatat, pemilik proses, st
 ### RV-031 — Bab IV · hlm. 112–117, b. 5372–5627 · §4.3, §4.3.1 dan Tabel 4.3
 
 - **Aksi:** Ganti
-- **Status:** Siap
+- **Status:** Perlu konfirmasi kelompok/mitra
 - **Sumber repo:** BCP b. 598–603, 5372–5627; ETS b. 245–275; MPD Tabel 4.1 dan 5.3; Audit Bagian 2–3.
 
 **Teks lama:**
@@ -768,29 +880,31 @@ Tabel 4.3 Matriks Penyelarasan RTO/RPO Bisnis dengan Strategi Pemulihan IT
 
 **Teks baru:**
 
-Pada pengantar §4.3, gunakan **13 unit server fisik menurut wawancara; jumlah rak belum terverifikasi.**
-
 ### 4.3.1 Penyelarasan RTO/RPO Bisnis dengan Strategi Pemulihan IT
 
-Selaraskan pemulihan dengan target **Rated 2** pada §1.4 sebagai sasaran desain, bukan klasifikasi yang sudah dicapai. Tabel 3.2B memuat satu-satunya target bisnis. Tim memulai dari konektivitas dan identitas, menjalankan pekerjaan paralel bila aman, dan membuktikan pemulihan tiap VBF pada kemampuan minimum yang disetujui.
+Strategi pemulihan mengikuti sasaran desain Rated 2 pada §1.4 dan target bisnis per layanan pada Tabel 3.2B. Tim IT DR memulihkan konektivitas dan identitas terlebih dahulu, serta menjalankan pekerjaan paralel apabila dependensi dan kapasitas mengizinkan. Tabel 4.3 memuat rancangan urutan pemulihan, strategi teknis, dan penanggung jawab.
 
-**Tabel 4.3 Matriks Penyelarasan RTO/RPO Bisnis dengan Strategi Pemulihan IT**
+| Sistem informasi | Tier / PB / VBF | MTD | RTO | RPO | WRT |
+|---|---|---:|---:|---:|---:|
+| Infrastruktur Jaringan Inti & Internet Gateway | 1 / PB-03 / VBF-01 | 4 jam | 1 jam | 0 jam¹ | 1 jam |
+| Gerbang ITK (SIAKAD & SSO Gateway) | 1 / PB-01 / VBF-02 | 8 jam | 3 jam | ≤2 jam | 2 jam |
+| Platform E-Learning (LMS Moodle ITK) | 2 / PB-02 / VBF-03 | 12 jam | 4 jam | ≤4 jam | 2 jam |
+| Sistem Informasi Kurikulum (SIMKUR) | 2 / PB-01 / VBF-04 | 24 jam | 6 jam | ≤4 jam | 3 jam |
+| Email Institusional (@itk.ac.id) | 2 / PB-04 / VBF-05 | 24 jam | 6 jam | ≤8 jam | 2 jam |
+| Helpdesk Layanan UPA TIK | 3 / PB-04 / VBF-06 | 24 jam | 6 jam | ≤12 jam | 2 jam |
+| E-Office | 3 / PB-05 / VBF-07 | 48 jam | 12 jam | ≤24 jam | 4 jam |
+| SIM IAET | 3 / PB-05 / VBF-08 | 48 jam | 12 jam | ≤24 jam | 3 jam |
+| Subdomain & Portal Profil | 4 / PB-05 / VBF-09 | 72 jam | 24 jam | ≤24 jam | 4 jam |
 
-| VBF / PB | Strategi dan bukti yang diperiksa | Status kemampuan saat penyusunan |
-|---|---|---|
-| 01 / PB-03 | Uji rute Kilo 13/15, jalur posko dan konfigurasi terakhir disahkan | Belum terverifikasi |
-| 02 / PB-01 | Uji login SSO, transaksi Gerbang, pemulihan cadangan dan log pada situs tujuan | Belum terverifikasi |
-| 03 / PB-02 | Uji login, materi dan transaksi LMS; uji umur checkpoint dengan margin | Belum terverifikasi |
-| 04 / PB-01 | Uji nilai, integritas, titik pulih dan dependensi PDDikti | Belum terverifikasi |
-| 05 / PB-04 | Uji DNS, identitas, penyedia dan kirim/terima pesan | Belum terverifikasi |
-| 06 / PB-04 | Uji tiket dan rekonsiliasi log alternatif | Belum terverifikasi |
-| 07 / PB-05 | Uji akses dokumen, persuratan dan jejak persetujuan | Belum terverifikasi |
-| 08 / PB-05 | Uji data sesi/skor dengan pemilik proses UPA Bahasa | Belum terverifikasi |
-| 09 / PB-05 | Uji DNS, konten dan publikasi dasar | Belum terverifikasi |
+¹ Pemulihan konfigurasi jaringan terakhir yang disahkan.
 
-Untuk tiap uji, catat interval transfer, lag, umur checkpoint terakhir yang lulus restore, versi, waktu layanan minimum, waktu operasi penuh dan hasil terhadap Tabel 3.2B. Catat MTTR dari kumpulan durasi terukur; HTTP 200 saja tidak membuktikan fungsi minimum. Gunakan label “degradasi/layanan minimum” bila layanan belum sepenuhnya pulih.
+Ruang A101B menampung 13 unit server fisik berdasarkan wawancara.
 
-*Penerapan Word: hilangkan halaman kosong lama hlm. 117 bila berasal dari pemisah yang tidak diperlukan.*
+Pengalihan LMS ke situs alternatif dipertimbangkan sebelum batas RTO apabila pemulihan lokal diperkirakan tidak memenuhi target dan situs alternatif telah lulus uji kesiapan. Untuk setiap layanan, tim memverifikasi umur titik pulih, fungsi minimum dan rekonsiliasi menuju operasi penuh. Respons HTTP saja tidak membuktikan bahwa fungsi minimum tersedia.
+
+**Catatan verifikasi:**
+
+Edit pengantar §4.3 dan §4.3.1 serta sel yang ditunjukkan; tabel enam kolom di atas adalah redline sel, bukan tabel pengganti. Pertahankan kolom Strategi Teknis Pemulihan IT DRP dan PIC Teknis; pada strategi LMS pertahankan pemulihan VM/snapshot dan basis data, tetapi ganti pemicu cloud >8 jam dengan kalimat LMS di atas (b. 5473–5479; lebih panjang daripada RTO 4 jam). Pertahankan nama lengkap sistem yang tidak dikoreksi. Tambahkan VBF pada kolom Tier & Proses, hapus duplikasi angka dari ekstraksi bila muncul di tata letak, dan tempatkan kalimat A101B di pengantar §4.3. Keputusan target RPO mengikuti RV-019. Periksa pemisah sebelum hlm. 117.
 
 ### RV-032 — Bab IV · hlm. 118–120, b. 5629–5834 · §4.3.2 dan Tabel 4.4
 
@@ -819,27 +933,21 @@ Tabel 4.4 Analisis Komparasi Pemilihan Alternate Recovery Site
 
 ### 4.3.2 Strategi Alternate Recovery Site (Hot Site, Warm Site, Cold Site, atau Cloud DR)
 
-Rancangan hibrida membedakan pemulihan lokal untuk kegagalan parsial dari pemulihan geografis saat Gedung A tidak laik. NAS dan host lokal bukan DRC geografis. Cloud DR/PDN masih rancangan; tidak digunakan sebelum akses, fasilitas, lokasi, kapasitas, SLA, kontrak dan kontrol data disetujui serta diuji, termasuk uji Gerbang tiga jam dan LMS empat jam. Rp36 juta/tahun adalah rencana penyimpanan luar lokasi, bukan komitmen compute/egress atau bukti kesiapan PDN.
+Rancangan pemulihan hibrida menggabungkan NAS dan host siaga lokal untuk gangguan parsial di Ruang A101B dengan kandidat situs alternatif di luar kampus untuk gangguan total Gedung A. Pemulihan lokal tidak menyediakan pemisahan geografis. Akses jarak jauh dan pemulihan di Cloud DR/PDN memerlukan persetujuan atas lokasi, akses, kapasitas, SLA, kontrak, serta kontrol data dan hasil uji pemulihan.
 
-**Tabel 4.4 Analisis Komparasi Pemilihan Alternate Recovery Site**
+| Opsi dalam Tabel 4.4 | Kesiapan Perangkat & Data | Struktur Biaya | Keputusan / Rekomendasi |
+|---|---|---|---|
+| Cloud DR (DRaaS) | Rancangan penyimpanan luar lokasi untuk citra VM dan cadangan terenkripsi AES-256 (20 TB). Kapasitas komputasi dan akses belum ditetapkan. | Rencana Rp36.000.000 per tahun untuk penyimpanan. Biaya komputasi dan transfer data ditetapkan terpisah. | Kandidat untuk bencana total Gedung A. Penggunaan bergantung pada verifikasi akses, kapasitas, keamanan, serta uji pemulihan terhadap RTO dan RPO setiap layanan. |
 
-| Opsi | Angka desain pembanding | Perlakuan |
-|---|---|---|
-| Cold site | RTO BCP 24–72 jam; MPD 3 hari–2 minggu | Bukan jalur untuk tenggat layanan kritis; angka bukan hasil uji |
-| Warm lokal / warm alternatif | BCP lokal RTO 1–6 jam/RPO ≤2–4 jam; MPD lokasi alternatif 12–48 jam/6–24 jam | Dua skenario berbeda; gunakan lokal untuk kegagalan parsial, bukan bencana situs |
-| Hot site | Opsi pembanding MPD Tabel 5.2 | Tidak diasumsikan telah diadakan |
-| Cloud DR/PDN | BCP RTO 3–6 jam/RPO ≤2–12 jam; MPD 1–4 jam/≤1–2 jam | Rancangan; bandingkan hasil restore aktual dengan Tabel 3.2B per VBF sebelum dipilih sebagai jalur siap |
+Angka RTO dan RPO di Tabel 4.4 merupakan perkiraan desain untuk membandingkan opsi, bukan hasil uji atau pengganti target layanan di Tabel 3.2B.
 
 **Gambar 4.1 Topologi Integrasi Data Center Utama dan Alternate Site DRC (Rancangan)**
 
-```text
-A101B: aplikasi/DB → NAS dan host warm lokal (pemulihan parsial)
-A101B: artefak terenkripsi → situs luar lokasi (kandidat Cloud DR/PDN)
-Situs aktif → pengguna melalui gateway/DNS setelah otorisasi dan validasi
-Starlink/seluler → komunikasi posko; bukan lokasi eksekusi aplikasi
-```
+Zona produksi dan zona pemulihan dihubungkan melalui jalur terenkripsi. NAS dan host siaga lokal mendukung pemulihan parsial; Cloud DR/PDN merupakan kandidat situs pemulihan geografis. Starlink digunakan untuk komunikasi posko, bukan untuk menampung aplikasi.
 
-*Penerapan gambar: gambar ulang berdasarkan MPD hlm. 143; labeli jalur sebagai rancangan dan jangan tandai kandidat PDN sebagai aktif.*
+**Catatan verifikasi:**
+
+Pertahankan struktur Tabel 4.4, termasuk seluruh analisis Hot/Warm/Cold dan karakteristik RTO/RPO. Redline sel di atas hanya mengganti tiga sel pada baris Cloud DR. Gunakan `MPD/REVISI MPD/arsitektur_hybrid_drp_itk.png` (sumber edit `.drawio` dengan nama sama); beri label “Rancangan” pada arsitektur dan zona PDN/Cloud DR agar gambar tidak menyiratkan kesiapan produksi. Perbedaan angka desain pembanding BCP dan MPD Tabel 5.2 tidak mengganti target bisnis.
 
 ### RV-033 — Bab IV · hlm. 120–121, b. 5835–5876 · §4.3.3 seluruh kebijakan backup
 
@@ -883,13 +991,13 @@ Gunakan 3-2-1-1-0 sebagai kebijakan rancangan: data produksi dan dua salinan pad
 | Kontrol konfigurasi | Ekspor konfigurasi terakhir yang disahkan setiap perubahan; verifikasi versi yang bisa dipulihkan |
 | Verifikasi | Checksum setiap backup; dry-run restore otomatis akhir pekan setelah lulus validasi; uji pemulihan bulanan dan drill terstruktur minimal triwulanan, masing-masing dengan bukti tersendiri |
 
-Jadwal full harian Tier 1 pukul 00.00, full mingguan Tier 2 Minggu 01.00 dan incremental harian Tier 3 pukul 02.00 dari draf lama tidak dianggap jadwal yang sudah berjalan. Untuk RPO ketat, ukur interval, lag, serta umur checkpoint valid di lokasi tujuan dan eskalasi sebelum batas Tabel 3.2B terlampaui. Uji transaction log MSSQL dan binlog MySQL/MariaDB sesuai inventaris; metode untuk satu DB tidak otomatis berlaku ke DB lain. Replikasi sinkron lokal hanya digunakan bila diperlukan, tersedia dan lulus uji latensi. Simpan hasil checksum, restore, umur titik pulih, layanan uji, galat dan tindakan korektif.
+Jadwal full harian Tier 1 pukul 00.00, full mingguan Tier 2 Minggu 01.00 dan incremental harian Tier 3 pukul 02.00 merupakan jadwal desain awal, bukan jadwal operasi yang telah ditetapkan. Untuk RPO ketat, ukur interval, lag, serta umur checkpoint valid di lokasi tujuan dan eskalasi sebelum batas Tabel 3.2B terlampaui. Uji transaction log MSSQL dan binlog MySQL/MariaDB sesuai inventaris; metode untuk satu DB tidak otomatis berlaku ke DB lain. Replikasi sinkron lokal hanya digunakan bila diperlukan, tersedia dan lulus uji latensi. Simpan hasil checksum, restore, umur titik pulih, layanan uji, galat dan tindakan korektif.
 
 ### RV-034 — Bab IV · hlm. 121, setelah b. 5876 · Gambar 4.2 sebelum §4.3.4
 
 - **Aksi:** Tambah
 - **Status:** Siap
-- **Sumber repo:** MPD hlm. 145/b. 6570, Tabel 5.3; MPD/REVISI MPD/aturan_pencadangan_321_itk.drawio; Audit N-04.
+- **Sumber repo:** MPD hlm. 145/b. 6570, Tabel 5.3; MPD/REVISI MPD/aturan_pencadangan_321_itk.png dan .drawio; Audit N-04.
 
 **Teks lama:**
 
@@ -899,12 +1007,11 @@ Jadwal full harian Tier 1 pukul 00.00, full mingguan Tier 2 Minggu 01.00 dan inc
 
 **Gambar 4.2 Skema Kebijakan Backup 3-2-1-1-0 (Rancangan)**
 
-```text
-Produksi → salinan NAS lokal (media terpisah) → salinan terenkripsi luar lokasi
-           └─ salinan immutable terisolasi sesuai kebijakan retensi
-Checksum tiap backup → dry-run akhir pekan → restore bulanan → drill triwulanan
-Nol galat hanya dinyatakan untuk uji yang lulus dan terdokumentasi.
-```
+Rancangan mencakup tiga salinan pada dua jenis media, satu salinan luar lokasi dan satu salinan immutable terisolasi. Kriteria nol galat dievaluasi melalui verifikasi dan uji pemulihan sebagaimana diatur pada §4.3.3.
+
+**Catatan verifikasi:**
+
+Gunakan `MPD/REVISI MPD/aturan_pencadangan_321_itk.png` (sumber edit `.drawio`). Ilustrasi sudah mencakup immutable dan nol galat; selaraskan judul internal menjadi 3-2-1-1-0. Lokasi PDN/DRC adalah opsi rancangan.
 
 ### RV-035 — Bab IV · hlm. 121–124, b. 5877–6217 · ganti §4.3.4 dan Tabel 4.5 utuh
 
@@ -930,19 +1037,23 @@ T+0 adalah awal gangguan yang dicatat, bukan waktu deklarasi. Incident Commander
 
 Ruang A101B merupakan lokasi utama. FO Kilo 13/15 adalah dua rute dari satu operator; Starlink menyediakan kanal koordinasi berkapasitas terbatas, bukan hosting atau pengganti kapasitas kampus. PDN/Cloud DR warm standby, kanal VPN IPsec, instans cadangan, pemantauan, dan redundansi otomatis adalah rancangan. Gunakan hanya bila akses, instans/citra, checkpoint, jalur enkripsi, perubahan DNS dan uji pemulihan sudah dibuktikan. Jika belum tersedia atau gagal uji, pertahankan kanal darurat dan workaround Bab IV, eskalasi ke IC, serta catat target yang tidak tercapai; jangan mengumumkan layanan pulih.
 
-Target per VBF mengikuti Tabel 3.2B sebagai satu-satunya matriks target bisnis. Peran dan pelapis di bawah mengikuti usulan Tabel 2.3 dan memerlukan konfirmasi. Jendela lama 22.00–04.00 WITA adalah enam jam, bukan 2–4 jam. Jam pengganti belum ditetapkan; target freeze 15–30 menit berasal dari MPD, bukan durasi seluruh kegiatan.
+Target per VBF mengikuti Tabel 3.2B. Penanggung jawab dan pelapis mengikuti pembagian peran yang ditetapkan sesuai Tabel 2.3. Incident Commander menyetujui jendela failback berdasarkan kesiapan fasilitas dan perkiraan waktu validasi. Pembekuan penulisan ditargetkan 15–30 menit; durasi ini tidak mencakup persiapan dan pemantauan setelah pengalihan.
 
 **Tabel 4.5 Matriks Prosedur Skenario Failover dan Failback Layanan Kritis**
 
 | Tahapan | Langkah prosedur teknis | Pelaksana | Batas waktu | Indikator verifikasi |
 |---|---|---|---|---|
-| 1. Deteksi dan failover jaringan | Periksa status interface/neighbor serta koneksi dari dua titik. Saat Kilo 13 gagal, gunakan Kilo 15 melalui kebijakan rute teruji (BGP di edge/OSPF internal hanya jika dikonfigurasi; jika tidak, alihkan menurut runbook lokal), dan buka tiket Dedicated SRE Telkom. Jika kedua FO dipastikan tidak menyediakan konektivitas yang dibutuhkan posko, aktifkan Starlink teruji tanpa menunggu 30 menit dan QoS/throttling untuk posko; hentikan trafik non-kritis. Desain berikutnya: ISP independen, BGP multi-homing/SD-WAN, bukan nama lain bagi Kilo 15. | Barry dan Satrio Putra Wibowo; Dedicated SRE Telkom | T+0 mulai; Starlink segera setelah dual putus terverifikasi dan jalur dinyatakan siap; T+60 menit VBF-01; SLA respons SRE ≤1 jam dari eskalasi, bukan jaminan perbaikan | Log waktu, ping dan rute/neighbor aktif, jalur keluar dan pesan posko diuji, tiket terbuka. Jika hanya posko terhubung, laporkan layanan minimum/degradasi; jangan catat seluruh kampus pulih. |
+| 1. Deteksi dan failover jaringan | Periksa status interface/neighbor serta koneksi dari dua titik. Saat Kilo 13 gagal, gunakan Kilo 15 melalui kebijakan rute teruji (BGP di edge/OSPF internal hanya jika dikonfigurasi; jika tidak, alihkan menurut runbook lokal), dan buka tiket Dedicated SRE Telkom. Jika kedua FO dipastikan tidak menyediakan konektivitas yang dibutuhkan posko, aktifkan Starlink teruji tanpa menunggu 30 menit dan QoS/throttling untuk posko; hentikan trafik non-kritis. Desain berikutnya: ISP independen, BGP multi-homing/SD-WAN. | Barry dan Satrio Putra Wibowo; Dedicated SRE Telkom | T+0 mulai; Starlink segera setelah dual putus terverifikasi dan jalur dinyatakan siap; T+60 menit VBF-01; SLA respons SRE ≤1 jam dari eskalasi, bukan jaminan perbaikan | Log waktu, ping dan rute/neighbor aktif, jalur keluar dan pesan posko diuji, tiket terbuka. Jika hanya posko terhubung, laporkan layanan minimum/degradasi; jangan catat seluruh kampus pulih. |
 | 2. Daya, termal dan keselamatan | Pantau beban serta runtime UPS (baseline rencana 8–24 jam, sekitar 8 jam beban penuh, konfirmasi meter), koordinasi genset Gedung A dan verifikasi ketersediaan stok solar sasaran 200 L dengan Sarpras. Gunakan Dual ATS dengan target transfer ≤10 detik hanya setelah terpasang dan lulus uji; jika belum, ikuti operasi manual petugas Sarpras. Bila ruang tidak laik akibat asap/kebakaran/suhu ekstrem, evakuasi dan isolasi oleh petugas berwenang; jangan menunggu UPS habis untuk menilai pemindahan layanan. | Muh. Yunus, Dwi Rahayu Ningsih, Sarpras ITK; IC menerima status | T+0 secara paralel; keputusan daya sebelum cadangan habis atau saat RTO terancam; ≤10 detik hanya target perpindahan ATS | Log sumber, beban, runtime, hasil uji ATS jika tersedia, status bahan bakar dan konfirmasi aman/larangan akses. |
 | 3. Otorisasi dan provisioning | IC memilih pemulihan lokal/standby untuk gangguan parsial atau PDN/Cloud DR siap uji untuk kegagalan total. Isolasi host yang rusak dan blokir penulisan di lokasi lama; pastikan satu lokasi penulis. Untuk cloud, verifikasi VPN terenkripsi, penyimpanan dan akses; nyalakan VM atau container sesuai inventaris yang disahkan dari citra bersih; muat konfigurasi dan dependensi. Jika tidak siap, aktifkan workaround dan eskalasi. | Riska Kurniyanto Abdullah; Danu Fajar Hendarto dan Achmad Fadhil Pratama; Wahyudi Andrian, M. Iqbal Al-Haswan B, Barry | Mulai pada deteksi; sasaran provisioning T+60 menit untuk menjaga RTO Tier 1 | Otorisasi tercatat, akses dan dependensi diuji, lokasi penulis tunggal, instans sehat dan dapat mengakses salinan bersih. |
 | 4. Restorasi dan cutover | Mulai dari jaringan/identitas lalu Gerbang, LMS, SIMKUR dan layanan lain sesuai dependensi/jam target (jalankan paralel jika aman). Pulihkan full backup bersih dan terapkan log berurutan sampai titik aman (transaction log MSSQL; binlog MySQL/MariaDB bila aktif dan tervalidasi). Catat titik terakhir yang diterapkan dan transaksi yang hilang. Uji dari jaringan luar; perbarui record DNS yang berlaku (A/AAAA/CNAME atau MX sesuai inventaris), reverse proxy dan endpoint API. Gunakan TTL 60–300 detik yang dipersiapkan dan diuji sebelumnya; cache lama dapat bertahan hingga TTL sebelumnya. Jangan buka tulis sebelum lulus verifikasi. | Wahyudi Andrian, M. Iqbal Al-Haswan B, Alief Firdaus Marsyah, Muhammad Yudha, M. Izzah Ramadhan; Barry dan Satrio Putra Wibowo | T+1/3/4/6/6/6/12/12/24 jam per VBF-01…09; beberapa pekerjaan dapat dimulai sebelum T+60 | Lag/titik pulih dalam RPO; validasi checksum cadangan, row count kritis dan konsistensi; lookup dari resolver eksternal, HTTP 200 pada endpoint uji, login SSO dan transaksi uji sesuai layanan. |
 | 5. Rekonsiliasi dan buka operasi penuh | Hemy dan Dwi serahkan log manual FRS/nilai/presensi/tiket kepada pemilik proses. Cocokkan ID unik/timestamp, tinjau duplikasi/konflik, uji batch, masukkan data dengan persetujuan pemilik, simpan daftar pengecualian dan bukti transaksi; umumkan status lewat jalur Bab V. | Hemy Octantia, Dwi Rahayu Ningsih, Alief Firdaus Marsyah; Danu Fajar Hendarto dan pemilik proses | WRT per VBF sejak kesiapan teknis, dengan total RTO+WRT tidak melampaui MTD; eskalasi jika proyeksi terlampaui | Selisih log diselesaikan atau didaftarkan dengan pemilik dan tindak lanjut; tidak ada duplikasi/orphan yang belum ditangani pada data uji; persetujuan proses dicatat. |
 | 6. Kesiapan failback dan reverse sync | Muh. Yunus dan Sarpras memverifikasi ruang laik: daya PLN/genset/UPS, AC, APAR dan fungsi sensor yang tersedia; uji kesehatan host Proxmox/jaringan. Salin baseline dari PDN tanpa mengubah penulis produksi. Pada jam sepi yang disetujui, umumkan maintenance, bekukan penulisan PDN, catat checkpoint akhir, terapkan delta ke Proxmox dan validasi. Bila delta/validasi gagal, batalkan switchback dan buka kembali penulisan PDN, tanpa mengaktifkan penulisan di A101B. | Muh. Yunus, Sarpras ITK, Dwi Rahayu Ningsih; Wahyudi Andrian, M. Iqbal Al-Haswan B, Danu Fajar Hendarto, Achmad Fadhil Pratama; otorisasi Riska Kurniyanto Abdullah | Persiapan sebelum jendela; target freeze 15–30 menit, bukan seluruh waktu pemeliharaan. Jika tak cukup, jadwal ulang | Checklist laik tercatat; checkpoint akhir cocok, checksum artefak dan row count tabel kritis sesuai, tidak ada transaksi akademik belum diterapkan pada titik pembekuan. |
-| 7. DNS balik, hypercare dan penutupan | Arahkan DNS/reverse proxy ke A101B setelah uji; buka tulis di A101B saja. Pertahankan cloud standby selama hypercare. Jika uji gagal sebelum tulis, kembalikan DNS ke PDN; jika A101B sudah menerima tulis, bekukan dan rekonsiliasi delta baru sebelum mengaktifkan kembali PDN. Setelah stabil, IC mengakhiri status darurat, Humas menyampaikan pernyataan resmi, Danu/Achmad mengarsipkan AAR dan temuan. | Barry, Satrio Putra Wibowo, Alief Firdaus Marsyah, Muhammad Yudha, M. Izzah Ramadhan; Hemy Octantia; Danu Fajar Hendarto, Achmad Fadhil Pratama, Riska Kurniyanto Abdullah dan Humas ITK | Switchback dalam jendela yang disetujui; hypercare 1×24 jam sejak switchback sesuai BCP hlm. 124 | Resolusi ke kampus dari jaringan luar, login dan transaksi uji lulus, log serta metrik stabil, titik standby tersimpan, perintah pencabutan dan AAR tercatat. |
+| 7. DNS balik, hypercare dan penutupan | Arahkan DNS/reverse proxy ke A101B setelah uji; buka tulis di A101B saja. Pertahankan cloud standby selama hypercare. Jika uji gagal sebelum tulis, kembalikan DNS ke PDN; jika A101B sudah menerima tulis, bekukan dan rekonsiliasi delta baru sebelum mengaktifkan kembali PDN. Setelah stabil, IC mengakhiri status darurat, Humas menyampaikan pernyataan resmi, Danu/Achmad mengarsipkan AAR dan temuan. | Barry, Satrio Putra Wibowo, Alief Firdaus Marsyah, Muhammad Yudha, M. Izzah Ramadhan; Hemy Octantia; Danu Fajar Hendarto, Achmad Fadhil Pratama, Riska Kurniyanto Abdullah dan Humas ITK | Switchback dalam jendela yang disetujui; hypercare 1×24 jam sejak switchback | Resolusi ke kampus dari jaringan luar, login dan transaksi uji lulus, log serta metrik stabil, titik standby tersimpan, perintah pencabutan dan AAR tercatat. |
+
+**Catatan verifikasi:**
+
+BCP hlm. 124/b. 6117–6154 mencantumkan 22.00–04.00 WITA (6 jam) sekaligus 2–4 jam. Jam baru harus disetujui. MPD hlm. 150 mendukung default freeze/read-only 15–30 menit, bukan seluruh failback. Konfirmasi peran/pelapis, kondisi PDN, hasil uji daya dan cadangan bahan bakar. Kilo 15 dan Starlink adalah jalur berbeda.
 
 ### RV-036 — Bab V · hlm. 125–126, b. 6221–6290 · §5.1 dan Gambar 5.1
 
@@ -960,7 +1071,7 @@ Target per VBF mengikuti Tabel 3.2B sebagai satu-satunya matriks target bisnis. 
 
 ### 5.1 Protokol Komunikasi Krisis dan Emergency Response Procedures
 
-Prioritaskan keselamatan. Evakuasi melalui jalur dan titik kumpul yang telah diverifikasi Sarpras; lakukan pendataan personel. Hanya petugas berwenang boleh mengisolasi daya bila aman dan alat darurat tersedia. Keberadaan EPO, titik kumpul dan rute keluar belum terverifikasi. Jangan menunggu keputusan pemulihan TI untuk memulai evakuasi.
+Keselamatan personel didahulukan. Tim mengikuti jalur evakuasi menuju titik kumpul yang ditetapkan Sarpras dan mendata personel. Jika aman, isolasi daya hanya dilakukan oleh petugas berwenang dengan perangkat yang sesuai. Evakuasi tidak menunggu keputusan pemulihan TI.
 
 Incident Commander memverifikasi status bersama koordinator dan deputi; Hemy/Helpdesk menerima, mencatat dan menindaklanjuti laporan pengguna. Tim teknis menghubungi SRE Telkom atau Sarpras sesuai jenis gangguan. Humas ITK menyampaikan pernyataan resmi atas otorisasi Rektorat (Single Voice). Catat waktu kejadian (T+0), deteksi, deklarasi, keputusan, pihak yang dihubungi, penerimaan pesan masuk/keluar dan tindak lanjut pada incident master log.
 
@@ -980,6 +1091,10 @@ Jika dua batas notifikasi berlaku, patuhi batas yang jatuh lebih dahulu. Pakai k
 **Templat sivitas:** “Layanan [nama] terganggu sejak [waktu]. Gunakan [workaround yang telah disahkan]. Pembaruan berikut [waktu] melalui [kanal resmi].”
 
 **Templat notifikasi pelindungan data:** “Peristiwa [ringkasan], data terdampak [cakupan terverifikasi], waktu dan cara diketahui [fakta], langkah penanganan [tindakan], kontak resmi [kanal].” Jika kejadian memenuhi kriteria kegagalan pelindungan data pribadi, petugas berwenang memverifikasi pemicu tenggat 3 × 24 jam dan penerima yang berlaku, termasuk subjek data dan lembaga yang berwenang, sesuai UU No. 27 Tahun 2022. Batas tersebut bukan tenggat umum untuk downtime.
+
+**Catatan verifikasi:**
+
+Konfirmasi perangkat pemutus darurat (EPO), jalur keluar dan titik kumpul dengan Sarpras sebelum penerapan.
 
 ### RV-037 — Bab V · hlm. 126–127, b. 6291–6307 · §5.2 narasi; angka b. 6301–6302
 
@@ -1046,22 +1161,23 @@ Rp10 jt/smt)
 
 **Teks baru:**
 
-### 5.3 Perancangan Skenario Pengujian BCP (Walkthrough, Tabletop, dan Simulation)
+Program latihan mengukur ketercapaian RTO, RPO, WRT, MBCO dan target komunikasi. Pengujian dilakukan bertahap melalui *Walkthrough*, *Tabletop Exercise*, *Simulation / Functional Drill*, dan *Full Interruption Test* (Tabel 5.2). Dua tabletop menggunakan total alokasi Rp10.000.000 per tahun (Tabel 1.1B). Uji terarah juga dilakukan setelah perubahan signifikan sebagaimana diuraikan pada §5.4.
 
-Program latihan mengukur ketercapaian RTO, RPO, WRT, MBCO dan komunikasi. Dua tabletop memperoleh alokasi Rp10.000.000 per tahun total, bukan per semester. Peserta tabletop terdiri dari **13 personel UPA TIK termasuk Kepala UPA TIK**, serta Sarpras, Humas dan Bagian Akademik sesuai skenario. Lakukan latihan terjadwal dan uji terarah sesudah perubahan signifikan (§5.4). Tindakan fisik pada layanan produksi bukan langkah awal uji.
-
-**Tabel 5.2 Matriks Skenario Pengujian BCP (Testing & Exercises)**
-
-| Mode dan frekuensi | Fokus | Bukti lulus dan pemilik pemeriksaan |
+| Bagian Tabel 5.2 | Tim / Unit Terlibat | Jadwal Berkala |
 |---|---|---|
-| Walkthrough triwulanan | R-04/R-10/R-11: roster, Call Tree, logbook dan akses salinan luring | Danu/Achmad memeriksa versi dan penerimaan; Dwi/Yunus menunjukkan log inspeksi dan akses |
-| Tabletop semester pertama | R-01/R-03/R-07/R-12: listrik, panas, api dan kerusakan alam | IC, Yunus dan Sarpras melatih evakuasi, alih daya, keputusan pemindahan dan all-clear; catat waktu/gap |
-| Tabletop semester kedua | R-05/R-06/R-08: FRS, instruksi palsu dan putus dual FO | IC, Hemy, Barry, Satrio dan SRE menguji call-back, persetujuan dua orang, notifikasi, kanal posko dan workaround |
-| Simulation/parallel terisolasi tahunan | R-02/R-09 dan R-08: kehilangan NAS, restore multi-DBMS dan jalur cadangan | Wahyudi, Iqbal dan pemilik proses menguji salinan, titik pulih, fungsi minimum, RTO/RPO/WRT, rollback dan selisih terhadap MTD tanpa memutus produksi |
-| Full interruption terkontrol, 2–3 tahun jika disetujui | Skenario kegagalan fasilitas; tidak mengasumsikan UPS/ATS telah memenuhi target | Penilaian dan izin tertulis, uji nonproduksi lebih dulu, rencana rollback dan otorisasi keselamatan Sarpras adalah prasyarat |
-| Uji terarah setelah perubahan signifikan | Lingkup yang berubah dan dependensinya | Koordinator mencatat skenario, hasil, owner dan tindak lanjut |
+| Tabletop Exercise | 13 personel UPA TIK termasuk Kepala UPA TIK, serta Sarpras, Humas ITK dan Bagian Akademik sesuai skenario. | Dua kali setahun dengan total alokasi Rp10.000.000 per tahun (Tabel 1.1B). |
 
-BC Coordinator menyusun AAR maksimal tujuh hari kerja setelah pengujian. Catat tujuan, waktu aktual terhadap target, dampak, hasil, gap, tindakan, PIC, tenggat dan bukti efektivitas tindak lanjut.
+Tabletop semester pertama membahas pemadaman daya, gangguan pendinginan, kebakaran dan kerusakan fasilitas (R-01, R-03, R-07 dan R-12). Tabletop semester kedua menguji layanan FRS, verifikasi instruksi, putusnya dua jalur serat optik dan aktivasi komunikasi krisis (R-05, R-06 dan R-08). Keberhasilan dinilai berdasarkan alur eskalasi, keputusan workaround dan komunikasi awal dalam batas waktu §5.1.
+
+Simulation / Functional Drill dilaksanakan di lingkungan terisolasi, dengan uji pengalihan terbatas ke Starlink untuk komunikasi posko serta restorasi cadangan NAS ke VM uji. Tim mencatat titik pulih, waktu pemulihan, fungsi minimum, rekonsiliasi dan hasil rollback tanpa memutus produksi.
+
+Full Interruption Test memerlukan persetujuan tertulis, uji nonproduksi, verifikasi kelaikan perangkat oleh Sarpras, dan rencana rollback. Keberhasilan mensyaratkan transisi daya tanpa server berhenti atau kehilangan data.
+
+BC Coordinator menyusun *After-Action Report* paling lambat tujuh hari kerja setelah latihan, mencakup tujuan, hasil dibandingkan dengan target, penyimpangan, penanggung jawab, tenggat dan bukti tindak lanjut.
+
+**Catatan verifikasi:**
+
+Ganti kalimat mulai “Selaras dengan alokasi” sampai “sebagaimana dirinci pada Tabel 5.2” dengan paragraf pembuka di atas; pertahankan kalimat sebelumnya yang menyitir Snedaker dan ISO. Pertahankan struktur Tabel 5.2, frekuensi dan peserta setiap mode selain dua sel tabletop di atas. Pertahankan skenario listrik/FRS, kriteria komunikasi ≤60 menit sesuai §5.1, uji FO–Starlink, restore NAS ke VM, serta kriteria tidak ada crash/kehilangan data pada uji daya. Tambahkan rincian per mode di bawah tabel dan terapkan prasyarat di atas sebelum uji pemutusan daya produksi. Akses luring pada baris walkthrough mengikuti RV-040.
 
 ### RV-040 — Bab V · hlm. 130, b. 6424–6438 · walkthrough dan akses rencana
 
@@ -1101,9 +1217,13 @@ Emergency Call Tree.
 
 **Teks baru:**
 
-### 5.4 Strategi Audit Kepatuhan dan BC/DR Plan Maintenance Cycle
+Audit kepatuhan direncanakan minimal satu kali setiap tahun bersama Satuan Pengawasan Internal (SPI) ITK dengan alokasi Rp5.000.000 per tahun pada Tahap VI (Tabel 1.1B). Kriteria audit mencakup ISO 22301:2019, SNI 8799-1:2023 tentang Pusat Data, PP No. 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik, Perpres No. 95 Tahun 2018 tentang Sistem Pemerintahan Berbasis Elektronik, serta UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi, sesuai ruang lingkup penerapannya.
 
-Rencanakan audit internal tahunan dengan SPI ITK pada pos Tahap VI sebesar Rp5.000.000 per tahun (Tabel 1.1B). Untuk setiap audit tetapkan lingkup, kriteria, metode/sampel, tanggung jawab dan jadwal. Pilih auditor yang objektif dan tidak memeriksa pekerjaan sendiri; periksa bukti pemeliharaan, backup/restore, pelatihan, AAR dan kemutakhiran call tree. Laporkan temuan ke manajemen, simpan bukti, tugaskan tindakan dan tenggat, lalu verifikasi serta laporkan tindak lanjut. Audit eksternal atau sertifikasi tidak diklaim telah dilakukan.
+Program audit menetapkan ruang lingkup, kriteria, metode sampling, tanggung jawab, jadwal dan ketentuan penyimpanan bukti. Auditor tidak memeriksa pekerjaannya sendiri. Ruang lingkup mencakup log pemeliharaan preventif UPS dan genset, integritas cadangan dan log uji restorasi, bukti pelatihan dan *After-Action Report*, serta kemutakhiran *Emergency Call Tree*. Temuan dilaporkan kepada manajemen dengan penanggung jawab dan tenggat perbaikan. Efektivitas tindakan diverifikasi dan hasilnya dilaporkan kembali.
+
+**Catatan verifikasi:**
+
+Ganti hanya paragraf audit kepatuhan, bukan judul §5.4, konteks Snedaker, atau siklus PDCA. Pertahankan rujukan nasional pada BCP b. 6508–6511; audit internal yang direncanakan tidak membuktikan audit eksternal atau sertifikasi.
 
 ### RV-042 — Bab V · hlm. 131–132, b. 6516–6535 · PDCA, management review dan pemicu
 
@@ -1214,15 +1334,15 @@ BCP
 
 **Teks baru:**
 
-**Tabel 5.3 Siklus Pemeliharaan Dokumen BCP (Change Management Record)**
+| Versi | Status dokumen |
+|---|---|
+| 1.0 | Draf awal tim perumus BCP Kelompok 4 |
+| 1.1 | Revisi setelah wawancara UPA TIK ITK |
+| 2.0 | Diajukan untuk pengesahan fasilitator |
 
-| Versi | Tanggal yang tercatat pada draf | Bagian yang diubah | Status bukti pengesahan |
-|---|---|---|---|
-| 1.0 | 19 Oktober 2026 | Draf awal Bab I–III/ETS | Catatan tim; bukan bukti pengesahan |
-| 1.1 | 28 Oktober 2026 | Penyempurnaan Bab I–III pascawawancara | Pengesahan mitra belum terverifikasi |
-| 2.0 | 3 Desember 2026 | Bab IV, Bab V dan Daftar Pustaka | Pengesahan fasilitator belum terverifikasi |
+**Catatan verifikasi:**
 
-Tanggal di atas adalah riwayat yang tercantum pada draf, bukan tanggal penandatanganan terverifikasi. Catat bukti otorisasi, versi, peran, tanggal dan lokasi dokumen hanya setelah bukti asli tersedia.
+Ubah hanya judul dan isi kolom “Disahkan Oleh” menjadi “Status dokumen”; versi pada redline hanya kunci baris. Pertahankan tanggal, ruang lingkup, dan alasan revisi pada Tabel 5.3. Status pengesahan dapat diperbarui setelah bukti asli tersedia (RV-002).
 
 ### RV-045 — Belakang · hlm. 134–136, b. 6584–6646 · Daftar Pustaka
 
@@ -1239,15 +1359,18 @@ Publishing.
 
 **Teks baru:**
 
-Pertahankan entri yang tidak diubah, termasuk ISO 22301:2019, UU PDP dan Snedaker. Ganti entri Gregory dengan: **Gregory, P., & Rothstein, P. J. (2007). *IT Disaster Recovery Planning For Dummies*. Wiley.**
+- Gregory, P., & Rothstein, P. J. (2007). *IT Disaster Recovery Planning For Dummies*. Wiley.
 
-Tambahkan entri berikut dan urutkan ulang daftar:
 - Badan Standardisasi Nasional. (2023). *SNI 8799-2:2023: Teknologi informasi — Pusat data — Bagian 2: Sistem manajemen pusat data*.
 - Badan Standardisasi Nasional. (2019). *SNI 8799-3:2019: Teknologi informasi — Pusat data — Bagian 3: Panduan audit pusat data*.
-- Telecommunications Industry Association. (2005). *ANSI/TIA-942-2005: Telecommunications Infrastructure Standard for Data Centers*. (Edisi yang tersedia di repo sebagai acuan pembanding; bukan sertifikasi lokasi atau asumsi bahwa edisi ini membuktikan target Rated 2.)
+- Telecommunications Industry Association. (2005). *ANSI/TIA-942-2005: Telecommunications Infrastructure Standard for Data Centers*.
 - Kelompok 4. *Notulensi hasil wawancara UPA TIK ITK*, notulensi Pak Riska dan notulensi Bu Dwi, arsip proyek.
-- Kelompok 4. *Transkrip wawancara Pak Riska*, arsip proyek, berkas berlabel 17 Oktober 2026. Salinan identik bukan sumber independen kedua.
-- Kelompok 4. *Revisi ETS BCP*, bagian anggaran. Rujukan umum Standar Biaya Masukan tercatat pada rancangan; nomor/tahun regulasi dan dokumen penawaran belum terverifikasi sehingga tidak diisi dengan perkiraan.
+- Kelompok 4. *Transkrip wawancara Pak Riska*, arsip proyek, berkas berlabel 17 Oktober 2026.
+- Kelompok 4. *Revisi ETS BCP*, bagian anggaran.
+
+**Catatan verifikasi:**
+
+Ganti entri Gregory; sisipkan sumber lain yang disitir, pertahankan entri lain, lalu urutkan kembali. ANSI/TIA-942 edisi repo adalah pembanding, bukan sertifikasi. Hitung salinan identik transkrip Riska sebagai satu sumber. Konfirmasi nomor/tahun Standar Biaya Masukan dan dokumen penawaran sebelum mencantumkannya.
 
 ### RV-046 — Belakang · sesudah hlm. 136, b. 6646 · Lampiran A: Form BIA
 
@@ -1292,9 +1415,13 @@ Jumlahkan biaya tenaga kerja dan biaya langsung hanya bila tidak tumpang tindih.
 | Verifikasi | [hasil restore, integritas, fungsi uji, pengecualian, rollback dan keputusan] |
 | Tindak lanjut | [temuan, akar sebab, PIC, tenggat, hasil verifikasi efektivitas dan persetujuan] |
 
-Persilangan desain: **Tabel 4.2/4.3 BCP ↔ Tabel 4.1 MPD** untuk PB; **Tabel 3.2B BCP ↔ Tabel 4.6 MPD** untuk perbedaan target per VBF dan agregat tier; **§4.3.2–4.3.4 BCP ↔ Bab V MPD** untuk situs, backup dan prosedur. Bab MPD yang belum final bukan prasyarat untuk membaca SOP ini.
+Persilangan desain: **Tabel 4.2/4.3 BCP ↔ Tabel 4.1 MPD** untuk PB; **Tabel 3.2B BCP ↔ Tabel 4.6 MPD** untuk perbedaan target per VBF dan agregat tier; **§4.3.2–4.3.4 BCP ↔ Bab V MPD** untuk situs, backup dan prosedur.
 
-Daftar bukti: transkrip Riska (satu sumber, meskipun ada dua salinan), notulensi Pak Riska, transkrip dan notulensi Bu Dwi, notulensi gabungan, inventaris, hasil uji, surat korespondensi/tanggapan mitra dan bukti asistensi yang benar-benar tersedia. Untuk bukti yang belum tersedia, tulis **belum terverifikasi**; akses ke kontak, inventaris sensitif dan rekaman uji dibatasi.
+Daftar bukti: transkrip Riska, notulensi Pak Riska, transkrip dan notulensi Bu Dwi, notulensi gabungan, inventaris, hasil uji, surat korespondensi/tanggapan mitra dan bukti asistensi yang mendukung penilaian. Akses ke kontak, inventaris sensitif dan rekaman uji dibatasi.
+
+**Catatan verifikasi:**
+
+Hitung dua salinan transkrip Riska sebagai satu sumber. Lampirkan hanya bukti aktual; catat status belum terverifikasi pada indeks bila dokumen belum tersedia.
 
 ### RV-048 — Belakang · sesudah hlm. 136, b. 6646 · Lampiran C: Logbook
 
@@ -1315,5 +1442,7 @@ Daftar bukti: transkrip Riska (satu sumber, meskipun ada dua salinan), notulensi
 | Tanggal | Fasilitator/asisten | Topik dan masukan | Revisi yang disepakati | Penanggung jawab | Bukti dan status |
 |---|---|---|---|---|---|
 | [tanggal sesi] | [nama sesuai bukti] | [catatan aktual] | [tindak lanjut] | [nama/peran] | [rujukan atau status] |
+
+**Catatan verifikasi:**
 
 Isi dari catatan asistensi yang benar-benar tersedia, bukan dari perkiraan jadwal.
