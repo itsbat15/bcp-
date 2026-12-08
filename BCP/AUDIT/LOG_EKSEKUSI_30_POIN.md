@@ -80,3 +80,15 @@ Perbandingan sebelum percobaan gaya tautan biru menemukan delapan selisih dalam 
 - Gaya pembanding berasal dari ekspor sebelum eksekusi 30 poin. Daftar Isi kembali memakai format titik pemandu dan nomor otomatis dari heading, bukan nomor yang diketik manual. DOCX akhir memuat 64 entri dengan titik pemandu. Selisih Tabel C.1 tetap terkonfirmasi setelah pemulihan gaya.
 - Seluruh 27 tautan manual pada Daftar Tabel dan Daftar Gambar serta 27 penanda manual pada caption dihapus. DOCX akhir memuat nol penanda manual dan nol tautan pada kedua daftar. Tidak ada teks biru atau garis bawah pada ketiga daftar. Rujukan internal bawaan Daftar Isi tetap berasal dari heading.
 - Times New Roman diterapkan kembali melalui pemilih font Google Docs; DOCX mengonfirmasi Times New Roman 12 pt pada ketiga daftar. PDF hanya menampilkan varian Times New Roman. DOCX masih mencatat font substitusi Gungsuh pada sejumlah run yang mengandung simbol perbandingan, tetapi font itu tidak muncul pada PDF.
+
+### Koreksi anggaran Bab V
+
+Sebelum mengedit dokumen live dengan akun Ariel, versi bernama **Sebelum koreksi anggaran Bab V** disimpan.
+
+| Lokasi | Sebelum | Sesudah |
+|---|---|---|
+| §5.2, paragraf pembuka | Rp25.000.000 per tahun | Rp22.000.000 per tahun |
+| Tabel 5.1, anggaran pelatihan teknis dan sertifikasi | Rp25 jt/thn | Rp22 jt/thn |
+| §5.3, paragraf pembuka | Rp10.000.000 per semester | Rp10.000.000 per tahun untuk dua sesi |
+
+Google Docs menampilkan `Saved to Drive`. Pencarian live menemukan nol hasil untuk ketiga frasa lama. Ekspor TXT sebelum dan sesudah hanya berbeda pada tiga penggantian tersebut; pemeriksaan DOCX mengonfirmasi format teks di ketiga lokasi tetap sama. Tabel 1.1B tetap mencatat **Rp101 juta** OpEx (Rp22 juta biaya awal dan Rp79 juta pos berulang), termasuk pelatihan Rp22 juta/tahun, simulasi meja Rp10 juta/tahun, dan audit Rp5 juta/tahun. Tabel 5.2 tetap mencatat dua sesi simulasi meja per tahun dengan total Rp10 juta. Tidak ada perubahan pada Daftar Isi atau status final laporan.
