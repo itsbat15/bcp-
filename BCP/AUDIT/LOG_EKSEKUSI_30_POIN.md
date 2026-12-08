@@ -1,6 +1,6 @@
 # Log eksekusi 30 poin revisi laporan BCP
 
-**Belum final: nomor halaman otomatis Daftar Isi bawaan Google Docs masih berbeda dari halaman fisik PDF. Sesuai arahan terbaru, gaya asli dikembalikan, tanpa penanda tautan manual. Visual Gambar 4.1, 4.2, 5.1, dan 5.2 belum disisipkan; data pengesahan dan bukti operasional masih perlu dilengkapi.** Penomoran poin merujuk pada lampiran TXT pengguna, bukan nomor RV pada rencana awal. Perubahan dilakukan di Google Docs dengan akun Ariel Itsbat Nurhaq dan mode Pengeditan. Versi sebelum pengeditan: **Sebelum eksekusi 30 poin**.
+**Belum final: nomor halaman otomatis Daftar Isi bawaan Google Docs masih berbeda dari halaman fisik PDF. Gaya asli dipertahankan, tanpa penanda tautan manual. Data pengesahan dan bukti operasional masih perlu dilengkapi.** Penomoran poin merujuk pada lampiran TXT pengguna, bukan nomor RV pada rencana awal. Perubahan dilakukan di Google Docs dengan akun Ariel Itsbat Nurhaq dan mode Pengeditan. Versi sebelum pengeditan: **Sebelum eksekusi 30 poin**.
 
 | No. | Lokasi | Tindakan dan hasil | Batas atau tindak lanjut |
 |---|---|---|---|
@@ -24,22 +24,20 @@
 | 18 | §4.2.1 dan Tabel 4.2 | Diedit: cakupan PB-04/PB-05 dan WRT, persilangan PB/VBF, batas penggunaan WhatsApp. | Tidak ada. |
 | 19 | §4.2.2–§4.2.4 | Diedit: opsi WAR perlu konfirmasi, daftar siaga masih rancangan, judul komunikasi, notifikasi dan pembaruan, ID unik, pencocokan, uji per kelompok data, persetujuan pemilik. | Lokasi WAR dan daftar siaga belum disahkan. |
 | 20 | §4.3.1 dan Tabel 4.3 | Diedit: 13 unit server fisik di A101B dan pemicu pengalihan LMS sebelum RTO apabila pemulihan lokal meleset dan situs alternatif lulus uji. Tabel 4.3 mengikuti urutan VBF-01 hingga VBF-09, dengan Web Prodi di Tier 4. | Kesiapan dan kelayakan situs alternatif memerlukan hasil uji. |
-| 21 | §4.3.2, Tabel 4.4, Gambar 4.1 | Diedit/ditambah: keterbatasan lokasi lokal, Cloud DR/PDN sebagai kandidat, sel Cloud DR, caption dan narasi topologi. | Aset visual tersedia, tetapi belum disisipkan di laporan; Cloud DR/PDN masih kandidat. |
-| 22 | §4.3.3, Gambar 4.2 | Diedit/ditambah: kondisi NAS pukul 02.00 WITA, kebijakan rancangan 3-2-1-1-0, dua media, retensi, checksum, uji mingguan/bulanan/triwulanan, caption. | Aset visual tersedia, tetapi belum disisipkan di laporan; kebijakan pencadangan belum diklaim telah diterapkan. |
+| 21 | §4.3.2, Tabel 4.4 | Diedit/ditambah: keterbatasan lokasi lokal, Cloud DR/PDN sebagai kandidat, sel Cloud DR, dan narasi topologi. Caption Gambar 4.1 dihapus sesuai arahan. | Cloud DR/PDN masih kandidat. |
+| 22 | §4.3.3 | Diedit/ditambah: kondisi NAS pukul 02.00 WITA, kebijakan rancangan 3-2-1-1-0, dua media, retensi, checksum, dan uji mingguan/bulanan/triwulanan. Caption Gambar 4.2 dihapus sesuai arahan. | Kebijakan pencadangan belum diklaim telah diterapkan. |
 | 23 | §4.3.4 dan Tabel 4.5 | Diedit: judul, arti T+0, kewenangan IC/CMT dan target per tier pada sel RTO. Tabel memuat tujuh tahap, termasuk pengalihan kembali DNS dan pemantauan *hypercare* 1×24 jam sebelum penutupan serta evaluasi. Pembekuan penulisan 15–30 menit menggantikan penggunaan seluruh jendela pemeliharaan dalam sel terkait. | Tidak ada. |
-| 24 | §5.1 dan Gambar 5.1 | Diedit/ditambah: keselamatan dan evakuasi, waktu respons, caption, isi tiga templat, serta tenggat PDP khusus 3 × 24 jam. | Aset visual tersedia, tetapi belum disisipkan di laporan. |
+| 24 | §5.1 | Diedit/ditambah: keselamatan dan evakuasi, waktu respons, isi tiga templat, serta tenggat PDP khusus 3 × 24 jam. Caption Gambar 5.1 dihapus sesuai arahan. | Tidak ada. |
 | 25 | §5.2 | Ditambah/diedit: Rp22 juta/tahun, pengarahan semua staf, sertifikasi perwakilan, materi ISO 22301 Klausul 7.3. | Tidak ada. |
 | 26 | §5.3 dan Tabel 5.2 | Diedit/ditambah: dua tabletop per tahun total Rp10 juta, skenario per semester, uji terisolasi, persetujuan dan pemulihan balik, AAR tujuh hari kerja, salinan luring, dan jumlah peserta tanpa menghitung kepala dua kali. Sel skenario Tabel 5.2 memuat penelaahan dengan salinan luring, skenario per semester, uji terisolasi, serta syarat persetujuan tertulis dan rencana pemulihan balik. | Tidak ada. |
-| 27 | §5.4, Gambar 5.2, Tabel 5.3 | Ditambah/diedit: Rp5 juta/tahun, independensi, kaji ulang manajemen terpisah, caption dan kolom `Status dokumen`. Ver 1.1 kini berbunyi `Revisi setelah wawancara UPA TIK ITK`. | Aset visual tersedia, tetapi belum disisipkan di laporan. |
+| 27 | §5.4, Tabel 5.3 | Ditambah/diedit: Rp5 juta/tahun, independensi, kaji ulang manajemen terpisah, dan kolom `Status dokumen`. Ver 1.1 kini berbunyi `Revisi setelah wawancara UPA TIK ITK`. Caption Gambar 5.2 dihapus sesuai arahan. | Tidak ada. |
 | 28 | Daftar Pustaka | Diedit/ditambah: Gregory dan Rothstein, SNI 8799-2/3, ANSI/TIA, notulensi dan transkrip. Sebanyak 25 entri pustaka menggunakan format APA 7 tanpa nomor, urutan alfabetis, dan inden gantung 0,5 inci. | Tidak ada. |
 | 29 | Lampiran Pendukung, A–C | Ditambah: judul, narasi bukti, dan tabel *logbook* kosong tanpa placeholder. Header Tabel C.1 ditebalkan dan diwarnai `#D9E2F3`. | Bukti riil Lampiran A–C belum tersedia. |
-| 30 | Daftar Isi, Daftar Tabel, Daftar Gambar | Daftar Isi berasal dari heading, memakai gaya asli: teks hitam, titik pemandu, dan nomor halaman otomatis. Daftar Tabel dan Gambar kembali berupa teks hitam tanpa tautan manual; urutan dan teks 20 entri tabel serta 7 entri gambar cocok dengan caption. Ketiga daftar memakai Times New Roman 12 pt. Tidak ada heading kosong. | Nomor otomatis tidak selalu cocok dengan halaman fisik PDF; Tabel C.1 tercantum di 170, tetapi caption berada di halaman PDF 153. |
+| 30 | Daftar Isi, Daftar Tabel, Daftar Gambar | Daftar Isi berasal dari heading, memakai gaya asli: teks hitam, titik pemandu, dan nomor halaman otomatis. Daftar Tabel dan Gambar berupa teks hitam tanpa tautan manual; tersedia 20 entri tabel dan 3 entri gambar. Ketiga daftar memakai Times New Roman 12 pt. Tidak ada heading kosong. | Nomor otomatis tidak selalu cocok dengan halaman fisik PDF; pada pemeriksaan PDF sebelumnya Tabel C.1 tercantum di 170, tetapi caption berada di halaman PDF 153. |
 
 ## File visual yang masih diperlukan
 
 - **Gambar 1.1:** perbarui file lama jika label pada diagram tidak mengikuti enam cabang tanpa angka atau masih sulit dibaca.
-- **Gambar 4.1 dan 4.2:** caption sudah ada di Google Docs, tetapi visual belum disisipkan. Calon aset siap ditinjau di `GAMBAR/gambar_4_1_topologi_dc_drc.png` dan `GAMBAR/gambar_4_2_backup_32110.png`.
-- **Gambar 5.1 dan 5.2:** aset visual alur komunikasi krisis dan siklus PDCA tersedia di `PPT/komunikasi.png` dan `PPT/pdca.png`, tetapi belum disisipkan di laporan.
 
 ## Data yang perlu dilengkapi kelompok atau mitra
 
@@ -49,7 +47,7 @@
 - Konfirmasi Ruang B/C/Labter, jumlah rak dan media APAR, hasil ukur beban dan durasi UPS, serta kesiapan, kontrak/SLA, dan hasil uji situs pemulihan.
 - Lampiran A: data dampak, volume, tarif, perhitungan dan verifikasi pemilik proses. Lampiran B: rujukan MPD, bukti pencadangan/pemulihan, hasil uji dan persetujuan. Lampiran C: tanggal, fasilitator, masukan, tindak lanjut dan bukti sesi asistensi.
 
-## Pemeriksaan akhir pada ekspor tersimpan
+## Pemeriksaan ekspor sebelum koreksi anggaran dan penghapusan caption
 
 - **TXT dan struktur DOCX:** 0 em dash, 0 kurung siku, 0 rujukan `Tabel 3.4`, dan 0 heading kosong; 77 en dash dan 425 tanda hubung. Teks header/footer dan nilai margin tetap sama. DOCX memuat 22 tabel, termasuk 20 tabel bercaption, tabel sampul, dan tabel pengesahan. Header Tabel 2.3, 3.2A, dan C.1 tebal dengan warna `#D9E2F3`. Caption Tabel 2.3 memakai Heading 5 dan tetap berada tepat setelah catatan Tabel 2.2.
 - **Isi dan konsistensi:** Tabel 2.2, 3.1, dan 5.2 diperiksa silang dengan narasi terkait sebagaimana dicatat pada poin 13, 15, dan 26. Tabel 4.3 mengikuti urutan VBF-01 hingga VBF-09; MTD, RTO, RPO, dan WRT cocok dengan Tabel 3.2B per layanan. RPO ETS untuk VBF-05–08 tetap ≤8, ≤12, ≤24, dan ≤24 jam. Teks `13 rak` tidak ditemukan. Tabel 4.5 berisi tujuh tahap, termasuk pengalihan kembali DNS, *hypercare* 1×24 jam, dan penutupan; pembekuan penulisan berlangsung 15–30 menit, bukan sepanjang jendela 22.00–04.00 WITA. Tabel 5.3 mencatat Ver 1.1 sebagai “Revisi setelah wawancara UPA TIK ITK”.
@@ -72,7 +70,7 @@ Perbandingan sebelum percobaan gaya tautan biru menemukan delapan selisih dalam 
 | Tabel 2.3 | 62 | 57 |
 | §3.3 Analisis Dampak Bisnis | 84 | 78 |
 | §4.1.3 Perlindungan Data dan Kesiapan Layanan Akademik | 119 | 109 |
-| Gambar 5.1 | 156 | 142 |
+| Gambar 5.1 (sebelum caption dihapus) | 156 | 142 |
 | Tabel C.1 | 170 | 153 |
 
 - Pemeriksaan tidak menemukan teks atau bidang penomoran pada footer DOCX, maupun label halaman alternatif pada PDF. DOCX hanya mencatat satu pengaturan awal penomoran, yaitu 1. Tidak ada bukti bahwa angka Romawi atau penomoran ulang pada bagian lain menjelaskan selisih.
@@ -92,3 +90,17 @@ Sebelum mengedit dokumen live dengan akun Ariel, versi bernama **Sebelum koreksi
 | §5.3, paragraf pembuka | Rp10.000.000 per semester | Rp10.000.000 per tahun untuk dua sesi |
 
 Google Docs menampilkan `Saved to Drive`. Pencarian live menemukan nol hasil untuk ketiga frasa lama. Ekspor TXT sebelum dan sesudah hanya berbeda pada tiga penggantian tersebut; pemeriksaan DOCX mengonfirmasi format teks di ketiga lokasi tetap sama. Tabel 1.1B tetap mencatat **Rp101 juta** OpEx (Rp22 juta biaya awal dan Rp79 juta pos berulang), termasuk pelatihan Rp22 juta/tahun, simulasi meja Rp10 juta/tahun, dan audit Rp5 juta/tahun. Tabel 5.2 tetap mencatat dua sesi simulasi meja per tahun dengan total Rp10 juta. Tidak ada perubahan pada Daftar Isi atau status final laporan.
+
+### Penghapusan caption gambar tanpa visual
+
+Versi **Sebelum hapus caption Gambar 4.1 4.2** disimpan sebelum pengeditan. Ekspor DOCX sebelum pengeditan mengonfirmasi bahwa keempat caption tidak disertai objek gambar.
+
+| Lokasi | Sebelum → sesudah |
+|---|---|
+| §4.3.2 | Gambar 4.1, topologi pusat data dan lokasi alternatif → caption dihapus; narasi A101B tetap. |
+| §4.3.3 | Gambar 4.2, skema pencadangan 3-2-1-1-0 → caption dihapus; narasi pencadangan tetap. |
+| §5.1 | Gambar 5.1, alur komunikasi krisis → caption dihapus; protokol jam emas tetap. |
+| §5.4 | Gambar 5.2, siklus pemeliharaan PDCA → caption dihapus; narasi PDCA tetap. |
+| Daftar Gambar dan Daftar Isi | Empat entri di masing-masing daftar → dihapus tanpa mengubah entri lain atau mengetik ulang nomor halaman. |
+
+Pencarian di Google Docs menunjukkan 0 hasil untuk masing-masing label; tidak ada rujukan dalam prosa yang perlu diubah. Google Docs menampilkan `Saved to Drive`. Perbandingan TXT menemukan hanya 12 baris yang dihapus. DOCX mengonfirmasi nol heading kosong, tiga file gambar yang identik, serta jumlah objek visual dan tabel yang sama. PDF tidak diekspor ulang untuk perubahan ini.
