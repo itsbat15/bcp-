@@ -131,3 +131,22 @@ Versi **Sebelum RV-019** disimpan sebelum edit. Tabel 3.2B sekarang menyediakan 
 Urutan Tabel 4.5 tetap tujuh tahap sesuai poin TXT 23. Langkah 4 mempertahankan jendela WRT dan mencantumkan RTO per tingkat sejak T+0 dengan angka yang sama seperti Langkah 3. RV-019 berstatus Done; urutan lama RV-035 berstatus Superseded.
 
 Ekspor terbaru: 155 halaman, tanpa halaman atau heading kosong dan tanpa teks di luar batas. Daftar Isi berisi 60 entri otomatis; Tabel C.1 tampil pada halaman 153 di Daftar Isi dan halaman fisik PDF 155. Bukti visual: `/home/ubuntu/screenshots/p50-audit/`.
+
+## Pemeriksaan data di luar wawancara
+
+Versi **Sebelum hapus data di luar wawancara** disimpan sebelum penyuntingan laporan live.
+
+| Lokasi | Sebelum → sesudah |
+|---|---|
+| Bab I, profil dan analisis akar masalah | Klaim jumlah/kepadatan rak dan kabel, beban 9,75 kW, serta durasi UPS 8–24 jam dihapus dari narasi. Jumlah 13 server fisik, keberadaan UPS dan genset, serta APAR manual dipertahankan tanpa spesifikasi media. |
+| Bab I, Tabel 1.1A, Tabel 3.1 R-07, dan Bab IV | Penyebutan jenis media pemadam, merek, dan anggapan tentang media APAR yang tersedia diganti dengan proteksi kebakaran dan rencana pengadaan APAR portabel. Spesifikasi harus ditetapkan setelah penilaian keselamatan bersama Sarpras. Nominal pos dan total anggaran tidak diubah. |
+| Bab II, tugas infrastruktur | Durasi UPS dihapus dari uraian tugas; pemantauan kondisi UPS dan koordinasi dengan Sarpras tetap ada. |
+| Tabel 2.2 dan pengantar rantai komunikasi | Nama perorangan, alamat surel, dan keterangan nomor yang belum terverifikasi diganti dengan jabatan atau pihak dan satu-satunya nomor yang dicantumkan, **(0542) 8530801**. Nomor tersebut adalah kanal awal kampus, bukan nomor langsung masing-masing petugas atau mitra. Peran komando tetap berstatus rancangan. |
+| Bab IV, komunikasi | Dua nomor seluler pada uraian posko di luar Tabel 2.2 dihapus. Pembaruan status melalui kanal resmi kampus; nomor resmi kampus disebut untuk koordinasi. |
+| Bab V dan Daftar Pustaka | Prosedur tidak menetapkan titik kumpul: ikuti arahan petugas dan lakukan pendataan. Tidak ditemukan tombol EPO dalam teks. Akses BCP luring dinyatakan sebagai bagian rancangan pengujian. Acuan NFPA 2001 dihapus setelah tidak lagi dikutip. |
+
+Lembar Pengesahan, Lampiran B dan C, PDN/pemulihan awan sebagai kandidat, serta estimasi BIA sebagai skenario dipertahankan. Teks ekspor menunjukkan nol kecocokan untuk rincian yang dihapus; layar pencarian Docs juga menunjukkan nol hasil untuk istilah sasaran yang diperiksa. PDF berisi 153 halaman, hanya memakai Times New Roman, tanpa halaman kosong atau teks keluar batas. [Tabel 2.2](/home/ubuntu/screenshots/p55/tabel22_review.png) diperiksa pada halaman 53–55, dengan kepala tabel berulang.
+
+**Temuan yang masih terbuka:** dua label di dalam gambar raster Gambar 1.1 masih menampilkan persentase kepadatan kabel dan keterangan media APAR. Editor tidak menerapkan penggantian gambar; perbandingan DOCX mengonfirmasi ketiga gambar tetap identik. [Gambar di ekspor PDF](/home/ubuntu/screenshots/p55/page_017.png) dan [PNG dengan dua label dikoreksi](/home/ubuntu/screenshots/p55/fishbone.png) tersedia sebagai bukti dan aset pengganti. Isi Gambar 2.1 dan 3.1 tidak disentuh.
+
+Pemeriksaan PPT dilakukan terpisah dan tidak menghasilkan perubahan pada Canva; lihat [log Canva](LOG_PPT_CANVA.md#pemeriksaan-data-di-luar-wawancara).
