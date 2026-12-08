@@ -1,6 +1,6 @@
 # Log eksekusi 30 poin revisi laporan BCP
 
-**Belum final: nomor halaman otomatis Daftar Isi bawaan Google Docs masih berbeda dari halaman fisik PDF. Gaya asli dipertahankan, tanpa penanda tautan manual. Data pengesahan dan bukti operasional masih perlu dilengkapi.** Penomoran poin merujuk pada lampiran TXT pengguna, bukan nomor RV pada rencana awal. Perubahan dilakukan di Google Docs dengan akun Ariel Itsbat Nurhaq dan mode Pengeditan. Versi sebelum pengeditan: **Sebelum eksekusi 30 poin**.
+**Belum 100%: data pengesahan, konfirmasi fasilitas, dan bukti operasional masih terbuka. Penomoran PDF berbeda dari Daftar Isi otomatis, dan rincian struktural Tabel 3.2B/4.5 belum persis seperti rencana MD; lihat [verifikasi terbaru](VERIFIKASI_AKHIR.md).** Tabel berikut mencatat putaran awal. Penomoran poin merujuk pada lampiran TXT pengguna, bukan nomor RV pada rencana awal. Perubahan dilakukan di Google Docs melalui mode Pengeditan. Versi awal: **Sebelum eksekusi 30 poin**.
 
 | No. | Lokasi | Tindakan dan hasil | Batas atau tindak lanjut |
 |---|---|---|---|
@@ -104,3 +104,22 @@ Versi **Sebelum hapus caption Gambar 4.1 4.2** disimpan sebelum pengeditan. Eksp
 | Daftar Gambar dan Daftar Isi | Empat entri di masing-masing daftar → dihapus tanpa mengubah entri lain atau mengetik ulang nomor halaman. |
 
 Pencarian di Google Docs menunjukkan 0 hasil untuk masing-masing label; tidak ada rujukan dalam prosa yang perlu diubah. Google Docs menampilkan `Saved to Drive`. Perbandingan TXT menemukan hanya 12 baris yang dihapus. DOCX mengonfirmasi nol heading kosong, tiga file gambar yang identik, serta jumlah objek visual dan tabel yang sama. PDF tidak diekspor ulang untuk perubahan ini.
+
+### Perbaikan hasil verifikasi akhir
+
+Sebelum perubahan disimpan versi bernama **Sebelum perbaikan verifikasi akhir**. Perbaikan dilakukan pada laporan live; Canva tidak diubah.
+
+| Lokasi | Sebelum → sesudah |
+|---|---|
+| Sampul dan Pengesahan | Sebagian identitas terbawa ke halaman berikut → lima anggota dan seluruh identitas di hal. 1; Pengesahan di hal. 2 dan Kata Pengantar di hal. 3. |
+| Tabel 1.1A, §1.4.2, Tabel 4.3 dan 4.5 | Caption/subjudul terpisah → caption 1.1A, 4.3 dan 4.5 menyatu dengan awal tabel pada hal. 26, 127 dan 136; §1.4.2 bersama paragrafnya. Tinggi minimum baris ATS disesuaikan tanpa mengubah anggaran atau target 10 detik. |
+| Gambar 1.1 dan 2.1 | Judul Fishbone sudah sesuai. Judul Gambar 2.1: Struktur Komando Insiden BCP → Struktur Organisasi Kedinasan UPA TIK ITK, pada badan dan kedua daftar. ICS tetap dijelaskan pada §2.1.1 dan Tabel 2.3. Ketiga file gambar identik. |
+| Bab III | Tabel 3.2 lama dan entri dihapus; 3.2A/3.2B tetap. Urutan 3.2B selaras dengan VBF 01–09. Ditambah dasar perhitungan BIA, MTTR rancangan dan dependensi per VBF. |
+| §4.1 | SIMKUR 12 jam → maksimal 4 jam; target 2 jam saat puncak mensyaratkan persetujuan dan uji. Rp101 juta/tahun → Rp101 juta total (Rp22 juta awal dan Rp79 juta berulang/tahun). Target ATS dibedakan dari durasi UPS, dan SLA tanggapan dari estimasi penyelesaian. SIM IAT → SIM IAET. |
+| §4.2 | Pemicu, prosedur, dan sumber daya surel kedinasan dipindah dari PB-05 ke PB-04. Persilangan PB/VBF dipindah ke akhir §4.2.1. Pembaruan dua jam mencakup Tier 2–4; jumlah rekonsiliasi dicatat per VBF. |
+| §4.3 | Tabel 4.3 memakai kode VBF untuk setiap baris. Aktivasi Cloud DR bersyarat uji kesiapan/otorisasi. Jadwal cadangan dan pemeriksaan titik pulih dilabeli rancangan. Tabel 4.5 ditambah pemeriksaan keselamatan/daya/termal, satu lokasi penulisan, dan pengembalian sebelum/sesudah transaksi masuk. |
+| Bab V | Deskripsi pesan → tiga templat. Ditambah evaluasi pengarahan, prasyarat uji nonproduksi/Sarpras, pencatatan fungsi minimum, metode sampling, kaji ulang, dan verifikasi efektivitas. Lingkup audit 3-2-1 → rancangan 3-2-1-1-0. Anggaran Bab V dipertahankan. |
+| Daftar Pustaka dan Lampiran | Kota penerbit dihapus; DOI menjadi URL dan metadata prosiding dilengkapi dari penerbit. Form BIA dan bukti memiliki kolom isian aktual kosong dan rujukan silang MPD. Pengesahan dan logbook tidak diisi tanpa data nyata. |
+| Daftar Isi, Tabel dan Gambar | Disegarkan dari heading. 60 entri penomoran otomatis, 19 judul tabel dan 3 judul gambar. C.1 tampil 151 di Daftar Isi dan pada halaman fisik PDF 156. Tidak ada angka yang diketik manual. |
+
+Ekspor akhir: 156 halaman, nol halaman kosong, nol teks di luar halaman, nol heading kosong, dan teks PDF hanya Times New Roman. Rincian dan batas per butir ada pada [VERIFIKASI_AKHIR.md](VERIFIKASI_AKHIR.md).
