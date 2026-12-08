@@ -1,6 +1,6 @@
 # Log eksekusi 30 poin revisi laporan BCP
 
-**Belum 100%: data pengesahan, konfirmasi fasilitas, dan bukti operasional masih terbuka. Penomoran PDF berbeda dari Daftar Isi otomatis, dan rincian struktural Tabel 3.2B/4.5 belum persis seperti rencana MD; lihat [verifikasi terbaru](VERIFIKASI_AKHIR.md).** Tabel berikut mencatat putaran awal. Penomoran poin merujuk pada lampiran TXT pengguna, bukan nomor RV pada rencana awal. Perubahan dilakukan di Google Docs melalui mode Pengeditan. Versi awal: **Sebelum eksekusi 30 poin**.
+**Belum 100%: data pengesahan, konfirmasi fasilitas, dan bukti operasional masih terbuka. Penomoran fisik PDF berbeda dari Daftar Isi otomatis; lihat [verifikasi terbaru](VERIFIKASI_AKHIR.md).** Tabel berikut mencatat putaran awal. Penomoran poin merujuk pada lampiran TXT pengguna, bukan nomor RV pada rencana awal. Perubahan dilakukan di Google Docs melalui mode Pengeditan. Versi awal: **Sebelum eksekusi 30 poin**.
 
 | No. | Lokasi | Tindakan dan hasil | Batas atau tindak lanjut |
 |---|---|---|---|
@@ -123,3 +123,11 @@ Sebelum perubahan disimpan versi bernama **Sebelum perbaikan verifikasi akhir**.
 | Daftar Isi, Tabel dan Gambar | Disegarkan dari heading. 60 entri penomoran otomatis, 19 judul tabel dan 3 judul gambar. C.1 tampil 151 di Daftar Isi dan pada halaman fisik PDF 156. Tidak ada angka yang diketik manual. |
 
 Ekspor akhir: 156 halaman, nol halaman kosong, nol teks di luar halaman, nol heading kosong, dan teks PDF hanya Times New Roman. Rincian dan batas per butir ada pada [VERIFIKASI_AKHIR.md](VERIFIKASI_AKHIR.md).
+
+### Penutupan RV-019 dan penyelarasan RV-035
+
+Versi **Sebelum RV-019** disimpan sebelum edit. Tabel 3.2B sekarang menyediakan kolom **MTTR estimasi (jam)** dan **Sistem dan dependensi** untuk kesembilan VBF. Semua sel lama tetap sama. Daftar sebelum tabel dihapus sebagai duplikat; catatan bahwa MTTR bukan hasil ukur tetap ada. Tabel menempati halaman PDF 90–93 dalam orientasi lanskap, dengan kepala tabel berulang.
+
+Urutan Tabel 4.5 tetap tujuh tahap sesuai poin TXT 23. Langkah 4 mempertahankan jendela WRT dan mencantumkan RTO per tingkat sejak T+0 dengan angka yang sama seperti Langkah 3. RV-019 berstatus Done; urutan lama RV-035 berstatus Superseded.
+
+Ekspor terbaru: 155 halaman, tanpa halaman atau heading kosong dan tanpa teks di luar batas. Daftar Isi berisi 60 entri otomatis; Tabel C.1 tampil pada halaman 153 di Daftar Isi dan halaman fisik PDF 155. Bukti visual: `/home/ubuntu/screenshots/p50-audit/`.
