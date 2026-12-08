@@ -75,3 +75,15 @@ Bukti penataan lanjutan: `/home/ubuntu/screenshots/p43/slide_01.png` sampai `sli
 - Canva menampilkan `All changes saved`. Seluruh 22 tangkapan layar ditinjau. Lima tabel tetap dapat diedit dengan isi sel yang sama; tiga diagram Draw.io tetap ada. Pemeriksaan tidak menemukan objek keluar kanvas, em dash, atau penyimpangan huruf miring.
 
 Bukti: `/home/ubuntu/screenshots/p44/slide_01.png` sampai `slide_22.png`. Lembar kontak: `kontak_01_06.jpg`, `kontak_07_12.jpg`, `kontak_13_18.jpg`, dan `kontak_19_22.jpg` di folder yang sama.
+
+### Tindak lanjut verifikasi terhadap laporan final
+
+Lima slide pada desain `DAHdEGx6ZNs` diselaraskan dengan laporan yang mendasari audit commit `f76768f`. Rincian per slide ada di [Verifikasi PPT](VERIFIKASI_PPT.md#hasil-setelah-koreksi).
+
+- **15–16:** Dua diagram Draw.io pada slide Situs Pemulihan dan Pencadangan 3-2-1-1-0 dihapus dari kanvas. Penggantinya adalah kartu teks berdasarkan §4.3.2–4.3.3 dengan ikon dari pustaka Canva yang sudah dipakai di desain. Diagram komando slide 9 tidak diubah. Berkas sumber diagram di repo dipertahankan.
+- **17:** T+0, RTO tiap tingkat layanan, WRT terpisah, dan tenggat AAR ditambahkan di luar tabel tahap. Target pembekuan dan pemantauan tetap ditampilkan.
+- **20–21:** Slide pengujian memuat akses salinan luring, prasyarat uji interupsi, dan tenggat AAR. Slide PDCA mencatat audit bersama SPI minimal sekali setahun (Rp5 juta/tahun) dan status Ver 2.0 yang diajukan untuk pengesahan.
+
+Canva menampilkan `All changes saved`. Seluruh 22 halaman ditangkap; lima slide yang dikoreksi ditinjau secara visual, termasuk kotak Inti dan footer. Kelima tabel terdeteksi sebagai objek tabel Canva, dengan isi sel tetap sama.
+
+Bukti: `/home/ubuntu/screenshots/p51/slide_01.png` sampai `slide_22.png`; lembar kontak lima slide yang berubah: `/home/ubuntu/screenshots/p51/changed.jpg`. Google Docs tidak diubah.

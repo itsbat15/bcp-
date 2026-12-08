@@ -1,6 +1,8 @@
 # Verifikasi presentasi Canva terhadap laporan BCP UPA TIK ITK
 
-**Kesimpulan: belum sepenuhnya sesuai.** Dari 22 slide pada revisi Canva yang terdokumentasi, 17 sesuai dan 5 perlu diselaraskan atau dilengkapi untuk cakupan audit ini: 15, 16, 17, 20, dan 21. Dua diagram dengan konsep bekas Gambar 4.1 dan 4.2 **masih tampil di PPT** (slide 15 dan 16), tetapi **tidak** dilabeli sebagai gambar laporan. Tidak ada perubahan pada Canva maupun Google Docs dalam audit ini.
+**Tindak lanjut:** dua diagram pada slide 15 dan 16 sudah dihapus dari Canva, dan kelima slide sasaran (15, 16, 17, 20, 21) sudah diselaraskan. Lihat [hasil setelah koreksi](#hasil-setelah-koreksi). Google Docs tidak diubah.
+
+**Hasil sebelum koreksi:** dari 22 slide pada revisi Canva yang terdokumentasi, 17 sesuai dan 5 perlu diselaraskan atau dilengkapi untuk cakupan audit ini: 15, 16, 17, 20, dan 21. Dua diagram dengan konsep bekas Gambar 4.1 dan 4.2 saat itu masih tampil di PPT, tetapi tidak dilabeli sebagai gambar laporan.
 
 ## Acuan dan batas pemeriksaan
 
@@ -8,7 +10,7 @@
 - PPT: [desain Canva](https://canva.link/d0ghaqwn2klir1p) ber-ID `DAHdEGx6ZNs`. Tautan tersebut mengarah ke desain yang sama dengan [log revisi Canva](LOG_PPT_CANVA.md). Editor live menampilkan 22 halaman dan status `All changes saved`. Pemeriksaan isi menggunakan tangkapan 22 slide dari revisi terakhir yang tercatat (commit `4e7134cd893311f8b9f67004e48b1b02d3106231`, `/home/ubuntu/screenshots/p44/`, lembar kontak `kontak_01_06.jpg`, `kontak_07_12.jpg`, `kontak_13_18.jpg`, dan `kontak_19_22.jpg`), dibandingkan dengan inventaris teks versi sebelum perubahan terakhir dan sumber Draw.io. Pengambilan ulang isi editor per halaman tidak berhasil, jadi pemeriksaan tidak membuktikan bahwa tidak ada perubahan live tak tercatat setelah tangkapan tersebut. Status ketereditan lima tabel mengikuti log revisi, bukan uji pengeditan baru.
 - **OK**: isi yang tampil sesuai dengan laporan sebagai ringkasan presentasi. **Mismatch**: detail yang tidak didukung atau dapat menimbulkan salah tafsir, atau persyaratan penting dalam lingkup audit ini belum dicantumkan. Kekurangan cakupan dibedakan dari kesalahan angka; slide tidak harus menyalin seluruh laporan.
 
-## Pemeriksaan per slide
+## Pemeriksaan per slide sebelum koreksi
 
 | No. | Slide | Status | Hasil dan acuan laporan |
 |---:|---|---|---|
@@ -35,7 +37,7 @@
 | 21 | Audit dan Pemeliharaan | Mismatch | **PDCA benar; anggaran, frekuensi, dan status belum disebut di slide ini.** §5.4/Tabel 5.3 (awal hlm. 150): rencanakan risiko/target, jalankan mitigasi dan latihan, periksa lewat audit/pengujian (kaji ulang manajemen terpisah), lalu lakukan tindakan korektif dan verifikasi efektivitas; perubahan signifikan memicu peninjauan dan uji ulang. Audit bersama SPI minimal sekali setahun, **Rp5 juta/tahun** (nilainya sudah benar di slide 7). Tabel 5.3 membedakan draf tim Ver 1.0, revisi pascawawancara Ver 1.1, dan Ver 2.0 **diajukan untuk pengesahan fasilitator**, bukan sudah disahkan. Slide tidak membuat klaim pengesahan atau kesiapan yang salah. |
 | 22 | Kesimpulan | OK | §1.3 dan Bab III–V: prioritaskan menurut dampak, latih koordinasi/prosedur, validasi target tiap layanan dengan uji dan bukti; tidak menyatakan rencana sudah terbukti siap. Foto tim adalah stok dan tidak diberi label sebagai dokumentasi ITK. |
 
-## Gambar laporan dan diagram presentasi
+## Gambar laporan dan diagram presentasi sebelum koreksi
 
 | Gambar atau konsep | Di laporan final | Di PPT |
 |---|---|---|
@@ -44,3 +46,15 @@
 | Bekas **Gambar 4.2**, skema pencadangan 3-2-1-1-0 | Tidak ada visual tertanam sebelumnya; caption, entri dan rujukan label tidak ada lagi. Kebijakan rancangan §4.3.3 tetap. | Slide **16**, *Pencadangan 3-2-1-1-0*, masih menampilkan diagram [gambar_4_2_backup_32110.drawio](PPT/gambar_4_2_backup_32110.drawio). Nama berkas berisi nomor lama; tidak ada label “Gambar 4.2” yang tampil di slide. |
 
 Pencarian ekspor laporan menghasilkan 0 kemunculan untuk masing-masing label Gambar 4.1, 4.2, 5.1 dan 5.2; DOCX final memiliki tiga berkas gambar. Di PPT, komunikasi krisis dan PDCA disajikan sebagai kartu teks (slide 18 dan 21), bukan diagram berlabel Gambar 5.1/5.2. Penghapusan caption pada laporan tidak otomatis menghapus ilustrasi di Canva. Jika kedua ilustrasi dimaksudkan juga untuk dihapus dari presentasi, elemen yang dimaksud adalah diagram pada slide **15 dan 16**, bukan bagan slide 9. Tidak ada elemen yang dihapus dalam audit ini.
+
+## Hasil setelah koreksi
+
+| Slide | Status | Perubahan Canva dan acuan laporan |
+|---:|---|---|
+| 15 | OK | Diagram topologi Draw.io dihapus. Tiga kartu dan ikon Canva membedakan A101B/lapisan lokal untuk gangguan parsial, PDN atau pemulihan berbasis awan sebagai kandidat gangguan total yang menunggu kontrak, SLA, konektivitas dan uji, serta Starlink khusus komunikasi posko (§4.3.2/Tabel 4.4). Tidak ada klaim Proxmox, IPsec, atau MariaDB produksi. |
+| 16 | OK | Diagram skema Draw.io dihapus. Tiga kartu dan ikon Canva merangkum tiga salinan, dua media, cadangan luar lokasi terenkripsi, satu salinan WORM terisolasi minimal 30 hari, serta pemeriksaan integritas dan nol galat sebagai kriteria lulus. NAS pukul 02.00 WITA adalah kondisi berjalan; skema 3-2-1-1-0 masih rancangan (§4.3.3). |
+| 17 | OK | Tabel tujuh tahap tetap dapat diedit dan isi sel tetap. Ringkasan mencantumkan T+0 sebagai awal gangguan, jendela tahap 1 dan 2, RTO tiap VBF menurut tingkat untuk tahap 3–4, WRT terpisah 1–4 jam setelah kesiapan teknis, dan AAR maksimal 7 hari kerja. Kotak Inti mempertahankan pembekuan 15–30 menit pada jendela yang disetujui dan pemantauan 1×24 jam sesudah DNS kembali (§4.3.4/Tabel 4.5). |
+| 20 | OK | Keempat frekuensi dan isi tabel tetap. Teks menjelaskan akses salinan BCP luring; uji nonproduksi dan pemeriksaan kelaikan Sarpras sebelum uji interupsi penuh; waktu di luar jam puncak, persetujuan tertulis, rencana pemulihan balik, serta AAR maksimal 7 hari kerja setelah pengujian (§5.2–5.3/Tabel 5.2). |
+| 21 | OK | PDCA tetap empat tahap. Bagian Periksa menyebut audit bersama SPI minimal sekali setahun (Rp5 juta/tahun) dan kaji ulang manajemen yang terpisah. Ver 2.0 berstatus **diajukan untuk pengesahan fasilitator**, bukan disahkan (§5.4/Tabel 5.3). |
+
+Bukti visual koreksi: `/home/ubuntu/screenshots/p51/changed.jpg` (slide 15, 16, 17, 20, dan 21). Kelima status OK di atas hanya mencakup koreksi yang disetujui. Pada editor live, sampul ternyata berbeda dari tangkapan `p44` yang dipakai dalam audit awal: nama **Dzakwan Fatih Fadhilah** tidak cocok dengan **Dzakwan Fatih Fadillah** pada sampul laporan. Sampul bukan bagian dari lima koreksi ini dan tidak diubah; status historisnya pada matriks lama tidak berlaku untuk sampul live.
