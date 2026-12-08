@@ -44,3 +44,25 @@ Canva menampilkan status tersimpan untuk 18 slide. Seluruh slide diperiksa melal
 Sebagian pencarian tidak menemukan ikon sesuai kata kunci. Pusat Data memakai ikon komputer; kartu CapEx memakai ikon daftar periksa. Beberapa ikon memakai bidang kartu sebagai latar atau masih memiliki sudut siku-siku.
 
 Bukti: `/home/ubuntu/screenshots/p42/slide_01.png` sampai `slide_18.png`. Lembar kontak: `kontak_01_06.jpg`, `kontak_07_12.jpg`, dan `kontak_13_18.jpg` di folder yang sama.
+
+## Penataan lanjutan dengan narasi berbasis laporan
+
+Nomor pada tabel materi di atas merujuk ke urutan 18 slide sebelum pemisah bagian ditambahkan.
+
+| Materi yang diperluas | Sumber dan isi baru |
+|---|---|
+| Pendahuluan dan profil | §1.1 dan §4.1.1–4.1.2: ketergantungan operator, dampak pada FRS/KRS, serta cadangan di luar lokasi. |
+| Tujuan, sasaran, dan anggaran | §1.3–1.4, Tabel 1.1A–1.1B, Tabel 3.2B, dan §4.1.1: target per layanan, verifikasi transaksi, serta komponen CapEx dan OpEx. |
+| Tata kelola, risiko, dan BIA | Bab II, Tabel 3.1, dan §3.3: wewenang komando, skor prioritas, serta dampak operasional, reputasi, dan kepatuhan. |
+| Strategi dan pemulihan | §4.1–4.3: mitigasi listrik, cadangan luar lokasi, prosedur manual, rekonsiliasi, dan uji pemulihan. |
+| Komunikasi, pelatihan, pengujian, dan audit | §5.1–5.4: urutan pelaporan, batas notifikasi, lingkungan uji terisolasi, persetujuan tertulis, dan tindak lanjut korektif. |
+
+Nama di sampul disalin dari bagian “Disusun Oleh” pada sampul laporan (ekspor Google Docs dan TXT laporan di repositori): Ariel Itsbat Nurhaq, Dzakwan Fatih Fadillah, Muhammad Ariel Rayhan, Raditya Yudianto, dan Risky Nur Fatimah Bahar. NIM tidak ditampilkan. Logo ITK tidak ditemukan pada sampul laporan, desain yang sedang diedit, atau aset yang diperiksa di repositori; logo dari luar tidak digunakan.
+
+- Desain 22 slide menempatkan pemisah Konteks (3), Prioritas (8), Respons (13), dan Evaluasi (19) mengikuti *Outline*. Slide materi memakai kotak **Inti** dan footer **Kelompok 4** dengan nomor posisi setelah penambahan pemisah.
+- Sampul memakai ilustrasi rak pusat data dari bentuk Canva. Materi memakai tata letak teks/foto, panel bernomor, panel bertingkat, serta kisi PDCA dua kali dua. Bagian bawah BIA, jadwal pengujian, audit, dan kesimpulan memuat penjelasan atau rangkuman tambahan.
+- Tabel anggaran, risiko, RTO/RPO, tahapan pemulihan, dan jadwal pengujian kini di slide 7, 10, 12, 17, dan 20; semua sel tetap sama dan dapat diedit. Diagram Draw.io yang sama berada pada slide 9, 15, dan 16.
+- Foto ilustrasi stok dari Canva Elements/Photos, bukan dokumentasi ITK: **Close Up Photo of Cables Plugged into the Server** oleh Brett Sayles dan **A Group of People Working Together while Looking at the Papers on the Table** oleh Yan Krukau, keduanya dari Pexels.
+- Pemeriksaan akhir: Canva menunjukkan semua perubahan tersimpan. Tinjauan 22 tangkapan layar diikuti pemeriksaan objek: tidak ada objek keluar kanvas, em dash, artefak angka, kotak Inti ganda/hilang, atau nomor footer yang salah. Sebagian kalimat kartu masih memakai huruf miring sebagai penekanan; kartu metrik yang berdampingan dengan tabel padat tetap menggunakan label ringkas dengan penjelasan pada narasi dan kotak Inti slide.
+
+Bukti penataan lanjutan: `/home/ubuntu/screenshots/p43/slide_01.png` sampai `slide_22.png`. Lembar kontak di folder yang sama: `kontak_01_06.jpg`, `kontak_07_12.jpg`, `kontak_13_18.jpg`, dan `kontak_19_22.jpg`.
