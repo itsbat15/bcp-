@@ -87,3 +87,5 @@ Lima slide pada desain `DAHdEGx6ZNs` diselaraskan dengan laporan yang mendasari 
 Canva menampilkan `All changes saved`. Seluruh 22 halaman ditangkap; lima slide yang dikoreksi ditinjau secara visual, termasuk kotak Inti dan footer. Kelima tabel terdeteksi sebagai objek tabel Canva, dengan isi sel tetap sama.
 
 Bukti: `/home/ubuntu/screenshots/p51/slide_01.png` sampai `slide_22.png`; lembar kontak lima slide yang berubah: `/home/ubuntu/screenshots/p51/changed.jpg`. Google Docs tidak diubah.
+
+Koreksi lanjutan slide 1: **Dzakwan Fatih Fadhilah → Dzakwan Fatih Fadillah**. Kelima nama di sampul Canva cocok karakter demi karakter dengan bagian “Disusun Oleh” pada sampul laporan. Teks lain tidak diubah. Canva menampilkan `All changes saved` dan tangkapan `/home/ubuntu/screenshots/p51/slide_01.png` diperbarui.
