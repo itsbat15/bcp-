@@ -33,9 +33,12 @@ Slide 2 memuat empat bagian: konteks dan sasaran, tata kelola dan prioritas pemu
 - Diagram memakai tiga PNG dari [PPT/](PPT/), dengan berkas sumber Draw.io di folder yang sama. Teks diagram adalah bagian dari PNG, bukan teks yang dapat diedit di Canva.
 - Tabel anggaran, risiko, RTO/RPO, pengalihan layanan, dan jadwal pengujian menggunakan objek tabel Canva. Baris, kolom, dan sel tetap dapat diedit.
 - Visual lain dibangun dari bentuk Canva dan label yang dapat diedit. Tidak menggunakan gambar buatan AI.
+- Penataan ulang merujuk pada [Modern Annual Report](https://slidesgo.com/theme/modern-annual-report): panel kiri biru tua (`#172C40`), aksen koral (`#FF957D`), biru (`#B8CDDD`), dan biru pucat (`#EDF4F9`). Slide 2 menggunakan kisi empat bagian dengan ikon dan nomor 01–04. Ikon pada slide lain dibuat dari bentuk dan simbol teks yang dapat diedit.
+- Lima tabel mempertahankan isi dan perataan kolom dari rancangan sebelumnya, dengan kepala biru dan baris data selang-seling biru pucat dan putih.
+- Sorotan angka: 13 personel dan 13 server fisik (slide 4), 9 fungsi vital (5), CapEx Rp91 juta dan OpEx Rp101 juta (6), skor risiko 20 dan 16 (8), RTO 1 jam untuk jaringan inti (10), pembekuan penulisan 15–30 menit dan pemantauan 1×24 jam (14), serta notifikasi awal ≤60 menit sejak deteksi atau ≤30 menit sejak deklarasi (15). RTO 1 jam tidak digeneralisasi ke seluruh tingkat 1 karena tabel juga mencantumkan Gerbang ITK dengan RTO 3 jam.
 
 ## Pemeriksaan tampilan
 
-Canva menampilkan status tersimpan untuk 18 slide. Objek tabel terverifikasi pada slide 6, 8, 10, 14, dan 16. Pemeriksaan teks editor tidak menemukan em dash atau objek yang melampaui batas slide. Gambar latar bergaris di belakang tabel slide 14 dihapus; tabel tujuh tahap dan garis pemisah di atas narasi tetap ada. Posisi dan ukuran tiga diagram sudah diperiksa ulang setelah pemotongan visual diperbaiki.
+Canva menampilkan status tersimpan untuk 18 slide. Seluruh slide diperiksa melalui tangkapan layar; tidak terlihat teks bertumpuk atau terpotong. Pemeriksaan objek tidak menemukan teks asli yang hilang, em dash, atau objek di luar slide. Kelima tabel tetap dapat diedit (slide 6, 8, 10, 14, dan 16); seluruh isi sel cocok dengan versi sebelum penataan ulang. Jarak dalam sel tidak diatur ulang; perataan dan ruang sel yang ada dipertahankan. Gambar latar bergaris di belakang tabel slide 14 tetap dihapus. Tiga diagram Draw.io tetap pada slide 7, 12, dan 13.
 
-Bukti: `/home/ubuntu/screenshots/p39/canva/slide_01.png` sampai `slide_18.png`. Lembar kontak: `kontak_01_06.jpg`, `kontak_07_12.jpg`, dan `kontak_13_18.jpg` di folder yang sama.
+Bukti: `/home/ubuntu/screenshots/p41/slide_01.png` sampai `slide_18.png`. Lembar kontak: `kontak_01_06.jpg`, `kontak_07_12.jpg`, dan `kontak_13_18.jpg` di folder yang sama.
