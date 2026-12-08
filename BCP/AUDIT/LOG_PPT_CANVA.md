@@ -89,3 +89,9 @@ Canva menampilkan `All changes saved`. Seluruh 22 halaman ditangkap; lima slide 
 Bukti: `/home/ubuntu/screenshots/p51/slide_01.png` sampai `slide_22.png`; lembar kontak lima slide yang berubah: `/home/ubuntu/screenshots/p51/changed.jpg`. Google Docs tidak diubah.
 
 Koreksi lanjutan slide 1: **Dzakwan Fatih Fadhilah → Dzakwan Fatih Fadillah**. Kelima nama di sampul Canva cocok karakter demi karakter dengan bagian “Disusun Oleh” pada sampul laporan. Teks lain tidak diubah. Canva menampilkan `All changes saved` dan tangkapan `/home/ubuntu/screenshots/p51/slide_01.png` diperbarui.
+
+### Pemeriksaan data di luar wawancara
+
+Pemeriksaan langsung pada teks dan sel tabel seluruh 22 slide tidak menemukan jumlah rak, jenis media APAR, angka beban atau durasi UPS, titik kumpul, tombol EPO, maupun nomor telepon pribadi. Bagan komando pada slide 9 juga diperiksa secara visual dan hanya menampilkan jabatan serta tim. Slide 5 menyebut **13 server fisik**, bukan jumlah rak; slide 7 tetap menampilkan anggaran rancangan tanpa spesifikasi media APAR atau pengukuran UPS; slide 18 menyebut rantai kontak terkendali tanpa nomor pribadi.
+
+Tidak ada perubahan sebelum dan sesudah pada Canva karena tidak ada rincian sasaran yang perlu dihapus. Editor menampilkan `All changes saved`. [Lembar kontak pemeriksaan slide 5, 7, 9, dan 18](/home/ubuntu/screenshots/p54/reviewed.jpg) bukan lembar slide yang diubah. Google Docs tidak dibuka atau diubah untuk pemeriksaan ini.
