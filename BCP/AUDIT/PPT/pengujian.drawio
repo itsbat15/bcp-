@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile compressed="false">
+  <diagram id="pengujian" name="pengujian">
+    <mxGraphModel page="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="Tinjau dokumen&#10;Setiap tiga bulan" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#e9eff2;strokeColor=#393f42;strokeWidth=1.5;fontFamily=Arial;fontSize=23;fontColor=#202426;">
+          <mxGeometry x="0" y="0" width="216" height="127" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Simulasi diskusi&#10;Dua kali setahun" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#393f42;strokeWidth=1.5;fontFamily=Arial;fontSize=23;fontColor=#202426;">
+          <mxGeometry x="250" y="0" width="216" height="127" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Uji fungsional&#10;Setiap tahun" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#393f42;strokeWidth=1.5;fontFamily=Arial;fontSize=23;fontColor=#202426;">
+          <mxGeometry x="500" y="0" width="216" height="127" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="Uji interupsi penuh&#10;Setiap 2–3 tahun" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#393f42;strokeWidth=1.5;fontFamily=Arial;fontSize=23;fontColor=#202426;">
+          <mxGeometry x="750" y="0" width="216" height="127" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
