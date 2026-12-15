@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile compressed="false">
+  <diagram id="alih_pemulihan" name="alih_pemulihan">
+    <mxGraphModel page="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="1. Alihkan jaringan" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#e9eff2;strokeColor=#393f42;strokeWidth=1.5;fontFamily=Arial;fontSize=23;fontColor=#202426;">
+          <mxGeometry x="0" y="0" width="218" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="2. Otorisasi dan&#10;siapkan lingkungan" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#393f42;strokeWidth=1.5;fontFamily=Arial;fontSize=23;fontColor=#202426;">
+          <mxGeometry x="256" y="0" width="218" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="3. Pulihkan data dan&#10;alihkan layanan" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#393f42;strokeWidth=1.5;fontFamily=Arial;fontSize=23;fontColor=#202426;">
+          <mxGeometry x="512" y="0" width="218" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="4. Rekonsiliasi dan&#10;buka layanan" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#393f42;strokeWidth=1.5;fontFamily=Arial;fontSize=23;fontColor=#202426;">
+          <mxGeometry x="768" y="0" width="218" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="7. Tutup dan evaluasi" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#e9eff2;strokeColor=#393f42;strokeWidth=1.5;fontFamily=Arial;fontSize=23;fontColor=#202426;">
+          <mxGeometry x="256" y="170" width="218" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="6. Alihkan kembali DNS&#10;Pantau 1×24 jam" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#393f42;strokeWidth=1.5;fontFamily=Arial;fontSize=23;fontColor=#202426;">
+          <mxGeometry x="512" y="170" width="218" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="5. Siapkan situs utama&#10;Bekukan penulisan 15–30 menit" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#393f42;strokeWidth=1.5;fontFamily=Arial;fontSize=23;fontColor=#202426;">
+          <mxGeometry x="768" y="170" width="218" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" edge="1" source="2" target="3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#393f42;strokeWidth=1.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" edge="1" source="3" target="4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#393f42;strokeWidth=1.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" edge="1" source="4" target="5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#393f42;strokeWidth=1.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" edge="1" source="5" target="8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#393f42;strokeWidth=1.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" edge="1" source="8" target="7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#393f42;strokeWidth=1.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" edge="1" source="7" target="6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#393f42;strokeWidth=1.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

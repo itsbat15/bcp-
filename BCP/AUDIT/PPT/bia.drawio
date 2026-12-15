@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile compressed="false">
+  <diagram id="bia" name="bia">
+    <mxGraphModel page="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="Tingkat 1&#10;Jaringan inti: 1 | 0&#10;Gerbang ITK: 3 | ≤2" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#e9eff2;strokeColor=#393f42;strokeWidth=1.5;fontFamily=Arial;fontSize=23;fontColor=#202426;">
+          <mxGeometry x="0" y="0" width="352" height="174" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="Tingkat 2&#10;LMS: 4 | ≤4&#10;SIMKUR: 6 | ≤4&#10;Email: 6 | ≤8" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#393f42;strokeWidth=1.5;fontFamily=Arial;fontSize=23;fontColor=#202426;">
+          <mxGeometry x="382" y="0" width="352" height="174" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="Tingkat 3–4&#10;Helpdesk: 6 | ≤12&#10;E-Office dan SIM IAET: 12 | ≤24&#10;Web publik/prodi: 24 | ≤24" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ffffff;strokeColor=#393f42;strokeWidth=1.5;fontFamily=Arial;fontSize=23;fontColor=#202426;">
+          <mxGeometry x="764" y="0" width="352" height="174" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
