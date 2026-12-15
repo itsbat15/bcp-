@@ -51,22 +51,32 @@ Nomor di bawah adalah urutan Canva saat diaudit, termasuk kedua slide anggaran. 
 
 ## Narasi Ariel Itsbat Nurhaq
 
+Narasi di bawah diselaraskan dengan teks dan visual slide 1–4 dan 23 yang tampil di editor Canva. [Lembar kontak](/home/ubuntu/screenshots/p56/ariel.jpg). Editor menampilkan 23 halaman dan status `Saving error` saat pemeriksaan ini, sehingga bukti menunjukkan tampilan editor, bukan konfirmasi bahwa versi itu sudah tersimpan. Desain tidak disunting.
+
+| Slide | Hasil pencocokan narasi |
+|---:|---|
+| 1 | Narasi sebelumnya sejalan, tetapi belum menyebut judul *IT Disaster Recovery Plan* secara eksplisit. Pembukaan kini mengikuti sampul dan memperlakukan foto sebagai ilustrasi. Terpisah dari narasi, Canva masih mengeja nama Dzakwan “Fadhilah”; ejaan laporan dan pembagian pemapar adalah “Fadillah”. |
+| 2 | Empat bagian sudah benar. Narasi kini menyebut pendahuluan dan profil, menyebut respons krisis secara eksplisit, dan menyertakan kesimpulan pada bagian Evaluasi. |
+| 3 | Narasi sebelumnya relevan, tetapi langsung membahas kebutuhan dan biaya. Narasi kini mengikuti fungsi slide pemisah: memperkenalkan pendahuluan, profil, sasaran, dan anggaran secara berurutan. |
+| 4 | Fakta sudah sejalan, tetapi narasi lama membuka dengan FRS/KRS sebelum konektivitas dan menambahkan verifikasi transaksi yang tidak dirinci di slide. Kini urutannya mengikuti tiga poin visual: konektivitas, akses akademik, perlindungan data. |
+| 23 | Tiga gagasan sudah sejalan. Narasi kini menyebut kesiapan personel dan dua tolok ukur validasi per layanan, tanpa menambahkan langkah verifikasi transaksi yang tidak tampil di penutup. |
+
 ### Slide 1: Sampul
 
-Selamat pagi, Bapak, Ibu, dan teman-teman. Saya Ariel Itsbat Nurhaq, mewakili Kelompok 4 Kelas B. Hari ini kami akan memaparkan rancangan keberlangsungan bisnis untuk pusat data UPA TIK Institut Teknologi Kalimantan. Rancangan ini mengacu pada ISO 22301:2019 dan menghubungkan dua hal: bagaimana kampus mempertahankan fungsi penting ketika terjadi gangguan, dan bagaimana tim TI memulihkan sistem yang menopang fungsi tersebut. Yang kami presentasikan adalah rencana dan target yang perlu diuji, bukan klaim bahwa semua strategi sudah diterapkan.
+Selamat pagi, Bapak, Ibu, dan teman-teman. Saya Ariel Itsbat Nurhaq dari Kelompok 4 Kelas B. Hari ini kami memaparkan integrasi *IT Disaster Recovery Plan*, atau rencana pemulihan bencana TI, untuk pusat data UPA TIK Institut Teknologi Kalimantan. Foto pada sampul hanya ilustrasi pusat data. Dengan mengacu pada ISO 22301:2019, kami menghubungkan pemulihan sistem TI dengan kebutuhan kampus untuk menjaga layanan penting ketika terjadi gangguan. Yang kami sampaikan adalah rancangan dan target yang masih perlu diuji.
 
 ### Slide 2: Alur presentasi
 
-Presentasi ini terbagi menjadi empat bagian. Pertama, konteks: kami jelaskan kondisi pusat data, sasaran keberlangsungan, dan anggaran rancangan. Kedua, prioritas: kami bahas siapa yang mengambil keputusan, risiko yang perlu didahulukan, dan target pemulihan tiap layanan. Ketiga, respons: kami jelaskan cara menjaga proses tetap berjalan, menyiapkan cadangan, dan mengoordinasikan pemulihan. Terakhir, evaluasi: kami bahas bagaimana pelatihan, pengujian, dan audit membantu tim mengetahui apakah rencana ini benar-benar dapat dijalankan.
+Ada empat bagian, sesuai urutan kotak pada slide. Pertama, Konteks: kami mulai dari pendahuluan, profil UPA TIK, sasaran, dan anggaran rancangan. Kedua, Prioritas: kami bahas siapa yang mengambil keputusan, risiko yang perlu didahulukan, dan target pemulihan layanan. Ketiga, Respons: kami jelaskan strategi, pencadangan, dan cara mengoordinasikan respons saat krisis. Terakhir, Evaluasi: kami bahas pelatihan, pengujian, dan audit untuk menilai apakah rencana dapat dijalankan, lalu kami tutup dengan kesimpulan.
 
 ### Slide 3: Konteks
 
-Di bagian pertama, kita mulai dari layanan yang dibutuhkan kampus, bukan langsung dari perangkat. Pertanyaannya sederhana: ketika pusat data mengalami gangguan, fungsi apa yang tetap harus tersedia, dan apa yang diperlukan untuk memulihkannya? Untuk menjawabnya, laporan memetakan kondisi UPA TIK dan kebutuhan sivitas akademika, lalu menghubungkannya dengan sasaran dan anggaran. Jadi, ketika nanti kami membahas biaya, kaitannya jelas: penguatan fasilitas dan kesiapan tim harus mendukung keberlangsungan layanan, bukan sekadar menambah perangkat.
+Kita masuk ke bagian pertama, yaitu Konteks. Di pendahuluan, saya akan menjelaskan kenapa gangguan pusat data bisa berdampak langsung pada kegiatan akademik. Setelah itu, kita lihat profil UPA TIK: siapa yang mengelola layanan dan bagaimana kondisi pusat data mendukungnya. Dari situ, kita beralih ke sasaran keberlangsungan dan anggaran yang diusulkan. Urutannya penting supaya jelas apa masalahnya, apa yang ingin dicapai, dan apa yang perlu disiapkan sebelum kita membahas respons saat terjadi gangguan.
 
 ### Slide 4: Pendahuluan
 
-Bayangkan gangguan terjadi saat mahasiswa sedang mengisi FRS atau KRS. Masalahnya bukan hanya portal tidak bisa dibuka. Proses registrasi bisa tertunda, dan setelah sistem kembali, transaksi yang sudah masuk perlu diperiksa. Kampus memiliki dua jalur fisik, tetapi keduanya masih bergantung pada satu operator. Salinan cadangan di luar lokasi juga diperlukan agar pemulihan tidak hanya bergantung pada ruang utama. Karena itu, kami menyusun rencana untuk menjaga fungsi minimum sambil memulihkan layanan. Selanjutnya, Dzakwan akan menjelaskan kondisi UPA TIK, sasaran, dan anggaran yang kami usulkan.
+Akses akademik bergantung pada jaringan, layanan pusat data, dan perlindungan transaksi. Pertama, soal konektivitas: dua jalur fisik kampus memang berbeda, tetapi masih bergantung pada satu operator. Kedua, soal akses akademik: kalau gangguan terjadi saat pengisian FRS atau KRS, registrasi bisa tertunda. Ketiga, soal perlindungan data: salinan di luar lokasi diperlukan agar masih ada data yang bisa dipulihkan jika ruang utama terdampak. Rencana keberlangsungan bisnis ini menetapkan prioritas agar fungsi minimum tetap berjalan saat terjadi gangguan. Selanjutnya, Dzakwan akan menjelaskan profil UPA TIK, sasaran, dan anggaran.
 
 ### Slide 23: Kesimpulan
 
-Sebagai penutup, ada tiga hal yang ingin kami tekankan. Pertama, dahulukan layanan berdasarkan dampak gangguannya, bukan semata-mata karena sistemnya mudah dipulihkan. Kedua, latih koordinasi tim dan prosedur sementara agar setiap pihak tahu apa yang harus dilakukan saat layanan terganggu. Ketiga, buktikan rancangan melalui pengujian. Ukur waktu pemulihan, periksa titik data yang berhasil dipulihkan, dan verifikasi kembali transaksi sebelum membuka layanan. Dengan begitu, kami dapat membedakan target di atas kertas dari kesiapan yang sudah teruji. Terima kasih atas perhatian Bapak, Ibu, dan teman-teman. Kami siap menerima pertanyaan.
+Sebagai penutup, ada tiga hal yang ingin kami tekankan. Pertama, prioritaskan layanan vital berdasarkan dampak gangguan agar jelas layanan mana yang perlu pulih lebih dulu. Kedua, latih respons supaya koordinasi, prosedur, dan kesiapan personel benar-benar bisa diperiksa. Ketiga, validasi target tiap layanan: berapa lama layanan dipulihkan dan apakah kehilangan datanya masih dalam batas toleransi. Adanya dokumen belum berarti tim sudah siap. Kesiapan baru bisa dinilai dari hasil latihan dan pengujian. Terima kasih atas perhatian Bapak, Ibu, dan teman-teman. Kami siap menerima pertanyaan.
